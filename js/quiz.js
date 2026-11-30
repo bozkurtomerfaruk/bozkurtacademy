@@ -42,7 +42,7 @@
   function loadSearchIndex(){
     if(searchIndex.status !== 'idle') return;
     searchIndex.status = 'loading';
-    fetch('data/search-index.json?v=1')
+    fetch('data/search-index.json?v=2')
       .then(response => { if(!response.ok) throw new Error(response.status); return response.json(); })
       .then(data => { searchIndex.exercises = data.exercises || []; searchIndex.status = 'ready'; })
       .catch(() => { searchIndex.status = 'failed'; })

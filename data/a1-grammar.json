@@ -3189,6 +3189,525 @@
         "en": "Local prepositions – fundamentals and examples explained in Turkish."
       },
       "reading": "https://deutsch-mit-anna.de/lektion/lokale-praepositionen/"
+    },
+    {
+      "id": "satzbau",
+      "title": "Satzbau – Almanca cümle yapısı ve fiilin yeri",
+      "titleTranslations": {
+        "tr": "Satzbau: cümle yapısı",
+        "de": "Satzbau",
+        "en": "Sentence structure"
+      },
+      "description": {
+        "tr": "Düz cümlede fiil 2. sırada, Heute gehe ich …, sorular, cümle çerçevesi, und/aber/oder/denn, Imperativ ve nicht'in yeri.",
+        "de": "Satzbau im Hauptsatz – Erklärung auf Türkisch mit visuellen Beispielen.",
+        "en": "Sentence structure in main clauses – Turkish explanation with visual examples."
+      },
+      "lead": "Türkçede fiil genellikle cümlenin sonundadır: “Ben bugün sinemaya gidiyorum.” Almancada ise düz cümlede çekimli fiil hep ikinci sıradadır: Ich gehe heute ins Kino. Bu derste fiilin yerini adım adım öğreneceksin: cümle zamanla başlarsa ne olur, sorularda fiil nereye gider, iki parçalı fiiller nasıl bir çerçeve kurar ve Türk öğrencilerin en sık yaptığı sıra hatalarından nasıl kaçınırsın.",
+      "sections": [
+        {
+          "title": "1 · Türkçe ve Almanca: fiil nerede?",
+          "paragraphs": [
+            "Türkçede fiil sona gider ve cümlenin diğer parçalarını istediğin gibi sıralayabilirsin: “Ben bugün sinemaya gidiyorum”, “Bugün ben sinemaya gidiyorum”. Almancada bu serbestlik fiil için yoktur. Düz cümlede (Aussagesatz) çekimli fiil, yani özneye göre biçim değiştiren fiil (gehe, gehst, geht), her zaman ikinci sıradadır.",
+            "Türkçeden çevirirken en kolay yol şudur: Önce özneyi yaz, hemen arkasına çekimli fiili koy, geri kalan her şeyi fiilden sonra ekle. Ich + trinke + jeden Tag Kaffee."
+          ],
+          "table": {
+            "headers": [
+              "Türkçe",
+              "Almanca",
+              "Fiil nerede?"
+            ],
+            "rows": [
+              [
+                "Ben kahve içerim.",
+                "Ich trinke Kaffee.",
+                "Türkçe sonda, Almanca 2. sırada"
+              ],
+              [
+                "Annem Ankara’da oturuyor.",
+                "Meine Mutter wohnt in Ankara.",
+                "wohnt özneden hemen sonra"
+              ],
+              [
+                "Biz her gün Almanca öğreniyoruz.",
+                "Wir lernen jeden Tag Deutsch.",
+                "lernen 2. sırada, “her gün” fiilden sonra"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "de": "Ich trinke jeden Tag Kaffee.",
+              "tr": "Her gün kahve içerim.",
+              "note": "trinke 2. sırada"
+            },
+            {
+              "de": "Meine Mutter wohnt in Ankara.",
+              "tr": "Annem Ankara’da oturuyor.",
+              "note": ""
+            },
+            {
+              "de": "Wir lernen jeden Tag Deutsch.",
+              "tr": "Her gün Almanca öğreniyoruz.",
+              "note": ""
+            }
+          ],
+          "figure": {
+            "type": "sentence",
+            "parts": [
+              "Ich",
+              "trinke",
+              "jeden Tag",
+              "Kaffee."
+            ],
+            "labels": [
+              "1. sıra: özne",
+              "2. sıra: çekimli fiil",
+              "zaman",
+              "nesne"
+            ]
+          }
+        },
+        {
+          "title": "2 · Sıra kelime değil öge demek",
+          "paragraphs": [
+            "“İkinci sıra” derken ikinci kelimeyi değil, ikinci ögeyi (Satzglied) kastediyoruz. Öge, birlikte hareket eden kelime grubudur. Bir soruya tek parça cevap veriyorsa o grup bir ögedir: Wer wohnt in Köln? – Meine kleine Schwester. Üç kelime ama tek öge.",
+            "Bu yüzden fiilden önce birkaç kelime olabilir, ama sadece bir öge olabilir. Kendine sor: Fiilin önünde kaç parça var? Cevap “bir” olmalı. Der Lehrer (1 öge) kommt (2) um neun Uhr. Mein Bruder und ich (1 öge) spielen (2) Fußball."
+          ],
+          "examples": [
+            {
+              "de": "Meine kleine Schwester wohnt in Köln.",
+              "tr": "Küçük kız kardeşim Köln’de oturuyor.",
+              "note": "üç kelime, tek öge, sonra fiil"
+            },
+            {
+              "de": "Der Lehrer kommt um neun Uhr.",
+              "tr": "Öğretmen saat dokuzda geliyor.",
+              "note": "der Lehrer = 1. öge"
+            },
+            {
+              "de": "Mein Bruder und ich spielen Fußball.",
+              "tr": "Erkek kardeşim ve ben futbol oynuyoruz.",
+              "note": "özne iki kişi → spielen"
+            }
+          ],
+          "figure": {
+            "type": "sentence",
+            "parts": [
+              "Meine kleine Schwester",
+              "wohnt",
+              "in Köln."
+            ],
+            "labels": [
+              "1. öge (3 kelime)",
+              "2. öge: fiil",
+              "3. öge: yer"
+            ]
+          }
+        },
+        {
+          "title": "3 · Cümle zaman ya da yerle başlarsa: Heute gehe ich …",
+          "paragraphs": [
+            "Birinci sıraya özne yerine bir zaman (heute, morgen, jetzt, am Montag, um acht Uhr) ya da bir yer (hier, in Berlin) koyabilirsin. Fiil yerinden oynamaz, yine ikinci sırada kalır. Özne ise fiilin arkasına, üçüncü sıraya geçer.",
+            "Fiili bir kilit gibi düşün: Kilit hep ikinci kapıda durur. Birinci kapıya kim gelirse gelsin, özne ya birinci kapıdadır ya da hemen kilidin arkasındadır. Ich lerne heute Deutsch ve Heute lerne ich Deutsch ikisi de doğrudur; anlam aynıdır, sadece vurgu değişir."
+          ],
+          "examples": [
+            {
+              "de": "Ich gehe heute ins Kino.",
+              "tr": "Bugün sinemaya gidiyorum.",
+              "note": "özne başta"
+            },
+            {
+              "de": "Heute gehe ich ins Kino.",
+              "tr": "Bugün sinemaya gidiyorum.",
+              "note": "zaman başta → ich fiilden sonra"
+            },
+            {
+              "de": "Am Montag hat sie einen Termin.",
+              "tr": "Pazartesi onun bir randevusu var.",
+              "note": "am Montag tek öge"
+            },
+            {
+              "de": "In Berlin wohnt meine Tante.",
+              "tr": "Teyzem Berlin’de oturuyor.",
+              "note": "yer başta → özne meine Tante fiilden sonra"
+            }
+          ],
+          "figure": {
+            "type": "sentence",
+            "parts": [
+              "Heute",
+              "gehe",
+              "ich",
+              "ins Kino."
+            ],
+            "labels": [
+              "1. sıra: zaman",
+              "2. sıra: fiil",
+              "3. sıra: özne",
+              "yer"
+            ]
+          },
+          "box": {
+            "title": "Dikkat: Türk öğrencilerin en sık hatası",
+            "paragraphs": [
+              "Yanlış: Heute ich gehe ins Kino. Doğru: Heute gehe ich ins Kino. Türkçede “Bugün ben gidiyorum” çok doğaldır, ama Almancada fiilin önünde iki öge (heute + ich) olamaz.",
+              "Yanlış: Ich morgen nach Berlin fahre. Doğru: Ich fahre morgen nach Berlin ya da Morgen fahre ich nach Berlin. Fiil Türkçedeki gibi sona kaçmaz.",
+              "Kontrol yolu: Cümleyi yazınca çekimli fiili bul ve önündeki ögeleri say. Bir tane değilse sırayı düzelt."
+            ]
+          }
+        },
+        {
+          "title": "4 · Sorularda fiil: başta ya da W-kelimesinden sonra",
+          "paragraphs": [
+            "Evet/hayır sorusunda (Ja/Nein-Frage) çekimli fiil en başa gelir, özne hemen arkasından gelir: Wohnst du in Köln? Türkçede soru için “mi” eklersin ve sıra aynı kalır (Köln’de mi oturuyorsun?). Almancada “mi” yoktur; soruyu fiilin yeri gösterir.",
+            "W-sorusunda (W-Frage) soru kelimesi birinci sıradadır, fiil yine ikinci sıradadır, özne üçüncü gelir: Wo wohnst du? Soru ifadesi birden fazla kelime olabilir: Wie viel kostet das? Wie alt bist du? Burada wie viel ve wie alt birlikte birinci ögedir."
+          ],
+          "table": {
+            "headers": [
+              "Cümle türü",
+              "1. sıra",
+              "2. sıra",
+              "Devamı"
+            ],
+            "rows": [
+              [
+                "Düz cümle",
+                "Du",
+                "wohnst",
+                "in Köln."
+              ],
+              [
+                "Ja/Nein-Frage",
+                "Wohnst",
+                "du",
+                "in Köln?"
+              ],
+              [
+                "W-Frage",
+                "Wo",
+                "wohnst",
+                "du?"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "de": "Trinken Sie Kaffee?",
+              "tr": "Kahve içer misiniz?",
+              "note": "evet/hayır: fiil başta"
+            },
+            {
+              "de": "Woher kommst du?",
+              "tr": "Nerelisin? (Nereden geliyorsun?)",
+              "note": "W-kelimesi + fiil + özne"
+            },
+            {
+              "de": "Wann beginnt der Film?",
+              "tr": "Film ne zaman başlıyor?",
+              "note": "özne der Film fiilden sonra"
+            }
+          ]
+        },
+        {
+          "title": "5 · Cümle çerçevesi (Satzklammer)",
+          "paragraphs": [
+            "Bazı fiillerin iki parçası vardır. Çekimli parça yine ikinci sıradadır; ikinci parça cümlenin en sonuna gider. İki parça arada kalan her şeyi bir çerçeve gibi sarar. Almanlar buna Satzklammer (cümle kıskacı) der.",
+            "Üç A1 yapısında çerçeve görürsün. Modal fiil + mastar: Ich möchte einen Kaffee trinken. Ayrılabilen fiil: Ich stehe um sechs Uhr auf. Perfekt: Wir haben gestern Pizza gegessen. Türkçede “kahve içmek istiyorum” derken ana fiil (içmek) sona yakındır; Almancada da mastar sondadır, ama çekimli möchte ikinci sırada kalır."
+          ],
+          "table": {
+            "headers": [
+              "Yapı",
+              "2. sıra",
+              "En sonda",
+              "Örnek"
+            ],
+            "rows": [
+              [
+                "Modal fiil",
+                "möchte, kann, muss",
+                "mastar",
+                "Ich möchte einen Kaffee trinken."
+              ],
+              [
+                "Ayrılabilen fiil",
+                "stehe, rufe, kaufe",
+                "ön ek: auf, an, ein",
+                "Ich stehe um sechs Uhr auf."
+              ],
+              [
+                "Perfekt",
+                "habe / bin",
+                "Partizip: gegessen, gegangen",
+                "Wir haben gestern Pizza gegessen."
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "de": "Ich kann gut schwimmen.",
+              "tr": "İyi yüzebilirim.",
+              "note": "kann 2. sırada, schwimmen sonda"
+            },
+            {
+              "de": "Der Zug kommt um acht Uhr an.",
+              "tr": "Tren saat sekizde varıyor.",
+              "note": "ankommen: an sonda"
+            },
+            {
+              "de": "Gestern bin ich nach Hause gegangen.",
+              "tr": "Dün eve gittim.",
+              "note": "zaman başta + Perfekt"
+            }
+          ],
+          "figure": {
+            "type": "sentence",
+            "parts": [
+              "Ich",
+              "möchte",
+              "einen Kaffee",
+              "trinken."
+            ],
+            "labels": [
+              "özne",
+              "çerçeve 1: çekimli fiil",
+              "arada kalan",
+              "çerçeve 2: mastar sonda"
+            ]
+          }
+        },
+        {
+          "title": "6 · Çerçeve her cümle türünde kalır",
+          "paragraphs": [
+            "Cümle zamanla başlasa da, soru olsa da çerçeve bozulmaz: Çekimli parça ikinci sıraya (evet/hayır sorusunda başa) gider, ikinci parça yine en sondadır. Önce kısa cümleyi kur, sonra zaman ve yer bilgilerini çerçevenin içine yerleştir.",
+            "Sık hata: ikinci parçayı çekimli fiilin hemen yanına koymak. Yanlış: Ich möchte trinken einen Tee. Doğru: Ich möchte einen Tee trinken. Yanlış: Ich stehe auf um sechs Uhr. Doğru: Ich stehe um sechs Uhr auf."
+          ],
+          "examples": [
+            {
+              "de": "Heute muss ich lange arbeiten.",
+              "tr": "Bugün uzun süre çalışmam gerekiyor.",
+              "note": "zaman başta, mastar sonda"
+            },
+            {
+              "de": "Kannst du morgen kommen?",
+              "tr": "Yarın gelebilir misin?",
+              "note": "evet/hayır sorusu: kannst başta"
+            },
+            {
+              "de": "Wann stehst du auf?",
+              "tr": "Ne zaman kalkıyorsun?",
+              "note": "W-sorusu: auf sonda"
+            },
+            {
+              "de": "Am Sonntag habe ich lange geschlafen.",
+              "tr": "Pazar günü uzun uyudum.",
+              "note": "Perfekt: geschlafen sonda"
+            }
+          ]
+        },
+        {
+          "title": "7 · und, aber, oder, denn: sıra değişmez",
+          "paragraphs": [
+            "Bu dört bağlaç iki cümleyi birbirine bağlar: und (ve), aber (ama), oder (ya da), denn (çünkü). Hepsi “sıfırıncı sırada” durur, yani sayılmaz. Bağlaçtan sonra normal bir cümle başlar: özne, fiil, devamı.",
+            "aber ve denn’den önce virgül koyarsın. und ve oder’den önce iki tam cümle arasında genellikle virgül koymazsın. Bağlaçtan sonra cümleye zamanla başlarsan bildiğin kural geçerli: …, und am Abend gehe ich ins Kino. denn’i weil ile karıştırma: weil fiili sona gönderir (A2 konusu), denn göndermez."
+          ],
+          "examples": [
+            {
+              "de": "Ich trinke Kaffee und mein Bruder trinkt Tee.",
+              "tr": "Ben kahve içiyorum, erkek kardeşim de çay içiyor.",
+              "note": "und’dan sonra normal sıra"
+            },
+            {
+              "de": "Das Auto ist schön, aber es ist teuer.",
+              "tr": "Araba güzel ama pahalı.",
+              "note": "aber’den önce virgül"
+            },
+            {
+              "de": "Ich bleibe zu Hause, denn ich bin krank.",
+              "tr": "Evde kalıyorum, çünkü hastayım.",
+              "note": "denn: fiil sona gitmez"
+            },
+            {
+              "de": "Ich arbeite bis fünf Uhr und am Abend gehe ich ins Kino.",
+              "tr": "Saat beşe kadar çalışıyorum, akşam da sinemaya gidiyorum.",
+              "note": "und + zaman başta → gehe ich"
+            }
+          ],
+          "figure": {
+            "type": "sentence",
+            "parts": [
+              "Ich bleibe zu Hause,",
+              "denn",
+              "ich",
+              "bin",
+              "krank."
+            ],
+            "labels": [
+              "1. cümle",
+              "0. sıra: bağlaç",
+              "1. sıra: özne",
+              "2. sıra: fiil",
+              "devamı"
+            ]
+          }
+        },
+        {
+          "title": "8 · Imperativ: fiil en başta",
+          "paragraphs": [
+            "Birine bir şey yapmasını söylediğinde (emir, rica) çekimli fiil en başa gelir: Komm! Trink Wasser! du ile konuşurken çoğu zaman özne söylenmez. Sie ile konuşurken Sie fiilin hemen arkasındadır: Kommen Sie bitte!",
+            "Çerçeve burada da geçerlidir: Ayrılabilen fiilin ön eki en sona gider. Mach bitte das Fenster zu! Steh auf! Rufen Sie mich morgen an! bitte genellikle fiilden hemen sonra gelir."
+          ],
+          "examples": [
+            {
+              "de": "Trink bitte Wasser!",
+              "tr": "Lütfen su iç!",
+              "note": "du: özne yok"
+            },
+            {
+              "de": "Kommen Sie bitte morgen!",
+              "tr": "Lütfen yarın gelin!",
+              "note": "Sie fiilden sonra"
+            },
+            {
+              "de": "Mach bitte das Fenster zu!",
+              "tr": "Lütfen pencereyi kapat!",
+              "note": "zumachen: zu sonda"
+            }
+          ]
+        },
+        {
+          "title": "9 · Ortadaki sıra: önce zaman, sonra yer; nicht nerede?",
+          "paragraphs": [
+            "Fiilden sonra hem zaman hem yer bilgisi varsa A1 için basit bir kural kullan: önce zaman (ne zaman?), sonra yer (nerede? nereye?). Ich fahre morgen nach Berlin. Güzel haber: Türkçede de sıra çoğu zaman aynıdır (Yarın Berlin’e gidiyorum). Sadece fiil Almancada ikinci sıradadır.",
+            "nicht ile bütün cümleyi olumsuz yaparsan nicht çoğunlukla cümlenin sonuna, ama çerçevenin ikinci parçasından ve yer ifadesinden önce gelir. Ich komme heute nicht. Ich kann heute nicht kommen. Ich wohne nicht in Berlin. Ayrıntılar ve kein için Negation dersine bak."
+          ],
+          "table": {
+            "headers": [
+              "Özne",
+              "Fiil",
+              "Zaman",
+              "nicht",
+              "Yer / son parça"
+            ],
+            "rows": [
+              [
+                "Ich",
+                "fahre",
+                "morgen",
+                "",
+                "nach Berlin."
+              ],
+              [
+                "Wir",
+                "gehen",
+                "heute",
+                "nicht",
+                "ins Kino."
+              ],
+              [
+                "Ich",
+                "kann",
+                "heute",
+                "nicht",
+                "kommen."
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "de": "Ich fahre morgen nach Berlin.",
+              "tr": "Yarın Berlin’e gidiyorum.",
+              "note": "zaman → yer"
+            },
+            {
+              "de": "Wir essen am Abend im Restaurant.",
+              "tr": "Akşam restoranda yemek yiyoruz.",
+              "note": "zaman → yer"
+            },
+            {
+              "de": "Ich komme heute nicht.",
+              "tr": "Bugün gelmiyorum.",
+              "note": "nicht sonda"
+            },
+            {
+              "de": "Ich kann heute nicht kommen.",
+              "tr": "Bugün gelemem.",
+              "note": "nicht mastardan önce"
+            }
+          ]
+        },
+        {
+          "title": "10 · Türk öğrencilerin sık yaptığı hatalar",
+          "paragraphs": [
+            "Bu hataların çoğu Türkçe sırayı Almancaya taşımaktan gelir. Cümleyi yazdıktan sonra iki şeyi kontrol et: Çekimli fiil ikinci sırada mı (soruda ve emirde başta mı)? İki parçalı fiilin ikinci parçası en sonda mı?"
+          ],
+          "examples": [
+            {
+              "de": "Heute gehe ich ins Kino.",
+              "tr": "Bugün sinemaya gidiyorum.",
+              "note": "Yanlış: Heute ich gehe ins Kino."
+            },
+            {
+              "de": "Ich fahre morgen nach Berlin.",
+              "tr": "Yarın Berlin’e gidiyorum.",
+              "note": "Yanlış: Ich morgen nach Berlin fahre."
+            },
+            {
+              "de": "Wann kommst du nach Hause?",
+              "tr": "Eve ne zaman geliyorsun?",
+              "note": "Yanlış: Wann du kommst nach Hause?"
+            },
+            {
+              "de": "Ich möchte einen Tee trinken.",
+              "tr": "Bir çay içmek istiyorum.",
+              "note": "Yanlış: Ich möchte trinken einen Tee."
+            },
+            {
+              "de": "Ich bleibe zu Hause, denn ich bin krank.",
+              "tr": "Evde kalıyorum, çünkü hastayım.",
+              "note": "Yanlış: …, denn ich krank bin."
+            }
+          ],
+          "box": {
+            "title": "A2’de: weil ve dass ile fiil sona gider",
+            "paragraphs": [
+              "A2’de yan cümleleri (Nebensatz) öğreneceksin. weil (çünkü) ve dass (-dığını) gibi bağlaçlardan sonra çekimli fiil en sona gider: Ich bleibe zu Hause, weil ich krank bin. Ich weiß, dass er heute kommt.",
+              "Bu kural Türkçeye biraz benzer, ama sadece yan cümlede geçerlidir. A1’de neden söylemek için denn kullan: Ich bleibe zu Hause, denn ich bin krank."
+            ]
+          }
+        }
+      ],
+      "summary": [
+        "Düz cümlede çekimli fiil 2. sırada; sıra kelime değil öge demek.",
+        "Cümle zaman ya da yerle başlarsa özne fiilden sonra gelir: Heute gehe ich …",
+        "Evet/hayır sorusunda fiil başta; W-sorusunda W-kelimesi + fiil.",
+        "Çerçeve: modal fiilin mastarı, ayrılabilen fiilin ön eki ve Perfekt’in Partizip’i sonda.",
+        "und, aber, oder, denn sayılmaz; emirde fiil başta; önce zaman, sonra yer."
+      ],
+      "check": {
+        "question": "Heute ___ ich ins Kino. (gehen)",
+        "answer": "gehe",
+        "why": "Cümle heute ile başlıyor. Fiil yine 2. sırada olmalı, özne ich fiilden sonra gelir: Heute gehe ich ins Kino. “Heute ich gehe” yanlıştır."
+      },
+      "faq": [
+        {
+          "question": "Cümleye her zaman özneyle mi başlamalıyım?",
+          "answer": "Hayır. Zamanla ya da yerle de başlayabilirsin; o zaman özne fiilin arkasına geçer. Ich lerne heute Deutsch ve Heute lerne ich Deutsch ikisi de doğrudur. Önemli olan, fiilin önünde sadece bir öge olmasıdır."
+        },
+        {
+          "question": "Ich fahre nach Berlin morgen yanlış mı?",
+          "answer": "Bu sıra olağan değildir. A1’de kuralı öğren: önce zaman, sonra yer: Ich fahre morgen nach Berlin. Konuşmada vurgu için farklı sıralar duyabilirsin, ama yazarken ve sınavda bu temel sırayı kullan."
+        },
+        {
+          "question": "denn ile weil aynı anlamda; neden sıra farklı?",
+          "answer": "İkisi de “çünkü” demektir. denn iki ana cümleyi bağlar ve sıfırıncı sırada durur: …, denn ich bin krank. weil bir yan cümle başlatır ve fiili sona gönderir: …, weil ich krank bin. weil’i A2’de ayrıntılı öğreneceksin."
+        }
+      ],
+      "related": [
+        "negation",
+        "w-fragen",
+        "trennbare-verben"
+      ]
     }
   ]
 }

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320">
+<style>
+.f-bg{fill:#f3f0e8}.f-bg2{fill:#e6e1d5}.f-gr{fill:#ddd6c6}.f-ink{fill:#2a2a26}.f-mut{fill:#55534a}
+.f-acc{fill:#45572f}.f-on{fill:#ffffff}.f-der{fill:#2c5f9e}.f-die{fill:#a3352c}.f-das{fill:#35703e}
+.f-der-bg{fill:#dbe5f1}.f-die-bg{fill:#f4e0dc}.f-das-bg{fill:#dde9d7}.f-ln{fill:none;stroke:#857d6b;stroke-width:2}
+.f-ln-acc{fill:none;stroke:#45572f;stroke-width:3}
+text{font-family:"Albert Sans",system-ui,sans-serif}.f-serif{font-family:"STIX Two Text",Georgia,serif}.f-b{font-weight:600}
+</style>
+<rect class="f-bg" width="560" height="320" rx="14"/>
+<text class="f-ink f-b" x="24" y="42" font-size="22">Cümlede fiilin yeri</text>
+<text class="f-mut" x="24" y="84" font-size="17">Şimdiki zaman (Präsens)</text>
+<rect class="f-bg2" x="24" y="98" width="60" height="50" rx="10"/><text class="f-ink" x="54" y="130" font-size="19" text-anchor="middle" lang="de">Ich</text>
+<rect class="f-acc" x="96" y="98" width="90" height="50" rx="10"/><text class="f-on f-b" x="141" y="130" font-size="19" text-anchor="middle" lang="de">stehe</text>
+<rect class="f-bg2" x="198" y="98" width="170" height="50" rx="10"/><text class="f-ink" x="283" y="130" font-size="19" text-anchor="middle" lang="de">um sieben Uhr</text>
+<rect class="f-acc" x="380" y="98" width="70" height="50" rx="10"/><text class="f-on f-b" x="415" y="130" font-size="19" text-anchor="middle" lang="de">auf.</text>
+<text class="f-acc f-b" x="141" y="172" font-size="17" text-anchor="middle">2. sıra</text><text class="f-acc f-b" x="415" y="172" font-size="17" text-anchor="middle">sonda</text>
+<text class="f-mut" x="24" y="214" font-size="17">Geçmiş zaman (Perfekt)</text>
+<rect class="f-bg2" x="24" y="228" width="60" height="50" rx="10"/><text class="f-ink" x="54" y="260" font-size="19" text-anchor="middle" lang="de">Ich</text>
+<rect class="f-acc" x="96" y="228" width="60" height="50" rx="10"/><text class="f-on f-b" x="126" y="260" font-size="19" text-anchor="middle" lang="de">bin</text>
+<rect class="f-bg2" x="168" y="228" width="170" height="50" rx="10"/><text class="f-ink" x="253" y="260" font-size="19" text-anchor="middle" lang="de">um sieben Uhr</text>
+<rect class="f-acc" x="350" y="228" width="170" height="50" rx="10"/><text class="f-on f-b" x="435" y="260" font-size="19" text-anchor="middle" lang="de">aufgestanden.</text>
+<text class="f-acc f-b" x="126" y="302" font-size="17" text-anchor="middle">2. sıra</text><text class="f-acc f-b" x="435" y="302" font-size="17" text-anchor="middle">sonda</text>
+</svg>

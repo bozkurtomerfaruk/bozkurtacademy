@@ -2,7 +2,7 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
-## 2026-11-30 · A1 Satzbau: ders + 20 paket (200 soru), konu hazır (dal `claude/wonderful-goodall-docq13`, PR #152 açık, birleştirilmedi)
+## 2026-11-30 · A1 Satzbau: ders + 20 paket (200 soru), konu hazır (dal `claude/wonderful-goodall-docq13`, birleştirildi (#152))
 
 - **Kapsam (isteğin, sadece A1, Nebensatz yok):** fiil 2. sırada; zaman/yerle başlayan cümlede özne fiilden sonra ("Heute ich gehe", "Ich morgen nach Berlin fahre" hatalarına özel kutu); Ja/Nein- ve W-soruları; Satzklammer (modal fiil + mastar, ayrılabilen fiilin ön eki, Perfekt'te Partizip); und/aber/oder/denn (0. sıra); Imperativ; önce zaman sonra yer, nicht'in temel yeri (Negation dersine bağlantı).
 - **Ders (`data/a1-grammar.json` → satzbau, 10 bölüm):** 1 Türkçe–Almanca karşılaştırma (tablo) · 2 sıra = öge · 3 Heute gehe ich … + "Dikkat: Türk öğrencilerin en sık hatası" kutusu · 4 sorular (tablo) · 5 Satzklammer (tablo + şema) · 6 çerçeve her cümle türünde · 7 und/aber/oder/denn (virgül, denn ≠ weil) · 8 Imperativ · 9 zaman → yer, nicht · 10 sık hatalar + "A2'de: weil ve dass ile fiil sona gider" kutusu. İlgili konular: negation, w-fragen, trennbare-verben. SEO metni, statik sayfa, sitemap, A1 kurs sayfaları (TR/DE/EN, "Cümle kurma" kartı).
@@ -12,6 +12,14 @@
 - **Hazır:** katalogda `"status": "ready"`, açıklamalar "20 Übung, 200 soru", arama dizini yenilendi (956 paket). Önbellek: catalog 11 (grammar.js, level-exam.js), gramer verisi 9, arama dizini 2; grammar.js 25, quiz.js 34, level-exam.js 6, a1-lessons.js 22.
 - **Kelime listesi:** Yeni kelime yok; 200 sorudaki bütün isimler sözlükte onaylı.
 - **Test:** `LEVEL=A1 ONLY=satzbau node tests/gramer-b2.mjs` (ders, statik sayfa, alıştırmaya geçiş, eski bağlantılar) ve `LEVEL=A1 node tests/alistirma-b2-yeni.mjs satzbau` (200 soru, her pakette yanlış seçmeli ve Enter ile yanlış yazılı, 39 yanlış cevap; 390/1440 açık/koyu taşma yok) ALL PASSED. Ayrıca 85 yazılı sorunun kabul edilen bütün cevapları tarayıcıda (büyük harf + noktayla) doğru, 10 tipik yanlış sıra ("Heute ich koche …", "Ich will kaufen …", "Du mach bitte …", "Ich nicht kann …" vb.) yanlış sayılıyor: 174 deneme, hepsi geçti. check-grammar, sozluk --check, build-pages --check, build-search-index --check, check-versions, check-html-escape, check-level-exams, `tests/html.test.mjs`, `tests/search.mjs` (pilotta `tests/vocab.mjs` da) geçti.
+
+## 2026-11-26 · Otomatik yayın: Worker ve Firestore kuralları (dal `claude/nice-einstein-pyps9c`, PR açık, birleştirilmedi)
+
+- **Ne:** `.github/workflows/deploy.yml`. main'e birleşince, testler yeşilse `worker/` değiştiyse Worker (wrangler 4.158.0, `worker/wrangler.jsonc`), `firestore.rules` değiştiyse kurallar (Firebase Rules API, `scripts/deploy-rules.mjs`) yayınlanır. Değişmeyen kısım yayınlanmaz. Elle tetikleme: `hedef` (ikisi/worker/kurallar), `mod` (kontrol/yayinla).
+- **Korumalar:** `keep_vars: true`, dosyada vars/secret yok (wrangler secret'ları her zaman korur; kaynak kodunda doğrulandı), `ai.binding "AI"`, observability açıkça yazılı. `scripts/worker-deploy-guard.mjs`: yayın öncesi ayar fotoğrafı (uyumluluk tarihi, bayraklar, log ayarı, workers.dev/önizleme, bağlantılar; uyuşmazsa yayın yok, paneldeki değerler yapıştırılacak hâliyle Summary'de), yayın sonrası "hiçbir ad kaybolmadı", canlı kontrol (OPTIONS 204 + belirteçsiz POST 401; mevcut canlı Worker'da PASS). Kurallar: ruleset derlenir, sürüm çevrilir, canlı metin doğrulanır.
+- **Güvenlik:** sadece bu depo + main; PR'larda çalışmaz; secret'lar GitHub ortamı `production`'da (sadece main). Cloudflare token'ı yalnızca Workers Scripts: Edit. Google: Workload Identity Federation (anahtar dosyası yok), koşul repository_id + owner_id + main + production, servis hesabı yalnızca Firebase Rules Admin, belirteç 5 dk. Push ile yayın `OTOMATIK_YAYIN = acik` olana kadar kapalı.
+- **Testler:** yeni `tests/deploy.test.mjs` (`npm run test:deploy`, sahte Cloudflare/Firebase yanıtları), mevcut CI'a `test:deploy` ve `wrangler deploy --dry-run` eklendi.
+- **Senin yapacakların:** `docs/otomatik-yayin.md` Adım 1–6. `worker/wrangler.jsonc`'taki uyumluluk tarihi ve log örnekleme oranı tahminî; ilk elle `kontrol` çalıştırması paneldeki değerleri yazıp yayın yapmadan durur, değerleri ben koyarım. İlk gerçek yayın (elle, `yayinla`) canlıya henüz yapıştırılmamış telc C1 Worker güncellemesini de getirir.
 
 ## 2026-11-24 · telc C1 Hochschule Schreiben: Seminararbeit, en az 350 kelime (dal `claude/friendly-dijkstra-1t57w2`, PR açık, birleştirilmedi)
 

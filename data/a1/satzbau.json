@@ -336,10 +336,11 @@
           "correct": "Am Abend sehe ich einen Film",
           "answers": [
             "Am Abend sehe ich einen Film",
-            "Ich sehe am Abend einen Film"
+            "Ich sehe am Abend einen Film",
+            "Ich sehe einen Film am Abend"
           ],
           "explanations": {
-            "tr": "Hatalı cümlede fiilin önünde iki öge var: “Am Abend” ve “ich”. Zamanla başlıyorsan fiil sehe hemen arkasından gelir, ich fiilden sonra: Am Abend sehe ich einen Film. Özneyle başlarsan: Ich sehe am Abend einen Film. İkisi de doğru.",
+            "tr": "Hatalı cümlede fiilin önünde iki öge var: “Am Abend” ve “ich”. Zamanla başlıyorsan fiil sehe hemen arkasından gelir, ich fiilden sonra: Am Abend sehe ich einen Film. Özneyle başlarsan: Ich sehe am Abend einen Film (ya da … einen Film am Abend). Hepsi doğru.",
             "de": "Vor dem Verb darf nur ein Satzglied stehen: Am Abend sehe ich einen Film (oder: Ich sehe am Abend einen Film).",
             "en": "Only one element may come before the verb: Am Abend sehe ich einen Film (or: Ich sehe am Abend einen Film)."
           },
@@ -948,10 +949,11 @@
           "sentence": "Türkçe → Almanca. Wörter: bleiben / wir / zu Hause / oder / gehen / wir / ins Kino: “Evde mi kalıyoruz, yoksa sinemaya mı gidiyoruz?”",
           "correct": "Bleiben wir zu Hause oder gehen wir ins Kino",
           "answers": [
-            "Bleiben wir zu Hause oder gehen wir ins Kino"
+            "Bleiben wir zu Hause oder gehen wir ins Kino",
+            "Bleiben wir zu Hause, oder gehen wir ins Kino"
           ],
           "explanations": {
-            "tr": "İki evet/hayır sorusu oder (yoksa) ile bağlanıyor. Her iki soruda da çekimli fiil başta: Bleiben wir …? / gehen wir …? oder sıfırıncı sırada olduğu için ikinci sorunun sırasını değiştirmez.",
+            "tr": "İki evet/hayır sorusu oder (yoksa) ile bağlanıyor. Her iki soruda da çekimli fiil başta: Bleiben wir …? / gehen wir …? oder sıfırıncı sırada olduğu için ikinci sorunun sırasını değiştirmez. İki tam cümle arasında oder’den önce virgül gerekmez, ama koymak da doğrudur.",
             "de": "Zwei Ja/Nein-Fragen mit oder: Bleiben wir zu Hause oder gehen wir ins Kino? oder ändert die Wortstellung nicht.",
             "en": "Two yes/no questions joined by oder: Bleiben wir zu Hause oder gehen wir ins Kino? oder does not change the word order."
           },
@@ -977,6 +979,2873 @@
             "Uhr",
             "Abend",
             "Kino"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imperativ-6",
+      "title": {
+        "tr": "Übung 6 – Imperativ: fiil başta",
+        "de": "Übung 6 – Imperativ: Verb am Anfang",
+        "en": "Übung 6 – Imperative: verb first"
+      },
+      "description": {
+        "tr": "Emir ve ricada çekimli fiil en başta. du ve ihr ile özne söylenmez, Sie fiilin hemen arkasında. Ayrılabilen fiilin ön eki yine sonda.",
+        "de": "Im Imperativ steht das Verb am Anfang. Bei du und ihr fällt das Subjekt weg, Sie steht nach dem Verb. Die Vorsilbe steht am Ende.",
+        "en": "In the imperative the verb comes first. With du and ihr there is no subject, Sie follows the verb. The prefix goes at the end."
+      },
+      "difficulty": {
+        "tr": "Kolay",
+        "de": "Leicht",
+        "en": "Easy"
+      },
+      "questions": [
+        {
+          "word": "Imperativ",
+          "sentence": "Welcher Imperativ (du) ist richtig?",
+          "options": [
+            "Trink bitte Wasser!",
+            "Du trink bitte Wasser!",
+            "Bitte Wasser trink!"
+          ],
+          "correct": "Trink bitte Wasser!",
+          "explanations": {
+            "tr": "du ile emir cümlesinde fiil trink en başta durur ve özne du söylenmez. bitte genellikle fiilden hemen sonra gelir. “Du trink” özneyi gereksiz ekliyor; “Bitte Wasser trink” fiili Türkçedeki gibi sona koyuyor.",
+            "de": "Imperativ mit du: Das Verb trink steht am Anfang, ohne du: Trink bitte Wasser!",
+            "en": "Imperative with du: the verb trink comes first, without du: Trink bitte Wasser!"
+          },
+          "vocab": [
+            "Wasser"
+          ]
+        },
+        {
+          "word": "Imperativ",
+          "sentence": "Welcher Imperativ (Sie) ist richtig?",
+          "options": [
+            "Kommen Sie bitte morgen!",
+            "Sie bitte morgen kommen!",
+            "Kommen bitte Sie morgen!"
+          ],
+          "correct": "Kommen Sie bitte morgen!",
+          "explanations": {
+            "tr": "Sie ile kibar emirde fiil kommen başta, Sie hemen arkasında, sonra bitte gelir. Sie ile emirde özne düşmez. “Kommen bitte Sie” Sie’yi fiilden ayırıyor; “Sie bitte morgen kommen” fiili sona koyuyor.",
+            "de": "Imperativ mit Sie: Verb am Anfang, Sie direkt danach: Kommen Sie bitte morgen!",
+            "en": "Imperative with Sie: verb first, Sie right after it: Kommen Sie bitte morgen!"
+          }
+        },
+        {
+          "type": "text",
+          "word": "Imperativ",
+          "sentence": "Bilde den Imperativ (du): das Fenster / zumachen / bitte",
+          "correct": "Mach bitte das Fenster zu",
+          "answers": [
+            "Mach bitte das Fenster zu",
+            "Mache bitte das Fenster zu",
+            "Mach das Fenster bitte zu",
+            "Mache das Fenster bitte zu",
+            "Bitte mach das Fenster zu",
+            "Bitte mache das Fenster zu"
+          ],
+          "explanations": {
+            "tr": "zumachen (kapatmak) ayrılabilen fiil. du-emirde mach başta, özne yok; ön ek zu cümlenin en sonunda: Mach bitte das Fenster zu! bitte fiilden sonra, nesneden sonra ya da en başta (Bitte mach …) olabilir; Mache biçimi de doğru.",
+            "de": "zumachen ist trennbar: Mach (am Anfang) … zu (am Ende): Mach bitte das Fenster zu!",
+            "en": "zumachen is separable: Mach (first) … zu (at the end): Mach bitte das Fenster zu!"
+          },
+          "vocab": [
+            "Fenster"
+          ]
+        },
+        {
+          "word": "Imperativ",
+          "sentence": "Welcher Imperativ (du) ist richtig? (aufstehen)",
+          "options": [
+            "Steh auf!",
+            "Aufsteh!",
+            "Auf steh!"
+          ],
+          "correct": "Steh auf!",
+          "explanations": {
+            "tr": "aufstehen ayrılabilen fiil. Emirde de ayrılır: fiil steh başta, ön ek auf sonda: Steh auf! “Aufsteh” fiili ayırmıyor; “Auf steh” ön eki başa koyuyor.",
+            "de": "Auch im Imperativ wird aufstehen getrennt: Steh auf!",
+            "en": "aufstehen also separates in the imperative: Steh auf!"
+          }
+        },
+        {
+          "type": "text",
+          "word": "Imperativ",
+          "sentence": "Bilde den Imperativ mit Sie: anrufen / mich / morgen / Sie",
+          "correct": "Rufen Sie mich morgen an",
+          "answers": [
+            "Rufen Sie mich morgen an"
+          ],
+          "explanations": {
+            "tr": "anrufen ayrılabilen fiil. Sie-emirde rufen başta, Sie hemen arkasında, mich ve morgen çerçevenin içinde, ön ek an en sonda: Rufen Sie mich morgen an!",
+            "de": "Rufen (1) Sie mich morgen an! Das Verb steht am Anfang, an am Ende.",
+            "en": "Rufen (1) Sie mich morgen an! The verb comes first, an at the end."
+          }
+        },
+        {
+          "word": "Imperativ",
+          "sentence": "Welcher Imperativ (ihr) ist richtig?",
+          "options": [
+            "Macht bitte die Hausaufgaben!",
+            "Die Hausaufgaben macht bitte!",
+            "Bitte die Hausaufgaben macht!"
+          ],
+          "correct": "Macht bitte die Hausaufgaben!",
+          "explanations": {
+            "tr": "ihr ile emirde fiil ihr biçimindedir (macht) ve en başta durur; özne ihr söylenmez. Nesne die Hausaufgaben fiilden sonra gelir. Diğer seçenekler fiili ortaya ya da sona koyuyor.",
+            "de": "Imperativ mit ihr: macht steht am Anfang, ohne ihr: Macht bitte die Hausaufgaben!",
+            "en": "Imperative with ihr: macht comes first, without ihr: Macht bitte die Hausaufgaben!"
+          },
+          "vocab": [
+            "Hausaufgabe"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Imperativ: „Du komm bitte pünktlich!“",
+          "correct": "Komm bitte pünktlich",
+          "answers": [
+            "Komm bitte pünktlich",
+            "Komme bitte pünktlich",
+            "Bitte komm pünktlich",
+            "Bitte komme pünktlich"
+          ],
+          "explanations": {
+            "tr": "du ile emirde özne du kullanılmaz; fiil komm başta durur: Komm bitte pünktlich! (bitte en başa da gelebilir: Bitte komm pünktlich!) “Du kommst bitte pünktlich” bir düz cümle olurdu; emir değil.",
+            "de": "Im Imperativ mit du fällt du weg: Komm bitte pünktlich!",
+            "en": "In the du-imperative, du is dropped: Komm bitte pünktlich!"
+          }
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: bitte / langsam / sprechen / Sie: “Lütfen yavaş konuşun!”",
+          "correct": "Sprechen Sie bitte langsam",
+          "answers": [
+            "Sprechen Sie bitte langsam",
+            "Bitte sprechen Sie langsam"
+          ],
+          "explanations": {
+            "tr": "Kibar emir (Sie): fiil sprechen başta, Sie hemen arkasında, sonra bitte ve langsam. bitte en başa da gelebilir; fiil yine Sie’den önce durur: Bitte sprechen Sie langsam! İkisi de doğru.",
+            "de": "Sprechen Sie bitte langsam! (auch: Bitte sprechen Sie langsam!) Sie steht direkt nach dem Verb.",
+            "en": "Sprechen Sie bitte langsam! (also: Bitte sprechen Sie langsam!) Sie comes right after the verb."
+          }
+        },
+        {
+          "word": "Imperativ",
+          "sentence": "Welcher Satz ist ein Imperativ?",
+          "options": [
+            "Öffne die Tür!",
+            "Öffnest du die Tür?",
+            "Du öffnest die Tür."
+          ],
+          "correct": "Öffne die Tür!",
+          "explanations": {
+            "tr": "Üç cümle aynı fiille kurulmuş ama yapıları farklı. Emirde fiil başta ve özne yok: Öffne die Tür! “Öffnest du …?” evet/hayır sorusu (fiil başta, özne var). “Du öffnest …” düz cümle (fiil 2. sırada).",
+            "de": "Imperativ: Verb am Anfang, kein Subjekt (Öffne die Tür!). Mit du nach dem Verb ist es eine Frage.",
+            "en": "Imperative: verb first, no subject (Öffne die Tür!). With du after the verb it is a question."
+          },
+          "vocab": [
+            "Tür"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Imperativ",
+          "sentence": "Bilde den Imperativ (du): einkaufen / heute / bitte",
+          "correct": "Kauf bitte heute ein",
+          "answers": [
+            "Kauf bitte heute ein",
+            "Kauf heute bitte ein",
+            "Kaufe bitte heute ein",
+            "Kaufe heute bitte ein",
+            "Bitte kauf heute ein",
+            "Bitte kaufe heute ein"
+          ],
+          "explanations": {
+            "tr": "einkaufen (alışveriş yapmak) ayrılabilen fiil: kauf başta, ön ek ein en sonda. bitte ve heute çerçevenin içinde; sıraları değişebilir, bitte en başa da gelebilir. Kaufe biçimi de doğru.",
+            "de": "einkaufen: Kauf (am Anfang) bitte heute ein (am Ende).",
+            "en": "einkaufen: Kauf (first) bitte heute ein (at the end)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "modalverben-7",
+      "title": {
+        "tr": "Übung 7 – Çerçeve: modal fiil + mastar",
+        "de": "Übung 7 – Satzklammer: Modalverb + Infinitiv",
+        "en": "Übung 7 – Bracket: modal verb + infinitive"
+      },
+      "description": {
+        "tr": "können, müssen, wollen, möchten, dürfen: çekimli modal fiil ikinci sırada (soruda başta), ana fiil mastar hâlinde en sonda.",
+        "de": "Das Modalverb ist konjugiert und steht auf Position 2, der Infinitiv steht am Ende.",
+        "en": "The modal is conjugated and in position 2, the infinitive goes at the end."
+      },
+      "difficulty": {
+        "tr": "Kolay-Orta",
+        "de": "Leicht bis mittel",
+        "en": "Easy to medium"
+      },
+      "questions": [
+        {
+          "word": "Modalverb",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich muss heute arbeiten.",
+            "Ich muss arbeiten heute.",
+            "Ich heute arbeiten muss."
+          ],
+          "correct": "Ich muss heute arbeiten.",
+          "explanations": {
+            "tr": "Modal fiil muss 2. sırada, mastar arbeiten en sonda; heute ikisinin arasında, çerçevenin içinde. “Ich heute arbeiten muss” Türkçe sırası (“Bugün çalışmam lazım”); “muss arbeiten heute” mastarı sona koymuyor.",
+            "de": "muss auf Position 2, arbeiten am Ende, heute dazwischen.",
+            "en": "muss in position 2, arbeiten at the end, heute in between."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Modalverb",
+          "sentence": "Bilde den Satz. Beginne mit „Wir“: möchten / eine Pizza / bestellen / wir",
+          "correct": "Wir möchten eine Pizza bestellen",
+          "answers": [
+            "Wir möchten eine Pizza bestellen"
+          ],
+          "explanations": {
+            "tr": "Özne wir, modal fiil möchten 2. sırada, nesne eine Pizza ortada, mastar bestellen (sipariş etmek) en sonda.",
+            "de": "Wir (1) möchten (2) eine Pizza bestellen. Der Infinitiv steht am Ende.",
+            "en": "Wir (1) möchten (2) eine Pizza bestellen. The infinitive goes at the end."
+          },
+          "vocab": [
+            "Pizza"
+          ]
+        },
+        {
+          "word": "Modalverb",
+          "sentence": "Welche Frage ist richtig?",
+          "options": [
+            "Darf ich das Fenster öffnen?",
+            "Darf ich öffnen das Fenster?",
+            "Öffnen darf ich das Fenster?"
+          ],
+          "correct": "Darf ich das Fenster öffnen?",
+          "explanations": {
+            "tr": "Evet/hayır sorusunda modal fiil darf başta, özne ich arkasında, mastar öffnen yine en sonda. Soru olması çerçeveyi bozmaz.",
+            "de": "Ja/Nein-Frage: Darf (1) ich … öffnen? Der Infinitiv bleibt am Ende.",
+            "en": "Yes/no question: Darf (1) ich … öffnen? The infinitive stays at the end."
+          },
+          "vocab": [
+            "Fenster"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Modalverb",
+          "sentence": "Bilde den Satz. Beginne mit „Heute“: kann / ich / nicht lange / bleiben",
+          "correct": "Heute kann ich nicht lange bleiben",
+          "answers": [
+            "Heute kann ich nicht lange bleiben"
+          ],
+          "explanations": {
+            "tr": "Cümle heute ile başlıyor: modal fiil kann 2. sırada, özne ich arkasında. “nicht lange” ortada, mastar bleiben en sonda: Heute kann ich nicht lange bleiben.",
+            "de": "Heute (1) kann (2) ich (3) nicht lange bleiben.",
+            "en": "Heute (1) kann (2) ich (3) nicht lange bleiben."
+          }
+        },
+        {
+          "word": "Modalverb",
+          "sentence": "Was passt? „Mein Sohn ___ gut Fußball ___.“ (können, spielen)",
+          "options": [
+            "kann … spielen",
+            "kann … spielt",
+            "spielt … können"
+          ],
+          "correct": "kann … spielen",
+          "explanations": {
+            "tr": "Özne mein Sohn = er → er kann (çekimli modal, 2. sıra). Ana fiil çekimlenmez, mastar olarak sonda kalır: spielen. “kann … spielt” iki fiili de çekimliyor.",
+            "de": "er kann (konjugiert, Position 2) … spielen (Infinitiv, am Ende).",
+            "en": "er kann (conjugated, position 2) … spielen (infinitive, at the end)."
+          },
+          "vocab": [
+            "Sohn",
+            "Fußball"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Ich will kaufen ein neues Fahrrad.“",
+          "correct": "Ich will ein neues Fahrrad kaufen",
+          "answers": [
+            "Ich will ein neues Fahrrad kaufen"
+          ],
+          "explanations": {
+            "tr": "Mastar kaufen modal fiilin yanında değil, cümlenin sonunda olmalı. Nesne “ein neues Fahrrad” çerçevenin içine girer: Ich will ein neues Fahrrad kaufen.",
+            "de": "Der Infinitiv kaufen gehört ans Ende: Ich will ein neues Fahrrad kaufen.",
+            "en": "The infinitive kaufen goes at the end: Ich will ein neues Fahrrad kaufen."
+          },
+          "vocab": [
+            "Fahrrad"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: du / musst / die Hausaufgaben / machen / heute. Beginne mit „Du“: “Bugün ödevlerini yapman gerekiyor.”",
+          "correct": "Du musst heute die Hausaufgaben machen",
+          "answers": [
+            "Du musst heute die Hausaufgaben machen",
+            "Du musst die Hausaufgaben heute machen"
+          ],
+          "explanations": {
+            "tr": "“-man gerekiyor” = müssen. Özne du, çekimli musst 2. sırada, mastar machen en sonda. heute ve die Hausaufgaben çerçevenin içinde; sıraları değişebilir.",
+            "de": "Du (1) musst (2) heute die Hausaufgaben machen. Auch richtig: … die Hausaufgaben heute machen.",
+            "en": "Du (1) musst (2) heute die Hausaufgaben machen. Also correct: … die Hausaufgaben heute machen."
+          },
+          "vocab": [
+            "Hausaufgabe"
+          ]
+        },
+        {
+          "word": "Modalverb",
+          "sentence": "Welche W-Frage ist richtig?",
+          "options": [
+            "Was möchtest du trinken?",
+            "Was möchtest trinken du?",
+            "Was du möchtest trinken?"
+          ],
+          "correct": "Was möchtest du trinken?",
+          "explanations": {
+            "tr": "W-sorusunda was 1. sırada, modal fiil möchtest 2. sırada, özne du 3. sırada, mastar trinken en sonda.",
+            "de": "Was (1) möchtest (2) du (3) trinken (Ende)?",
+            "en": "Was (1) möchtest (2) du (3) trinken (end)?"
+          }
+        },
+        {
+          "type": "text",
+          "word": "Modalverb",
+          "sentence": "Bilde die Ja/Nein-Frage: können / Sie / langsamer / sprechen",
+          "correct": "Können Sie langsamer sprechen",
+          "answers": [
+            "Können Sie langsamer sprechen"
+          ],
+          "explanations": {
+            "tr": "Evet/hayır sorusu: Modal fiil können başta, Sie arkasında, langsamer ortada, mastar sprechen en sonda.",
+            "de": "Können (1) Sie langsamer sprechen? Der Infinitiv steht am Ende.",
+            "en": "Können (1) Sie langsamer sprechen? The infinitive goes at the end."
+          }
+        },
+        {
+          "word": "Modalverb",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Samstag möchte ich meine Oma besuchen.",
+            "Am Samstag ich möchte meine Oma besuchen.",
+            "Am Samstag möchte ich besuchen meine Oma."
+          ],
+          "correct": "Am Samstag möchte ich meine Oma besuchen.",
+          "explanations": {
+            "tr": "İki kural birlikte: Cümle “Am Samstag” ile başlıyor, bu yüzden möchte 2. sırada ve ich arkasında. Mastar besuchen en sonda, “meine Oma” çerçevenin içinde.",
+            "de": "Am Samstag (1) möchte (2) ich (3) meine Oma besuchen (Ende).",
+            "en": "Am Samstag (1) möchte (2) ich (3) meine Oma besuchen (end)."
+          },
+          "vocab": [
+            "Samstag",
+            "Oma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trennbare-verben-8",
+      "title": {
+        "tr": "Übung 8 – Çerçeve: ayrılabilen fiiller",
+        "de": "Übung 8 – Satzklammer: trennbare Verben",
+        "en": "Übung 8 – Bracket: separable verbs"
+      },
+      "description": {
+        "tr": "aufstehen, anrufen, einkaufen …: çekimli kök ikinci sırada (soruda başta), ön ek cümlenin en sonunda.",
+        "de": "Bei trennbaren Verben steht der Verbstamm auf Position 2 und die Vorsilbe am Satzende.",
+        "en": "With separable verbs the verb stem is in position 2 and the prefix at the end of the clause."
+      },
+      "difficulty": {
+        "tr": "Kolay-Orta",
+        "de": "Leicht bis mittel",
+        "en": "Easy to medium"
+      },
+      "questions": [
+        {
+          "word": "trennbares Verb",
+          "sentence": "Welcher Satz ist richtig? (einkaufen)",
+          "options": [
+            "Ich kaufe am Samstag ein.",
+            "Ich einkaufe am Samstag.",
+            "Ich kaufe ein am Samstag."
+          ],
+          "correct": "Ich kaufe am Samstag ein.",
+          "explanations": {
+            "tr": "einkaufen ayrılır: kaufe 2. sırada, ein en sonda; “am Samstag” çerçevenin içinde. “Ich einkaufe” fiili ayırmıyor; “kaufe ein am Samstag” ön eki sona koymuyor.",
+            "de": "einkaufen: kaufe (Position 2) … ein (Ende).",
+            "en": "einkaufen: kaufe (position 2) … ein (end)."
+          },
+          "vocab": [
+            "Samstag"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "trennbares Verb",
+          "sentence": "Bilde den Satz. Beginne mit „Der Film“: fängt / um acht Uhr / an / der Film",
+          "correct": "Der Film fängt um acht Uhr an",
+          "answers": [
+            "Der Film fängt um acht Uhr an"
+          ],
+          "explanations": {
+            "tr": "anfangen (başlamak): çekimli fängt 2. sırada, ön ek an en sonda, saat bilgisi ortada: Der Film fängt um acht Uhr an.",
+            "de": "anfangen: Der Film (1) fängt (2) um acht Uhr an (Ende).",
+            "en": "anfangen: Der Film (1) fängt (2) um acht Uhr an (end)."
+          },
+          "vocab": [
+            "Film",
+            "Uhr"
+          ]
+        },
+        {
+          "word": "trennbares Verb",
+          "sentence": "Welche Frage ist richtig? (anrufen)",
+          "options": [
+            "Rufst du mich heute an?",
+            "Anrufst du mich heute?",
+            "Rufst an du mich heute?"
+          ],
+          "correct": "Rufst du mich heute an?",
+          "explanations": {
+            "tr": "Evet/hayır sorusunda çekimli kök rufst başta, özne du arkasında, ön ek an yine en sonda. Soruda da fiil ayrılır.",
+            "de": "Ja/Nein-Frage: Rufst (1) du mich heute an (Ende)?",
+            "en": "Yes/no question: Rufst (1) du mich heute an (end)?"
+          }
+        },
+        {
+          "type": "text",
+          "word": "trennbares Verb",
+          "sentence": "Bilde den Satz. Beginne mit „Morgen“: ich / um sechs Uhr / aufstehen",
+          "correct": "Morgen stehe ich um sechs Uhr auf",
+          "answers": [
+            "Morgen stehe ich um sechs Uhr auf"
+          ],
+          "explanations": {
+            "tr": "İki kural: Cümle morgen ile başladığı için çekimli stehe 2. sırada ve özne ich arkasında. aufstehen ayrılır: auf en sonda. “Morgen ich stehe …” yanlış.",
+            "de": "Morgen (1) stehe (2) ich (3) um sechs Uhr auf (Ende).",
+            "en": "Morgen (1) stehe (2) ich (3) um sechs Uhr auf (end)."
+          },
+          "vocab": [
+            "Uhr"
+          ]
+        },
+        {
+          "word": "trennbares Verb",
+          "sentence": "Welche W-Frage ist richtig? (ankommen)",
+          "options": [
+            "Wann kommt der Zug an?",
+            "Wann ankommt der Zug?",
+            "Wann kommt an der Zug?"
+          ],
+          "correct": "Wann kommt der Zug an?",
+          "explanations": {
+            "tr": "W-sorusunda wann 1., çekimli kommt 2., özne der Zug 3. sırada; ön ek an en sonda.",
+            "de": "Wann (1) kommt (2) der Zug (3) an (Ende)?",
+            "en": "Wann (1) kommt (2) der Zug (3) an (end)?"
+          },
+          "vocab": [
+            "Zug"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Wir sehen fern am Abend.“",
+          "correct": "Wir sehen am Abend fern",
+          "answers": [
+            "Wir sehen am Abend fern",
+            "Am Abend sehen wir fern"
+          ],
+          "explanations": {
+            "tr": "fernsehen (televizyon izlemek) ayrılır: fern en sonda olmalı, “am Abend” çerçevenin içine girer: Wir sehen am Abend fern. Zamanla başlarsan: Am Abend sehen wir fern. İkisi de doğru.",
+            "de": "Die Vorsilbe fern steht am Ende: Wir sehen am Abend fern (oder: Am Abend sehen wir fern).",
+            "en": "The prefix fern goes at the end: Wir sehen am Abend fern (or: Am Abend sehen wir fern)."
+          },
+          "vocab": [
+            "Abend"
+          ]
+        },
+        {
+          "word": "trennbares Verb",
+          "sentence": "Welcher Satz ist richtig? (einladen)",
+          "options": [
+            "Lisa lädt ihre Freundin ein.",
+            "Lisa einlädt ihre Freundin.",
+            "Lisa lädt ein ihre Freundin."
+          ],
+          "correct": "Lisa lädt ihre Freundin ein.",
+          "explanations": {
+            "tr": "einladen (davet etmek): çekimli lädt 2. sırada (er/sie biçiminde a → ä), nesne ihre Freundin ortada, ön ek ein en sonda.",
+            "de": "einladen: Lisa (1) lädt (2) ihre Freundin ein (Ende).",
+            "en": "einladen: Lisa (1) lädt (2) ihre Freundin ein (end)."
+          },
+          "vocab": [
+            "Freundin"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: ich / mitbringen / einen Kuchen. Beginne mit „Ich“: “Bir pasta getiriyorum.”",
+          "correct": "Ich bringe einen Kuchen mit",
+          "answers": [
+            "Ich bringe einen Kuchen mit"
+          ],
+          "explanations": {
+            "tr": "mitbringen (yanında getirmek) ayrılabilen fiil. ich için bringe 2. sırada, nesne einen Kuchen ortada, ön ek mit en sonda. “Ich mitbringe” yanlış.",
+            "de": "mitbringen: Ich (1) bringe (2) einen Kuchen mit (Ende).",
+            "en": "mitbringen: Ich (1) bringe (2) einen Kuchen mit (end)."
+          },
+          "vocab": [
+            "Kuchen"
+          ]
+        },
+        {
+          "word": "trennbares Verb",
+          "sentence": "Welcher Satz ist richtig? (aufräumen)",
+          "options": [
+            "Am Sonntag räumt Paul sein Zimmer auf.",
+            "Am Sonntag Paul räumt sein Zimmer auf.",
+            "Am Sonntag räumt auf Paul sein Zimmer."
+          ],
+          "correct": "Am Sonntag räumt Paul sein Zimmer auf.",
+          "explanations": {
+            "tr": "“Am Sonntag” 1. sırada → räumt 2. sırada, özne Paul arkasında. aufräumen ayrılır: auf en sonda. İkinci seçenek “Am Sonntag Paul …” hatası.",
+            "de": "Am Sonntag (1) räumt (2) Paul (3) sein Zimmer auf (Ende).",
+            "en": "Am Sonntag (1) räumt (2) Paul (3) sein Zimmer auf (end)."
+          },
+          "vocab": [
+            "Sonntag",
+            "Zimmer"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "trennbares Verb",
+          "sentence": "Schreib den Satz neu und beginne mit „Jeden Tag“: „Ich rufe jeden Tag meine Mutter an.“",
+          "correct": "Jeden Tag rufe ich meine Mutter an",
+          "answers": [
+            "Jeden Tag rufe ich meine Mutter an"
+          ],
+          "explanations": {
+            "tr": "“Jeden Tag” başa geçince rufe 2. sırada kalır, ich arkasına geçer. Ön ek an yine en sonda: Jeden Tag rufe ich meine Mutter an.",
+            "de": "Jeden Tag (1) rufe (2) ich (3) meine Mutter an (Ende).",
+            "en": "Jeden Tag (1) rufe (2) ich (3) meine Mutter an (end)."
+          },
+          "vocab": [
+            "Tag",
+            "Mutter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "perfekt-9",
+      "title": {
+        "tr": "Übung 9 – Çerçeve: Perfekt",
+        "de": "Übung 9 – Satzklammer: Perfekt",
+        "en": "Übung 9 – Bracket: perfect tense"
+      },
+      "description": {
+        "tr": "Perfekt’te haben ya da sein ikinci sırada (soruda başta), Partizip (gemacht, gegangen) cümlenin en sonunda.",
+        "de": "Im Perfekt steht haben oder sein auf Position 2 und das Partizip am Ende.",
+        "en": "In the perfect tense haben or sein is in position 2 and the participle at the end."
+      },
+      "difficulty": {
+        "tr": "Orta",
+        "de": "Mittel",
+        "en": "Medium"
+      },
+      "questions": [
+        {
+          "word": "Perfekt",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Wir haben am Sonntag Fußball gespielt.",
+            "Wir haben gespielt am Sonntag Fußball.",
+            "Wir am Sonntag Fußball gespielt haben."
+          ],
+          "correct": "Wir haben am Sonntag Fußball gespielt.",
+          "explanations": {
+            "tr": "Yardımcı fiil haben 2. sırada, Partizip gespielt en sonda; “am Sonntag” ve “Fußball” çerçevenin içinde. “… gespielt haben” Türkçe sırası; yardımcı fiil sona gitmez.",
+            "de": "haben (Position 2) … gespielt (Ende).",
+            "en": "haben (position 2) … gespielt (end)."
+          },
+          "vocab": [
+            "Sonntag",
+            "Fußball"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Perfekt",
+          "sentence": "Bilde den Satz. Beginne mit „Ich“: bin / nach Hamburg / gefahren / gestern",
+          "correct": "Ich bin gestern nach Hamburg gefahren",
+          "answers": [
+            "Ich bin gestern nach Hamburg gefahren"
+          ],
+          "explanations": {
+            "tr": "fahren Perfekt’te sein alır: bin 2. sırada, gefahren en sonda. Ortada önce zaman (gestern), sonra yer (nach Hamburg).",
+            "de": "Ich (1) bin (2) gestern nach Hamburg gefahren (Ende). Zeit vor Ort.",
+            "en": "Ich (1) bin (2) gestern nach Hamburg gefahren (end). Time before place."
+          }
+        },
+        {
+          "word": "Perfekt",
+          "sentence": "Was passt? „Gestern ___ ich lange ___.“ (schlafen)",
+          "options": [
+            "habe … geschlafen",
+            "geschlafen … habe",
+            "habe … schlafen"
+          ],
+          "correct": "habe … geschlafen",
+          "explanations": {
+            "tr": "Cümle gestern ile başlıyor; 2. sıraya çekimli yardımcı fiil habe gelir, ich arkasında. Sona Partizip geschlafen gider. “schlafen” mastar, Perfekt’te Partizip gerekir.",
+            "de": "Gestern (1) habe (2) ich … geschlafen (Partizip am Ende).",
+            "en": "Gestern (1) habe (2) ich … geschlafen (participle at the end)."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Perfekt",
+          "sentence": "Bilde den Satz. Beginne mit „Gestern“: hat / Maria / einen Brief / geschrieben",
+          "correct": "Gestern hat Maria einen Brief geschrieben",
+          "answers": [
+            "Gestern hat Maria einen Brief geschrieben"
+          ],
+          "explanations": {
+            "tr": "gestern 1. sırada → hat 2. sırada, özne Maria arkasında, nesne einen Brief ortada, Partizip geschrieben en sonda.",
+            "de": "Gestern (1) hat (2) Maria (3) einen Brief geschrieben (Ende).",
+            "en": "Gestern (1) hat (2) Maria (3) einen Brief geschrieben (end)."
+          },
+          "vocab": [
+            "Brief"
+          ]
+        },
+        {
+          "word": "Perfekt",
+          "sentence": "Welche Frage ist richtig?",
+          "options": [
+            "Hast du die Hausaufgaben gemacht?",
+            "Hast gemacht du die Hausaufgaben?",
+            "Gemacht hast du die Hausaufgaben?"
+          ],
+          "correct": "Hast du die Hausaufgaben gemacht?",
+          "explanations": {
+            "tr": "Perfekt’te evet/hayır sorusu: yardımcı fiil hast başta, özne du arkasında, Partizip gemacht en sonda.",
+            "de": "Ja/Nein-Frage im Perfekt: Hast (1) du … gemacht (Ende)?",
+            "en": "Yes/no question in the perfect: Hast (1) du … gemacht (end)?"
+          },
+          "vocab": [
+            "Hausaufgabe"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Ich habe gekauft ein Buch.“",
+          "correct": "Ich habe ein Buch gekauft",
+          "answers": [
+            "Ich habe ein Buch gekauft"
+          ],
+          "explanations": {
+            "tr": "Partizip gekauft yardımcı fiilin yanına değil, cümlenin en sonuna gider. Nesne ein Buch çerçevenin içinde: Ich habe ein Buch gekauft.",
+            "de": "Das Partizip gekauft steht am Ende: Ich habe ein Buch gekauft.",
+            "en": "The participle gekauft goes at the end: Ich habe ein Buch gekauft."
+          },
+          "vocab": [
+            "Buch"
+          ]
+        },
+        {
+          "word": "Perfekt",
+          "sentence": "Welche W-Frage ist richtig?",
+          "options": [
+            "Wo bist du gestern gewesen?",
+            "Wo du bist gestern gewesen?",
+            "Wo bist gewesen du gestern?"
+          ],
+          "correct": "Wo bist du gestern gewesen?",
+          "explanations": {
+            "tr": "W-sorusunda wo 1., yardımcı fiil bist 2., özne du 3. sırada; Partizip gewesen en sonda.",
+            "de": "Wo (1) bist (2) du (3) gestern gewesen (Ende)?",
+            "en": "Wo (1) bist (2) du (3) gestern gewesen (end)?"
+          }
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: wir / haben / im Restaurant / gegessen / am Abend. Beginne mit „Am Abend“: “Akşam restoranda yemek yedik.”",
+          "correct": "Am Abend haben wir im Restaurant gegessen",
+          "answers": [
+            "Am Abend haben wir im Restaurant gegessen"
+          ],
+          "explanations": {
+            "tr": "“Am Abend” 1. sırada → haben 2. sırada, wir arkasında. Yer “im Restaurant” çerçevenin içinde, Partizip gegessen en sonda.",
+            "de": "Am Abend (1) haben (2) wir (3) im Restaurant gegessen (Ende).",
+            "en": "Am Abend (1) haben (2) wir (3) im Restaurant gegessen (end)."
+          },
+          "vocab": [
+            "Abend",
+            "Restaurant"
+          ]
+        },
+        {
+          "word": "Perfekt",
+          "sentence": "Welcher Satz ist richtig? (aufstehen)",
+          "options": [
+            "Ich bin um sieben Uhr aufgestanden.",
+            "Ich bin aufgestanden um sieben Uhr.",
+            "Ich bin um sieben Uhr auf gestanden."
+          ],
+          "correct": "Ich bin um sieben Uhr aufgestanden.",
+          "explanations": {
+            "tr": "Ayrılabilen fiilin Partizip’i bitişik yazılır (auf + ge + standen = aufgestanden) ve en sona gider. Yardımcı fiil bin 2. sırada.",
+            "de": "Partizip von aufstehen: aufgestanden (ein Wort), am Ende: Ich bin um sieben Uhr aufgestanden.",
+            "en": "Participle of aufstehen: aufgestanden (one word), at the end: Ich bin um sieben Uhr aufgestanden."
+          },
+          "vocab": [
+            "Uhr"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Perfekt",
+          "sentence": "Schreib den Satz im Perfekt: „Ich trinke einen Kaffee.“",
+          "correct": "Ich habe einen Kaffee getrunken",
+          "answers": [
+            "Ich habe einen Kaffee getrunken"
+          ],
+          "explanations": {
+            "tr": "trinken Perfekt’te haben alır: ich habe 2. sırada, Partizip getrunken en sonda, nesne einen Kaffee ortada.",
+            "de": "Perfekt: Ich habe (2) einen Kaffee getrunken (Ende).",
+            "en": "Perfect tense: Ich habe (2) einen Kaffee getrunken (end)."
+          },
+          "vocab": [
+            "Kaffee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeit-ort-10",
+      "title": {
+        "tr": "Übung 10 – Önce zaman, sonra yer",
+        "de": "Übung 10 – Zeit vor Ort",
+        "en": "Übung 10 – Time before place"
+      },
+      "description": {
+        "tr": "Fiilden sonra hem zaman hem yer bilgisi varsa A1’in temel kuralı: önce zaman (ne zaman?), sonra yer (nerede? nereye?).",
+        "de": "Stehen nach dem Verb Zeit und Ort, gilt die Grundregel: zuerst die Zeit, dann der Ort.",
+        "en": "If both time and place follow the verb, the basic rule is: time first, then place."
+      },
+      "difficulty": {
+        "tr": "Orta",
+        "de": "Mittel",
+        "en": "Medium"
+      },
+      "questions": [
+        {
+          "word": "Zeit vor Ort",
+          "sentence": "Welcher Satz zeigt die normale Reihenfolge?",
+          "options": [
+            "Ich fliege morgen nach Istanbul.",
+            "Ich fliege nach Istanbul morgen.",
+            "Ich morgen fliege nach Istanbul."
+          ],
+          "correct": "Ich fliege morgen nach Istanbul.",
+          "explanations": {
+            "tr": "Fiil fliege 2. sırada; ondan sonra önce zaman (morgen), sonra hedef (nach Istanbul). “nach Istanbul morgen” olağan sıra değil. Türkçede de “Yarın İstanbul’a uçuyorum” deriz: zaman önce. “Ich morgen fliege” fiilin önüne iki öge koyar.",
+            "de": "Normale Reihenfolge: Verb – Zeit (morgen) – Ort (nach Istanbul).",
+            "en": "Normal order: verb – time (morgen) – place (nach Istanbul)."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Zeit vor Ort",
+          "sentence": "Bilde den Satz. Beginne mit „Wir“: gehen / ins Kino / heute Abend",
+          "correct": "Wir gehen heute Abend ins Kino",
+          "answers": [
+            "Wir gehen heute Abend ins Kino"
+          ],
+          "explanations": {
+            "tr": "Özne wir, fiil gehen 2. sırada, sonra zaman (heute Abend), en sonda hedef (ins Kino).",
+            "de": "Wir (1) gehen (2) heute Abend (Zeit) ins Kino (Ort).",
+            "en": "Wir (1) gehen (2) heute Abend (time) ins Kino (place)."
+          },
+          "vocab": [
+            "Abend",
+            "Kino"
+          ]
+        },
+        {
+          "word": "Zeit vor Ort",
+          "sentence": "Welcher Satz zeigt die normale Reihenfolge?",
+          "options": [
+            "Ich gehe am Montag zum Arzt.",
+            "Ich gehe zum Arzt am Montag.",
+            "Ich am Montag gehe zum Arzt."
+          ],
+          "correct": "Ich gehe am Montag zum Arzt.",
+          "explanations": {
+            "tr": "“am Montag” zaman (ne zaman?), “zum Arzt” yön (nereye?). Fiil gehe’den sonra önce zaman, sonra yer gelir. Üçüncü seçenekte fiilin önünde iki öge var.",
+            "de": "Zeit (am Montag) vor Ort (zum Arzt): Ich gehe am Montag zum Arzt.",
+            "en": "Time (am Montag) before place (zum Arzt): Ich gehe am Montag zum Arzt."
+          },
+          "vocab": [
+            "Montag",
+            "Arzt"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Zeit vor Ort",
+          "sentence": "Bilde den Satz. Beginne mit „Meine Eltern“: fliegen / in die Türkei / im Sommer",
+          "correct": "Meine Eltern fliegen im Sommer in die Türkei",
+          "answers": [
+            "Meine Eltern fliegen im Sommer in die Türkei"
+          ],
+          "explanations": {
+            "tr": "Özne “Meine Eltern” (anne babam), fiil fliegen 2. sırada. Ortada önce zaman (im Sommer), sonra hedef (in die Türkei).",
+            "de": "Meine Eltern (1) fliegen (2) im Sommer (Zeit) in die Türkei (Ort).",
+            "en": "Meine Eltern (1) fliegen (2) im Sommer (time) in die Türkei (place)."
+          },
+          "vocab": [
+            "Eltern",
+            "Sommer",
+            "Türkei"
+          ]
+        },
+        {
+          "word": "Zeit vor Ort",
+          "sentence": "Welcher Satz zeigt die normale Reihenfolge?",
+          "options": [
+            "Wir essen am Abend im Restaurant.",
+            "Wir essen im Restaurant am Abend.",
+            "Wir am Abend essen im Restaurant."
+          ],
+          "correct": "Wir essen am Abend im Restaurant.",
+          "explanations": {
+            "tr": "Fiil essen 2. sırada; sonra zaman (am Abend), sonra yer (im Restaurant). “im Restaurant am Abend” temel sıra değil; üçüncü seçenekte fiil 3. sırada.",
+            "de": "Wir essen + Zeit (am Abend) + Ort (im Restaurant).",
+            "en": "Wir essen + time (am Abend) + place (im Restaurant)."
+          },
+          "vocab": [
+            "Abend",
+            "Restaurant"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Ich jeden Tag in die Schule gehe.“",
+          "correct": "Ich gehe jeden Tag in die Schule",
+          "answers": [
+            "Ich gehe jeden Tag in die Schule",
+            "Jeden Tag gehe ich in die Schule"
+          ],
+          "explanations": {
+            "tr": "Fiil gehe Türkçedeki gibi sona kaçmış. Özneden hemen sonra gelmeli; sonra zaman (jeden Tag), sonra yer (in die Schule): Ich gehe jeden Tag in die Schule. Zamanla başlarsan: Jeden Tag gehe ich in die Schule.",
+            "de": "Verb auf Position 2, dann Zeit vor Ort: Ich gehe jeden Tag in die Schule (oder: Jeden Tag gehe ich in die Schule).",
+            "en": "Verb in position 2, then time before place: Ich gehe jeden Tag in die Schule (or: Jeden Tag gehe ich in die Schule)."
+          },
+          "vocab": [
+            "Tag",
+            "Schule"
+          ]
+        },
+        {
+          "word": "Zeit vor Ort",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Wochenende fahren wir an den See.",
+            "Am Wochenende wir fahren an den See.",
+            "An den See fahren am Wochenende wir."
+          ],
+          "correct": "Am Wochenende fahren wir an den See.",
+          "explanations": {
+            "tr": "Zaman (Am Wochenende) cümlenin başında: fahren 2. sırada, wir arkasında, yer (an den See) sonda. Zaman başa geçince ortada sadece yer kalır.",
+            "de": "Am Wochenende (1) fahren (2) wir (3) an den See.",
+            "en": "Am Wochenende (1) fahren (2) wir (3) an den See."
+          },
+          "vocab": [
+            "Wochenende",
+            "See"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: ich / arbeite / im Büro / heute. Beginne mit „Ich“: “Bugün ofiste çalışıyorum.”",
+          "correct": "Ich arbeite heute im Büro",
+          "answers": [
+            "Ich arbeite heute im Büro"
+          ],
+          "explanations": {
+            "tr": "Özne ich, fiil arbeite 2. sırada; sonra zaman (heute), sonra yer (im Büro). Türkçedeki sıra da aynı: bugün → ofiste.",
+            "de": "Ich (1) arbeite (2) heute (Zeit) im Büro (Ort).",
+            "en": "Ich (1) arbeite (2) heute (time) im Büro (place)."
+          },
+          "vocab": [
+            "Büro"
+          ]
+        },
+        {
+          "word": "Zeit vor Ort",
+          "sentence": "Was ist nach dem Verb die normale Reihenfolge (A1)?",
+          "options": [
+            "zuerst Zeit, dann Ort",
+            "zuerst Ort, dann Zeit",
+            "Zeit und Ort immer vor dem Verb"
+          ],
+          "correct": "zuerst Zeit, dann Ort",
+          "explanations": {
+            "tr": "A1’in temel kuralı: Fiilden sonra önce zaman (wann?), sonra yer (wo? wohin?): Ich fahre morgen nach Berlin. Zaman ve yer fiilin önüne birlikte gelemez; önde sadece bir öge olabilir.",
+            "de": "Grundregel: Zeit vor Ort. Vor dem Verb steht nur ein Satzglied.",
+            "en": "Basic rule: time before place. Only one element can stand before the verb."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Zeit vor Ort",
+          "sentence": "Bilde den Satz. Beginne mit „Am Freitag“: meine Schwester / kommt / nach Hause",
+          "correct": "Am Freitag kommt meine Schwester nach Hause",
+          "answers": [
+            "Am Freitag kommt meine Schwester nach Hause"
+          ],
+          "explanations": {
+            "tr": "Zaman “Am Freitag” başta → kommt 2. sırada, özne “meine Schwester” arkasında, yer “nach Hause” sonda.",
+            "de": "Am Freitag (1) kommt (2) meine Schwester (3) nach Hause.",
+            "en": "Am Freitag (1) kommt (2) meine Schwester (3) nach Hause."
+          },
+          "vocab": [
+            "Freitag",
+            "Schwester"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nicht-11",
+      "title": {
+        "tr": "Übung 11 – nicht nerede durur?",
+        "de": "Übung 11 – nicht: Wo steht es?",
+        "en": "Übung 11 – nicht: where does it go?"
+      },
+      "description": {
+        "tr": "Bütün cümleyi olumsuz yaparken nicht çoğunlukla sona gider; ama çerçevenin ikinci parçasından (mastar, ön ek, Partizip) ve yer ifadesinden önce durur. Ayrıntılar Negation dersinde.",
+        "de": "Bei der Satzverneinung steht nicht meist am Ende, aber vor dem zweiten Verbteil und vor der Ortsangabe.",
+        "en": "When negating the whole sentence, nicht usually goes at the end, but before the second verb part and before a place phrase."
+      },
+      "difficulty": {
+        "tr": "Orta",
+        "de": "Mittel",
+        "en": "Medium"
+      },
+      "questions": [
+        {
+          "word": "nicht",
+          "sentence": "Welcher Satz ist richtig? (Ich komme heute. → verneint)",
+          "options": [
+            "Ich komme heute nicht.",
+            "Ich nicht komme heute.",
+            "Nicht ich komme heute."
+          ],
+          "correct": "Ich komme heute nicht.",
+          "explanations": {
+            "tr": "Bütün cümleyi olumsuz yapıyorsun ve ikinci fiil parçası yok: nicht sona gider. Fiil komme yine 2. sırada; nicht fiilin önüne geçemez (Türkçedeki “gelmiyorum” gibi fiile yapışmaz).",
+            "de": "Ohne zweiten Verbteil steht nicht hier am Ende: Ich komme heute nicht.",
+            "en": "With no second verb part, nicht goes at the end here: Ich komme heute nicht."
+          }
+        },
+        {
+          "word": "nicht",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich kann heute nicht kommen.",
+            "Ich kann heute kommen nicht.",
+            "Ich nicht kann heute kommen."
+          ],
+          "correct": "Ich kann heute nicht kommen.",
+          "explanations": {
+            "tr": "Çerçeve var: kann (2. sıra) … kommen (sonda). nicht çerçevenin ikinci parçasından, yani mastar kommen’den hemen önce durur. Mastar yine en sonda kalır.",
+            "de": "nicht steht vor dem Infinitiv am Ende: Ich kann heute nicht kommen.",
+            "en": "nicht goes before the infinitive at the end: Ich kann heute nicht kommen."
+          }
+        },
+        {
+          "type": "text",
+          "word": "nicht",
+          "sentence": "Verneine mit „nicht“: „Wir wohnen in München.“",
+          "correct": "Wir wohnen nicht in München",
+          "answers": [
+            "Wir wohnen nicht in München"
+          ],
+          "explanations": {
+            "tr": "Yer ifadesi (in München) varsa nicht ondan önce gelir: Wir wohnen nicht in München. Fiil wohnen 2. sırada kalır.",
+            "de": "nicht steht vor der Ortsangabe: Wir wohnen nicht in München.",
+            "en": "nicht goes before the place phrase: Wir wohnen nicht in München."
+          }
+        },
+        {
+          "word": "nicht",
+          "sentence": "Welcher Satz ist richtig? (anrufen)",
+          "options": [
+            "Ich rufe dich heute nicht an.",
+            "Ich rufe dich heute an nicht.",
+            "Ich nicht rufe dich heute an."
+          ],
+          "correct": "Ich rufe dich heute nicht an.",
+          "explanations": {
+            "tr": "anrufen ayrılır: rufe 2. sırada, an en sonda. nicht ön ek an’dan hemen önce durur. Ön ek her zaman en sonda kalır, nicht ondan sonra gelmez.",
+            "de": "nicht steht vor der Vorsilbe am Ende: … heute nicht an.",
+            "en": "nicht goes before the prefix at the end: … heute nicht an."
+          }
+        },
+        {
+          "type": "text",
+          "word": "nicht",
+          "sentence": "Verneine mit „nicht“: „Er hat gestern gearbeitet.“",
+          "correct": "Er hat gestern nicht gearbeitet",
+          "answers": [
+            "Er hat gestern nicht gearbeitet"
+          ],
+          "explanations": {
+            "tr": "Perfekt çerçevesi: hat (2. sıra) … gearbeitet (sonda). nicht Partizip gearbeitet’ten hemen önce durur; zaman gestern nicht’ten önce kalır.",
+            "de": "nicht steht vor dem Partizip: Er hat gestern nicht gearbeitet.",
+            "en": "nicht goes before the participle: Er hat gestern nicht gearbeitet."
+          }
+        },
+        {
+          "word": "nicht",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Das Essen ist nicht gut.",
+            "Das Essen ist gut nicht.",
+            "Das Essen nicht ist gut."
+          ],
+          "correct": "Das Essen ist nicht gut.",
+          "explanations": {
+            "tr": "sein + sıfat (gut) yapısında nicht sıfattan önce gelir: ist nicht gut. Fiil ist 2. sırada kalır; nicht fiilin önüne geçmez.",
+            "de": "Bei sein + Adjektiv steht nicht vor dem Adjektiv: Das Essen ist nicht gut.",
+            "en": "With sein + adjective, nicht goes before the adjective: Das Essen ist nicht gut."
+          },
+          "vocab": [
+            "Essen"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Ich nicht wohne in Köln.“",
+          "correct": "Ich wohne nicht in Köln",
+          "answers": [
+            "Ich wohne nicht in Köln"
+          ],
+          "explanations": {
+            "tr": "Türkçede olumsuzluk fiile eklenir (oturmuyorum); Almancada nicht fiilin önüne gelmez. Fiil wohne 2. sırada, nicht yer ifadesinden önce: Ich wohne nicht in Köln.",
+            "de": "Das Verb bleibt auf Position 2, nicht steht vor der Ortsangabe: Ich wohne nicht in Köln.",
+            "en": "The verb stays in position 2, nicht goes before the place phrase: Ich wohne nicht in Köln."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: ich / will / nicht / heute / arbeiten. Beginne mit „Ich“: “Bugün çalışmak istemiyorum.”",
+          "correct": "Ich will heute nicht arbeiten",
+          "answers": [
+            "Ich will heute nicht arbeiten"
+          ],
+          "explanations": {
+            "tr": "Çerçeve: will (2. sıra) … arbeiten (sonda). Zaman heute ortada, nicht mastardan hemen önce: Ich will heute nicht arbeiten.",
+            "de": "Ich will heute nicht arbeiten: nicht vor dem Infinitiv, heute davor.",
+            "en": "Ich will heute nicht arbeiten: nicht before the infinitive, heute before nicht."
+          }
+        },
+        {
+          "word": "nicht",
+          "sentence": "Welche Frage ist richtig?",
+          "options": [
+            "Kommst du morgen nicht?",
+            "Nicht kommst du morgen?",
+            "Kommst nicht du morgen?"
+          ],
+          "correct": "Kommst du morgen nicht?",
+          "explanations": {
+            "tr": "Evet/hayır sorusunda fiil kommst başta, özne du arkasında. İkinci fiil parçası olmadığı için nicht sona gider: Kommst du morgen nicht? (Yarın gelmiyor musun?)",
+            "de": "Ja/Nein-Frage: Kommst du morgen nicht? nicht steht am Ende.",
+            "en": "Yes/no question: Kommst du morgen nicht? nicht goes at the end."
+          }
+        },
+        {
+          "word": "nicht",
+          "sentence": "Welcher Imperativ ist richtig?",
+          "options": [
+            "Ruf mich heute nicht an!",
+            "Ruf mich heute an nicht!",
+            "Nicht ruf mich heute an!"
+          ],
+          "correct": "Ruf mich heute nicht an!",
+          "explanations": {
+            "tr": "Emirde fiil ruf başta, ön ek an sonda. nicht ön ekten hemen önce durur. Türkçedeki “arama!” gibi olumsuzluğu fiilin başına koyamazsın.",
+            "de": "Imperativ: Ruf (Anfang) … nicht an (Ende).",
+            "en": "Imperative: Ruf (first) … nicht an (end)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "typische-fehler-12",
+      "title": {
+        "tr": "Übung 12 – Tipik hata: Heute ich gehe …",
+        "de": "Übung 12 – Typische Fehler: Heute ich gehe …",
+        "en": "Übung 12 – Typical mistakes: Heute ich gehe …"
+      },
+      "description": {
+        "tr": "Türk öğrencilerin en sık hatası: zamanla başlayan cümlede özneyi fiilin önüne koymak ya da fiili sona kaydırmak. Fiilin önündeki ögeleri say: tek bir öge olmalı.",
+        "de": "Der häufigste Fehler: Subjekt vor dem Verb nach einer Zeitangabe oder das Verb am Ende. Vor dem Verb steht nur ein Satzglied.",
+        "en": "The most common mistake: subject before the verb after a time phrase, or the verb at the end. Only one element may come before the verb."
+      },
+      "difficulty": {
+        "tr": "Orta",
+        "de": "Mittel",
+        "en": "Medium"
+      },
+      "questions": [
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Heute ich koche eine Suppe.“",
+          "correct": "Heute koche ich eine Suppe",
+          "answers": [
+            "Heute koche ich eine Suppe",
+            "Ich koche heute eine Suppe"
+          ],
+          "explanations": {
+            "tr": "Fiilin önünde iki öge var: heute ve ich. heute başta kalırsa fiil koche hemen arkasından, özne ich fiilden sonra gelir: Heute koche ich eine Suppe. Özneyle başlarsan: Ich koche heute eine Suppe.",
+            "de": "Vor dem Verb nur ein Satzglied: Heute koche ich eine Suppe (oder: Ich koche heute eine Suppe).",
+            "en": "Only one element before the verb: Heute koche ich eine Suppe (or: Ich koche heute eine Suppe)."
+          },
+          "vocab": [
+            "Suppe"
+          ]
+        },
+        {
+          "word": "Fehlerkorrektur",
+          "sentence": "Welcher Satz ist falsch?",
+          "options": [
+            "Morgen ich habe frei.",
+            "Morgen habe ich frei.",
+            "Ich habe morgen frei."
+          ],
+          "correct": "Morgen ich habe frei.",
+          "explanations": {
+            "tr": "Yanlış olan “Morgen ich habe frei”: morgen 1. öge, ich ikinci öge olmuş, fiil habe üçüncü sıraya kaymış. Diğer iki cümlede fiil 2. sırada; ikisi de doğru.",
+            "de": "Falsch ist „Morgen ich habe frei“: Das Verb steht auf Position 3. Richtig: Morgen habe ich frei.",
+            "en": "“Morgen ich habe frei” is wrong: the verb is in position 3. Correct: Morgen habe ich frei."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Ich morgen nach Berlin fahre.“",
+          "correct": "Ich fahre morgen nach Berlin",
+          "answers": [
+            "Ich fahre morgen nach Berlin",
+            "Morgen fahre ich nach Berlin"
+          ],
+          "explanations": {
+            "tr": "Bu cümle Türkçe sırasıyla kurulmuş (Ben yarın Berlin’e gidiyorum): fiil sonda. Almancada fiil fahre özneden hemen sonra gelir, sonra zaman ve yer: Ich fahre morgen nach Berlin. Zamanla başlarsan: Morgen fahre ich nach Berlin.",
+            "de": "Das Verb gehört auf Position 2: Ich fahre morgen nach Berlin (oder: Morgen fahre ich nach Berlin).",
+            "en": "The verb belongs in position 2: Ich fahre morgen nach Berlin (or: Morgen fahre ich nach Berlin)."
+          }
+        },
+        {
+          "word": "Satzanfang",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Montag beginnt der Kurs.",
+            "Am Montag der Kurs beginnt.",
+            "Am Montag beginnen der Kurs."
+          ],
+          "correct": "Am Montag beginnt der Kurs.",
+          "explanations": {
+            "tr": "“Am Montag” 1. sırada → beginnt 2. sırada, özne der Kurs arkasında. Özne tekil (der Kurs = er) olduğu için beginnt; beginnen çoğul biçimi.",
+            "de": "Am Montag (1) beginnt (2) der Kurs. Subjekt der Kurs = er → beginnt.",
+            "en": "Am Montag (1) beginnt (2) der Kurs. Subject der Kurs = er → beginnt."
+          },
+          "vocab": [
+            "Montag",
+            "Kurs"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Jetzt ich bin müde.“",
+          "correct": "Jetzt bin ich müde",
+          "answers": [
+            "Jetzt bin ich müde",
+            "Ich bin jetzt müde"
+          ],
+          "explanations": {
+            "tr": "jetzt (şimdi) birinci öge; fiil bin hemen arkasından gelir, ich fiilden sonra: Jetzt bin ich müde. Özneyle başlarsan: Ich bin jetzt müde.",
+            "de": "Nach jetzt kommt das Verb: Jetzt bin ich müde (oder: Ich bin jetzt müde).",
+            "en": "After jetzt comes the verb: Jetzt bin ich müde (or: Ich bin jetzt müde)."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Meine Schwester jeden Tag Deutsch lernt.“",
+          "correct": "Meine Schwester lernt jeden Tag Deutsch",
+          "answers": [
+            "Meine Schwester lernt jeden Tag Deutsch",
+            "Jeden Tag lernt meine Schwester Deutsch",
+            "Meine Schwester lernt Deutsch jeden Tag"
+          ],
+          "explanations": {
+            "tr": "Fiil lernt sona kaçmış (Türkçe: Kız kardeşim her gün Almanca öğreniyor). Özne “Meine Schwester”ten hemen sonra gelmeli: Meine Schwester lernt jeden Tag Deutsch. Zamanla başlarsan: Jeden Tag lernt meine Schwester Deutsch.",
+            "de": "Verb auf Position 2: Meine Schwester lernt jeden Tag Deutsch (oder: Jeden Tag lernt meine Schwester Deutsch).",
+            "en": "Verb in position 2: Meine Schwester lernt jeden Tag Deutsch (or: Jeden Tag lernt meine Schwester Deutsch)."
+          },
+          "vocab": [
+            "Schwester",
+            "Tag"
+          ]
+        },
+        {
+          "word": "Satzanfang",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Nach dem Essen trinken wir Tee.",
+            "Nach dem Essen wir trinken Tee.",
+            "Nach dem Essen wir Tee trinken."
+          ],
+          "correct": "Nach dem Essen trinken wir Tee.",
+          "explanations": {
+            "tr": "“Nach dem Essen” (yemekten sonra) üç kelime, tek öge ve zaman bildiriyor. Arkasından fiil trinken, sonra özne wir gelir. Diğer iki seçenek Türkçe sırasına benziyor.",
+            "de": "Nach dem Essen (1) trinken (2) wir (3) Tee.",
+            "en": "Nach dem Essen (1) trinken (2) wir (3) Tee."
+          },
+          "vocab": [
+            "Essen",
+            "Tee"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Im Sommer meine Familie fährt nach Izmir.“",
+          "correct": "Im Sommer fährt meine Familie nach Izmir",
+          "answers": [
+            "Im Sommer fährt meine Familie nach Izmir",
+            "Meine Familie fährt im Sommer nach Izmir"
+          ],
+          "explanations": {
+            "tr": "“Im Sommer” ve “meine Familie” ikisi de fiilin önünde: iki öge. Doğrusu: Im Sommer fährt meine Familie nach Izmir. Özneyle başlarsan: Meine Familie fährt im Sommer nach Izmir. Özne isim de olsa kural aynı.",
+            "de": "Nur ein Satzglied vor dem Verb: Im Sommer fährt meine Familie nach Izmir (oder: Meine Familie fährt im Sommer nach Izmir).",
+            "en": "Only one element before the verb: Im Sommer fährt meine Familie nach Izmir (or: Meine Familie fährt im Sommer nach Izmir)."
+          },
+          "vocab": [
+            "Sommer",
+            "Familie"
+          ]
+        },
+        {
+          "word": "Fehleranalyse",
+          "sentence": "Warum ist „Heute ich gehe ins Kino.“ falsch?",
+          "options": [
+            "Vor dem Verb stehen zwei Satzglieder.",
+            "Das Verb muss am Ende stehen.",
+            "heute darf nicht am Anfang stehen."
+          ],
+          "correct": "Vor dem Verb stehen zwei Satzglieder.",
+          "explanations": {
+            "tr": "Hatanın sebebi: Fiil gehe’nin önünde iki öge var (heute + ich), fiil 3. sırada. heute başta olabilir; sadece fiil hemen arkasından gelmeli: Heute gehe ich ins Kino. Fiil düz cümlede asla sona gitmez.",
+            "de": "Vor dem Verb darf nur ein Satzglied stehen. heute am Anfang ist richtig: Heute gehe ich ins Kino.",
+            "en": "Only one element may come before the verb. heute at the start is fine: Heute gehe ich ins Kino."
+          },
+          "vocab": [
+            "Kino"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Um sieben Uhr ich stehe auf.“",
+          "correct": "Um sieben Uhr stehe ich auf",
+          "answers": [
+            "Um sieben Uhr stehe ich auf",
+            "Ich stehe um sieben Uhr auf"
+          ],
+          "explanations": {
+            "tr": "“Um sieben Uhr” 1. öge → stehe 2. sırada, ich arkasında, ön ek auf sonda: Um sieben Uhr stehe ich auf. Özneyle başlarsan saat çerçevenin içine girer: Ich stehe um sieben Uhr auf.",
+            "de": "Um sieben Uhr stehe ich auf (oder: Ich stehe um sieben Uhr auf). auf bleibt am Ende.",
+            "en": "Um sieben Uhr stehe ich auf (or: Ich stehe um sieben Uhr auf). auf stays at the end."
+          },
+          "vocab": [
+            "Uhr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satzanfang-satzklammer-13",
+      "title": {
+        "tr": "Übung 13 – Zamanla başla + çerçeve",
+        "de": "Übung 13 – Satzanfang und Satzklammer",
+        "en": "Übung 13 – Sentence start and bracket"
+      },
+      "description": {
+        "tr": "İki kural birlikte: Cümle zamanla başlarsa çekimli parça ikinci sırada ve özne arkasında; ikinci fiil parçası yine en sonda.",
+        "de": "Zwei Regeln zusammen: Zeitangabe auf Position 1, konjugiertes Verb auf Position 2, Subjekt danach, zweiter Verbteil am Ende.",
+        "en": "Two rules together: time phrase in position 1, conjugated verb in position 2, subject after it, second verb part at the end."
+      },
+      "difficulty": {
+        "tr": "Orta",
+        "de": "Mittel",
+        "en": "Medium"
+      },
+      "questions": [
+        {
+          "word": "Satzklammer",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Heute muss ich lange arbeiten.",
+            "Heute ich muss lange arbeiten.",
+            "Heute muss ich arbeiten lange."
+          ],
+          "correct": "Heute muss ich lange arbeiten.",
+          "explanations": {
+            "tr": "heute başta → muss 2. sırada, ich arkasında. Mastar arbeiten en sonda, lange çerçevenin içinde. İkinci seçenek “Heute ich” hatası, üçüncüsü mastarı sona koymuyor.",
+            "de": "Heute (1) muss (2) ich (3) lange arbeiten (Ende).",
+            "en": "Heute (1) muss (2) ich (3) lange arbeiten (end)."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Satzklammer",
+          "sentence": "Bilde den Satz. Beginne mit „Am Samstag“: ich / möchte / meine Freunde / treffen",
+          "correct": "Am Samstag möchte ich meine Freunde treffen",
+          "answers": [
+            "Am Samstag möchte ich meine Freunde treffen"
+          ],
+          "explanations": {
+            "tr": "“Am Samstag” 1. sırada → möchte 2. sırada, ich arkasında; nesne “meine Freunde” ortada, mastar treffen en sonda.",
+            "de": "Am Samstag (1) möchte (2) ich (3) meine Freunde treffen (Ende).",
+            "en": "Am Samstag (1) möchte (2) ich (3) meine Freunde treffen (end)."
+          },
+          "vocab": [
+            "Samstag",
+            "Freund"
+          ]
+        },
+        {
+          "word": "Satzklammer",
+          "sentence": "Welcher Satz ist richtig? (einkaufen)",
+          "options": [
+            "Morgen kaufe ich im Supermarkt ein.",
+            "Morgen ich kaufe im Supermarkt ein.",
+            "Morgen kaufe ich ein im Supermarkt."
+          ],
+          "correct": "Morgen kaufe ich im Supermarkt ein.",
+          "explanations": {
+            "tr": "morgen başta → kaufe 2. sırada, ich arkasında. einkaufen ayrılır: ein en sonda, “im Supermarkt” çerçevenin içinde.",
+            "de": "Morgen (1) kaufe (2) ich (3) im Supermarkt ein (Ende).",
+            "en": "Morgen (1) kaufe (2) ich (3) im Supermarkt ein (end)."
+          },
+          "vocab": [
+            "Supermarkt"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Satzklammer",
+          "sentence": "Bilde den Satz. Beginne mit „Gestern“: haben / wir / einen Ausflug / gemacht",
+          "correct": "Gestern haben wir einen Ausflug gemacht",
+          "answers": [
+            "Gestern haben wir einen Ausflug gemacht"
+          ],
+          "explanations": {
+            "tr": "gestern başta → haben 2. sırada, wir arkasında; nesne “einen Ausflug” (gezi) ortada, Partizip gemacht en sonda.",
+            "de": "Gestern (1) haben (2) wir (3) einen Ausflug gemacht (Ende).",
+            "en": "Gestern (1) haben (2) wir (3) einen Ausflug gemacht (end)."
+          },
+          "vocab": [
+            "Ausflug"
+          ]
+        },
+        {
+          "word": "Satzklammer",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Wochenende bin ich zu Hause geblieben.",
+            "Am Wochenende ich bin zu Hause geblieben.",
+            "Am Wochenende bin ich geblieben zu Hause."
+          ],
+          "correct": "Am Wochenende bin ich zu Hause geblieben.",
+          "explanations": {
+            "tr": "“Am Wochenende” başta → bin 2. sırada, ich arkasında. Partizip geblieben en sonda, “zu Hause” çerçevenin içinde.",
+            "de": "Am Wochenende (1) bin (2) ich (3) zu Hause geblieben (Ende).",
+            "en": "Am Wochenende (1) bin (2) ich (3) zu Hause geblieben (end)."
+          },
+          "vocab": [
+            "Wochenende"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Satzklammer",
+          "sentence": "Schreib den Satz neu und beginne mit „Am Abend“: „Ich rufe am Abend meinen Bruder an.“",
+          "correct": "Am Abend rufe ich meinen Bruder an",
+          "answers": [
+            "Am Abend rufe ich meinen Bruder an"
+          ],
+          "explanations": {
+            "tr": "“Am Abend” başa geçince rufe 2. sırada kalır, ich arkasına geçer. Ön ek an yine en sonda: Am Abend rufe ich meinen Bruder an.",
+            "de": "Am Abend (1) rufe (2) ich (3) meinen Bruder an (Ende).",
+            "en": "Am Abend (1) rufe (2) ich (3) meinen Bruder an (end)."
+          },
+          "vocab": [
+            "Abend",
+            "Bruder"
+          ]
+        },
+        {
+          "word": "Satzklammer",
+          "sentence": "Was passt? „Im Urlaub ___ wir viel ___.“ (wollen, schwimmen)",
+          "options": [
+            "wollen … schwimmen",
+            "schwimmen … wollen",
+            "wollen … schwimmt"
+          ],
+          "correct": "wollen … schwimmen",
+          "explanations": {
+            "tr": "“Im Urlaub” 1. sırada → çekimli modal wollen 2. sırada (wir wollen), wir arkasında. Ana fiil mastar olarak sonda: schwimmen. “schwimmt” çekimli, mastar değil.",
+            "de": "Im Urlaub (1) wollen (2) wir viel schwimmen (Infinitiv am Ende).",
+            "en": "Im Urlaub (1) wollen (2) wir viel schwimmen (infinitive at the end)."
+          },
+          "vocab": [
+            "Urlaub"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: am Sonntag / ich / habe / lange / geschlafen. Beginne mit „Am Sonntag“: “Pazar günü uzun uyudum.”",
+          "correct": "Am Sonntag habe ich lange geschlafen",
+          "answers": [
+            "Am Sonntag habe ich lange geschlafen"
+          ],
+          "explanations": {
+            "tr": "“Am Sonntag” başta → habe 2. sırada, ich arkasında, lange ortada, Partizip geschlafen en sonda.",
+            "de": "Am Sonntag (1) habe (2) ich (3) lange geschlafen (Ende).",
+            "en": "Am Sonntag (1) habe (2) ich (3) lange geschlafen (end)."
+          },
+          "vocab": [
+            "Sonntag"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Nach der Arbeit ich muss einkaufen.“",
+          "correct": "Nach der Arbeit muss ich einkaufen",
+          "answers": [
+            "Nach der Arbeit muss ich einkaufen",
+            "Ich muss nach der Arbeit einkaufen"
+          ],
+          "explanations": {
+            "tr": "“Nach der Arbeit” (işten sonra) 1. öge; fiil muss hemen arkasından, ich fiilden sonra gelir: Nach der Arbeit muss ich einkaufen. Özneyle başlarsan: Ich muss nach der Arbeit einkaufen. Mastar einkaufen iki cümlede de sonda.",
+            "de": "Nach der Arbeit muss ich einkaufen (oder: Ich muss nach der Arbeit einkaufen).",
+            "en": "Nach der Arbeit muss ich einkaufen (or: Ich muss nach der Arbeit einkaufen)."
+          },
+          "vocab": [
+            "Arbeit"
+          ]
+        },
+        {
+          "word": "Satzklammer",
+          "sentence": "Welcher Satz ist richtig? (anfangen)",
+          "options": [
+            "Um acht Uhr fängt der Unterricht an.",
+            "Um acht Uhr fängt an der Unterricht.",
+            "Um acht Uhr der Unterricht fängt an."
+          ],
+          "correct": "Um acht Uhr fängt der Unterricht an.",
+          "explanations": {
+            "tr": "“Um acht Uhr” 1. sırada → fängt 2. sırada, özne der Unterricht arkasında, ön ek an en sonda.",
+            "de": "Um acht Uhr (1) fängt (2) der Unterricht (3) an (Ende).",
+            "en": "Um acht Uhr (1) fängt (2) der Unterricht (3) an (end)."
+          },
+          "vocab": [
+            "Uhr",
+            "Unterricht"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fragen-satzklammer-14",
+      "title": {
+        "tr": "Übung 14 – Sorular ve çerçeve",
+        "de": "Übung 14 – Fragen mit Satzklammer",
+        "en": "Übung 14 – Questions with the bracket"
+      },
+      "description": {
+        "tr": "Soruda da çerçeve kalır: evet/hayır sorusunda çekimli parça başta, W-sorusunda ikinci sırada; mastar, ön ek ve Partizip en sonda.",
+        "de": "Auch in Fragen bleibt die Satzklammer: konjugierter Teil auf Position 1 oder 2, zweiter Teil am Ende.",
+        "en": "The bracket stays in questions too: conjugated part in position 1 or 2, second part at the end."
+      },
+      "difficulty": {
+        "tr": "Orta",
+        "de": "Mittel",
+        "en": "Medium"
+      },
+      "questions": [
+        {
+          "word": "Ja/Nein-Frage",
+          "sentence": "Welche Frage ist richtig?",
+          "options": [
+            "Kannst du mir helfen?",
+            "Kannst helfen du mir?",
+            "Helfen kannst du mir?"
+          ],
+          "correct": "Kannst du mir helfen?",
+          "explanations": {
+            "tr": "Evet/hayır sorusu: modal fiil kannst başta, özne du arkasında, mir ortada, mastar helfen en sonda.",
+            "de": "Kannst (1) du mir helfen (Ende)?",
+            "en": "Kannst (1) du mir helfen (end)?"
+          }
+        },
+        {
+          "type": "text",
+          "word": "W-Frage",
+          "sentence": "Bilde die W-Frage: stehst / auf / wann / du",
+          "correct": "Wann stehst du auf",
+          "answers": [
+            "Wann stehst du auf"
+          ],
+          "explanations": {
+            "tr": "W-sorusu: wann 1., stehst 2., du 3. sırada; aufstehen ayrılır, auf en sonda.",
+            "de": "Wann (1) stehst (2) du (3) auf (Ende)?",
+            "en": "Wann (1) stehst (2) du (3) auf (end)?"
+          }
+        },
+        {
+          "word": "W-Frage",
+          "sentence": "Welche Frage ist richtig?",
+          "options": [
+            "Was hast du am Wochenende gemacht?",
+            "Was hast gemacht du am Wochenende?",
+            "Was du hast am Wochenende gemacht?"
+          ],
+          "correct": "Was hast du am Wochenende gemacht?",
+          "explanations": {
+            "tr": "Perfekt’te W-sorusu: was 1., hast 2., du 3. sırada; Partizip gemacht en sonda.",
+            "de": "Was (1) hast (2) du (3) am Wochenende gemacht (Ende)?",
+            "en": "Was (1) hast (2) du (3) am Wochenende gemacht (end)?"
+          },
+          "vocab": [
+            "Wochenende"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Ja/Nein-Frage",
+          "sentence": "Bilde die Ja/Nein-Frage: möchtest / einen Kaffee / du / trinken",
+          "correct": "Möchtest du einen Kaffee trinken",
+          "answers": [
+            "Möchtest du einen Kaffee trinken"
+          ],
+          "explanations": {
+            "tr": "Evet/hayır sorusu: möchtest başta, du arkasında, nesne einen Kaffee ortada, mastar trinken en sonda.",
+            "de": "Möchtest (1) du einen Kaffee trinken (Ende)?",
+            "en": "Möchtest (1) du einen Kaffee trinken (end)?"
+          },
+          "vocab": [
+            "Kaffee"
+          ]
+        },
+        {
+          "word": "W-Frage",
+          "sentence": "Welche Frage ist richtig? (abfahren)",
+          "options": [
+            "Wann fährt der Bus ab?",
+            "Wann abfährt der Bus?",
+            "Wann fährt ab der Bus?"
+          ],
+          "correct": "Wann fährt der Bus ab?",
+          "explanations": {
+            "tr": "abfahren (kalkmak) ayrılır: wann 1., fährt 2., der Bus 3. sırada, ab en sonda.",
+            "de": "Wann (1) fährt (2) der Bus (3) ab (Ende)?",
+            "en": "Wann (1) fährt (2) der Bus (3) ab (end)?"
+          },
+          "vocab": [
+            "Bus"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere die Frage: „Wo du hast gewohnt?“",
+          "correct": "Wo hast du gewohnt",
+          "answers": [
+            "Wo hast du gewohnt"
+          ],
+          "explanations": {
+            "tr": "W-kelimesi wo’dan hemen sonra çekimli yardımcı fiil hast gelmeli, özne du arkasında; Partizip gewohnt sonda.",
+            "de": "Nach dem W-Wort kommt das Verb: Wo hast du gewohnt?",
+            "en": "The verb comes right after the W-word: Wo hast du gewohnt?"
+          }
+        },
+        {
+          "word": "Ja/Nein-Frage",
+          "sentence": "Welche Frage passt? „___ – Nein, ich muss arbeiten.“",
+          "options": [
+            "Kommst du heute mit?",
+            "Wann kommst du mit?",
+            "Wohin kommst du mit?"
+          ],
+          "correct": "Kommst du heute mit?",
+          "explanations": {
+            "tr": "Cevap “Nein” ile başlıyor; demek ki soru evet/hayır sorusu ve fiil başta: Kommst du heute mit? wann ve wohin sorularına Ja/Nein ile cevap verilmez. mitkommen ayrılır: mit sonda.",
+            "de": "Antwort mit Nein → Ja/Nein-Frage: Kommst du heute mit?",
+            "en": "An answer with Nein → yes/no question: Kommst du heute mit?"
+          }
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: rufst / an / du / mich / morgen: “Yarın beni arar mısın?”",
+          "correct": "Rufst du mich morgen an",
+          "answers": [
+            "Rufst du mich morgen an"
+          ],
+          "explanations": {
+            "tr": "“mısın” → evet/hayır sorusu: rufst başta, du arkasında, mich ve morgen ortada, an en sonda.",
+            "de": "Rufst (1) du mich morgen an (Ende)?",
+            "en": "Rufst (1) du mich morgen an (end)?"
+          }
+        },
+        {
+          "word": "Ja/Nein-Frage",
+          "sentence": "Welche Frage ist richtig?",
+          "options": [
+            "Bist du gestern ins Kino gegangen?",
+            "Bist gegangen du gestern ins Kino?",
+            "Gestern du bist ins Kino gegangen?"
+          ],
+          "correct": "Bist du gestern ins Kino gegangen?",
+          "explanations": {
+            "tr": "Perfekt’te evet/hayır sorusu: bist başta, du arkasında, ortada önce zaman (gestern) sonra yer (ins Kino), Partizip gegangen en sonda.",
+            "de": "Bist (1) du gestern ins Kino gegangen (Ende)?",
+            "en": "Bist (1) du gestern ins Kino gegangen (end)?"
+          },
+          "vocab": [
+            "Kino"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "W-Frage",
+          "sentence": "Bilde die W-Frage mit „Was“: möchten / Sie / bestellen",
+          "correct": "Was möchten Sie bestellen",
+          "answers": [
+            "Was möchten Sie bestellen"
+          ],
+          "explanations": {
+            "tr": "W-sorusu: was 1., möchten 2., Sie 3. sırada, mastar bestellen en sonda. Garsonun klasik sorusu.",
+            "de": "Was (1) möchten (2) Sie (3) bestellen (Ende)?",
+            "en": "Was (1) möchten (2) Sie (3) bestellen (end)?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tuerkisch-deutsch-15",
+      "title": {
+        "tr": "Übung 15 – Türkçe → Almanca 1",
+        "de": "Übung 15 – Türkisch → Deutsch 1",
+        "en": "Übung 15 – Turkish → German 1"
+      },
+      "description": {
+        "tr": "Türkçe cümleyi Almancaya çevir: fiili sondan alıp ikinci sıraya koy; zamanla başlarsan özne fiilden sonra gelir. Kelimeler verilmiştir.",
+        "de": "Übersetze aus dem Türkischen: Das Verb wandert vom Ende auf Position 2. Die Wörter sind vorgegeben.",
+        "en": "Translate from Turkish: the verb moves from the end to position 2. The words are given."
+      },
+      "difficulty": {
+        "tr": "Orta",
+        "de": "Mittel",
+        "en": "Medium"
+      },
+      "questions": [
+        {
+          "word": "Türkçe → Almanca",
+          "sentence": "“Erkek kardeşim Hamburg’da oturuyor.” Welche Übersetzung ist richtig?",
+          "options": [
+            "Mein Bruder wohnt in Hamburg.",
+            "Mein Bruder in Hamburg wohnt.",
+            "In Hamburg mein Bruder wohnt."
+          ],
+          "correct": "Mein Bruder wohnt in Hamburg.",
+          "explanations": {
+            "tr": "Türkçede fiil (oturuyor) sonda. Almancada wohnt özne “Mein Bruder”dan hemen sonra gelir. Yerle başlasaydın da fiil 2. sırada olurdu: In Hamburg wohnt mein Bruder; üçüncü seçenek bu yüzden yanlış.",
+            "de": "Mein Bruder (1) wohnt (2) in Hamburg. Das Verb steht nicht am Ende.",
+            "en": "Mein Bruder (1) wohnt (2) in Hamburg. The verb is not at the end."
+          },
+          "vocab": [
+            "Bruder"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: ich / lerne / Deutsch / jeden Tag: “Her gün Almanca öğreniyorum.”",
+          "correct": "Ich lerne jeden Tag Deutsch",
+          "answers": [
+            "Ich lerne jeden Tag Deutsch",
+            "Jeden Tag lerne ich Deutsch",
+            "Ich lerne Deutsch jeden Tag",
+            "Deutsch lerne ich jeden Tag"
+          ],
+          "explanations": {
+            "tr": "lerne her durumda 2. sırada. Özneyle başlarsan: Ich lerne jeden Tag Deutsch. Zamanla başlarsan özne fiilden sonra: Jeden Tag lerne ich Deutsch. “Ich jeden Tag Deutsch lerne” Türkçe sırası, yanlış.",
+            "de": "lerne steht auf Position 2: Ich lerne jeden Tag Deutsch / Jeden Tag lerne ich Deutsch.",
+            "en": "lerne is in position 2: Ich lerne jeden Tag Deutsch / Jeden Tag lerne ich Deutsch."
+          },
+          "vocab": [
+            "Tag"
+          ]
+        },
+        {
+          "word": "Türkçe → Almanca",
+          "sentence": "“Akşam televizyon izliyoruz.” Welche Übersetzung ist richtig? (fernsehen)",
+          "options": [
+            "Am Abend sehen wir fern.",
+            "Am Abend wir sehen fern.",
+            "Am Abend wir fernsehen."
+          ],
+          "correct": "Am Abend sehen wir fern.",
+          "explanations": {
+            "tr": "“Am Abend” başta → sehen 2. sırada, wir arkasında; fernsehen ayrılır, fern en sonda. Türkçedeki “Akşam biz izliyoruz” sırası Almancada “Am Abend wir …” olmaz.",
+            "de": "Am Abend (1) sehen (2) wir (3) fern (Ende).",
+            "en": "Am Abend (1) sehen (2) wir (3) fern (end)."
+          },
+          "vocab": [
+            "Abend"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: am Montag / habe / ich / einen Termin. Beginne mit „Am Montag“: “Pazartesi bir randevum var.”",
+          "correct": "Am Montag habe ich einen Termin",
+          "answers": [
+            "Am Montag habe ich einen Termin"
+          ],
+          "explanations": {
+            "tr": "“Am Montag” başta → habe 2. sırada, ich arkasında, einen Termin sonda. Türkçedeki “randevum var” Almancada “ich habe einen Termin” olur.",
+            "de": "Am Montag (1) habe (2) ich (3) einen Termin.",
+            "en": "Am Montag (1) habe (2) ich (3) einen Termin."
+          },
+          "vocab": [
+            "Montag",
+            "Termin"
+          ]
+        },
+        {
+          "word": "Türkçe → Almanca",
+          "sentence": "“Annem çok iyi yemek yapıyor.” Welche Übersetzung ist richtig?",
+          "options": [
+            "Meine Mutter kocht sehr gut.",
+            "Meine Mutter sehr gut kocht.",
+            "Sehr gut meine Mutter kocht."
+          ],
+          "correct": "Meine Mutter kocht sehr gut.",
+          "explanations": {
+            "tr": "Özne “Meine Mutter”, fiil kocht hemen arkasında (2. sıra), “sehr gut” fiilden sonra. Türkçedeki gibi “sehr gut”u fiilden önceye koyamazsın.",
+            "de": "Meine Mutter (1) kocht (2) sehr gut.",
+            "en": "Meine Mutter (1) kocht (2) sehr gut."
+          },
+          "vocab": [
+            "Mutter"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: wir / spielen / im Park / am Nachmittag. Beginne mit „Am Nachmittag“: “Öğleden sonra parkta oynuyoruz.”",
+          "correct": "Am Nachmittag spielen wir im Park",
+          "answers": [
+            "Am Nachmittag spielen wir im Park"
+          ],
+          "explanations": {
+            "tr": "“Am Nachmittag” başta → spielen 2. sırada, wir arkasında, yer “im Park” sonda.",
+            "de": "Am Nachmittag (1) spielen (2) wir (3) im Park.",
+            "en": "Am Nachmittag (1) spielen (2) wir (3) im Park."
+          },
+          "vocab": [
+            "Nachmittag",
+            "Park"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: woher / Sie / kommen: “Nerelisiniz?”",
+          "correct": "Woher kommen Sie",
+          "answers": [
+            "Woher kommen Sie"
+          ],
+          "explanations": {
+            "tr": "“Nerelisiniz?” Almancada “Nereden geliyorsunuz?” diye sorulur: woher 1., kommen 2., Sie 3. sırada.",
+            "de": "W-Frage: Woher (1) kommen (2) Sie (3)?",
+            "en": "W-question: Woher (1) kommen (2) Sie (3)?"
+          }
+        },
+        {
+          "word": "Türkçe → Almanca",
+          "sentence": "“Bu akşam evde kalıyorum, çünkü yorgunum.” Welche Übersetzung ist richtig?",
+          "options": [
+            "Heute Abend bleibe ich zu Hause, denn ich bin müde.",
+            "Heute Abend ich bleibe zu Hause, denn ich bin müde.",
+            "Heute Abend bleibe ich zu Hause, denn ich müde bin."
+          ],
+          "correct": "Heute Abend bleibe ich zu Hause, denn ich bin müde.",
+          "explanations": {
+            "tr": "Birinci cümle “Heute Abend” ile başlıyor → bleibe ich. “çünkü” = denn; denn sıfırıncı sırada, arkasından normal sıra: ich bin müde. Türkçedeki gibi “müde bin” (fiil sonda) denn ile olmaz.",
+            "de": "Heute Abend bleibe ich …, denn ich bin müde. Nach denn: Subjekt – Verb.",
+            "en": "Heute Abend bleibe ich …, denn ich bin müde. After denn: subject – verb."
+          },
+          "vocab": [
+            "Abend"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: hier / wohnen / viele Studenten. Beginne mit „Hier“: “Burada çok öğrenci oturuyor.”",
+          "correct": "Hier wohnen viele Studenten",
+          "answers": [
+            "Hier wohnen viele Studenten"
+          ],
+          "explanations": {
+            "tr": "Yer (hier) başta → fiil wohnen 2. sırada, özne “viele Studenten” arkasında. Özne çoğul olduğu için wohnen.",
+            "de": "Hier (1) wohnen (2) viele Studenten (3).",
+            "en": "Hier (1) wohnen (2) viele Studenten (3)."
+          },
+          "vocab": [
+            "Student"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: trinkst / du / Tee / gern: “Çay içmeyi sever misin?”",
+          "correct": "Trinkst du gern Tee",
+          "answers": [
+            "Trinkst du gern Tee",
+            "Trinkst du Tee gern"
+          ],
+          "explanations": {
+            "tr": "“sever misin” → evet/hayır sorusu: fiil trinkst başta, du arkasında. gern (severek) ve Tee ortada; “gern Tee” daha doğal, “Tee gern” de doğru.",
+            "de": "Ja/Nein-Frage: Trinkst (1) du gern Tee?",
+            "en": "Yes/no question: Trinkst (1) du gern Tee?"
+          },
+          "vocab": [
+            "Tee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tuerkisch-deutsch-16",
+      "title": {
+        "tr": "Übung 16 – Türkçe → Almanca 2: çerçeveli cümleler",
+        "de": "Übung 16 – Türkisch → Deutsch 2: Satzklammer",
+        "en": "Übung 16 – Turkish → German 2: the bracket"
+      },
+      "description": {
+        "tr": "Türkçede sonda duran fiil Almancada ikiye bölünür: çekimli parça ikinci sırada (soruda başta), mastar, ön ek ya da Partizip en sonda. Kelimeler verilmiştir.",
+        "de": "Übersetze Sätze mit Modalverb, trennbarem Verb und Perfekt. Die Wörter sind vorgegeben.",
+        "en": "Translate sentences with a modal, a separable verb and the perfect. The words are given."
+      },
+      "difficulty": {
+        "tr": "Orta",
+        "de": "Mittel",
+        "en": "Medium"
+      },
+      "questions": [
+        {
+          "word": "Türkçe → Almanca",
+          "sentence": "“Yüzebilir misin?” Welche Übersetzung ist richtig?",
+          "options": [
+            "Kannst du schwimmen?",
+            "Kannst schwimmen du?",
+            "Schwimmen du kannst?"
+          ],
+          "correct": "Kannst du schwimmen?",
+          "explanations": {
+            "tr": "“-ebilir misin” → können + evet/hayır sorusu: kannst başta, du arkasında, mastar schwimmen en sonda.",
+            "de": "Kannst (1) du schwimmen (Ende)?",
+            "en": "Kannst (1) du schwimmen (end)?"
+          }
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: ich / möchte / ein Zimmer / reservieren: “Bir oda ayırtmak istiyorum.”",
+          "correct": "Ich möchte ein Zimmer reservieren",
+          "answers": [
+            "Ich möchte ein Zimmer reservieren"
+          ],
+          "explanations": {
+            "tr": "“istiyorum” = möchte (2. sırada); “ayırtmak” = reservieren, mastar hâlinde en sonda. Nesne “ein Zimmer” ortada.",
+            "de": "Ich (1) möchte (2) ein Zimmer reservieren (Ende).",
+            "en": "Ich (1) möchte (2) ein Zimmer reservieren (end)."
+          },
+          "vocab": [
+            "Zimmer"
+          ]
+        },
+        {
+          "word": "Türkçe → Almanca",
+          "sentence": "“Tren saat dokuzda kalkıyor.” Welche Übersetzung ist richtig? (abfahren)",
+          "options": [
+            "Der Zug fährt um neun Uhr ab.",
+            "Der Zug abfährt um neun Uhr.",
+            "Der Zug fährt ab um neun Uhr."
+          ],
+          "correct": "Der Zug fährt um neun Uhr ab.",
+          "explanations": {
+            "tr": "“kalkmak” (tren) = abfahren, ayrılabilen fiil: fährt 2. sırada, ab en sonda, saat ortada.",
+            "de": "abfahren: Der Zug (1) fährt (2) um neun Uhr ab (Ende).",
+            "en": "abfahren: Der Zug (1) fährt (2) um neun Uhr ab (end)."
+          },
+          "vocab": [
+            "Zug",
+            "Uhr"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: gestern / ich / habe / meine Oma / besucht. Beginne mit „Gestern“: “Dün büyükannemi ziyaret ettim.”",
+          "correct": "Gestern habe ich meine Oma besucht",
+          "answers": [
+            "Gestern habe ich meine Oma besucht"
+          ],
+          "explanations": {
+            "tr": "gestern başta → habe 2. sırada, ich arkasında; nesne “meine Oma” ortada, Partizip besucht en sonda.",
+            "de": "Gestern (1) habe (2) ich (3) meine Oma besucht (Ende).",
+            "en": "Gestern (1) habe (2) ich (3) meine Oma besucht (end)."
+          },
+          "vocab": [
+            "Oma"
+          ]
+        },
+        {
+          "word": "Türkçe → Almanca",
+          "sentence": "“Dün akşam ne yaptın?” Welche Übersetzung ist richtig?",
+          "options": [
+            "Was hast du gestern Abend gemacht?",
+            "Was du hast gestern Abend gemacht?",
+            "Was hast du gestern Abend machen?"
+          ],
+          "correct": "Was hast du gestern Abend gemacht?",
+          "explanations": {
+            "tr": "Geçmiş zaman → Perfekt. W-sorusu: was 1., hast 2., du 3. sırada, Partizip gemacht en sonda. “machen” mastar; Perfekt’te Partizip gerekir.",
+            "de": "Was (1) hast (2) du (3) gestern Abend gemacht (Partizip am Ende)?",
+            "en": "Was (1) hast (2) du (3) gestern Abend gemacht (participle at the end)?"
+          },
+          "vocab": [
+            "Abend"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: du / musst / heute / den Arzt / anrufen. Beginne mit „Du“: “Bugün doktoru araman gerekiyor.”",
+          "correct": "Du musst heute den Arzt anrufen",
+          "answers": [
+            "Du musst heute den Arzt anrufen",
+            "Du musst den Arzt heute anrufen"
+          ],
+          "explanations": {
+            "tr": "Modal fiil musst 2. sırada, mastar anrufen bütün olarak en sonda (modal fiille ayrılmaz). heute ve den Arzt çerçevenin içinde; sıraları değişebilir.",
+            "de": "Du (1) musst (2) heute den Arzt anrufen (Ende). Mit Modalverb bleibt anrufen zusammen.",
+            "en": "Du (1) musst (2) heute den Arzt anrufen (end). With a modal, anrufen stays together."
+          },
+          "vocab": [
+            "Arzt"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: der Unterricht / hört / um zwölf Uhr / auf: “Ders saat on ikide bitiyor.”",
+          "correct": "Der Unterricht hört um zwölf Uhr auf",
+          "answers": [
+            "Der Unterricht hört um zwölf Uhr auf",
+            "Um zwölf Uhr hört der Unterricht auf"
+          ],
+          "explanations": {
+            "tr": "aufhören (bitmek) ayrılır: hört 2. sırada, auf en sonda. Özneyle başlarsan: Der Unterricht hört um zwölf Uhr auf. Saatle başlarsan: Um zwölf Uhr hört der Unterricht auf.",
+            "de": "aufhören: … hört (Position 2) … auf (Ende).",
+            "en": "aufhören: … hört (position 2) … auf (end)."
+          },
+          "vocab": [
+            "Unterricht",
+            "Uhr"
+          ]
+        },
+        {
+          "word": "Türkçe → Almanca",
+          "sentence": "“Lütfen kapıyı kapatın!” (Sie) Welche Übersetzung ist richtig?",
+          "options": [
+            "Machen Sie bitte die Tür zu!",
+            "Zumachen Sie bitte die Tür!",
+            "Machen Sie bitte zu die Tür!"
+          ],
+          "correct": "Machen Sie bitte die Tür zu!",
+          "explanations": {
+            "tr": "Kibar emir: fiil machen başta, Sie arkasında; zumachen ayrılır, zu en sonda.",
+            "de": "Imperativ mit Sie: Machen Sie bitte die Tür zu (Ende)!",
+            "en": "Imperative with Sie: Machen Sie bitte die Tür zu (end)!"
+          },
+          "vocab": [
+            "Tür"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: wir / sind / nach Köln / gefahren. Beginne mit „Am Samstag“: “Cumartesi Köln’e gittik.”",
+          "correct": "Am Samstag sind wir nach Köln gefahren",
+          "answers": [
+            "Am Samstag sind wir nach Köln gefahren"
+          ],
+          "explanations": {
+            "tr": "“Am Samstag” başta → sind 2. sırada, wir arkasında; yer “nach Köln” ortada, Partizip gefahren en sonda.",
+            "de": "Am Samstag (1) sind (2) wir (3) nach Köln gefahren (Ende).",
+            "en": "Am Samstag (1) sind (2) wir (3) nach Köln gefahren (end)."
+          },
+          "vocab": [
+            "Samstag"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: kann / ich / nicht / kommen. Beginne mit „Morgen“: “Yarın gelemem.”",
+          "correct": "Morgen kann ich nicht kommen",
+          "answers": [
+            "Morgen kann ich nicht kommen"
+          ],
+          "explanations": {
+            "tr": "morgen başta → kann 2. sırada, ich arkasında; nicht mastardan hemen önce, kommen en sonda.",
+            "de": "Morgen (1) kann (2) ich (3) nicht kommen (Ende).",
+            "en": "Morgen (1) kann (2) ich (3) nicht kommen (end)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "woerter-ordnen-17",
+      "title": {
+        "tr": "Übung 17 – Kelimeleri sıraya koy",
+        "de": "Übung 17 – Wörter ordnen",
+        "en": "Übung 17 – Put the words in order"
+      },
+      "description": {
+        "tr": "Verilen kelimelerden cümle kur. Önce çekimli fiili bul ve doğru yere koy; birden fazla doğru sıra varsa hepsi kabul edilir.",
+        "de": "Bilde Sätze aus den Wörtern. Finde zuerst das konjugierte Verb und stelle es an die richtige Stelle.",
+        "en": "Build sentences from the words. First find the conjugated verb and put it in the right place."
+      },
+      "difficulty": {
+        "tr": "Orta",
+        "de": "Mittel",
+        "en": "Medium"
+      },
+      "questions": [
+        {
+          "type": "text",
+          "word": "Wörter ordnen",
+          "sentence": "Ordne. Beginne mit „Meine Freundin“: kommt / aus Spanien / meine Freundin",
+          "correct": "Meine Freundin kommt aus Spanien",
+          "answers": [
+            "Meine Freundin kommt aus Spanien"
+          ],
+          "explanations": {
+            "tr": "Özne “Meine Freundin” başta, fiil kommt 2. sırada, “aus Spanien” sonda.",
+            "de": "Meine Freundin (1) kommt (2) aus Spanien.",
+            "en": "Meine Freundin (1) kommt (2) aus Spanien."
+          },
+          "vocab": [
+            "Freundin"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Wörter ordnen",
+          "sentence": "Ordne. Beginne mit „Heute Abend“: wir / kochen / zusammen",
+          "correct": "Heute Abend kochen wir zusammen",
+          "answers": [
+            "Heute Abend kochen wir zusammen"
+          ],
+          "explanations": {
+            "tr": "“Heute Abend” tek öge (bu akşam) → kochen 2. sırada, wir arkasında, zusammen sonda.",
+            "de": "Heute Abend (1) kochen (2) wir (3) zusammen.",
+            "en": "Heute Abend (1) kochen (2) wir (3) zusammen."
+          },
+          "vocab": [
+            "Abend"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Wörter ordnen",
+          "sentence": "Ordne zu einer Ja/Nein-Frage: hast / am Freitag / du / Zeit",
+          "correct": "Hast du am Freitag Zeit",
+          "answers": [
+            "Hast du am Freitag Zeit",
+            "Hast du Zeit am Freitag"
+          ],
+          "explanations": {
+            "tr": "Evet/hayır sorusu: hast başta, du arkasında. “am Freitag Zeit” en doğal sıra; “Zeit am Freitag” da kullanılır.",
+            "de": "Ja/Nein-Frage: Hast (1) du am Freitag Zeit?",
+            "en": "Yes/no question: Hast (1) du am Freitag Zeit?"
+          },
+          "vocab": [
+            "Freitag",
+            "Zeit"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Wörter ordnen",
+          "sentence": "Ordne zu einer W-Frage: kostet / wie viel / das Brot",
+          "correct": "Wie viel kostet das Brot",
+          "answers": [
+            "Wie viel kostet das Brot"
+          ],
+          "explanations": {
+            "tr": "“Wie viel” iki kelime ama tek soru ögesi: 1. sırada. kostet 2. sırada, özne das Brot 3. sırada.",
+            "de": "Wie viel (1) kostet (2) das Brot (3)?",
+            "en": "Wie viel (1) kostet (2) das Brot (3)?"
+          },
+          "vocab": [
+            "Brot"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Wörter ordnen",
+          "sentence": "Ordne. Beginne mit „Ich“: muss / den Arzt / anrufen / heute",
+          "correct": "Ich muss heute den Arzt anrufen",
+          "answers": [
+            "Ich muss heute den Arzt anrufen",
+            "Ich muss den Arzt heute anrufen"
+          ],
+          "explanations": {
+            "tr": "Çerçeve: muss 2. sırada, anrufen en sonda. heute ve den Arzt ortada; iki sıra da doğru.",
+            "de": "Ich (1) muss (2) heute den Arzt anrufen (Ende).",
+            "en": "Ich (1) muss (2) heute den Arzt anrufen (end)."
+          },
+          "vocab": [
+            "Arzt"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Wörter ordnen",
+          "sentence": "Ordne. Beginne mit „Am Sonntag“: stehe / spät / auf / ich",
+          "correct": "Am Sonntag stehe ich spät auf",
+          "answers": [
+            "Am Sonntag stehe ich spät auf"
+          ],
+          "explanations": {
+            "tr": "“Am Sonntag” başta → stehe 2. sırada, ich arkasında, spät (geç) ortada, ön ek auf en sonda.",
+            "de": "Am Sonntag (1) stehe (2) ich (3) spät auf (Ende).",
+            "en": "Am Sonntag (1) stehe (2) ich (3) spät auf (end)."
+          },
+          "vocab": [
+            "Sonntag"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Wörter ordnen",
+          "sentence": "Ordne. Beginne mit „Wir“: haben / gestern / gegessen / Pizza",
+          "correct": "Wir haben gestern Pizza gegessen",
+          "answers": [
+            "Wir haben gestern Pizza gegessen"
+          ],
+          "explanations": {
+            "tr": "Perfekt çerçevesi: haben 2. sırada, gegessen en sonda; ortada önce zaman (gestern), sonra Pizza.",
+            "de": "Wir (1) haben (2) gestern Pizza gegessen (Ende).",
+            "en": "Wir (1) haben (2) gestern Pizza gegessen (end)."
+          },
+          "vocab": [
+            "Pizza"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Wörter ordnen",
+          "sentence": "Ordne zu einem Imperativ (du): bitte / sprich / lauter",
+          "correct": "Sprich bitte lauter",
+          "answers": [
+            "Sprich bitte lauter",
+            "Bitte sprich lauter"
+          ],
+          "explanations": {
+            "tr": "Emir: fiil sprich başta, özne yok. bitte fiilden sonra ya da en başta gelebilir: Sprich bitte lauter! / Bitte sprich lauter!",
+            "de": "Imperativ: Sprich bitte lauter! (auch: Bitte sprich lauter!)",
+            "en": "Imperative: Sprich bitte lauter! (also: Bitte sprich lauter!)"
+          }
+        },
+        {
+          "type": "text",
+          "word": "Wörter ordnen",
+          "sentence": "Ordne. Beginne mit „Ich“: gehe / heute / nicht / ins Kino",
+          "correct": "Ich gehe heute nicht ins Kino",
+          "answers": [
+            "Ich gehe heute nicht ins Kino"
+          ],
+          "explanations": {
+            "tr": "Fiil gehe 2. sırada; sonra zaman heute, nicht yer ifadesinden (ins Kino) hemen önce.",
+            "de": "Ich (1) gehe (2) heute nicht ins Kino. nicht vor der Ortsangabe.",
+            "en": "Ich (1) gehe (2) heute nicht ins Kino. nicht before the place phrase."
+          },
+          "vocab": [
+            "Kino"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Wörter ordnen",
+          "sentence": "Ordne. Beginne mit „Ich“: trinke / Kaffee / aber / mein Mann / trinkt / Tee",
+          "correct": "Ich trinke Kaffee, aber mein Mann trinkt Tee",
+          "answers": [
+            "Ich trinke Kaffee, aber mein Mann trinkt Tee",
+            "Ich trinke Kaffee aber mein Mann trinkt Tee"
+          ],
+          "explanations": {
+            "tr": "İki cümle aber ile bağlanır. aber sıfırıncı sırada; ikinci cümlede de özne (mein Mann) + fiil (trinkt). aber’den önce virgül koyulur.",
+            "de": "Ich trinke Kaffee, aber mein Mann (1) trinkt (2) Tee. aber zählt nicht.",
+            "en": "Ich trinke Kaffee, aber mein Mann (1) trinkt (2) Tee. aber does not count."
+          },
+          "vocab": [
+            "Kaffee",
+            "Mann",
+            "Tee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fehlerkorrektur-18",
+      "title": {
+        "tr": "Übung 18 – Hataları düzelt",
+        "de": "Übung 18 – Fehler korrigieren",
+        "en": "Übung 18 – Correct the mistakes"
+      },
+      "description": {
+        "tr": "Her cümlede bir sıra hatası var: fiil yanlış yerde, özne fiilin önünde ya da ikinci fiil parçası sonda değil. Bul ve düzelt.",
+        "de": "In jedem Satz ist ein Fehler in der Wortstellung. Finde und korrigiere ihn.",
+        "en": "Each sentence has a word-order mistake. Find it and correct it."
+      },
+      "difficulty": {
+        "tr": "Orta-Zor",
+        "de": "Mittel bis schwer",
+        "en": "Medium to hard"
+      },
+      "questions": [
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Am Freitag ich habe keine Zeit.“",
+          "correct": "Am Freitag habe ich keine Zeit",
+          "answers": [
+            "Am Freitag habe ich keine Zeit",
+            "Ich habe am Freitag keine Zeit"
+          ],
+          "explanations": {
+            "tr": "“Am Freitag” ve ich ikisi de fiilin önünde. Zamanla başlıyorsan: Am Freitag habe ich keine Zeit. Özneyle başlarsan: Ich habe am Freitag keine Zeit.",
+            "de": "Am Freitag habe ich keine Zeit (oder: Ich habe am Freitag keine Zeit).",
+            "en": "Am Freitag habe ich keine Zeit (or: Ich habe am Freitag keine Zeit)."
+          },
+          "vocab": [
+            "Freitag",
+            "Zeit"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere die Frage: „Was du machst am Wochenende?“",
+          "correct": "Was machst du am Wochenende",
+          "answers": [
+            "Was machst du am Wochenende"
+          ],
+          "explanations": {
+            "tr": "W-kelimesi was’tan hemen sonra fiil machst gelmeli, özne du fiilden sonra: Was machst du am Wochenende?",
+            "de": "Nach dem W-Wort folgt das Verb: Was machst du am Wochenende?",
+            "en": "The verb follows the W-word: Was machst du am Wochenende?"
+          },
+          "vocab": [
+            "Wochenende"
+          ]
+        },
+        {
+          "word": "Fehlerkorrektur",
+          "sentence": "Welche Korrektur ist richtig? „Ich kann sprechen gut Deutsch.“",
+          "options": [
+            "Ich kann gut Deutsch sprechen.",
+            "Ich gut Deutsch sprechen kann.",
+            "Ich kann gut sprechen Deutsch."
+          ],
+          "correct": "Ich kann gut Deutsch sprechen.",
+          "explanations": {
+            "tr": "Hata: mastar sprechen modal fiilin yanında. Mastar en sona gider, “gut Deutsch” çerçevenin içinde: Ich kann gut Deutsch sprechen. İkinci seçenek çekimli kann’ı sona kaydırıyor.",
+            "de": "Der Infinitiv sprechen gehört ans Ende: Ich kann gut Deutsch sprechen.",
+            "en": "The infinitive sprechen goes at the end: Ich kann gut Deutsch sprechen."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Der Kurs anfängt um neun Uhr.“",
+          "correct": "Der Kurs fängt um neun Uhr an",
+          "answers": [
+            "Der Kurs fängt um neun Uhr an",
+            "Um neun Uhr fängt der Kurs an"
+          ],
+          "explanations": {
+            "tr": "anfangen düz cümlede ayrılır: fängt 2. sırada, an en sonda: Der Kurs fängt um neun Uhr an. Saatle başlarsan: Um neun Uhr fängt der Kurs an.",
+            "de": "anfangen wird getrennt: Der Kurs fängt um neun Uhr an.",
+            "en": "anfangen separates: Der Kurs fängt um neun Uhr an."
+          },
+          "vocab": [
+            "Kurs",
+            "Uhr"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Ich habe gestern gesehen einen Film.“",
+          "correct": "Ich habe gestern einen Film gesehen",
+          "answers": [
+            "Ich habe gestern einen Film gesehen",
+            "Gestern habe ich einen Film gesehen"
+          ],
+          "explanations": {
+            "tr": "Partizip gesehen en sonda olmalı, nesne einen Film çerçevenin içinde: Ich habe gestern einen Film gesehen. Zamanla başlarsan: Gestern habe ich einen Film gesehen.",
+            "de": "Das Partizip steht am Ende: Ich habe gestern einen Film gesehen.",
+            "en": "The participle goes at the end: Ich habe gestern einen Film gesehen."
+          },
+          "vocab": [
+            "Film"
+          ]
+        },
+        {
+          "word": "Fehlerkorrektur",
+          "sentence": "Welche Korrektur ist richtig? „Ich lerne Deutsch, denn ich in Deutschland arbeite.“",
+          "options": [
+            "Ich lerne Deutsch, denn ich arbeite in Deutschland.",
+            "Ich lerne Deutsch, denn arbeite ich in Deutschland.",
+            "Ich lerne Deutsch denn, ich arbeite in Deutschland."
+          ],
+          "correct": "Ich lerne Deutsch, denn ich arbeite in Deutschland.",
+          "explanations": {
+            "tr": "denn’den sonra fiil sona gitmez (bu weil’in kuralı). denn sıfırıncı sırada, sonra ich (1) arbeite (2). Virgül denn’den önce gelir, sonra değil.",
+            "de": "Nach denn normale Wortstellung: …, denn ich arbeite in Deutschland. Das Komma steht vor denn.",
+            "en": "After denn, normal word order: …, denn ich arbeite in Deutschland. The comma goes before denn."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Imperativ: „Du mach bitte die Tür zu!“",
+          "correct": "Mach bitte die Tür zu",
+          "answers": [
+            "Mach bitte die Tür zu",
+            "Mache bitte die Tür zu",
+            "Mach die Tür bitte zu",
+            "Mache die Tür bitte zu",
+            "Bitte mach die Tür zu",
+            "Bitte mache die Tür zu"
+          ],
+          "explanations": {
+            "tr": "du ile emirde özne söylenmez: Mach bitte die Tür zu! Fiil başta, zu en sonda. bitte başka yerlerde de olabilir.",
+            "de": "Imperativ ohne du: Mach bitte die Tür zu!",
+            "en": "Imperative without du: Mach bitte die Tür zu!"
+          },
+          "vocab": [
+            "Tür"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Ich nicht kann morgen kommen.“",
+          "correct": "Ich kann morgen nicht kommen",
+          "answers": [
+            "Ich kann morgen nicht kommen",
+            "Morgen kann ich nicht kommen"
+          ],
+          "explanations": {
+            "tr": "nicht çekimli fiilin önüne gelmez. kann 2. sırada, nicht mastar kommen’den hemen önce: Ich kann morgen nicht kommen. Zamanla başlarsan: Morgen kann ich nicht kommen.",
+            "de": "Ich kann morgen nicht kommen: kann auf Position 2, nicht vor dem Infinitiv.",
+            "en": "Ich kann morgen nicht kommen: kann in position 2, nicht before the infinitive."
+          }
+        },
+        {
+          "word": "Fehleranalyse",
+          "sentence": "Welcher Satz hat einen Fehler?",
+          "options": [
+            "Und dann ich gehe nach Hause.",
+            "Und dann gehe ich nach Hause.",
+            "Dann gehe ich nach Hause."
+          ],
+          "correct": "Und dann ich gehe nach Hause.",
+          "explanations": {
+            "tr": "und sayılmaz (0. sıra), ama dann (sonra) bir zaman ögesidir ve 1. sırayı alır. Bu yüzden fiil gehe hemen arkasından gelir: (Und) dann gehe ich nach Hause. “dann ich gehe” Türk öğrencilerin tipik hatası.",
+            "de": "und zählt nicht, dann ist Position 1: Und dann gehe ich nach Hause.",
+            "en": "und does not count, dann is position 1: Und dann gehe ich nach Hause."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Im Sommer wir sind nach Antalya geflogen.“",
+          "correct": "Im Sommer sind wir nach Antalya geflogen",
+          "answers": [
+            "Im Sommer sind wir nach Antalya geflogen",
+            "Wir sind im Sommer nach Antalya geflogen"
+          ],
+          "explanations": {
+            "tr": "“Im Sommer” başta → sind 2. sırada, wir arkasında; Partizip geflogen sonda. Özneyle başlarsan: Wir sind im Sommer nach Antalya geflogen.",
+            "de": "Im Sommer sind wir nach Antalya geflogen (oder: Wir sind im Sommer nach Antalya geflogen).",
+            "en": "Im Sommer sind wir nach Antalya geflogen (or: Wir sind im Sommer nach Antalya geflogen)."
+          },
+          "vocab": [
+            "Sommer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alltag-19",
+      "title": {
+        "tr": "Übung 19 – Günlük hayat: Paul’un günü",
+        "de": "Übung 19 – Alltag: Pauls Tag",
+        "en": "Übung 19 – Everyday life: Paul’s day"
+      },
+      "description": {
+        "tr": "Paul’un bir gününü anlatan cümleler. Metinlerde sık geçen dann, danach, um … Uhr, am Abend gibi ifadelerden sonra fiil hemen gelir.",
+        "de": "Sätze über Pauls Tag. Nach dann, um … Uhr oder am Abend steht das Verb direkt danach.",
+        "en": "Sentences about Paul’s day. After dann, um … Uhr or am Abend the verb comes right after."
+      },
+      "difficulty": {
+        "tr": "Orta",
+        "de": "Mittel",
+        "en": "Medium"
+      },
+      "questions": [
+        {
+          "word": "Alltag",
+          "sentence": "Pauls Tag: „Paul steht um sechs Uhr auf. Dann …“ Wie geht der Satz richtig weiter?",
+          "options": [
+            "Dann duscht er.",
+            "Dann er duscht.",
+            "Dann er duschen."
+          ],
+          "correct": "Dann duscht er.",
+          "explanations": {
+            "tr": "dann (sonra) bir zaman ögesi ve 1. sırayı alır. Fiil duscht 2. sırada, özne er arkasında: Dann duscht er. “Dann er duscht” Türkçedeki “Sonra o duş alıyor” sırası.",
+            "de": "dann ist Position 1: Dann (1) duscht (2) er (3).",
+            "en": "dann is position 1: Dann (1) duscht (2) er (3)."
+          },
+          "vocab": [
+            "Uhr"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Alltag",
+          "sentence": "Pauls Tag: Bilde den Satz. Beginne mit „Um sieben Uhr“: er / frühstücken / mit seiner Frau",
+          "correct": "Um sieben Uhr frühstückt er mit seiner Frau",
+          "answers": [
+            "Um sieben Uhr frühstückt er mit seiner Frau"
+          ],
+          "explanations": {
+            "tr": "“Um sieben Uhr” başta → fiil 2. sırada ve er için çekimli: frühstückt. Özne er fiilden sonra, “mit seiner Frau” sonda.",
+            "de": "Um sieben Uhr (1) frühstückt (2) er (3) mit seiner Frau.",
+            "en": "Um sieben Uhr (1) frühstückt (2) er (3) mit seiner Frau."
+          },
+          "vocab": [
+            "Uhr",
+            "Frau"
+          ]
+        },
+        {
+          "word": "Alltag",
+          "sentence": "Pauls Tag: Welcher Satz ist richtig?",
+          "options": [
+            "Um acht Uhr fährt er mit dem Bus zur Arbeit.",
+            "Um acht Uhr er fährt mit dem Bus zur Arbeit.",
+            "Um acht Uhr mit dem Bus fährt er zur Arbeit."
+          ],
+          "correct": "Um acht Uhr fährt er mit dem Bus zur Arbeit.",
+          "explanations": {
+            "tr": "“Um acht Uhr” 1. sırada → fährt 2. sırada, er arkasında. “mit dem Bus” ve “zur Arbeit” fiilden sonra. Üçüncü seçenekte fiilin önünde iki öge var (Um acht Uhr + mit dem Bus).",
+            "de": "Um acht Uhr (1) fährt (2) er (3) mit dem Bus zur Arbeit.",
+            "en": "Um acht Uhr (1) fährt (2) er (3) mit dem Bus zur Arbeit."
+          },
+          "vocab": [
+            "Uhr",
+            "Bus",
+            "Arbeit"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Alltag",
+          "sentence": "Pauls Tag: Bilde den Satz. Beginne mit „Im Büro“: er / liest / viele E-Mails",
+          "correct": "Im Büro liest er viele E-Mails",
+          "answers": [
+            "Im Büro liest er viele E-Mails"
+          ],
+          "explanations": {
+            "tr": "Yer “Im Büro” başta → liest 2. sırada, er arkasında, nesne “viele E-Mails” sonda.",
+            "de": "Im Büro (1) liest (2) er (3) viele E-Mails.",
+            "en": "Im Büro (1) liest (2) er (3) viele E-Mails."
+          },
+          "vocab": [
+            "Büro",
+            "E-Mail"
+          ]
+        },
+        {
+          "word": "Alltag",
+          "sentence": "Pauls Tag: Welcher Satz ist richtig?",
+          "options": [
+            "In der Pause trinkt Paul einen Kaffee.",
+            "In der Pause Paul trinkt einen Kaffee.",
+            "In der Pause Paul einen Kaffee trinkt."
+          ],
+          "correct": "In der Pause trinkt Paul einen Kaffee.",
+          "explanations": {
+            "tr": "“In der Pause” (molada) 1. sırada → trinkt 2. sırada, özne Paul arkasında, nesne einen Kaffee sonda.",
+            "de": "In der Pause (1) trinkt (2) Paul (3) einen Kaffee.",
+            "en": "In der Pause (1) trinkt (2) Paul (3) einen Kaffee."
+          },
+          "vocab": [
+            "Pause",
+            "Kaffee"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Alltag",
+          "sentence": "Pauls Tag: Bilde den Satz. Beginne mit „Um fünf Uhr“: Paul / hat / Feierabend",
+          "correct": "Um fünf Uhr hat Paul Feierabend",
+          "answers": [
+            "Um fünf Uhr hat Paul Feierabend"
+          ],
+          "explanations": {
+            "tr": "“Um fünf Uhr” başta → hat 2. sırada, Paul arkasında, Feierabend (iş çıkışı) sonda.",
+            "de": "Um fünf Uhr (1) hat (2) Paul (3) Feierabend.",
+            "en": "Um fünf Uhr (1) hat (2) Paul (3) Feierabend."
+          },
+          "vocab": [
+            "Uhr",
+            "Feierabend"
+          ]
+        },
+        {
+          "word": "Alltag",
+          "sentence": "Pauls Tag: Welches Wort passt? „Dann kauft er im Supermarkt ein, ___ er hat keine Milch mehr.“",
+          "options": [
+            "denn",
+            "aber",
+            "oder"
+          ],
+          "correct": "denn",
+          "explanations": {
+            "tr": "İkinci kısım alışverişin nedenini söylüyor: sütü kalmamış. Neden bağlacı denn (çünkü); arkasından normal sıra: er hat keine Milch mehr. aber karşıtlık, oder seçenek bildirir.",
+            "de": "Grund → denn: …, denn er hat keine Milch mehr. Nach denn normale Wortstellung.",
+            "en": "Reason → denn: …, denn er hat keine Milch mehr. After denn normal word order."
+          },
+          "vocab": [
+            "Supermarkt",
+            "Milch"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Alltag",
+          "sentence": "Pauls Tag: Bilde den Satz. Beginne mit „Am Abend“: kocht / Paul / eine Suppe",
+          "correct": "Am Abend kocht Paul eine Suppe",
+          "answers": [
+            "Am Abend kocht Paul eine Suppe"
+          ],
+          "explanations": {
+            "tr": "“Am Abend” başta → kocht 2. sırada, Paul arkasında, eine Suppe sonda.",
+            "de": "Am Abend (1) kocht (2) Paul (3) eine Suppe.",
+            "en": "Am Abend (1) kocht (2) Paul (3) eine Suppe."
+          },
+          "vocab": [
+            "Abend",
+            "Suppe"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Alltag",
+          "sentence": "Pauls Tag: Schreib den Satz im Perfekt und beginne mit „Gestern“: Paul / lange / arbeiten",
+          "correct": "Gestern hat Paul lange gearbeitet",
+          "answers": [
+            "Gestern hat Paul lange gearbeitet"
+          ],
+          "explanations": {
+            "tr": "Perfekt: arbeiten → hat … gearbeitet. gestern başta → hat 2. sırada, Paul arkasında, lange ortada, Partizip gearbeitet en sonda.",
+            "de": "Gestern (1) hat (2) Paul (3) lange gearbeitet (Ende).",
+            "en": "Gestern (1) hat (2) Paul (3) lange gearbeitet (end)."
+          }
+        },
+        {
+          "word": "Alltag",
+          "sentence": "Pauls Frau fragt am Abend: Welche Frage ist richtig?",
+          "options": [
+            "Wann bist du nach Hause gekommen?",
+            "Wann du bist nach Hause gekommen?",
+            "Wann bist du gekommen nach Hause?"
+          ],
+          "correct": "Wann bist du nach Hause gekommen?",
+          "explanations": {
+            "tr": "Perfekt’te W-sorusu: wann 1., bist 2., du 3. sırada; “nach Hause” ortada, Partizip gekommen en sonda.",
+            "de": "Wann (1) bist (2) du (3) nach Hause gekommen (Ende)?",
+            "en": "Wann (1) bist (2) du (3) nach Hause gekommen (end)?"
+          },
+          "vocab": [
+            "Frau"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "master-challenge-20",
+      "title": {
+        "tr": "Übung 20 – Satzbau Master Challenge",
+        "de": "Übung 20 – Satzbau Master Challenge",
+        "en": "Übung 20 – Sentence structure master challenge"
+      },
+      "description": {
+        "tr": "Bütün kurallar karışık: fiil 2. sırada, zamanla başlama, sorular, çerçeve, bağlaçlar, Imperativ ve nicht.",
+        "de": "Alle Regeln gemischt: Position 2, Satzanfang, Fragen, Satzklammer, Konjunktionen, Imperativ und nicht.",
+        "en": "All the rules mixed: position 2, sentence start, questions, bracket, conjunctions, imperative and nicht."
+      },
+      "difficulty": {
+        "tr": "Zor",
+        "de": "Schwer",
+        "en": "Hard"
+      },
+      "questions": [
+        {
+          "word": "Master",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Wochenende will ich mein Zimmer aufräumen.",
+            "Am Wochenende ich will mein Zimmer aufräumen.",
+            "Am Wochenende will ich aufräumen mein Zimmer."
+          ],
+          "correct": "Am Wochenende will ich mein Zimmer aufräumen.",
+          "explanations": {
+            "tr": "Üç kural: “Am Wochenende” başta → will 2. sırada, ich arkasında; modal fiille aufräumen bütün olarak mastar hâlinde en sonda; “mein Zimmer” çerçevenin içinde.",
+            "de": "Am Wochenende (1) will (2) ich (3) mein Zimmer aufräumen (Ende).",
+            "en": "Am Wochenende (1) will (2) ich (3) mein Zimmer aufräumen (end)."
+          },
+          "vocab": [
+            "Wochenende",
+            "Zimmer"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Master",
+          "sentence": "Bilde den Satz. Beginne mit „Letzte Woche“: haben / wir / unsere Freunde / eingeladen",
+          "correct": "Letzte Woche haben wir unsere Freunde eingeladen",
+          "answers": [
+            "Letzte Woche haben wir unsere Freunde eingeladen"
+          ],
+          "explanations": {
+            "tr": "“Letzte Woche” (geçen hafta) başta → haben 2. sırada, wir arkasında; Partizip eingeladen (einladen’ın Partizip’i, bitişik) en sonda.",
+            "de": "Letzte Woche (1) haben (2) wir (3) unsere Freunde eingeladen (Ende).",
+            "en": "Letzte Woche (1) haben (2) wir (3) unsere Freunde eingeladen (end)."
+          },
+          "vocab": [
+            "Woche",
+            "Freund"
+          ]
+        },
+        {
+          "word": "Master",
+          "sentence": "Welche Frage ist richtig?",
+          "options": [
+            "Wann musst du morgen aufstehen?",
+            "Wann musst du morgen aufstehst?",
+            "Wann du musst morgen aufstehen?"
+          ],
+          "correct": "Wann musst du morgen aufstehen?",
+          "explanations": {
+            "tr": "W-sorusu + modal fiil: wann 1., musst 2., du 3. sırada; aufstehen mastar hâlinde en sonda (modal fiille ayrılmaz). “aufstehst” çekimli, mastar değil.",
+            "de": "Wann (1) musst (2) du (3) morgen aufstehen (Infinitiv am Ende)?",
+            "en": "Wann (1) musst (2) du (3) morgen aufstehen (infinitive at the end)?"
+          }
+        },
+        {
+          "type": "text",
+          "word": "Master",
+          "sentence": "Verbinde mit „aber“: „Ich möchte kommen. Ich habe keine Zeit.“",
+          "correct": "Ich möchte kommen, aber ich habe keine Zeit",
+          "answers": [
+            "Ich möchte kommen, aber ich habe keine Zeit",
+            "Ich möchte kommen aber ich habe keine Zeit"
+          ],
+          "explanations": {
+            "tr": "aber karşıtlık bildirir ve sıfırıncı sırada durur: …, aber ich (1) habe (2) keine Zeit. aber’den önce virgül koyulur.",
+            "de": "…, aber ich habe keine Zeit. aber auf Position 0, Komma davor.",
+            "en": "…, aber ich habe keine Zeit. aber in position 0, comma before it."
+          },
+          "vocab": [
+            "Zeit"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Master",
+          "sentence": "Korrigiere den Satz: „Heute Abend ich gehe nicht ins Kino.“",
+          "correct": "Heute Abend gehe ich nicht ins Kino",
+          "answers": [
+            "Heute Abend gehe ich nicht ins Kino",
+            "Ich gehe heute Abend nicht ins Kino"
+          ],
+          "explanations": {
+            "tr": "“Heute Abend” başta → gehe 2. sırada, ich arkasında. nicht yer ifadesinden (ins Kino) önce: Heute Abend gehe ich nicht ins Kino. Özneyle başlarsan: Ich gehe heute Abend nicht ins Kino.",
+            "de": "Heute Abend gehe ich nicht ins Kino (oder: Ich gehe heute Abend nicht ins Kino).",
+            "en": "Heute Abend gehe ich nicht ins Kino (or: Ich gehe heute Abend nicht ins Kino)."
+          },
+          "vocab": [
+            "Abend",
+            "Kino"
+          ]
+        },
+        {
+          "word": "Master",
+          "sentence": "Welcher Imperativ (Sie) ist richtig?",
+          "options": [
+            "Rufen Sie mich bitte morgen an!",
+            "Anrufen Sie mich bitte morgen!",
+            "Rufen Sie mich an bitte morgen!"
+          ],
+          "correct": "Rufen Sie mich bitte morgen an!",
+          "explanations": {
+            "tr": "Sie-emir: rufen başta, Sie arkasında; anrufen ayrılır, an en sonda. mich, bitte ve morgen çerçevenin içinde.",
+            "de": "Rufen Sie mich bitte morgen an (Ende)!",
+            "en": "Rufen Sie mich bitte morgen an (end)!"
+          }
+        },
+        {
+          "type": "text",
+          "word": "Master",
+          "sentence": "Türkçe → Almanca. Wörter: ist / mein Bruder / nach Hause / gekommen. Beginne mit „Am Sonntag“: “Pazar günü erkek kardeşim eve geldi.”",
+          "correct": "Am Sonntag ist mein Bruder nach Hause gekommen",
+          "answers": [
+            "Am Sonntag ist mein Bruder nach Hause gekommen"
+          ],
+          "explanations": {
+            "tr": "“Am Sonntag” başta → ist 2. sırada, özne “mein Bruder” arkasında; “nach Hause” ortada, Partizip gekommen en sonda.",
+            "de": "Am Sonntag (1) ist (2) mein Bruder (3) nach Hause gekommen (Ende).",
+            "en": "Am Sonntag (1) ist (2) mein Bruder (3) nach Hause gekommen (end)."
+          },
+          "vocab": [
+            "Sonntag",
+            "Bruder"
+          ]
+        },
+        {
+          "word": "Master",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich bleibe heute zu Hause, denn morgen habe ich eine Prüfung.",
+            "Ich bleibe heute zu Hause, denn morgen ich habe eine Prüfung.",
+            "Ich bleibe heute zu Hause, denn ich morgen eine Prüfung habe."
+          ],
+          "correct": "Ich bleibe heute zu Hause, denn morgen habe ich eine Prüfung.",
+          "explanations": {
+            "tr": "denn sıfırıncı sırada. Ondan sonra morgen 1. öge → habe 2. sırada, ich arkasında. Yani denn’den sonra da “zamanla başlama” kuralı geçerli. Üçüncü seçenek fiili sona koyuyor (weil’in kuralı).",
+            "de": "denn (0) morgen (1) habe (2) ich (3) eine Prüfung.",
+            "en": "denn (0) morgen (1) habe (2) ich (3) eine Prüfung."
+          },
+          "vocab": [
+            "Prüfung"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Master",
+          "sentence": "Bilde die Ja/Nein-Frage im Perfekt: du / die Tür / zumachen",
+          "correct": "Hast du die Tür zugemacht",
+          "answers": [
+            "Hast du die Tür zugemacht"
+          ],
+          "explanations": {
+            "tr": "Perfekt: zumachen → hat … zugemacht (bitişik). Evet/hayır sorusunda hast başta, du arkasında, die Tür ortada, zugemacht en sonda.",
+            "de": "Hast (1) du die Tür zugemacht (Ende)?",
+            "en": "Hast (1) du die Tür zugemacht (end)?"
+          },
+          "vocab": [
+            "Tür"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Master",
+          "sentence": "Bilde den Satz. Beginne mit „Morgen“: ich / müssen / um sechs Uhr / aufstehen",
+          "correct": "Morgen muss ich um sechs Uhr aufstehen",
+          "answers": [
+            "Morgen muss ich um sechs Uhr aufstehen"
+          ],
+          "explanations": {
+            "tr": "morgen başta → müssen ich için çekimlenir: muss, 2. sırada; ich arkasında. Modal fiille aufstehen ayrılmaz, mastar olarak en sonda.",
+            "de": "Morgen (1) muss (2) ich (3) um sechs Uhr aufstehen (Ende).",
+            "en": "Morgen (1) muss (2) ich (3) um sechs Uhr aufstehen (end)."
+          },
+          "vocab": [
+            "Uhr"
           ]
         }
       ]

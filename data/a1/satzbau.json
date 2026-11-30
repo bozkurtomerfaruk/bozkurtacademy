@@ -1,0 +1,985 @@
+{
+  "id": "satzbau",
+  "level": "A1",
+  "title": {
+    "tr": "Satzbau: cümle yapısı",
+    "de": "Satzbau",
+    "en": "Sentence structure"
+  },
+  "description": {
+    "tr": "A1 cümle yapısı alıştırmaları: fiil 2. sırada, zaman ya da yerle başlayan cümleler (Heute gehe ich …), sorular, cümle çerçevesi (modal fiil, ayrılabilen fiil, Perfekt), und/aber/oder/denn, Imperativ, zaman–yer sırası ve nicht.",
+    "de": "A1-Übungen zum Satzbau: Verb auf Position 2, Satzanfang mit Zeit oder Ort (Heute gehe ich …), Fragen, Satzklammer (Modalverb, trennbares Verb, Perfekt), und/aber/oder/denn, Imperativ, Zeit vor Ort und nicht.",
+    "en": "A1 practice on sentence structure: verb in position 2, starting with time or place (Heute gehe ich …), questions, the sentence bracket (modal, separable verb, perfect), und/aber/oder/denn, imperative, time before place and nicht."
+  },
+  "lesson": {
+    "title": {
+      "tr": "A1 – Satzbau",
+      "de": "A1 – Satzbau",
+      "en": "A1 – Sentence structure"
+    },
+    "intro": {
+      "tr": "Türkçede fiil sondadır; Almanca düz cümlede çekimli fiil ikinci sıradadır. Cümle zamanla başlarsa özne fiilden sonra gelir: Heute gehe ich ins Kino. İki parçalı fiillerde ikinci parça en sona gider.",
+      "de": "Im Türkischen steht das Verb am Ende, im deutschen Aussagesatz auf Position 2. Beginnt der Satz mit einer Zeitangabe, folgt das Subjekt dem Verb: Heute gehe ich ins Kino. Der zweite Verbteil steht am Ende.",
+      "en": "In Turkish the verb comes last; in a German statement the conjugated verb is in position 2. If the sentence starts with a time phrase, the subject follows the verb: Heute gehe ich ins Kino. The second verb part goes at the end."
+    }
+  },
+  "exercises": [
+    {
+      "id": "verb-position-2-1",
+      "title": {
+        "tr": "Übung 1 – Fiil 2. sırada",
+        "de": "Übung 1 – Das Verb auf Position 2",
+        "en": "Übung 1 – The verb in position 2"
+      },
+      "description": {
+        "tr": "Düz cümlede çekimli fiil ikinci ögede: önce özne, hemen arkasından fiil, sonra geri kalan her şey. Türkçedeki gibi fiili sona koyma.",
+        "de": "Im Aussagesatz steht das konjugierte Verb auf Position 2: zuerst das Subjekt, dann das Verb, dann der Rest.",
+        "en": "In a statement the conjugated verb is in position 2: first the subject, then the verb, then everything else."
+      },
+      "difficulty": {
+        "tr": "Kolay",
+        "de": "Leicht",
+        "en": "Easy"
+      },
+      "questions": [
+        {
+          "word": "Verbposition",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich trinke Kaffee.",
+            "Ich Kaffee trinke.",
+            "Kaffee ich trinke."
+          ],
+          "correct": "Ich trinke Kaffee.",
+          "explanations": {
+            "tr": "Türkçede “Ben kahve içerim” derken fiil (içerim) sondadır. Almanca düz cümlede çekimli fiil ikinci sırada olmalı: 1. öge ich (özne), 2. öge trinke (fiil), sonra Kaffee. “Ich Kaffee trinke” Türkçe sırasıdır; “Kaffee ich trinke” ise fiilin önüne iki öge koyar.",
+            "de": "Im Aussagesatz steht das konjugierte Verb auf Position 2: Ich (1) trinke (2) Kaffee. „Ich Kaffee trinke“ ist die türkische Wortstellung mit dem Verb am Ende.",
+            "en": "In a statement the conjugated verb is in position 2: Ich (1) trinke (2) Kaffee. “Ich Kaffee trinke” copies the Turkish order with the verb at the end."
+          },
+          "vocab": [
+            "Kaffee"
+          ]
+        },
+        {
+          "word": "Verbposition",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Meine Schwester wohnt in Köln.",
+            "Meine wohnt Schwester in Köln.",
+            "Meine Schwester in Köln wohnt."
+          ],
+          "correct": "Meine Schwester wohnt in Köln.",
+          "explanations": {
+            "tr": "“Meine Schwester” iki kelime ama tek ögedir (kim? → kız kardeşim). Fiil wohnt bu ögenin arkasına, ikinci ögeye gelir. “Meine wohnt Schwester” ögeyi ikiye böler; “… in Köln wohnt” fiili Türkçedeki gibi sona koyar.",
+            "de": "„Meine Schwester“ ist ein Satzglied (zwei Wörter). Das Verb wohnt steht danach auf Position 2; man darf das Satzglied nicht trennen.",
+            "en": "“Meine Schwester” is one sentence element (two words). The verb wohnt comes right after it in position 2; the element cannot be split."
+          },
+          "vocab": [
+            "Schwester"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Verbposition",
+          "sentence": "Bilde den Satz. Beginne mit „Wir“: Fußball / spielen / wir / im Park",
+          "correct": "Wir spielen im Park Fußball",
+          "answers": [
+            "Wir spielen im Park Fußball",
+            "Wir spielen Fußball im Park"
+          ],
+          "explanations": {
+            "tr": "Özne wir 1. sırada, çekimli fiil spielen hemen arkasında (2. sıra). Türkçede “Biz parkta futbol oynarız” derken fiil sondadır; Almancada oynamak fiili özneden hemen sonra gelir. Fiilden sonra “im Park Fußball” ya da “Fußball im Park” ikisi de doğru.",
+            "de": "Wir (1) spielen (2), danach der Rest: Wir spielen im Park Fußball. „Fußball im Park“ ist hier auch richtig.",
+            "en": "Wir (1) spielen (2), then the rest: Wir spielen im Park Fußball. “Fußball im Park” is also correct here."
+          },
+          "vocab": [
+            "Fußball",
+            "Park"
+          ]
+        },
+        {
+          "word": "Verbposition",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Mein Bruder lernt jeden Tag Deutsch.",
+            "Mein Bruder jeden Tag lernt Deutsch.",
+            "Mein Bruder jeden Tag Deutsch lernt."
+          ],
+          "correct": "Mein Bruder lernt jeden Tag Deutsch.",
+          "explanations": {
+            "tr": "Özne “Mein Bruder” birinci öge. Zaman ifadesi “jeden Tag” (her gün) özne ile fiil arasına giremez; Türkçede “Erkek kardeşim her gün …” dersin ama Almancada fiil lernt hemen öznenin arkasında olmalı. jeden Tag fiilden sonra gelir.",
+            "de": "Mein Bruder (1) lernt (2). Die Zeitangabe jeden Tag kommt nach dem Verb, nicht zwischen Subjekt und Verb.",
+            "en": "Mein Bruder (1) lernt (2). The time phrase jeden Tag comes after the verb, not between subject and verb."
+          },
+          "vocab": [
+            "Bruder",
+            "Tag"
+          ]
+        },
+        {
+          "word": "Verbposition",
+          "sentence": "Was steht auf Position 2? „Der Lehrer kommt um neun Uhr.“",
+          "options": [
+            "kommt",
+            "Lehrer",
+            "um neun Uhr"
+          ],
+          "correct": "kommt",
+          "explanations": {
+            "tr": "Sırayı kelimeyle değil ögeyle sayarız. “Der Lehrer” (artikel + isim) birlikte birinci ögedir; Lehrer ikinci kelime ama ayrı bir öge değil. İkinci öge çekimli fiil kommt.",
+            "de": "Man zählt Satzglieder, nicht Wörter: „Der Lehrer“ ist Position 1, das Verb kommt Position 2.",
+            "en": "Count sentence elements, not words: “Der Lehrer” is position 1, the verb kommt is position 2."
+          },
+          "vocab": [
+            "Lehrer",
+            "Uhr"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Verbposition",
+          "sentence": "Bilde den Satz. Beginne mit „Mein Vater“: arbeitet / in einem Büro / mein Vater",
+          "correct": "Mein Vater arbeitet in einem Büro",
+          "answers": [
+            "Mein Vater arbeitet in einem Büro"
+          ],
+          "explanations": {
+            "tr": "Özne “Mein Vater” (iki kelime, tek öge) başta, çekimli fiil arbeitet ikinci sırada, yer bilgisi “in einem Büro” en sonda. Türkçe “Babam bir ofiste çalışıyor” sırasıyla fiili sona koyma.",
+            "de": "Mein Vater (1) arbeitet (2) in einem Büro. Das Verb steht direkt nach dem Subjekt.",
+            "en": "Mein Vater (1) arbeitet (2) in einem Büro. The verb comes straight after the subject."
+          },
+          "vocab": [
+            "Vater",
+            "Büro"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: ich / Tee / trinke / am Abend. Beginne mit „Ich“: “Akşam çay içiyorum.”",
+          "correct": "Ich trinke am Abend Tee",
+          "answers": [
+            "Ich trinke am Abend Tee",
+            "Ich trinke Tee am Abend"
+          ],
+          "explanations": {
+            "tr": "Türkçede fiil (içiyorum) sonda; Almancada trinke özne ich’ten hemen sonra, ikinci sırada. am Abend (akşam) ve Tee fiilden sonra gelir; “am Abend Tee” ve “Tee am Abend” ikisi de doğru.",
+            "de": "Ich (1) trinke (2), danach am Abend und Tee. Beide Reihenfolgen im Rest sind richtig.",
+            "en": "Ich (1) trinke (2), then am Abend and Tee. Both orders of the rest are correct."
+          },
+          "vocab": [
+            "Abend",
+            "Tee"
+          ]
+        },
+        {
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere: „Ich in Ankara wohne.“ Welche Korrektur ist richtig?",
+          "options": [
+            "Ich wohne in Ankara.",
+            "Ich in wohne Ankara.",
+            "Wohne in Ankara ich."
+          ],
+          "correct": "Ich wohne in Ankara.",
+          "explanations": {
+            "tr": "Hatalı cümle Türkçe sırayla kurulmuş: “Ben Ankara’da oturuyorum” → fiil sonda. Almancada wohne özneden hemen sonra gelir: Ich wohne in Ankara. “in wohne Ankara” yer ifadesini böler; “Wohne … ich” ise düz cümle değil.",
+            "de": "Der Fehler ist das Verb am Ende (türkische Reihenfolge). Richtig: Ich (1) wohne (2) in Ankara.",
+            "en": "The mistake is the verb at the end (Turkish order). Correct: Ich (1) wohne (2) in Ankara."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Die Kinder im Garten spielen.“",
+          "correct": "Die Kinder spielen im Garten",
+          "answers": [
+            "Die Kinder spielen im Garten",
+            "Im Garten spielen die Kinder"
+          ],
+          "explanations": {
+            "tr": "Fiil spielen sona kaçmış (Türkçe: Çocuklar bahçede oynuyor). Özne “Die Kinder” başta kalırsa fiil hemen arkasına gelir: Die Kinder spielen im Garten. Yerle başlarsan özne fiilden sonra gelir: Im Garten spielen die Kinder. İkisi de doğru.",
+            "de": "Das Verb muss auf Position 2: Die Kinder spielen im Garten. Auch richtig: Im Garten spielen die Kinder.",
+            "en": "The verb must be in position 2: Die Kinder spielen im Garten. Also correct: Im Garten spielen die Kinder."
+          },
+          "vocab": [
+            "Kind",
+            "Garten"
+          ]
+        },
+        {
+          "word": "Verbposition",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Wir kaufen im Supermarkt Brot.",
+            "Wir im Supermarkt Brot kaufen.",
+            "Wir im Supermarkt kaufen Brot."
+          ],
+          "correct": "Wir kaufen im Supermarkt Brot.",
+          "explanations": {
+            "tr": "Özne wir’den hemen sonra çekimli fiil kaufen gelmeli. Yer (im Supermarkt) ve nesne (Brot) fiilden sonra gelir. Diğer iki seçenekte fiilin önünde iki öge var (wir + im Supermarkt) ya da fiil sonda.",
+            "de": "Wir (1) kaufen (2). Ort und Objekt stehen nach dem Verb, nicht davor.",
+            "en": "Wir (1) kaufen (2). Place and object come after the verb, not before it."
+          },
+          "vocab": [
+            "Supermarkt",
+            "Brot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satzanfang-2",
+      "title": {
+        "tr": "Übung 2 – Heute gehe ich …: zaman ya da yerle başla",
+        "de": "Übung 2 – Satzanfang mit Zeit oder Ort",
+        "en": "Übung 2 – Starting with time or place"
+      },
+      "description": {
+        "tr": "Cümle zamanla (heute, am Montag) ya da yerle (in Berlin) başlarsa fiil yine ikinci sırada kalır, özne fiilin arkasına geçer. “Heute ich gehe” hatasına dikkat.",
+        "de": "Beginnt der Satz mit Zeit oder Ort, bleibt das Verb auf Position 2 und das Subjekt steht nach dem Verb.",
+        "en": "If the sentence starts with a time or place, the verb stays in position 2 and the subject comes after the verb."
+      },
+      "difficulty": {
+        "tr": "Kolay",
+        "de": "Leicht",
+        "en": "Easy"
+      },
+      "questions": [
+        {
+          "word": "Satzanfang",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Heute gehe ich ins Kino.",
+            "Heute ich gehe ins Kino.",
+            "Heute ich ins Kino gehe."
+          ],
+          "correct": "Heute gehe ich ins Kino.",
+          "explanations": {
+            "tr": "Cümle heute ile başlıyor: heute 1. öge. Çekimli fiil gehe 2. sırada kalmalı, özne ich fiilin arkasına (3. sıra) geçer. “Heute ich gehe” Türk öğrencilerin en sık hatasıdır: Türkçede “Bugün ben gidiyorum” doğaldır, ama Almancada fiilin önünde iki öge olamaz.",
+            "de": "heute ist Position 1, also kommt das Verb gehe auf Position 2 und das Subjekt ich danach: Heute gehe ich ins Kino.",
+            "en": "heute is position 1, so the verb gehe takes position 2 and the subject ich follows: Heute gehe ich ins Kino."
+          },
+          "vocab": [
+            "Kino"
+          ]
+        },
+        {
+          "word": "Satzanfang",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Montag hat sie einen Termin.",
+            "Am Montag sie hat einen Termin.",
+            "Am Montag sie einen Termin hat."
+          ],
+          "correct": "Am Montag hat sie einen Termin.",
+          "explanations": {
+            "tr": "“Am Montag” iki kelime ama tek öge (ne zaman? → pazartesi). Arkasından çekimli fiil hat gelir, özne sie fiilden sonra: Am Montag hat sie einen Termin. Diğer seçeneklerde fiilin önünde iki öge var.",
+            "de": "„Am Montag“ ist ein Satzglied auf Position 1. Dann hat (2), dann das Subjekt sie.",
+            "en": "“Am Montag” is one element in position 1. Then hat (2), then the subject sie."
+          },
+          "vocab": [
+            "Montag",
+            "Termin"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Satzanfang",
+          "sentence": "Bilde den Satz. Beginne mit „Morgen“: fahre / ich / nach Berlin / morgen",
+          "correct": "Morgen fahre ich nach Berlin",
+          "answers": [
+            "Morgen fahre ich nach Berlin"
+          ],
+          "explanations": {
+            "tr": "Morgen 1. sırada, çekimli fiil fahre 2. sırada, özne ich 3. sırada, hedef “nach Berlin” en sonda. “Morgen ich fahre nach Berlin” ya da “Ich morgen nach Berlin fahre” Türkçe sırasıdır ve yanlıştır.",
+            "de": "Morgen (1) fahre (2) ich (3) nach Berlin. Das Subjekt steht nach dem Verb.",
+            "en": "Morgen (1) fahre (2) ich (3) nach Berlin. The subject comes after the verb."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Satzanfang",
+          "sentence": "Bilde den Satz. Beginne mit „Am Wochenende“: wir / besuchen / unsere Oma / am Wochenende",
+          "correct": "Am Wochenende besuchen wir unsere Oma",
+          "answers": [
+            "Am Wochenende besuchen wir unsere Oma"
+          ],
+          "explanations": {
+            "tr": "“Am Wochenende” (hafta sonu) birinci öge. Fiil besuchen ikinci sırada, özne wir fiilin arkasında, nesne “unsere Oma” sonda. Türkçedeki “Hafta sonu biz …” sırası Almancada “Am Wochenende besuchen wir …” olur.",
+            "de": "Am Wochenende (1) besuchen (2) wir (3) unsere Oma.",
+            "en": "Am Wochenende (1) besuchen (2) wir (3) unsere Oma."
+          },
+          "vocab": [
+            "Wochenende",
+            "Oma"
+          ]
+        },
+        {
+          "word": "Satzanfang",
+          "sentence": "Was passt in die Lücke? „Heute ___ zu Hause.“ (bleiben, wir)",
+          "options": [
+            "bleiben wir",
+            "wir bleiben",
+            "bleibt wir"
+          ],
+          "correct": "bleiben wir",
+          "explanations": {
+            "tr": "Cümle heute ile başladığı için fiil önce gelir, özne arkasından: Heute bleiben wir zu Hause. “wir bleiben” Türkçedeki gibi özneyi fiilin önüne koyar. “bleibt wir” çekim hatası: wir ile bleiben kullanılır.",
+            "de": "Nach heute (Position 1) folgt das Verb, dann das Subjekt: bleiben wir. Bei wir heißt die Form bleiben, nicht bleibt.",
+            "en": "After heute (position 1) comes the verb, then the subject: bleiben wir. With wir the form is bleiben, not bleibt."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Am Abend ich sehe einen Film.“",
+          "correct": "Am Abend sehe ich einen Film",
+          "answers": [
+            "Am Abend sehe ich einen Film",
+            "Ich sehe am Abend einen Film"
+          ],
+          "explanations": {
+            "tr": "Hatalı cümlede fiilin önünde iki öge var: “Am Abend” ve “ich”. Zamanla başlıyorsan fiil sehe hemen arkasından gelir, ich fiilden sonra: Am Abend sehe ich einen Film. Özneyle başlarsan: Ich sehe am Abend einen Film. İkisi de doğru.",
+            "de": "Vor dem Verb darf nur ein Satzglied stehen: Am Abend sehe ich einen Film (oder: Ich sehe am Abend einen Film).",
+            "en": "Only one element may come before the verb: Am Abend sehe ich einen Film (or: Ich sehe am Abend einen Film)."
+          },
+          "vocab": [
+            "Abend",
+            "Film"
+          ]
+        },
+        {
+          "word": "Satzanfang",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "In Berlin wohnt meine Tante.",
+            "In Berlin meine Tante wohnt.",
+            "In Berlin meine wohnt Tante."
+          ],
+          "correct": "In Berlin wohnt meine Tante.",
+          "explanations": {
+            "tr": "Cümle bir yerle (In Berlin) başlıyor; kural zamandaki gibi: Fiil wohnt 2. sırada, özne “meine Tante” fiilden sonra. Özne zamir olmak zorunda değil; isim de olsa fiilin arkasına geçer.",
+            "de": "Auch mit einer Ortsangabe am Anfang steht das Verb auf Position 2: In Berlin wohnt meine Tante. Das Subjekt meine Tante folgt.",
+            "en": "With a place at the start the verb is also in position 2: In Berlin wohnt meine Tante. The subject meine Tante follows."
+          },
+          "vocab": [
+            "Tante"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: im Sommer / ich / fliege / nach Antalya. Beginne mit „Im Sommer“: “Yazın Antalya’ya uçuyorum.”",
+          "correct": "Im Sommer fliege ich nach Antalya",
+          "answers": [
+            "Im Sommer fliege ich nach Antalya"
+          ],
+          "explanations": {
+            "tr": "“Im Sommer” (yazın) 1. öge. Türkçedeki “Yazın ben uçuyorum” sırasını kopyalama: Almancada fiil fliege ikinci sırada, özne ich arkasında, hedef “nach Antalya” sonda.",
+            "de": "Im Sommer (1) fliege (2) ich (3) nach Antalya.",
+            "en": "Im Sommer (1) fliege (2) ich (3) nach Antalya."
+          },
+          "vocab": [
+            "Sommer"
+          ]
+        },
+        {
+          "word": "Satzanfang",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Um acht Uhr beginnt der Kurs.",
+            "Um acht Uhr der Kurs beginnt.",
+            "Um acht Uhr beginnt Kurs der."
+          ],
+          "correct": "Um acht Uhr beginnt der Kurs.",
+          "explanations": {
+            "tr": "“Um acht Uhr” üç kelime, tek öge. Fiil beginnt ikinci sırada, özne “der Kurs” fiilden sonra. “der Kurs” bir bütündür; artikel isimden ayrılmaz.",
+            "de": "Um acht Uhr (1) beginnt (2) der Kurs. Artikel und Nomen bleiben zusammen.",
+            "en": "Um acht Uhr (1) beginnt (2) der Kurs. Article and noun stay together."
+          },
+          "vocab": [
+            "Uhr",
+            "Kurs"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Satzanfang",
+          "sentence": "Schreib den Satz neu und beginne mit „Heute“: „Ich arbeite heute im Büro.“",
+          "correct": "Heute arbeite ich im Büro",
+          "answers": [
+            "Heute arbeite ich im Büro"
+          ],
+          "explanations": {
+            "tr": "heute başa geçince fiil arbeite yerinde (2. sırada) kalır, özne ich fiilin arkasına geçer. heute artık ortada tekrar yazılmaz: Heute arbeite ich im Büro.",
+            "de": "heute geht auf Position 1, arbeite bleibt auf Position 2, ich steht danach: Heute arbeite ich im Büro.",
+            "en": "heute moves to position 1, arbeite stays in position 2, ich follows: Heute arbeite ich im Büro."
+          },
+          "vocab": [
+            "Büro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fragen-3",
+      "title": {
+        "tr": "Übung 3 – Sorular: fiil başta ya da W-kelimesinden sonra",
+        "de": "Übung 3 – Fragen: Verb am Anfang oder nach dem W-Wort",
+        "en": "Übung 3 – Questions: verb first or after the W-word"
+      },
+      "description": {
+        "tr": "Evet/hayır sorusunda çekimli fiil en başta; W-sorusunda W-kelimesi birinci, fiil ikinci, özne üçüncü sırada. Almancada “mi” eki yok, soruyu sıra gösterir.",
+        "de": "Ja/Nein-Frage: Verb auf Position 1. W-Frage: W-Wort, Verb, Subjekt.",
+        "en": "Yes/no question: verb in position 1. W-question: W-word, verb, subject."
+      },
+      "difficulty": {
+        "tr": "Kolay",
+        "de": "Leicht",
+        "en": "Easy"
+      },
+      "questions": [
+        {
+          "word": "Ja/Nein-Frage",
+          "sentence": "„Du wohnst in Hamburg.“ Welche Ja/Nein-Frage ist richtig?",
+          "options": [
+            "Wohnst du in Hamburg?",
+            "Du in Hamburg wohnst?",
+            "In Hamburg du wohnst?"
+          ],
+          "correct": "Wohnst du in Hamburg?",
+          "explanations": {
+            "tr": "Türkçede soru için “mi” eklersin ve sıra aynı kalır: Hamburg’da mı oturuyorsun? Almancada “mi” yoktur; evet/hayır sorusunda çekimli fiil wohnst en başa geçer, özne du hemen arkasından gelir.",
+            "de": "In der Ja/Nein-Frage steht das konjugierte Verb auf Position 1, das Subjekt danach: Wohnst du in Hamburg?",
+            "en": "In a yes/no question the conjugated verb is in position 1, the subject follows: Wohnst du in Hamburg?"
+          }
+        },
+        {
+          "word": "W-Frage",
+          "sentence": "Welche W-Frage ist richtig?",
+          "options": [
+            "Wo arbeitest du?",
+            "Wo du arbeitest?",
+            "Wo du arbeiten?"
+          ],
+          "correct": "Wo arbeitest du?",
+          "explanations": {
+            "tr": "W-sorusunda soru kelimesi wo 1. sırada, çekimli fiil arbeitest 2. sırada, özne du 3. sırada. “Wo du arbeitest” fiili Türkçedeki gibi sona koyar; “arbeiten” ise du için çekimlenmemiş.",
+            "de": "W-Frage: Wo (1) arbeitest (2) du (3)? Das Verb ist konjugiert (du arbeitest).",
+            "en": "W-question: Wo (1) arbeitest (2) du (3)? The verb is conjugated (du arbeitest)."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Ja/Nein-Frage",
+          "sentence": "Bilde die Ja/Nein-Frage: Kaffee / trinken / Sie",
+          "correct": "Trinken Sie Kaffee",
+          "answers": [
+            "Trinken Sie Kaffee"
+          ],
+          "explanations": {
+            "tr": "Evet/hayır sorusu: Çekimli fiil trinken başta, özne Sie (siz, kibar) hemen arkasında, nesne Kaffee sonda. Türkçe “Kahve içer misiniz?” sırasını kopyalama.",
+            "de": "Ja/Nein-Frage: Trinken (1) Sie (2) Kaffee?",
+            "en": "Yes/no question: Trinken (1) Sie (2) Kaffee?"
+          },
+          "vocab": [
+            "Kaffee"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "W-Frage",
+          "sentence": "Bilde die W-Frage: kommst / woher / du",
+          "correct": "Woher kommst du",
+          "answers": [
+            "Woher kommst du"
+          ],
+          "explanations": {
+            "tr": "Soru kelimesi woher (nereden) birinci sırada, çekimli fiil kommst ikinci, özne du üçüncü: Woher kommst du? Türkçede “Sen nereden geliyorsun?” sırasıyla fiil sona gitmez.",
+            "de": "W-Frage: Woher (1) kommst (2) du (3)?",
+            "en": "W-question: Woher (1) kommst (2) du (3)?"
+          }
+        },
+        {
+          "word": "Ja/Nein-Frage",
+          "sentence": "Welche Frage passt zur Antwort „Ja, ich habe heute Zeit.“?",
+          "options": [
+            "Hast du heute Zeit?",
+            "Heute du hast Zeit?",
+            "Du heute Zeit hast?"
+          ],
+          "correct": "Hast du heute Zeit?",
+          "explanations": {
+            "tr": "Cevap “Ja” ile başlıyor, demek ki soru evet/hayır sorusu. Bu soruda fiil hast en başta, özne du arkasında: Hast du heute Zeit? Diğer iki seçenekte fiil yanlış yerde.",
+            "de": "Die Antwort beginnt mit Ja, also eine Ja/Nein-Frage: Verb hast auf Position 1, dann du.",
+            "en": "The answer starts with Ja, so it is a yes/no question: the verb hast in position 1, then du."
+          },
+          "vocab": [
+            "Zeit"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere die Frage: „Wann du kommst nach Hause?“",
+          "correct": "Wann kommst du nach Hause",
+          "answers": [
+            "Wann kommst du nach Hause"
+          ],
+          "explanations": {
+            "tr": "W-sorusunda W-kelimesinden hemen sonra çekimli fiil gelir. Hatalı soruda özne du fiilin önünde. Doğrusu: Wann (1) kommst (2) du (3) nach Hause?",
+            "de": "Nach dem W-Wort kommt sofort das Verb: Wann kommst du nach Hause?",
+            "en": "The verb comes straight after the W-word: Wann kommst du nach Hause?"
+          }
+        },
+        {
+          "word": "W-Frage",
+          "sentence": "Welche Frage passt? „___ – Um acht Uhr.“",
+          "options": [
+            "Wann beginnt der Film?",
+            "Beginnt der Film?",
+            "Wann der Film beginnt?"
+          ],
+          "correct": "Wann beginnt der Film?",
+          "explanations": {
+            "tr": "Cevap bir saat veriyor (Um acht Uhr), evet/hayır değil. O yüzden W-kelimesi wann ile sorulur: Wann (1) beginnt (2) der Film (3)? “Beginnt der Film?” sorusuna Ja/Nein ile cevap verilir; “Wann der Film beginnt?” fiili sona koyar.",
+            "de": "Die Antwort ist eine Uhrzeit, also W-Frage mit wann: Wann beginnt der Film? Das Verb steht direkt nach wann.",
+            "en": "The answer is a time, so a W-question with wann: Wann beginnt der Film? The verb comes right after wann."
+          },
+          "vocab": [
+            "Uhr",
+            "Film"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: du / Deutsch / lernst: “Almanca mı öğreniyorsun?”",
+          "correct": "Lernst du Deutsch",
+          "answers": [
+            "Lernst du Deutsch"
+          ],
+          "explanations": {
+            "tr": "Türkçedeki “mı” evet/hayır sorusu demek. Almancada bunu fiili başa koyarak yaparsın: Lernst (1) du (2) Deutsch? Ayrı bir soru eki yoktur.",
+            "de": "Ja/Nein-Frage: Lernst (1) du (2) Deutsch? Das Verb steht am Anfang.",
+            "en": "Yes/no question: Lernst (1) du (2) Deutsch? The verb goes first."
+          }
+        },
+        {
+          "word": "W-Frage",
+          "sentence": "Welche Frage ist richtig?",
+          "options": [
+            "Was isst du gern?",
+            "Was du isst gern?",
+            "Isst was du gern?"
+          ],
+          "correct": "Was isst du gern?",
+          "explanations": {
+            "tr": "Soru kelimesi was (ne) birinci, çekimli fiil isst ikinci, özne du üçüncü sırada. “Was du isst gern?” fiilin önüne iki öge koyar; “Isst was du gern?” ise W-sorusunda fiili başa alır, bu yanlış.",
+            "de": "W-Frage: Was (1) isst (2) du (3) gern?",
+            "en": "W-question: Was (1) isst (2) du (3) gern?"
+          }
+        },
+        {
+          "type": "text",
+          "word": "W-Frage",
+          "sentence": "Bilde die W-Frage: heißt / Ihre Lehrerin / wie",
+          "correct": "Wie heißt Ihre Lehrerin",
+          "answers": [
+            "Wie heißt Ihre Lehrerin"
+          ],
+          "explanations": {
+            "tr": "W-kelimesi wie başta, çekimli fiil heißt ikinci sırada. Özne “Ihre Lehrerin” (öğretmeniniz) iki kelime ama tek öge ve fiilden sonra gelir: Wie heißt Ihre Lehrerin?",
+            "de": "Wie (1) heißt (2) Ihre Lehrerin (3)? Das Subjekt steht nach dem Verb.",
+            "en": "Wie (1) heißt (2) Ihre Lehrerin (3)? The subject follows the verb."
+          },
+          "vocab": [
+            "Lehrerin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satzklammer-4",
+      "title": {
+        "tr": "Übung 4 – Cümle çerçevesi: ikinci parça sonda",
+        "de": "Übung 4 – Satzklammer: der zweite Teil am Ende",
+        "en": "Übung 4 – Sentence bracket: the second part at the end"
+      },
+      "description": {
+        "tr": "Modal fiil + mastar, ayrılabilen fiil ve Perfekt: çekimli parça ikinci sırada, ikinci parça (mastar, ön ek, Partizip) cümlenin en sonunda.",
+        "de": "Modalverb + Infinitiv, trennbare Verben und Perfekt: der konjugierte Teil auf Position 2, der zweite Teil am Satzende.",
+        "en": "Modal verb + infinitive, separable verbs and the perfect: the conjugated part in position 2, the second part at the end."
+      },
+      "difficulty": {
+        "tr": "Kolay-Orta",
+        "de": "Leicht bis mittel",
+        "en": "Easy to medium"
+      },
+      "questions": [
+        {
+          "word": "Modalverb",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich kann gut schwimmen.",
+            "Ich kann schwimmen gut.",
+            "Ich schwimmen kann gut."
+          ],
+          "correct": "Ich kann gut schwimmen.",
+          "explanations": {
+            "tr": "Modal fiil kann çekimli parçadır ve 2. sırada durur; mastar schwimmen en sona gider. Aradaki “gut” çerçevenin içinde kalır: Ich kann gut schwimmen. “kann schwimmen gut” mastarı çekimli fiilin yanına koyar.",
+            "de": "Das Modalverb kann steht auf Position 2, der Infinitiv schwimmen am Ende: Ich kann gut schwimmen.",
+            "en": "The modal kann is in position 2, the infinitive schwimmen at the end: Ich kann gut schwimmen."
+          }
+        },
+        {
+          "type": "text",
+          "word": "Modalverb",
+          "sentence": "Bilde den Satz. Beginne mit „Wir“: müssen / heute / wir / lernen",
+          "correct": "Wir müssen heute lernen",
+          "answers": [
+            "Wir müssen heute lernen"
+          ],
+          "explanations": {
+            "tr": "Özne wir başta, modal fiil müssen ikinci sırada, mastar lernen en sonda. heute çerçevenin içine, ikisinin arasına girer: Wir müssen heute lernen.",
+            "de": "Wir (1) müssen (2) heute lernen. Der Infinitiv steht am Ende.",
+            "en": "Wir (1) müssen (2) heute lernen. The infinitive goes at the end."
+          }
+        },
+        {
+          "word": "trennbares Verb",
+          "sentence": "Welcher Satz ist richtig? (aufstehen)",
+          "options": [
+            "Ich stehe um sechs Uhr auf.",
+            "Ich aufstehe um sechs Uhr.",
+            "Ich stehe auf um sechs Uhr."
+          ],
+          "correct": "Ich stehe um sechs Uhr auf.",
+          "explanations": {
+            "tr": "aufstehen ayrılabilen bir fiil. Çekimli parça stehe ikinci sırada, ön ek auf cümlenin en sonunda: Ich stehe um sechs Uhr auf. “Ich aufstehe” fiili ayırmıyor; “stehe auf um sechs Uhr” ön eki sona koymuyor.",
+            "de": "aufstehen ist trennbar: stehe auf Position 2, auf am Satzende.",
+            "en": "aufstehen is separable: stehe in position 2, auf at the end of the clause."
+          },
+          "vocab": [
+            "Uhr"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "trennbares Verb",
+          "sentence": "Bilde den Satz. Beginne mit „Der Zug“: kommt / um acht Uhr / an / der Zug",
+          "correct": "Der Zug kommt um acht Uhr an",
+          "answers": [
+            "Der Zug kommt um acht Uhr an"
+          ],
+          "explanations": {
+            "tr": "ankommen (varmak) ayrılabilir: çekimli kommt 2. sırada, ön ek an en sonda. Saat bilgisi “um acht Uhr” çerçevenin içinde: Der Zug kommt um acht Uhr an.",
+            "de": "ankommen: Der Zug (1) kommt (2) um acht Uhr an. Die Vorsilbe an steht am Ende.",
+            "en": "ankommen: Der Zug (1) kommt (2) um acht Uhr an. The prefix an goes at the end."
+          },
+          "vocab": [
+            "Zug",
+            "Uhr"
+          ]
+        },
+        {
+          "word": "Perfekt",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich habe gestern Pizza gegessen.",
+            "Ich habe gegessen gestern Pizza.",
+            "Ich gestern Pizza gegessen habe."
+          ],
+          "correct": "Ich habe gestern Pizza gegessen.",
+          "explanations": {
+            "tr": "Perfekt’te yardımcı fiil habe çekimli parçadır ve 2. sırada durur; Partizip gegessen en sona gider. “Ich gestern Pizza gegessen habe” Türkçedeki gibi çekimli fiili sona koyar; bu sadece yan cümlede olur (A2).",
+            "de": "Perfekt: habe auf Position 2, das Partizip gegessen am Ende.",
+            "en": "Perfect tense: habe in position 2, the participle gegessen at the end."
+          },
+          "vocab": [
+            "Pizza"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Perfekt",
+          "sentence": "Bilde den Satz im Perfekt. Beginne mit „Wir“: haben / einen Film / gesehen / wir",
+          "correct": "Wir haben einen Film gesehen",
+          "answers": [
+            "Wir haben einen Film gesehen"
+          ],
+          "explanations": {
+            "tr": "Özne wir, ardından yardımcı fiil haben (2. sıra), nesne “einen Film” çerçevenin içinde, Partizip gesehen en sonda.",
+            "de": "Wir (1) haben (2) einen Film gesehen. Das Partizip steht am Ende.",
+            "en": "Wir (1) haben (2) einen Film gesehen. The participle goes at the end."
+          },
+          "vocab": [
+            "Film"
+          ]
+        },
+        {
+          "word": "Modalverb",
+          "sentence": "Was passt? „Am Samstag ___ ich mit Tom Tennis ___.“ (wollen, spielen)",
+          "options": [
+            "will … spielen",
+            "spiele … wollen",
+            "will … spielt"
+          ],
+          "correct": "will … spielen",
+          "explanations": {
+            "tr": "Cümle “Am Samstag” ile başlıyor; ikinci sıraya çekimli modal fiil will gelir (ich will). Ana fiil spielen mastar olarak en sonda durur. “spiele … wollen” rolleri karıştırıyor; “spielt” ise çekimli, mastar değil.",
+            "de": "Das Modalverb ist konjugiert (ich will) und steht auf Position 2; der Infinitiv spielen steht am Ende.",
+            "en": "The modal is conjugated (ich will) and in position 2; the infinitive spielen is at the end."
+          },
+          "vocab": [
+            "Samstag",
+            "Tennis"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Ich möchte trinken einen Tee.“",
+          "correct": "Ich möchte einen Tee trinken",
+          "answers": [
+            "Ich möchte einen Tee trinken"
+          ],
+          "explanations": {
+            "tr": "Mastar trinken çekimli möchte’nin yanına değil, cümlenin sonuna gider. Nesne “einen Tee” çerçevenin içinde kalır: Ich möchte einen Tee trinken. Türkçe de “bir çay içmek istiyorum” der; mastar Almancada da sondadır.",
+            "de": "Der Infinitiv steht am Satzende: Ich möchte einen Tee trinken.",
+            "en": "The infinitive goes at the end of the clause: Ich möchte einen Tee trinken."
+          },
+          "vocab": [
+            "Tee"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: ich / mein Zimmer / räume / auf: “Odamı topluyorum.”",
+          "correct": "Ich räume mein Zimmer auf",
+          "answers": [
+            "Ich räume mein Zimmer auf"
+          ],
+          "explanations": {
+            "tr": "aufräumen (toplamak) ayrılabilen fiil. Özne ich, çekimli räume 2. sırada, nesne “mein Zimmer” ortada, ön ek auf en sonda.",
+            "de": "aufräumen: Ich (1) räume (2) mein Zimmer auf.",
+            "en": "aufräumen: Ich (1) räume (2) mein Zimmer auf."
+          },
+          "vocab": [
+            "Zimmer"
+          ]
+        },
+        {
+          "word": "Satzklammer",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Gestern bin ich nach Hause gegangen.",
+            "Gestern ich bin nach Hause gegangen.",
+            "Gestern bin ich gegangen nach Hause."
+          ],
+          "correct": "Gestern bin ich nach Hause gegangen.",
+          "explanations": {
+            "tr": "İki kural birlikte: Cümle gestern ile başlıyor, bu yüzden çekimli bin 2. sırada ve özne ich arkasında. Perfekt’te Partizip gegangen en sonda, “nach Hause” çerçevenin içinde. İkinci seçenek “Gestern ich” hatası, üçüncüsü Partizip’i sona koymuyor.",
+            "de": "Gestern (1) bin (2) ich (3) nach Hause gegangen. Das Partizip steht am Ende.",
+            "en": "Gestern (1) bin (2) ich (3) nach Hause gegangen. The participle goes at the end."
+          }
+        }
+      ]
+    },
+    {
+      "id": "konjunktionen-5",
+      "title": {
+        "tr": "Übung 5 – und, aber, oder, denn",
+        "de": "Übung 5 – und, aber, oder, denn",
+        "en": "Übung 5 – und, aber, oder, denn"
+      },
+      "description": {
+        "tr": "Bu dört bağlaç sıfırıncı sırada durur ve sırayı değiştirmez: arkasından normal bir cümle gelir. denn ile fiil sona gitmez.",
+        "de": "und, aber, oder und denn stehen auf Position 0 und ändern die Wortstellung nicht.",
+        "en": "und, aber, oder and denn are in position 0 and do not change the word order."
+      },
+      "difficulty": {
+        "tr": "Kolay-Orta",
+        "de": "Leicht bis mittel",
+        "en": "Easy to medium"
+      },
+      "questions": [
+        {
+          "word": "denn",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich bleibe zu Hause, denn ich bin krank.",
+            "Ich bleibe zu Hause, denn bin ich krank.",
+            "Ich bleibe zu Hause, denn ich krank bin."
+          ],
+          "correct": "Ich bleibe zu Hause, denn ich bin krank.",
+          "explanations": {
+            "tr": "denn (çünkü) sıfırıncı sıradadır, sayılmaz. Arkasından normal düz cümle gelir: özne ich (1), fiil bin (2), krank. “denn bin ich” fiili öne alır; “denn ich krank bin” fiili sona gönderir, bu weil’in kuralıdır (A2).",
+            "de": "denn steht auf Position 0. Danach normale Wortstellung: ich (1) bin (2) krank.",
+            "en": "denn is in position 0. After it, normal word order: ich (1) bin (2) krank."
+          }
+        },
+        {
+          "word": "und",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich trinke Kaffee und mein Bruder trinkt Tee.",
+            "Ich trinke Kaffee und trinkt mein Bruder Tee.",
+            "Ich trinke Kaffee und mein Bruder Tee trinkt."
+          ],
+          "correct": "Ich trinke Kaffee und mein Bruder trinkt Tee.",
+          "explanations": {
+            "tr": "und iki cümleyi bağlar ve sayılmaz. İkinci cümle normal başlar: “mein Bruder” (1), trinkt (2), Tee. und’dan sonra fiil öne geçmez ve sona da gitmez. İki tam cümle arasında und’dan önce virgül gerekmez.",
+            "de": "und steht auf Position 0: … und mein Bruder (1) trinkt (2) Tee.",
+            "en": "und is in position 0: … und mein Bruder (1) trinkt (2) Tee."
+          },
+          "vocab": [
+            "Kaffee",
+            "Bruder",
+            "Tee"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "aber",
+          "sentence": "Verbinde mit „aber“: „Das Auto ist schön. Es ist teuer.“",
+          "correct": "Das Auto ist schön, aber es ist teuer",
+          "answers": [
+            "Das Auto ist schön, aber es ist teuer",
+            "Das Auto ist schön aber es ist teuer"
+          ],
+          "explanations": {
+            "tr": "aber (ama) iki cümleyi bağlar, sıfırıncı sırada durur ve sırayı değiştirmez: …, aber es (1) ist (2) teuer. aber’den önce virgül koyulur.",
+            "de": "aber auf Position 0, danach normale Wortstellung: …, aber es ist teuer. Vor aber steht ein Komma.",
+            "en": "aber in position 0, then normal word order: …, aber es ist teuer. A comma goes before aber."
+          },
+          "vocab": [
+            "Auto"
+          ]
+        },
+        {
+          "word": "oder",
+          "sentence": "Welches Wort passt? „Kommst du heute ___ kommst du morgen?“",
+          "options": [
+            "oder",
+            "aber",
+            "denn"
+          ],
+          "correct": "oder",
+          "explanations": {
+            "tr": "İki seçenek sunuluyor: bugün mü, yarın mı? Seçenek bağlacı oder (ya da, yoksa). oder sırayı değiştirmez; ikinci kısım da bir evet/hayır sorusu olduğu için yine fiil başta: kommst du morgen? aber karşıtlık, denn neden bildirir.",
+            "de": "Zwei Möglichkeiten → oder. Danach bleibt die Frage-Wortstellung: kommst du morgen?",
+            "en": "Two options → oder. The question word order stays: kommst du morgen?"
+          }
+        },
+        {
+          "type": "text",
+          "word": "denn",
+          "sentence": "Verbinde mit „denn“: „Ich lerne Deutsch. Ich wohne in Deutschland.“",
+          "correct": "Ich lerne Deutsch, denn ich wohne in Deutschland",
+          "answers": [
+            "Ich lerne Deutsch, denn ich wohne in Deutschland",
+            "Ich lerne Deutsch denn ich wohne in Deutschland"
+          ],
+          "explanations": {
+            "tr": "İkinci cümle nedeni söylüyor (Almanya’da yaşıyorum). denn sıfırıncı sırada; arkasından normal sıra: ich (1) wohne (2) in Deutschland. Fiil sona gitmez. denn’den önce virgül koyulur.",
+            "de": "denn nennt den Grund, Position 0: …, denn ich wohne in Deutschland. Das Verb bleibt auf Position 2.",
+            "en": "denn gives the reason, position 0: …, denn ich wohne in Deutschland. The verb stays in position 2."
+          }
+        },
+        {
+          "word": "aber",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Wir gehen ins Kino, aber Lisa bleibt zu Hause.",
+            "Wir gehen ins Kino, aber bleibt Lisa zu Hause.",
+            "Wir gehen ins Kino, aber Lisa zu Hause bleibt."
+          ],
+          "correct": "Wir gehen ins Kino, aber Lisa bleibt zu Hause.",
+          "explanations": {
+            "tr": "aber’den sonra yeni bir düz cümle başlar: Lisa (1) bleibt (2) zu Hause. aber sayılmadığı için fiil öne geçmez (“aber bleibt Lisa” yanlış) ve sona da gitmez.",
+            "de": "aber zählt nicht: …, aber Lisa (1) bleibt (2) zu Hause.",
+            "en": "aber does not count: …, aber Lisa (1) bleibt (2) zu Hause."
+          },
+          "vocab": [
+            "Kino"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Fehlerkorrektur",
+          "sentence": "Korrigiere den Satz: „Ich gehe heute nicht zur Arbeit, denn bin ich krank.“",
+          "correct": "Ich gehe heute nicht zur Arbeit, denn ich bin krank",
+          "answers": [
+            "Ich gehe heute nicht zur Arbeit, denn ich bin krank",
+            "Ich gehe heute nicht zur Arbeit denn ich bin krank"
+          ],
+          "explanations": {
+            "tr": "Hata denn’den sonra: fiil bin özneden önce gelmiş. denn sıfırıncı sırada olduğu için arkasından özne (ich) birinci, fiil (bin) ikinci sırada gelir: …, denn ich bin krank.",
+            "de": "Nach denn kommt die normale Reihenfolge Subjekt – Verb: …, denn ich bin krank.",
+            "en": "After denn comes the normal order subject – verb: …, denn ich bin krank."
+          },
+          "vocab": [
+            "Arbeit"
+          ]
+        },
+        {
+          "word": "aber",
+          "sentence": "Welches Wort passt? „Mein Bruder ist groß, ___ ich bin klein.“",
+          "options": [
+            "aber",
+            "oder",
+            "denn"
+          ],
+          "correct": "aber",
+          "explanations": {
+            "tr": "İki kısım birbirine karşıt: groß (uzun boylu) ↔ klein (kısa boylu). Karşıtlık bağlacı aber (ama). oder iki seçenek sunar, denn bir neden bildirir; “küçük olduğum için kardeşim uzun” anlamsız olur. aber’den sonra sıra normal: ich (1) bin (2) klein.",
+            "de": "Gegensatz (groß ↔ klein) → aber. Danach normale Wortstellung: ich bin klein.",
+            "en": "Contrast (groß ↔ klein) → aber. Then normal word order: ich bin klein."
+          },
+          "vocab": [
+            "Bruder"
+          ]
+        },
+        {
+          "type": "text",
+          "word": "Türkçe → Almanca",
+          "sentence": "Türkçe → Almanca. Wörter: bleiben / wir / zu Hause / oder / gehen / wir / ins Kino: “Evde mi kalıyoruz, yoksa sinemaya mı gidiyoruz?”",
+          "correct": "Bleiben wir zu Hause oder gehen wir ins Kino",
+          "answers": [
+            "Bleiben wir zu Hause oder gehen wir ins Kino"
+          ],
+          "explanations": {
+            "tr": "İki evet/hayır sorusu oder (yoksa) ile bağlanıyor. Her iki soruda da çekimli fiil başta: Bleiben wir …? / gehen wir …? oder sıfırıncı sırada olduğu için ikinci sorunun sırasını değiştirmez.",
+            "de": "Zwei Ja/Nein-Fragen mit oder: Bleiben wir zu Hause oder gehen wir ins Kino? oder ändert die Wortstellung nicht.",
+            "en": "Two yes/no questions joined by oder: Bleiben wir zu Hause oder gehen wir ins Kino? oder does not change the word order."
+          },
+          "vocab": [
+            "Kino"
+          ]
+        },
+        {
+          "word": "und",
+          "sentence": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich arbeite bis fünf Uhr und am Abend gehe ich ins Kino.",
+            "Ich arbeite bis fünf Uhr und am Abend ich gehe ins Kino.",
+            "Ich arbeite bis fünf Uhr und gehe am Abend ich ins Kino."
+          ],
+          "correct": "Ich arbeite bis fünf Uhr und am Abend gehe ich ins Kino.",
+          "explanations": {
+            "tr": "und sıfırıncı sırada, sayılmaz. İkinci cümle “am Abend” (zaman) ile başlıyor; bu birinci sıra. O yüzden fiil gehe ikinci sırada ve özne ich arkasında: … und am Abend gehe ich ins Kino. “am Abend ich gehe” Türk öğrencilerin tipik hatası.",
+            "de": "und = Position 0, am Abend = Position 1, gehe = Position 2, dann ich.",
+            "en": "und = position 0, am Abend = position 1, gehe = position 2, then ich."
+          },
+          "vocab": [
+            "Uhr",
+            "Abend",
+            "Kino"
+          ]
+        }
+      ]
+    }
+  ]
+}

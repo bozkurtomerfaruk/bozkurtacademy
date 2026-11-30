@@ -269,6 +269,21 @@
           },
           "status": "ready",
           "path": "data/a1/lokale-praepositionen.json"
+        },
+        {
+          "id": "satzbau",
+          "title": {
+            "tr": "Satzbau: cümle yapısı",
+            "de": "Satzbau",
+            "en": "Sentence structure"
+          },
+          "description": {
+            "tr": "Fiil 2. sırada, Heute gehe ich …, Ja/Nein- ve W-soruları, cümle çerçevesi (modal fiil, ayrılabilen fiil, Perfekt), und/aber/oder/denn, Imperativ, zaman–yer sırası ve nicht.",
+            "de": "Verb auf Position 2, Heute gehe ich …, Ja/Nein- und W-Fragen, Satzklammer (Modalverb, trennbares Verb, Perfekt), und/aber/oder/denn, Imperativ, Zeit vor Ort und nicht.",
+            "en": "Verb in position 2, Heute gehe ich …, yes/no and W-questions, the sentence bracket (modal, separable verb, perfect), und/aber/oder/denn, imperative, time before place and nicht."
+          },
+          "status": "soon",
+          "path": "data/a1/satzbau.json"
         }
       ]
     },

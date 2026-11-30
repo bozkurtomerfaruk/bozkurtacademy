@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<!-- Bu dosya scripts/build-pages.mjs ile üretilir. Yazılar _blog/ klasöründe; değiştirince: node scripts/build-pages.mjs -->
+<html lang="tr" data-ba-fixed-lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ba:security -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com/firebasejs/ https://apis.google.com https://accounts.google.com/gsi/client https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; connect-src 'self' https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://content-firebaseappcheck.googleapis.com https://www.googleapis.com https://oauth2.googleapis.com/revoke https://accounts.google.com/gsi/ https://www.google.com/recaptcha/ https://api.web3forms.com https://bozkurtacademy.goatcounter.com https://schreiben-kontrol.bozkurtt-omerfaruk.workers.dev http://127.0.0.1:8080 http://127.0.0.1:9099 http://127.0.0.1:8787; frame-src https://accounts.google.com https://bozkurtacademy-8ab85.firebaseapp.com https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <script src="/js/theme-init.js?v=1"></script>
+  <!-- /ba:security -->
+  <meta name="theme-color" content="#f8f7f3" />
+  <title>Almanca Konuşma Pratiği Nasıl Yapılır? | Bozkurt Academy</title>
+  <meta name="description" content="Almanca konuşma pratiği nasıl yapılır? Evde tek başına uygulayabileceğin yöntemler, takıldığında işe yarayan kalıplar ve örnek diyalog." />
+  <meta name="robots" content="noindex" />
+  <link rel="canonical" href="https://bozkurtacademy.com/blog/almanca-konusma-pratigi/" />
+  <link rel="alternate" type="application/atom+xml" title="Bozkurt Academy Blog" href="https://bozkurtacademy.com/blog/feed.xml" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+  <!-- Manifest bilerek yok (PWA kurulumu kapalı). Play Store uygulaması çıkınca geri eklenecek: README.md › "PWA / uygulama kurulumu". -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Bozkurt Academy" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:url" content="https://bozkurtacademy.com/blog/almanca-konusma-pratigi/" />
+  <meta property="og:title" content="Almanca Konuşma Pratiği Nasıl Yapılır? | Bozkurt Academy" />
+  <meta property="og:description" content="Almanca konuşma pratiği nasıl yapılır? Evde tek başına uygulayabileceğin yöntemler, takıldığında işe yarayan kalıplar ve örnek diyalog." />
+  <meta property="og:image" content="https://bozkurtacademy.com/images/blog/almanca-konusma-pratigi/kapak-1200.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Üç konuşma balonu: “Wie sagt man …?”, “Ja, genau!” ve “Moment …”; yanında “Almanca konuşma pratiği: Evde ve derste neler yapılabilir?” yazısı" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Almanca Konuşma Pratiği Nasıl Yapılır? | Bozkurt Academy" />
+  <meta name="twitter:description" content="Almanca konuşma pratiği nasıl yapılır? Evde tek başına uygulayabileceğin yöntemler, takıldığında işe yarayan kalıplar ve örnek diyalog." />
+  <meta name="twitter:image" content="https://bozkurtacademy.com/images/blog/almanca-konusma-pratigi/kapak-1200.jpg" />
+  <link rel="preload" href="/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css?v=13" />
+  <link rel="stylesheet" href="/css/base.css?v=15" />
+  <link rel="stylesheet" href="/css/landing.css?v=1" />
+  <link rel="stylesheet" href="/css/blog.css?v=6" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://bozkurtacademy.com/blog/almanca-konusma-pratigi/#webpage",
+        "url": "https://bozkurtacademy.com/blog/almanca-konusma-pratigi/",
+        "name": "Almanca Konuşma Pratiği Nasıl Yapılır? | Bozkurt Academy",
+        "description": "Almanca konuşma pratiği nasıl yapılır? Evde tek başına uygulayabileceğin yöntemler, takıldığında işe yarayan kalıplar ve örnek diyalog.",
+        "inLanguage": "tr-TR",
+        "isPartOf": {
+          "@id": "https://bozkurtacademy.com/#website"
+        },
+        "breadcrumb": {
+          "@id": "https://bozkurtacademy.com/blog/almanca-konusma-pratigi/#breadcrumb"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://bozkurtacademy.com/images/blog/almanca-konusma-pratigi/kapak-1200.jpg"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://bozkurtacademy.com/blog/almanca-konusma-pratigi/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana sayfa",
+            "item": "https://bozkurtacademy.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://bozkurtacademy.com/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Almanca konuşma pratiği",
+            "item": "https://bozkurtacademy.com/blog/almanca-konusma-pratigi/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  </head>
+<body class="academy-theme lp-page bl-page">
+  <a class="skip-link" href="#main" data-skip-link>Ana içeriğe geç</a>
+  <div class="shell">
+    <header class="topbar">
+      <nav class="nav" aria-label="Site menüsü" data-i18n-aria="navMenuLabel">
+        <a class="brand" href="/" aria-label="Bozkurt Academy ana sayfa" data-i18n-aria="brandHomeLabel">
+          <img src="/images/logo-mark.svg" width="64" height="64" alt="" class="brand-logo brand-logo-light"><img src="/images/logo-mark-dark.svg" width="64" height="64" alt="" class="brand-logo brand-logo-dark">
+          <div><div class="brand-title">Bozkurt Academy</div><div class="brand-sub" data-i18n="brandSub">Almancada net ilerleme</div></div>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteMenu" data-i18n="menuOpen">Menü</button>
+        <div class="nav-links" id="siteMenu">
+          <a class="nav-link" href="/" data-i18n="navHome">Ana Sayfa</a>
+          <a class="nav-link" href="/online-almanca-dersi/" data-i18n="navLessons">Almanca Dersleri</a>
+          <a class="nav-link" href="/almanca-gramer/" data-i18n="navGrammar">Gramer</a>
+          <a class="nav-link" href="/#exercises" data-i18n="navExercises">Alıştırmalar</a>
+          <a class="nav-link" href="/almanca-sinav-hazirlik/" data-i18n="navExams">Sınav Hazırlığı</a>
+          <a class="nav-link active" href="/blog/" aria-current="page" data-i18n="navBlog">Blog</a>
+          <a class="nav-link" href="/hakkimda/" data-i18n="navAbout">Hakkımda</a>
+          <a class="nav-link" href="/iletisim/" data-i18n="navContact">İletişim</a>
+          <!-- Hesap bağlantısı: ziyaretçide "Giriş"; daha önce giriş yapmış öğrencide "Panelim", öğretmende "Öğretmen paneli" (js/app.js → accountNav). -->
+          <a class="nav-link nav-account" href="/giris.html" id="navAccount" data-i18n="navLogin">Giriş</a>
+        </div>
+        <div class="nav-actions">
+        <a class="btn primary nav-cta" href="/iletisim/" data-i18n="ctaFreeInfo">Ücretsiz bilgi al</a>
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Koyu temaya geç" aria-pressed="false"><svg class="theme-icon theme-icon-moon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="currentColor"/></svg><svg class="theme-icon theme-icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <div class="lang" aria-label="Dil seçimi" data-i18n-aria="langChoice">
+          <button data-lang="tr" class="active">TR</button>
+          <button data-lang="de">DE</button>
+          <button data-lang="en">EN</button>
+        </div>
+        </div>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1" class="lp-main">
+      <nav class="lp-breadcrumb" aria-label="Sayfa yolu" data-i18n-aria="breadcrumbLabel"><ol><li><a href="/">Ana sayfa</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Almanca konuşma pratiği</li></ol></nav>
+      
+      <article class="bl-article" aria-labelledby="bl-title">
+        <p class="bl-draft" role="note">Taslak: Bu yazı henüz yayınlanmadı (planlanan tarih: 30 Kasım 2026).</p>
+        <header class="bl-header">
+          <p class="bl-meta">Ömer Faruk Bozkurt · <time datetime="2026-11-30">30 Kasım 2026</time></p>
+          <h1 id="bl-title">Almanca Konuşma Pratiği: Evde ve Derste Neler Yapılabilir?</h1>
+          <p class="lp-lead">Kelimeleri ve kuralları bilip konuşma sırası gelince donup kalmak çok yaygın. Bu yazıda evde ve derste Almanca konuşma pratiğini nasıl düzenli hâle getirebileceğini anlatıyorum.</p>
+        </header>
+        <figure class="bl-cover"><picture><source type="image/webp" srcset="/images/blog/almanca-konusma-pratigi/kapak-480.webp 480w, /images/blog/almanca-konusma-pratigi/kapak-800.webp 800w, /images/blog/almanca-konusma-pratigi/kapak-1200.webp 1200w" sizes="(max-width: 800px) calc(100vw - 32px), 760px"><img src="/images/blog/almanca-konusma-pratigi/kapak-800.jpg" srcset="/images/blog/almanca-konusma-pratigi/kapak-480.jpg 480w, /images/blog/almanca-konusma-pratigi/kapak-800.jpg 800w, /images/blog/almanca-konusma-pratigi/kapak-1200.jpg 1200w" sizes="(max-width: 800px) calc(100vw - 32px), 760px" width="1200" height="630" fetchpriority="high" decoding="async" alt="Üç konuşma balonu: “Wie sagt man …?”, “Ja, genau!” ve “Moment …”; yanında “Almanca konuşma pratiği: Evde ve derste neler yapılabilir?” yazısı"></picture></figure>
+        <div class="lp-prose bl-body">
+<h2>Önce kısa cevap</h2>
+<p>Almanca konuşmayı öğrenmenin tek yolu konuşmaktır. Bunun için Almanya’da yaşaman ya da bir konuşma partnerin olması şart değil. Evde her gün birkaç dakika sesli konuşarak, hazır kalıplarla kendine güvenerek ve derste bu pratiği düzenli hâle getirerek ilerleyebilirsin.</p>
+<p>Bu yazıda üç şey anlatıyorum: evde tek başına yapabileceğin konuşma alıştırmaları, takıldığında işine yarayan kalıplar ve derste konuşma pratiğinin nasıl yapıldığı. Almancaya yeni başladıysan önce <a href="/blog/almanca-nasil-ogrenilir/">Almanca nasıl öğrenilir?</a> yazısına da bakabilirsin.</p>
+
+<h2>Konuşmak neden zor gelir?</h2>
+<p>Birçok öğrenci kelimeleri ve kuralları bilir ama konuşma sırası gelince donup kalır. Bunun birkaç sebebi vardır:</p>
+<ul>
+  <li><strong>Kafada çeviri yapmak.</strong> Önce Türkçe cümleyi düşünüp sonra kelime kelime çevirmeye çalışınca konuşma yavaşlar.</li>
+  <li><strong>Hata yapma korkusu.</strong> Yanlış artikel ya da yanlış fiil çekimi korkusu, hiç konuşmamaya yol açar.</li>
+  <li><strong>Az ses çıkarmak.</strong> Kitaptan sessizce okumak ve alıştırma çözmek önemlidir, ama ağız da Almanca seslere alışmak ister.</li>
+</ul>
+<p>İyi haber şu: Bu üç sorunun hepsi düzenli ve kısa alıştırmalarla azalır. Konuşmak, yüzmek gibi yaparak öğrenilen bir beceridir.</p>
+
+<h2>Evde tek başına konuşma pratiği</h2>
+<p>Bir konuşma partnerin yoksa da her gün konuşabilirsin. İşe yarayan dört yöntem:</p>
+<ol>
+  <li><strong>Sesli okuma ve tekrar:</strong> Kısa bir diyaloğu ya da metni sesli oku. Ses kaydı varsa her cümleyi dinle, durdur ve aynı tonla tekrar et. Bu yöntem telaffuzu ve cümle melodisini geliştirir.</li>
+  <li><strong>Gününü anlatma:</strong> Akşam olunca o günü üç dört cümleyle Almanca anlat. İlk haftalarda şimdiki zamanla başlayabilirsin, sonra geçmiş zamana geçersin.</li>
+  <li><strong>Kendine soru sorma:</strong> Gün içinde gördüğün şeyler hakkında kendine soru sor ve cevapla: <span lang="de">Was mache ich heute?</span> (Bugün ne yapıyorum?) <span lang="de">Wo ist mein Schlüssel?</span> (Anahtarım nerede?)</li>
+  <li><strong>Kendini kaydetme:</strong> Telefonuna bir dakikalık kısa bir konuşma kaydet. Bir hafta sonra aynı konuyu yeniden kaydet ve ikisini karşılaştır. Böylece ilerlemeni kendin duyarsın.</li>
+</ol>
+<figure class="bl-fig"><svg role="img" aria-label="Dört kart: 1 sesli oku ve tekrar et (Hallo! Wie geht’s?), 2 gününü anlat (Dann frühstücke ich.), 3 kendine soru sor (Wo ist mein Schlüssel?), 4 kendini kaydet (her hafta 1 dakika)" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300">
+<rect class="f-bg" width="560" height="300" rx="14"/>
+<text class="f-ink f-b" x="24" y="42" font-size="22">Evde tek başına: dört yöntem</text>
+<rect class="f-bg2" x="24" y="64" width="248" height="104" rx="12"/><circle class="f-acc" cx="54" cy="96" r="16"/><text class="f-on f-b" x="54" y="103" font-size="18" text-anchor="middle">1</text><text class="f-ink f-b" x="80" y="103" font-size="19">Sesli oku, tekrar et</text><text class="f-mut" x="40" y="144" font-size="17" lang="de">Hallo! Wie geht’s?</text>
+<rect class="f-bg2" x="288" y="64" width="248" height="104" rx="12"/><circle class="f-acc" cx="318" cy="96" r="16"/><text class="f-on f-b" x="318" y="103" font-size="18" text-anchor="middle">2</text><text class="f-ink f-b" x="344" y="103" font-size="19">Gününü anlat</text><text class="f-mut" x="304" y="144" font-size="17" lang="de">Dann frühstücke ich.</text>
+<rect class="f-bg2" x="24" y="180" width="248" height="104" rx="12"/><circle class="f-acc" cx="54" cy="212" r="16"/><text class="f-on f-b" x="54" y="219" font-size="18" text-anchor="middle">3</text><text class="f-ink f-b" x="80" y="219" font-size="19">Kendine soru sor</text><text class="f-mut" x="40" y="260" font-size="17" lang="de">Wo ist mein Schlüssel?</text>
+<rect class="f-bg2" x="288" y="180" width="248" height="104" rx="12"/><circle class="f-acc" cx="318" cy="212" r="16"/><text class="f-on f-b" x="318" y="219" font-size="18" text-anchor="middle">4</text><text class="f-ink f-b" x="344" y="219" font-size="19">Kendini kaydet</text><text class="f-mut" x="304" y="260" font-size="17" >1 dakika · her hafta</text>
+</svg></figure>
+
+<p>Soru kurmakta zorlanıyorsan <a href="/almanca-gramer/a1/w-fragen/">W-Fragen</a> dersi sana kalıpları adım adım gösterir.</p>
+
+<h2>Gününü üç cümleyle anlat</h2>
+<p>En kolay ve en faydalı alıştırmalardan biri gününü anlatmaktır. Konu her gün hazırdır ve kelimeler de gerçek hayatından gelir. A1’in başında şimdiki zamanla (Präsens) şöyle anlatabilirsin:</p>
+<ul>
+  <li><span lang="de">Ich stehe um sieben Uhr auf.</span> – Saat yedide kalkıyorum.</li>
+  <li><span lang="de">Dann frühstücke ich.</span> – Sonra kahvaltı yapıyorum.</li>
+  <li><span lang="de">Am Abend sehe ich fern.</span> – Akşam televizyon izliyorum.</li>
+</ul>
+<figure class="bl-fig"><svg role="img" aria-label="İki cümle: Präsens’te Ich stehe um sieben Uhr auf, Perfekt’te Ich bin um sieben Uhr aufgestanden; çekimli fiil stehe ve bin 2. sırada, auf ve aufgestanden sonda" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320">
+<rect class="f-bg" width="560" height="320" rx="14"/>
+<text class="f-ink f-b" x="24" y="42" font-size="22">Cümlede fiilin yeri</text>
+<text class="f-mut" x="24" y="84" font-size="17">Şimdiki zaman (Präsens)</text>
+<rect class="f-bg2" x="24" y="98" width="60" height="50" rx="10"/><text class="f-ink" x="54" y="130" font-size="19" text-anchor="middle" lang="de">Ich</text>
+<rect class="f-acc" x="96" y="98" width="90" height="50" rx="10"/><text class="f-on f-b" x="141" y="130" font-size="19" text-anchor="middle" lang="de">stehe</text>
+<rect class="f-bg2" x="198" y="98" width="170" height="50" rx="10"/><text class="f-ink" x="283" y="130" font-size="19" text-anchor="middle" lang="de">um sieben Uhr</text>
+<rect class="f-acc" x="380" y="98" width="70" height="50" rx="10"/><text class="f-on f-b" x="415" y="130" font-size="19" text-anchor="middle" lang="de">auf.</text>
+<text class="f-acc f-b" x="141" y="172" font-size="17" text-anchor="middle">2. sıra</text><text class="f-acc f-b" x="415" y="172" font-size="17" text-anchor="middle">sonda</text>
+<text class="f-mut" x="24" y="214" font-size="17">Geçmiş zaman (Perfekt)</text>
+<rect class="f-bg2" x="24" y="228" width="60" height="50" rx="10"/><text class="f-ink" x="54" y="260" font-size="19" text-anchor="middle" lang="de">Ich</text>
+<rect class="f-acc" x="96" y="228" width="60" height="50" rx="10"/><text class="f-on f-b" x="126" y="260" font-size="19" text-anchor="middle" lang="de">bin</text>
+<rect class="f-bg2" x="168" y="228" width="170" height="50" rx="10"/><text class="f-ink" x="253" y="260" font-size="19" text-anchor="middle" lang="de">um sieben Uhr</text>
+<rect class="f-acc" x="350" y="228" width="170" height="50" rx="10"/><text class="f-on f-b" x="435" y="260" font-size="19" text-anchor="middle" lang="de">aufgestanden.</text>
+<text class="f-acc f-b" x="126" y="302" font-size="17" text-anchor="middle">2. sıra</text><text class="f-acc f-b" x="435" y="302" font-size="17" text-anchor="middle">sonda</text>
+</svg></figure>
+
+<p><span lang="de">aufstehen</span> (kalkmak) ve <span lang="de">fernsehen</span> (televizyon izlemek) ayrılabilen fiillerdir; ön ek cümlenin sonuna gider. Bu yapıyı <a href="/almanca-gramer/a1/trennbare-verben/">ayrılabilen fiiller</a> dersinde bulabilirsin. Biraz ilerleyince aynı günü geçmiş zamanla (Perfekt) anlatırsın:</p>
+<ul>
+  <li><span lang="de">Heute bin ich um sieben Uhr aufgestanden.</span> – Bugün saat yedide kalktım.</li>
+  <li><span lang="de">Dann habe ich gefrühstückt.</span> – Sonra kahvaltı yaptım.</li>
+  <li><span lang="de">Am Abend habe ich einen Film gesehen.</span> – Akşam bir film izledim.</li>
+</ul>
+<p>Perfekt’te <span lang="de">haben</span> veya <span lang="de">sein</span> ikinci sırada, fiilin üçüncü hâli cümlenin sonundadır. Ayrıntılar <a href="/almanca-gramer/a1/perfekt/">Perfekt</a> dersinde.</p>
+
+<h2>Takıldığında işine yarayan kalıplar</h2>
+<p>Konuşurken bir kelimeyi bilmemek ya da karşındakini anlamamak çok normaldir. Önemli olan susmak yerine konuşmayı sürdürmektir. Bu kalıpları ezberlersen kendine zaman kazanırsın:</p>
+<div class="bl-table-scroll" role="region" aria-label="Konuşmada takıldığında kullanılan kalıplar" tabindex="0">
+<table class="bl-compare">
+  <caption>Konuşmayı sürdürmek için kalıplar</caption>
+  <thead><tr><th scope="col">Durum</th><th scope="col">Almanca</th><th scope="col">Türkçesi</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Anlamadın</th><td><span lang="de">Wie bitte?</span></td><td>Efendim? / Pardon?</td></tr>
+    <tr><th scope="row">Tekrar istemek</th><td><span lang="de">Können Sie das bitte wiederholen?</span></td><td>Bunu lütfen tekrar eder misiniz?</td></tr>
+    <tr><th scope="row">Hız</th><td><span lang="de">Können Sie bitte langsamer sprechen?</span></td><td>Lütfen daha yavaş konuşabilir misiniz?</td></tr>
+    <tr><th scope="row">Kelimeyi bilmiyorsun</th><td><span lang="de">Wie sagt man „…“ auf Deutsch?</span></td><td>“…” Almanca nasıl denir?</td></tr>
+    <tr><th scope="row">Anlamı sormak</th><td><span lang="de">Was bedeutet „Termin“?</span></td><td>“Termin” ne demek?</td></tr>
+    <tr><th scope="row">Zaman kazanmak</th><td><span lang="de">Moment, ich überlege kurz.</span></td><td>Bir saniye, kısaca düşüneyim.</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Arkadaşınla ya da grup dersinde konuşurken <span lang="de">Sie</span> yerine <span lang="de">du</span> kullanırsın: <span lang="de">Kannst du das bitte wiederholen?</span> (Bunu lütfen tekrar eder misin?) Daha fazla kalıp için <a href="/blog/almanca-gunluk-kaliplar/">Almanca günlük kalıplar</a> yazısına bakabilirsin.</p>
+
+<h2>Örnek diyalog: Hafta sonun nasıldı?</h2>
+<p>Derste sık yaptığımız kısa konuşmalardan biri hafta sonunu anlatmaktır. Aşağıdaki diyalogda bir kelime bilinmiyor ama konuşma durmuyor:</p>
+<ul>
+  <li><strong>A:</strong> <span lang="de">Hallo! Wie geht’s?</span> – Merhaba! Nasılsın?</li>
+  <li><strong>B:</strong> <span lang="de">Gut, danke. Und dir?</span> – İyiyim, teşekkürler. Ya sen?</li>
+  <li><strong>A:</strong> <span lang="de">Auch gut. Was hast du am Wochenende gemacht?</span> – Ben de iyiyim. Hafta sonu ne yaptın?</li>
+  <li><strong>B:</strong> <span lang="de">Ich habe meine Schwester besucht. Wir haben zusammen gekocht.</span> – Kız kardeşimi ziyaret ettim. Birlikte yemek pişirdik.</li>
+  <li><strong>A:</strong> <span lang="de">Schön! Was habt ihr gekocht?</span> – Güzel! Ne pişirdiniz?</li>
+  <li><strong>B:</strong> <span lang="de">Moment … wie sagt man „mercimek çorbası“ auf Deutsch?</span> – Bir saniye… “mercimek çorbası” Almanca nasıl denir?</li>
+  <li><strong>A:</strong> <span lang="de">Linsensuppe.</span> – Mercimek çorbası.</li>
+  <li><strong>B:</strong> <span lang="de">Ja, genau! Wir haben Linsensuppe gekocht.</span> – Evet, aynen! Mercimek çorbası pişirdik.</li>
+</ul>
+<p>Bu diyaloğu önce sesli oku, sonra B’nin cümlelerini kendi hafta sonuna göre değiştir.</p>
+
+<h2>Derste konuşma pratiği nasıl yapılır?</h2>
+<p>Evde yaptığın alıştırmalar temeli kurar. Gerçek bir sohbette ise karşındakinin ne diyeceğini önceden bilemezsin; bu da ayrı bir pratik ister. Derste bu yüzden konuşmaya bilerek zaman ayırırız.</p>
+<p><strong>Grup dersinde</strong> eşli konuşmalar ve kısa rol oyunları yaparız: kendini tanıtma, randevu alma, yol sorma ya da bir konuda fikir bildirme gibi. Başkalarının cümlelerini duymak ve onlara cevap vermek gerçek bir sohbete yakındır. Ayrıntılar <a href="/almanca-grup-dersi/">Almanca grup dersi</a> sayfasında.</p>
+<p><strong>Birebir derste</strong> konuşma süresinin büyük kısmı senindir. Hataları konuşma sırasında düzeltir ve neden yanlış olduğunu açıklarım. Konuşmaya çekiniyorsan bu düzen sana daha rahat gelebilir. Ayrıntılar <a href="/almanca-ozel-ders/">Almanca özel ders</a> sayfasında.</p>
+
+<h2>Haftalık konuşma planı</h2>
+<p>Her gün 10–15 dakika ayırman yeterli. Şöyle bir hafta deneyebilirsin:</p>
+<ol>
+  <li><strong>Pazartesi ve perşembe:</strong> Kısa bir diyaloğu sesli oku ve tekrar et.</li>
+  <li><strong>Salı ve cuma:</strong> Gününü üç dört cümleyle anlat.</li>
+  <li><strong>Çarşamba:</strong> Yeni öğrendiğin kelimelerle kendine soru sor ve cevapla.</li>
+  <li><strong>Hafta sonu:</strong> Bir dakikalık kayıt yap ve önceki haftanın kaydıyla karşılaştır.</li>
+</ol>
+<p>Konuşurken kullandığın gramer konularını sitedeki ücretsiz <a href="/#exercises">alıştırmalarla</a> pekiştirebilirsin.</p>
+
+<h2>Sık yapılan hatalar</h2>
+<ul>
+  <li><strong>Mükemmel cümleyi beklemek.</strong> Hatalı ama anlaşılır bir cümle, söylenmeyen doğru cümleden daha faydalıdır.</li>
+  <li><strong>Yalnızca okuyup dinlemek.</strong> Anlamak ve konuşmak ayrı becerilerdir; konuşmayı da ayrıca çalışmak gerekir.</li>
+  <li><strong>Çok uzun cümle kurmaya çalışmak.</strong> Kısa ve basit cümlelerle başla: özne, fiil, gerisi.</li>
+  <li><strong>Takılınca susmak.</strong> Tablodaki kalıplardan birini kullan ve konuşmaya devam et.</li>
+</ul>
+
+<h2>Kendini kontrol et</h2>
+<p>Şu durumlarda ne dersin? Önce kendin söyle, sonra cevaplara bak.</p>
+<ul>
+  <li>Öğretmenin çok hızlı konuştu.</li>
+  <li>“Masa” kelimesinin Almancasını bilmiyorsun.</li>
+  <li>Arkadaşına hafta sonu ne yaptığını soruyorsun.</li>
+</ul>
+<p>Cevaplar: <span lang="de">Können Sie bitte langsamer sprechen?</span> – <span lang="de">Wie sagt man „masa“ auf Deutsch?</span> (Cevap: <span lang="de">der Tisch</span>) – <span lang="de">Was hast du am Wochenende gemacht?</span></p>
+
+<h2>Destek almak istersen</h2>
+<p>Konuşma pratiği en çok düzenli yapıldığında işe yarar. Derslerde konuşmayı seviyene uygun konularla adım adım çalışabiliriz. Hangi ders biçiminin sana uygun olduğunu görmek için <a href="/online-almanca-dersi/">online Almanca dersi</a> sayfasına bakabilir, seviyeni öğrenmek için <a href="/#seviye-testi">ücretsiz seviye testini</a> çözebilirsin. Sorun olursa <a href="/iletisim/">iletişim</a> sayfasından bana yazabilirsin.</p>
+        </div>
+        <section class="lp-section" aria-labelledby="bl-related"><h2 id="bl-related">İlgili sayfalar</h2><ul class="lp-related"><li><a href="/almanca-grup-dersi/"><strong>Almanca Grup Dersi</strong></a></li><li><a href="/almanca-ozel-ders/"><strong>Almanca Özel Ders</strong></a></li><li><a href="/almanca-gramer/a1/perfekt/"><strong>Perfekt</strong></a></li></ul></section>
+      </article>
+      <section class="lp-cta" aria-labelledby="bl-cta">
+        <div>
+          <h2 id="bl-cta">Bu konuyu birlikte çalışmak ister misin?</h2>
+          <p>Seviyene ve hedefine göre <a href="/almanca-ozel-ders/">birebir</a> veya <a href="/almanca-grup-dersi/">grup dersi</a>. İlk ders ücretsiz.</p>
+        </div>
+        <a class="btn" href="/iletisim/">Ücretsiz bilgi al</a>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-brand"><img src="/images/logo-mark.svg" width="64" height="64" alt="" class="footer-logo brand-logo-light"><img src="/images/logo-mark-dark.svg" width="64" height="64" alt="" class="footer-logo brand-logo-dark"><div><strong>Bozkurt Academy</strong><br><span data-i18n="footerText">Online Almanca dersleri ve öğrenme materyalleri</span></div></div>
+      <nav class="footer-pages" aria-label="Site sayfaları" data-i18n-aria="footerPages">
+          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupLessons">Dersler</p><ul><li><a href="/online-almanca-dersi/" data-i18n="footerOnline">Online Almanca dersi</a></li><li><a href="/almanca-ozel-ders/" data-i18n="footerPrivate">Almanca özel ders</a></li><li><a href="/almanca-grup-dersi/" data-i18n="footerGroup">Almanca grup dersi</a></li><li><a href="/almanca-sinav-hazirlik/" data-i18n="footerExamPrep">Sınav hazırlık</a></li></ul></div>
+          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupLevels">Seviyeler</p><ul><li><a href="/a1-almanca-kursu/" data-i18n="footerA1">A1 Almanca kursu</a></li><li><a href="/a2-almanca-kursu/" data-i18n="footerA2">A2 Almanca kursu</a></li><li><a href="/b1-almanca-kursu/" data-i18n="footerB1">B1 Almanca kursu</a></li><li><a href="/b2-almanca-kursu/" data-i18n="footerB2">B2 Almanca kursu</a></li></ul></div>
+          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupFree">Ücretsiz çalış</p><ul><li><a href="/almanca-gramer/" data-i18n="footerGrammar">Gramer konuları</a></li><li><a href="/#exercises" data-i18n="footerExercises">Alıştırmalar</a></li><li><a href="/#exams" data-i18n="footerExamSets">Sınav deneme setleri</a></li><li><a href="/#seviye-testi" data-i18n="footerPlacement">Seviye testi</a></li><li><a href="/almanca-alfabe/" data-i18n="footerAlphabet">Almanca alfabe oyunu</a></li></ul></div>
+          <div class="footer-group"><p class="footer-group-title">Bozkurt Academy</p><ul><li><a href="/hakkimda/" data-i18n="navAbout">Hakkımda</a></li><li><a href="/blog/" data-i18n="navBlog">Blog</a></li><li><a href="/sss/" data-i18n="footerFaq">Sıkça sorulan sorular</a></li><li><a href="/iletisim/" data-i18n="navContact">İletişim</a></li></ul></div>
+      </nav>
+      <div class="footer-meta">
+        <nav class="footer-links" aria-label="Yasal bilgiler" data-i18n-aria="footerLegal">
+          <a href="/privacy.html" data-i18n="footerPrivacy">Gizlilik politikası</a>
+          <a href="/impressum/" data-i18n="footerImprint">Künye (Impressum)</a>
+        </nav>
+        <span>© 2026 Bozkurt Academy</span>
+      </div>
+    </footer>
+    <a class="ba-sticky-cta btn primary" href="/iletisim/" data-i18n="ctaFreeInfo">Ücretsiz bilgi al</a>
+    </div>
+  <script src="/js/app.js?v=58"></script>
+  <script src="/js/theme.js?v=10"></script>
+  <script defer data-goatcounter="https://bozkurtacademy.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' src="/js/vendor/count.js?v=2.7.0"></script>
+  <script defer src="/js/analytics.js?v=7"></script>
+  
+</body>
+</html>

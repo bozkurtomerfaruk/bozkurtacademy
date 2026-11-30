@@ -30,3 +30,6 @@ Bu klasördeki her görselin kaynağı burada yazılıdır. Kurallar: `docs/haft
 | almanca-artikel-nasil-ogrenilir | kapak.svg → kapak-* | der Löffel, die Gabel, das Messer renkli kartları; A1 rozeti | Özgün illüstrasyon | Bozkurt Academy |
 | almanca-artikel-nasil-ogrenilir | kelime-sonlari.svg | die/das/der için artikeli gösteren kelime sonları | Özgün illüstrasyon | Bozkurt Academy |
 | almanca-artikel-nasil-ogrenilir | bilesik-kelime.svg | das Haus + die Tür = die Haustür | Özgün illüstrasyon | Bozkurt Academy |
+| almanca-konusma-pratigi | kapak.svg → kapak-* | “Wie sagt man …?”, “Ja, genau!”, “Moment …” konuşma balonları | Özgün illüstrasyon | Bozkurt Academy |
+| almanca-konusma-pratigi | dort-yontem.svg | Evde tek başına konuşma pratiği için dört yöntem | Özgün illüstrasyon | Bozkurt Academy |
+| almanca-konusma-pratigi | fiilin-yeri.svg | Präsens ve Perfekt’te çekimli fiilin 2. sırada, ön ek/Partizip II’nin sonda olması | Özgün illüstrasyon | Bozkurt Academy |

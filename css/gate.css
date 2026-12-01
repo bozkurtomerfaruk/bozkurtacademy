@@ -1,6 +1,5 @@
 /* Öğrenci kapısının tanıtım sayfası (/almanca-alistirmalari/ ve dil sürümleri). Renkler css/base.css --ba-* belirteçlerinden. */
 .academy-theme .gt-kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:4px 12px;border:1px solid var(--ba-line-strong);border-radius:999px;color:var(--ba-accent);font-family:var(--ba-sans);font-size:var(--ba-small);font-weight:700;letter-spacing:.02em}
-.academy-theme .gt-kicker .ba-lock-icon{width:14px;height:14px}
 .academy-theme .gt-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px;margin:28px 0 0;padding:0}
 .academy-theme .gt-stats>div{display:flex;flex-direction:column-reverse;gap:2px;padding:14px 16px;border:1px solid var(--ba-line);border-radius:var(--ba-radius-small);background:var(--ba-paper-2);min-width:0}
 .academy-theme .gt-stats dt{margin:0;color:var(--ba-muted);font-family:var(--ba-sans);font-size:var(--ba-small);overflow-wrap:anywhere}
@@ -12,3 +11,90 @@
 .academy-theme .gt-status p{margin:0 0 4px;font-family:var(--ba-sans);font-size:var(--ba-small);line-height:1.55}
 .academy-theme .gt-status .btn{margin-top:10px}
 .academy-theme .gt-status[data-state="open"]{border-left-color:var(--ba-right);background:var(--ba-right-bg)}
+
+/* Tanıtım: özellik bölümleri (metin + gerçek ekran görüntüsü). Görüntünün açık/koyu sürümü html[data-theme] ile seçilir. */
+.academy-theme .gt-lead{max-width:62ch;color:var(--ba-muted);font-size:var(--ba-lead);line-height:1.55;margin:0}
+.academy-theme .gt-feature{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center;margin:28px 0 0}
+.academy-theme .gt-feature-rev>.gt-shot{order:-1}
+.academy-theme .gt-points{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px}
+.academy-theme .gt-points li{position:relative;padding-left:30px;line-height:1.6}
+.academy-theme .gt-points li::before{content:"";position:absolute;left:0;top:.35em;width:18px;height:18px;border-radius:50%;background:var(--ba-accent)}
+.academy-theme .gt-points li::after{content:"";position:absolute;left:5px;top:calc(.35em + 5px);width:8px;height:4px;border-left:2px solid var(--ba-accent-ink);border-bottom:2px solid var(--ba-accent-ink);transform:rotate(-45deg)}
+.academy-theme .gt-points strong{color:var(--ba-ink)}
+.academy-theme .gt-shot{margin:0;min-width:0}
+.academy-theme .gt-shot-frame{padding:clamp(8px,1.2vw,14px);border:1px solid var(--ba-line);border-radius:var(--ba-radius);background:var(--ba-paper-2);box-shadow:0 18px 40px -28px rgba(0,0,0,.45)}
+.academy-theme .gt-shot img{display:block;width:100%;height:auto;border-radius:calc(var(--ba-radius) - 6px)}
+.academy-theme .gt-shot .gt-shot-dark{display:none}
+html[data-theme="dark"] .academy-theme .gt-shot .gt-shot-light{display:none}
+html[data-theme="dark"] .academy-theme .gt-shot .gt-shot-dark{display:block}
+.academy-theme .gt-shot figcaption{margin:10px 4px 0;color:var(--ba-muted);font-family:var(--ba-sans);font-size:var(--ba-small);line-height:1.5}
+.academy-theme .gt-inline-cta{margin:24px 0 0}
+
+/* Sınav dökümü (scripts/build-pages.mjs → ba:gate-exams). */
+.academy-theme .gt-exam-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--ba-gutter);margin:20px 0 0}
+.academy-theme .gt-exam{background:var(--ba-paper);border:1px solid var(--ba-line);border-radius:var(--ba-radius);padding:clamp(18px,2.4vw,26px);min-width:0}
+.academy-theme .gt-exam h3{margin:0;font-size:1.3rem}
+.academy-theme .gt-exam-meta{margin:4px 0 14px;color:var(--ba-muted);font-family:var(--ba-sans);font-size:var(--ba-small)}
+.academy-theme .gt-exam dl{margin:0;display:grid;gap:0}
+.academy-theme .gt-exam dl>div{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--ba-line)}
+.academy-theme .gt-exam dt{margin:0;font-family:var(--ba-sans);font-weight:700;color:var(--ba-accent)}
+.academy-theme .gt-exam dd{margin:0;min-width:0}
+.academy-theme .gt-exam ul{list-style:none;margin:0;padding:0;font-family:var(--ba-sans);font-size:var(--ba-small);line-height:1.55}
+.academy-theme .gt-exam li strong{font-weight:600;color:var(--ba-ink)}
+
+/* Öne çıkan: yapay zekâ geri bildirimi. */
+.academy-theme .gt-ai{margin-top:clamp(40px,6vw,80px);padding:clamp(24px,4vw,48px);background:var(--ba-paper);border:1px solid var(--ba-line);border-top:4px solid var(--ba-accent);border-radius:var(--ba-radius)}
+.academy-theme .gt-ai .gt-feature{margin-top:0}
+.academy-theme .gt-badge{display:inline-block;margin:0 0 12px;padding:3px 12px;border-radius:999px;background:var(--ba-accent);color:var(--ba-accent-ink);font-family:var(--ba-sans);font-size:var(--ba-small);font-weight:700;letter-spacing:.02em}
+.academy-theme .gt-privacy{display:flex;gap:12px;align-items:flex-start;margin:22px 0 0;padding:14px 16px;border:1px solid var(--ba-line);border-radius:var(--ba-radius-small);background:var(--ba-paper-2);font-family:var(--ba-sans);font-size:var(--ba-small);line-height:1.55}
+.academy-theme .gt-privacy svg{flex:none;width:20px;height:20px;margin-top:1px;color:var(--ba-accent)}
+.academy-theme .gt-privacy p{margin:0}
+
+/* Derse bağlı avantajlar. */
+.academy-theme .gt-benefits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:var(--ba-gutter);margin:0;padding:0;list-style:none}
+.academy-theme .gt-benefits li{background:var(--ba-paper);border-radius:var(--ba-radius);padding:20px 22px;min-width:0}
+.academy-theme .gt-benefits h3{margin:0 0 6px;font-size:1.15rem}
+.academy-theme .gt-benefits p{margin:0;color:var(--ba-muted);font-size:var(--ba-small);line-height:1.6}
+
+/* Örnek soru dene (js/gate-demo.js). */
+.academy-theme .gt-demo{margin:28px 0 0;padding:clamp(16px,3vw,32px);border-radius:var(--ba-radius);background:var(--ba-paper-2);border:1px solid var(--ba-line)}
+.academy-theme .gt-demo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--ba-gutter)}
+.academy-theme .gt-q{display:flex;flex-direction:column;gap:12px;margin:0;padding:clamp(18px,2.4vw,24px);border-radius:var(--ba-radius);background:var(--ba-paper);min-width:0}
+.academy-theme .gt-q-type{margin:0;color:var(--ba-accent);font-family:var(--ba-sans);font-size:var(--ba-small);font-weight:700}
+.academy-theme .gt-q-prompt{margin:0;color:var(--ba-muted);font-family:var(--ba-sans);font-size:var(--ba-small)}
+.academy-theme .gt-q-text{margin:0;font-family:var(--ba-serif);font-size:1.35rem;line-height:1.45;color:var(--ba-ink);overflow-wrap:anywhere}
+.academy-theme .gt-q fieldset{margin:0;padding:0;border:0;display:grid;gap:8px;min-width:0}
+.academy-theme .gt-opt{display:flex;align-items:center;justify-content:flex-start;gap:10px;padding:10px 12px;border:1px solid var(--ba-line-strong);border-radius:var(--ba-radius-small);cursor:pointer;font-family:var(--ba-sans)}
+.academy-theme .gt-opt:has(input:checked){border-color:var(--ba-accent);box-shadow:inset 0 0 0 1px var(--ba-accent)}
+.academy-theme .gt-opt input{flex:none;width:18px;height:18px;margin:0;accent-color:var(--ba-accent)}
+.academy-theme .gt-opt span{flex:1;min-width:0;text-align:left}
+.academy-theme .gt-gap{width:100%;max-width:220px;padding:10px 12px;border:1px solid var(--ba-line-strong);border-radius:var(--ba-radius-small);background:var(--ba-paper);color:var(--ba-ink);font:inherit;font-family:var(--ba-sans)}
+.academy-theme .gt-gap-label{font-family:var(--ba-sans);font-size:var(--ba-small);color:var(--ba-muted)}
+.academy-theme .gt-order-line{display:flex;flex-wrap:wrap;gap:6px;min-height:46px;padding:6px;border:1px dashed var(--ba-line-strong);border-radius:var(--ba-radius-small)}
+.academy-theme .gt-order-line [data-gt-placeholder]{align-self:center;padding:0 6px;color:var(--ba-muted);font-family:var(--ba-sans);font-size:var(--ba-small)}
+.academy-theme .gt-order-bank{display:flex;flex-wrap:wrap;gap:6px;min-height:42px}
+.academy-theme .gt-chip{padding:7px 12px;border:1px solid var(--ba-line-strong);border-radius:999px;background:var(--ba-paper-2);color:var(--ba-ink);font:inherit;font-family:var(--ba-sans);cursor:pointer}
+.academy-theme .gt-chip[aria-pressed="true"]{background:var(--ba-accent);border-color:var(--ba-accent);color:var(--ba-accent-ink)}
+.academy-theme .gt-chip:disabled{cursor:default}
+.academy-theme .gt-q-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.academy-theme .gt-q-result{padding:12px 14px;border-left:4px solid var(--ba-line-strong);border-radius:var(--ba-radius-small);background:var(--ba-paper-2);font-family:var(--ba-sans);font-size:var(--ba-small);line-height:1.6;outline:none}
+.academy-theme .gt-q-result[hidden]{display:none}
+.academy-theme .gt-q-result[data-state="right"]{border-left-color:var(--ba-right);background:var(--ba-right-bg)}
+.academy-theme .gt-q-result[data-state="wrong"]{border-left-color:var(--ba-wrong);background:var(--ba-wrong-bg)}
+.academy-theme .gt-q-result p{margin:0}
+.academy-theme .gt-q-result [data-gt-verdict]{font-weight:700;color:var(--ba-ink)}
+.academy-theme .gt-q-result[data-state="right"] [data-gt-verdict]{color:var(--ba-right)}
+.academy-theme .gt-q-result[data-state="wrong"] [data-gt-verdict]{color:var(--ba-wrong)}
+.academy-theme .gt-q-result [data-gt-why]{margin-top:6px;color:var(--ba-ink)}
+.academy-theme .gt-q-result .btn{margin-top:10px}
+.academy-theme .gt-demo-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;margin:16px 0 0;padding:18px 20px;border-radius:var(--ba-radius);background:var(--ba-field);color:var(--ba-field-ink)}
+.academy-theme .gt-demo-cta[hidden]{display:none}
+.academy-theme .gt-demo-cta p{margin:0;color:var(--ba-field-ink);font-size:var(--ba-lead);line-height:1.4}
+.academy-theme .gt-demo-cta .btn{background:var(--ba-field-ink);color:var(--ba-field)}
+.academy-theme .gt-demo-cta .btn:hover{background:var(--ba-paper-2);color:var(--ba-ink)}
+@media (max-width:860px){
+  .academy-theme .gt-feature{grid-template-columns:1fr}
+  .academy-theme .gt-feature-rev>.gt-shot{order:0}
+}
+.academy-theme .gt-note{margin:12px 0 0;color:var(--ba-muted);font-family:var(--ba-sans);font-size:var(--ba-small);line-height:1.55}
+.academy-theme .lp-section .gt-sub{margin:clamp(32px,4vw,48px) 0 0;font-size:1.35rem}

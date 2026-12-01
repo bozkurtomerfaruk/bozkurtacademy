@@ -176,19 +176,28 @@
       ${source}</figure>`;
   }
 
+  // Resmî zaman notları (kâğıt TestDaF: "Zeit: 60 Minuten", "Zusätzlich 5 Minuten für die Anleitung", Grafik ≤ 20, Argumentation ≤ 40).
+  function timingHtml(timing) {
+    if (!timing?.length) return '';
+    return `<ul class="wt-timing">${timing.map(line => `<li>${esc(line)}</li>`).join('')}</ul>`;
+  }
+
   function taskHtml(set) {
     // choosePoints (telc A2 Teil 2): maddeler anahtar kelime kutularıdır, öğrenci bunlardan birkaçını seçer.
     // ownAspect (telc B2): maddeler cümledir; "3 madde ya da 2 madde + kendi konun" notu çıkar.
     const points = set.points?.length ? `<ul class="wt-points${set.choosePoints && !set.ownAspect ? ' is-keywords' : ''}">${set.points.map(point => `<li>${esc(point)}</li>`).join('')}</ul>` : '';
     const pick = set.choosePoints ? `<p class="wt-muted wt-choice" data-wt-pick>${esc(fill(set.ownAspect ? 'wtChoosePointsOwn' : 'wtChoosePoints', { n: set.choosePoints, total: set.points.length, m: set.choosePoints - 1 }))}</p>` : '';
     const context = set.context ? `<p>${esc(set.context)}</p>` : '';
+    // chart (TestDaF dijital Aufgabe 2) ya da charts (kâğıt TestDaF: iki grafik ya da grafik + tablo).
+    const charts = set.charts || (set.chart ? [set.chart] : []);
     return `<div class="wt-task" lang="de">
       <p>${esc(set.situation)}</p>
       ${postHtml(set.post)}${mailHtml(set.mail)}${adHtml(set.ad)}
       ${context}<p><strong>${esc(set.task)}</strong></p>
-      ${points}${quotesHtml(set.quotes)}
+      ${points}${set.quotesLead ? `<p>${esc(set.quotesLead)}</p>` : ''}${quotesHtml(set.quotes)}
       ${set.instructions ? `<p class="wt-instructions">${esc(set.instructions)}</p>` : ''}
-      ${set.reading || set.chart ? `<div class="wt-material">${readingHtml(set.reading)}${chartHtml(set.chart)}</div>` : ''}
+      ${timingHtml(set.timing)}
+      ${set.reading || charts.length ? `<div class="wt-material">${readingHtml(set.reading)}${charts.map(chartHtml).join('')}</div>` : ''}
     </div>${pick}${set.examChoice ? `<p class="wt-muted wt-choice" data-wt-choice>${esc(t(set.examChoice === 'thema' ? 'wtExamChoiceThema' : 'wtExamChoice'))}</p>` : ''}${set.sharedMinutes ? `<p class="wt-muted wt-choice" data-wt-shared>${esc(fill(set.sharedWith === 'lesen' ? 'wtSharedLesen' : 'wtSharedMinutes', { n: set.sharedMinutes }))}${set.anyOrder ? ` ${esc(t('wtAnyOrder'))}` : ''}</p>` : ''}`;
   }
 
@@ -197,7 +206,7 @@
     'email-informal': 'Liebe …, / Lieber …,', sms: 'Hallo …,',
     'email-semiformal': 'Liebe Frau …, / Sehr geehrter Herr …,', 'email-formal': 'Sehr geehrte Damen und Herren,',
     forum: 'Ich finde, …', essay: 'Einleitung … / Hauptteil … / Schluss …',
-    seminar: 'Zu der Frage, ob …', summary: 'Der Text und die Grafik zeigen, …'
+    seminar: 'Zu der Frage, ob …', summary: 'Der Text und die Grafik zeigen, …', grafik: 'Die erste Grafik zeigt, …'
   };
 
   function checklistHtml(set, state) {

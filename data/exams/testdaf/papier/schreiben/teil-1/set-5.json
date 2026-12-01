@@ -1,0 +1,255 @@
+{
+  "format": 1,
+  "exam": "testdaf",
+  "level": "papier",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-5",
+  "title": "Landarztquote im Medizinstudium?",
+  "minutes": 60,
+  "kind": "writing",
+  "register": "neutral",
+  "textType": "grafik",
+  "situation": "Schreiben Sie einen Text zum folgenden Thema.",
+  "context": "„Landarztquote im Medizinstudium?“",
+  "task": "Beschreiben und vergleichen Sie,",
+  "points": [
+    "wie sich die Zahl der Hausärztinnen und Hausärzte in Städten und auf dem Land entwickelt hat und",
+    "wie sich die Altersstruktur der Hausärzte in Städten und auf dem Land unterscheidet."
+  ],
+  "quotesLead": "Vor allem in ländlichen Regionen fehlen Hausärztinnen und Hausärzte. Hierzu wird folgende Meinung vertreten:",
+  "quotes": [
+    "„Ein Teil der Studienplätze in Medizin sollte an Bewerber vergeben werden, die sich verpflichten, nach dem Studium zehn Jahre auf dem Land als Hausarzt zu arbeiten.“"
+  ],
+  "instructions": "Nehmen Sie Stellung zu dieser Aussage und begründen Sie Ihre Stellungnahme.\nWägen Sie dabei die Vorteile und die Nachteile einer solchen Landarztquote ab.\nGehen Sie auch auf die Situation in Ihrem Heimatland ein.",
+  "timing": [
+    "Zeit: 60 Minuten",
+    "Zusätzlich 5 Minuten für die Anleitung",
+    "Beschreibung der Grafiken: Nehmen Sie sich maximal 20 Minuten.",
+    "Argumentation: Nehmen Sie sich nicht mehr als 40 Minuten."
+  ],
+  "charts": [
+    {
+      "type": "line",
+      "title": "Hausärztinnen und Hausärzte je 100.000 Einwohner",
+      "unit": "Anzahl",
+      "categoryLabel": "Jahr",
+      "categories": [
+        "2010",
+        "2013",
+        "2016",
+        "2019",
+        "2022",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "Städte",
+          "values": [
+            68,
+            69,
+            70,
+            70,
+            71,
+            71
+          ]
+        },
+        {
+          "name": "ländliche Regionen",
+          "values": [
+            61,
+            58,
+            55,
+            52,
+            49,
+            46
+          ]
+        }
+      ],
+      "source": "Quelle: fiktive Daten"
+    },
+    {
+      "type": "bar",
+      "title": "Alter der Hausärztinnen und Hausärzte",
+      "unit": "Anteil in Prozent, 2025",
+      "categoryLabel": "Altersgruppe",
+      "categories": [
+        "unter 40 Jahre",
+        "40–49 Jahre",
+        "50–59 Jahre",
+        "ab 60 Jahren"
+      ],
+      "series": [
+        {
+          "name": "Städte",
+          "values": [
+            18,
+            27,
+            31,
+            24
+          ]
+        },
+        {
+          "name": "ländliche Regionen",
+          "values": [
+            9,
+            19,
+            33,
+            39
+          ]
+        }
+      ],
+      "source": "Quelle: fiktive Daten"
+    }
+  ],
+  "words": {
+    "target": 300,
+    "min": 250,
+    "max": 350,
+    "recommended": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Grafikler: İki grafiği de açıkladım ve karşılaştırdım: aile hekimi sayısı şehirde sabit (68–71), kırsalda 61'den 46'ya düştü; kırsalda hekimlerin %39'u 60 yaş üstü (şehirde %24), 40 yaş altı sadece %9. Veriler uydurmadır (fiktive Daten); sadece alıştırma için."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Görüşler: Görüşü kendi sözlerimle aktardım ve görevin istediği gibi artılarını VE eksilerini tarttım (hızlı ve planlı çözüm, ilgili adaylara şans / 18 yaşında uzun bağlılık, zorla gidenler kalmaz)."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Kendi görüşüm: Gerekçeli bir sonuç yazdım ve bir alternatif önerdim (ortak muayenehaneler, daha az bürokrasi, çocuk bakımı). Görüşün kendisi puanlanmaz; önemli olan gerekçe."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Heimatland: Türkiye'deki durumla karşılaştırdım; genel ve dikkatli yazdım (unter bestimmten Bedingungen), sayı uydurmadım."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Gesamteindruck: Giriş grafiklerle başlıyor, grafikten görüşe geçiş var (Um dieses Problem zu lösen, wird vorgeschlagen …), artılar ve eksiler ayrı, sonuç paragrafı var. Sürede: grafikler en fazla 20, tartışma en fazla 40 dakika."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Sprachliche Realisierung: Karşılaştırma ve tahmin dili (nahezu gleich geblieben, kontinuierlich gesunken; Es ist also zu erwarten, dass …) ve Konjunktiv II (hätte, würde … bringen, bekämen) doğru."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Kendi sözlerinle: görüşü kopyalamadım; \"sich verpflichten, zehn Jahre … zu arbeiten\" yerine \"sich zu einer zehnjährigen Tätigkeit verpflichten\" yazdım."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Grafiken beschreiben",
+      "items": [
+        {
+          "de": "Die erste Grafik zeigt, … / Aus der zweiten Grafik geht hervor, dass …",
+          "tr": "İlk grafik …'i gösteriyor / İkinci grafikten … anlaşılıyor"
+        },
+        {
+          "de": "… ist von … auf … gestiegen / gesunken.",
+          "tr": "… …'den …'e yükseldi / düştü"
+        },
+        {
+          "de": "… hat sich etwa verdoppelt / halbiert.",
+          "tr": "… yaklaşık iki katına çıktı / yarıya indi"
+        },
+        {
+          "de": "Am stärksten fällt der Rückgang bei … aus.",
+          "tr": "Düşüş en çok …'de"
+        }
+      ]
+    },
+    {
+      "group": "Vergleichen",
+      "items": [
+        {
+          "de": "Während …, …",
+          "tr": "… iken, …"
+        },
+        {
+          "de": "… liegt mit … Prozent deutlich über / unter …",
+          "tr": "… yüzde … ile …'in çok üstünde / altında"
+        },
+        {
+          "de": "Im Vergleich zu … / im Gegensatz zu …",
+          "tr": "…'e göre / …'in aksine"
+        }
+      ]
+    },
+    {
+      "group": "Überleitung zur Argumentation",
+      "items": [
+        {
+          "de": "Vor diesem Hintergrund wird diskutiert, ob …",
+          "tr": "Bu arka plan karşısında … tartışılıyor"
+        },
+        {
+          "de": "Angesichts dieser Entwicklung …",
+          "tr": "Bu gelişme karşısında …"
+        }
+      ]
+    },
+    {
+      "group": "Vorteile und Nachteile abwägen",
+      "items": [
+        {
+          "de": "Diese Forderung hat durchaus Vorteile.",
+          "tr": "Bu talebin elbette avantajları var"
+        },
+        {
+          "de": "Allerdings überwiegen für mich die Nachteile.",
+          "tr": "Ama bence dezavantajlar ağır basıyor"
+        },
+        {
+          "de": "Gerechter / Sinnvoller wäre …",
+          "tr": "Daha adil / anlamlı olan … olurdu"
+        }
+      ]
+    },
+    {
+      "group": "Heimatland",
+      "items": [
+        {
+          "de": "In meinem Heimatland, der Türkei, …",
+          "tr": "Memleketim Türkiye'de …"
+        },
+        {
+          "de": "Anders als in … / Ähnlich wie in …",
+          "tr": "…'den farklı olarak / … gibi"
+        },
+        {
+          "de": "Nach meiner Erfahrung …",
+          "tr": "Benim deneyimime göre …"
+        }
+      ]
+    },
+    {
+      "group": "Kohärenz: Text gliedern",
+      "items": [
+        {
+          "de": "Zu diesen Zahlen gibt es unterschiedliche Positionen.",
+          "tr": "Bu sayılarla ilgili farklı görüşler var"
+        },
+        {
+          "de": "Dem stehen jedoch … gegenüber.",
+          "tr": "Buna karşılık … var"
+        },
+        {
+          "de": "Zusammenfassend / Insgesamt …",
+          "tr": "Özetle / Genel olarak …"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Die erste Grafik zeigt, wie sich die Zahl der Hausärztinnen und Hausärzte je 100.000 Einwohner zwischen 2010 und 2025 entwickelt hat. In den Städten ist sie mit Werten zwischen 68 und 71 nahezu gleich geblieben, auf dem Land dagegen kontinuierlich von 61 auf 46 gesunken. Die zweite Grafik vergleicht das Alter der Ärztinnen und Ärzte. Auf dem Land sind 39 Prozent bereits 60 Jahre oder älter, in der Stadt nur 24 Prozent. Junge Mediziner unter 40 sind auf dem Land mit 9 Prozent kaum vertreten. Es ist also zu erwarten, dass sich der Mangel in den nächsten Jahren weiter verschärft.\nUm dieses Problem zu lösen, wird vorgeschlagen, einen Teil der Medizinstudienplätze nur an Bewerber zu vergeben, die sich zu einer zehnjährigen Tätigkeit als Hausarzt in ländlichen Gebieten verpflichten.\nEine solche Quote hätte durchaus Vorteile. Sie würde schnell und planbar Ärztinnen und Ärzte in Regionen bringen, in denen die Versorgung schon heute knapp ist. Außerdem bekämen Bewerber mit etwas schlechteren Noten, die sich ernsthaft für die Arbeit auf dem Land interessieren, eine Chance auf einen Studienplatz. Allerdings überwiegen für mich die Nachteile. Mit 18 oder 19 Jahren kann kaum jemand absehen, wie sein Leben zwölf Jahre später aussieht, etwa wenn der Partner in einer anderen Stadt arbeitet. Wer gezwungen wird, bleibt außerdem oft nur so lange wie nötig, sodass das Problem nur verschoben wird.\nIch halte es daher für sinnvoller, die Arbeit auf dem Land attraktiver zu machen, zum Beispiel durch Gemeinschaftspraxen, weniger Bürokratie und eine bessere Kinderbetreuung.\nIn meinem Heimatland, der Türkei, gibt es für Ärztinnen und Ärzte unter bestimmten Bedingungen eine Pflichtzeit in Regionen, in denen Personal fehlt. Diese Regelung ist dort umstritten, weil viele junge Mediziner sie als Einschränkung empfinden.\nInsgesamt lehne ich eine Landarztquote ab, weil Zwang allein keine dauerhafte Versorgung sichert.",
+    "stance": "dagegen",
+    "notes": [
+      "Biçim: tek görüş (Modellsatz 03): \"Beschreiben und vergleichen Sie\" ve \"Wägen Sie dabei die Vorteile und die Nachteile … ab\". Sonuç: aleyhte (dagegen); artılar önce ciddi biçimde sayılıyor, sonra neden eksilerin ağır bastığı gerekçeleniyor.",
+      "Grafik açıklaması bir sonuçla bitiyor: Es ist also zu erwarten, dass sich der Mangel … weiter verschärft. Bu, tartışmaya doğal bir geçiş sağlar.",
+      "Konjunktiv II ile olasılık: Eine solche Quote hätte …; Sie würde … bringen; bekämen … eine Chance.",
+      "Türkiye paragrafı genel ve dikkatli (unter bestimmten Bedingungen); sayı uydurulmuyor."
+    ]
+  }
+}

@@ -1245,7 +1245,16 @@ window.BA_EXAMS = {
               { title: null, exercises: [] }, // Aufgabe 3
             ] },
             { id: 'schreiben', teile: [
-              { title: null, exercises: [] }, // Aufgabe 1
+              {
+                title: { tr: 'İki grafiği açıklama ve tartışma · görüşler, kendi görüşün, kendi ülken · önerilen 250–350 kelime', de: 'Zwei Grafiken beschreiben und argumentieren · Aussagen, Stellungnahme, Heimatland · empfohlen 250–350 Wörter', en: 'Describing two charts and arguing · statements, your opinion, your home country · suggested 250–350 words' },
+                exercises: [
+                  { set: 'set-1', title: 'Feste Lesezeiten an Schulen?' },
+                  { set: 'set-2', title: 'Frauen in MINT-Studiengängen' },
+                  { set: 'set-3', title: 'Rente mit 70?' },
+                  { set: 'set-4', title: 'Billige Mode teurer machen?' },
+                  { set: 'set-5', title: 'Landarztquote im Medizinstudium?' },
+                ]
+              }, // Aufgabe 1
             ] },
             { id: 'sprechen', teile: [
               { title: null, exercises: [] }, // Aufgabe 1

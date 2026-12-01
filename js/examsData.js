@@ -23,6 +23,9 @@
    Teil numbers come from the order in the list; do not write them yourself.
 
    A new exam: add an entry to `exams`. `comingSoon: true` shows a disabled card without levels.
+   A level with `comingSoon: true` (and `sections: []`) shows a disabled "Yakında" card on the level step.
+   A level with `redirect: { exam, level, note, action }` (ÖSD B1 → Goethe B1, the same joint exam) has no sets of its own:
+   its card links to that exam's level, and an address such as #exams/oesd/b1/lesen opens #exams/goethe/b1/lesen.
    `skipLevel: true` (DTZ) skips the level step, so its address is #exams/dtz/lesen.
    `levelStep: 'format'` (TestDaF) turns the level step into a format step; such a level entry carries its
    own code, name, description and optional tag instead of using `levels` below.
@@ -1273,13 +1276,33 @@ window.BA_EXAMS = {
       id: 'oesd',
       name: 'ÖSD',
       fullName: 'Österreichisches Sprachdiplom Deutsch',
-      comingSoon: true,
       description: {
-        tr: 'Avusturya Dil Diploması sınavları. Hazırlık içeriği yakında eklenecek.',
-        de: 'Die Prüfungen des Österreichischen Sprachdiploms. Vorbereitung folgt in Kürze.',
-        en: 'The Austrian German Language Diploma exams. Preparation material is coming soon.'
+        tr: 'Avusturya Dil Diploması sınavları. ÖSD B1, Goethe B1 ile aynı sınavdır; diğer seviyeler yakında.',
+        de: 'Die Prüfungen des Österreichischen Sprachdiploms. ÖSD B1 ist dieselbe Prüfung wie Goethe B1; weitere Niveaus folgen.',
+        en: 'The Austrian German Language Diploma exams. ÖSD B1 is the same exam as Goethe B1; other levels are coming soon.'
       },
-      levels: []
+      levels: [
+        { id: 'a1', officialName: 'ÖSD Zertifikat A1', comingSoon: true, sections: [] },
+        { id: 'a2', officialName: 'ÖSD Zertifikat A2', comingSoon: true, sections: [] },
+        {
+          id: 'b1',
+          officialName: 'ÖSD Zertifikat B1',
+          // ÖSD, Goethe-Institut and Universität Freiburg/Schweiz developed this exam together; it is offered as
+          // Goethe-Zertifikat B1 or ÖSD Zertifikat B1 (ÖSD folder ZB1 06-2025, ZB1 Modellsatz). No separate sets.
+          redirect: {
+            exam: 'goethe', level: 'b1',
+            note: {
+              tr: 'Goethe-Zertifikat B1 ile aynı ortak sınav: Goethe B1 setleriyle çalış.',
+              de: 'Gemeinsame Prüfung mit dem Goethe-Zertifikat B1: Übe mit den Goethe-B1-Sets.',
+              en: 'The same joint exam as the Goethe-Zertifikat B1: practise with the Goethe B1 sets.'
+            },
+            action: { tr: 'Goethe B1 setlerine git', de: 'Zu den Goethe-B1-Sets', en: 'Go to the Goethe B1 sets' }
+          },
+          sections: []
+        },
+        { id: 'b2', officialName: 'ÖSD Zertifikat B2', comingSoon: true, sections: [] },
+        { id: 'c1', officialName: 'ÖSD Zertifikat C1', comingSoon: true, sections: [] }
+      ]
     }
   ]
 };

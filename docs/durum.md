@@ -2,6 +2,15 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
+## 2026-12-01 · ÖSD PR 1: B1 → Goethe B1 yönlendirmesi (dal `claude/oesd-b1-yonlendirme`)
+
+ÖSD planı (onaylı): her seviye/bölüm ayrı dal ve PR; sıra B1 yönlendirmesi → B2 → C1 → A2 → A1, her seviyede önce Lesen, sonra Schreiben. Resmî Modellsätze `osd.at`'tan (ortamın izin listesine `osd.at` ve `www.osd.at` eklendi).
+
+- **Doğrulama:** ÖSD broşürü ZB1 06-2025 („Die modulare Prüfung ZB1, entwickelt vom ÖSD, von der Universität Freiburg/Schweiz und vom Goethe-Institut“), önceki broşür („… weltweit unter den Bezeichnungen Goethe-Zertifikat B1 oder ÖSD Zertifikat B1 angeboten“) ve ZB1 Modellsatz (kapakta ÖSD + GOETHE). Lesen 5 Teil / 65 dk (10/20/10/15/10), Schreiben 3 Aufgabe / 60 dk (20/25/15; 80/80/40 kelime): sitedeki Goethe B1 ile aynı. Ayrı set yazılmadı.
+- **Site:** ÖSD kartı açık; seviye adımında A1, A2, B2, C1 "Yakında" (tıklanmaz), B1 kartı „Goethe-Zertifikat B1 ile aynı ortak sınav“ notuyla `#exams/goethe/b1`'e gider. `#exams/oesd/b1/…` adresleri aynı Goethe B1 adresine çevrilir; yakında olan seviyenin adresi ÖSD seviye adımına döner. examsData.js'te seviye başına `comingSoon` ve `redirect` (açıklama dosyanın başında). Kartta yalnızca açık seviye (B1) rozeti.
+- **Test:** `tests/exams/oesd.mjs` (kartlar, yönlendirmeler, DE metinleri, 390 px açık/koyu taşma; ziyaretçide kapı: ÖSD B1 set adresi tanıtım sayfasına gider, `devam` Goethe B1 adresi), `next.mjs` ve diğer kontroller geçti. main'deki öğrenci kapısı (#157) dala alındı; `exams.js` v10.
+- **Sonraki:** B2 Lesen (format tablosu onaylı: Aufgabe 1 abc, 2 başlık eşleştirme, 3 kesik metin ve 4 mektup boşluğu serbest yazım, yeni soru türü). Önce 1 pilot set, kabul edilen cevaplar öğretmen onayına.
+
 ## 2026-12-01 · Öğrenci kapısı: alıştırmalar ve sınav setleri yalnızca onaylı öğrencilere (dal `claude/brave-hopper-c5dtey`, PR açık, birleştirilmedi)
 
 - **Kapı (`js/student-gate.js`):** alıştırma paketleri (`#exercises/<seviye>/<konu>…`), sınav setleri (`#exams/…/set-n`, Schreiben ve form dahil) ve seviye sonu sınavı (`#seviye-sonu…`) yalnızca öğretmene ve aktif öğrenciye (16 yaş altında veli onayıyla) açılır. Seviye/konu listeleri ve sınav adımları vitrin olarak açık, kilit rozetli. Ziyaretçi `<head>` içinde, sayfa çizilmeden ve Firebase yüklenmeden tanıtım sayfasına gider; daha önce giriş yapılmışsa `session.js` durumu bildirir (`BA_GATE.settle`). Soru indiren her yer (`quiz.js`, `exams.js`, `level-exam.js`) önce `BA_GATE.ensure` bekler.

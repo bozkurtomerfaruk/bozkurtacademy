@@ -2,6 +2,15 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
+## 2026-12-01 · ÖSD PR 1: B1 → Goethe B1 yönlendirmesi (dal `claude/oesd-b1-yonlendirme`)
+
+ÖSD planı (onaylı): her seviye/bölüm ayrı dal ve PR; sıra B1 yönlendirmesi → B2 → C1 → A2 → A1, her seviyede önce Lesen, sonra Schreiben. Resmî Modellsätze `osd.at`'tan (ortamın izin listesine `osd.at` ve `www.osd.at` eklendi).
+
+- **Doğrulama:** ÖSD broşürü ZB1 06-2025 („Die modulare Prüfung ZB1, entwickelt vom ÖSD, von der Universität Freiburg/Schweiz und vom Goethe-Institut“), önceki broşür („… weltweit unter den Bezeichnungen Goethe-Zertifikat B1 oder ÖSD Zertifikat B1 angeboten“) ve ZB1 Modellsatz (kapakta ÖSD + GOETHE). Lesen 5 Teil / 65 dk (10/20/10/15/10), Schreiben 3 Aufgabe / 60 dk (20/25/15; 80/80/40 kelime): sitedeki Goethe B1 ile aynı. Ayrı set yazılmadı.
+- **Site:** ÖSD kartı açık; seviye adımında A1, A2, B2, C1 "Yakında" (tıklanmaz), B1 kartı „Goethe-Zertifikat B1 ile aynı ortak sınav“ notuyla `#exams/goethe/b1`'e gider. `#exams/oesd/b1/…` adresleri aynı Goethe B1 adresine çevrilir; yakında olan seviyenin adresi ÖSD seviye adımına döner. examsData.js'te seviye başına `comingSoon` ve `redirect` (açıklama dosyanın başında). Kartta yalnızca açık seviye (B1) rozeti.
+- **Test:** `tests/exams/oesd.mjs` (kartlar, yönlendirmeler, DE metinleri, 390 px açık/koyu taşma), `next.mjs` ve diğer kontroller geçti.
+- **Sonraki:** B2 Lesen (format tablosu onaylı: Aufgabe 1 abc, 2 başlık eşleştirme, 3 kesik metin ve 4 mektup boşluğu serbest yazım, yeni soru türü). Önce 1 pilot set, kabul edilen cevaplar öğretmen onayına.
+
 ## 2026-12-01 · Kâğıt TestDaF Schreiben: iki grafik + tartışma, 5 set (dal `claude/great-allen-6ixsha`, PR 2, birleştirilmedi)
 
 Eksik Schreiben sınavları sırası: telc A2 ✓ → telc B2 ✓ → Goethe C1 ✓ → telc C1 ✓ → TestDaF dijital ✓ (#156) → **TestDaF kâğıt (PR 2)**. Bununla bütün sınavların Schreiben bölümleri tamamlanıyor.

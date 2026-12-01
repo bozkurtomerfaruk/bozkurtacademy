@@ -2,7 +2,33 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
-## 2026-12-01 · ÖSD PR 1: B1 → Goethe B1 yönlendirmesi (dal `claude/oesd-b1-yonlendirme`)
+## 2026-12-01 · ÖSD B2 Lesen: yeni serbest yazım türü + 20 set (dal `claude/oesd-b2-lesen`, PR #161 açık, birleştirilmedi)
+
+**Durum:** Aufgabe başına 5 set (20 set, 200 madde). Pilot set-1'lerin kabul listeleri onaylandı (Aufgabe 3 olduğu gibi; Aufgabe 4: 8'den Geduld/Nachsicht çıktı (dişil, „um Ihr …“ nötr ister), Entgegenkommen eklendi; 3 „gegen“ ve 4 „dem“ kabul edilmiyor, açıklamada bis + Akk. / ab + Dat.; 5'e stark ve teilweise eklendi). Set 2–5'in Aufgabe 3 ve 4 kabul listeleri öğretmen onayında.
+- **Set 2–5 konuları:** A1 Stau am Gipfel (Alpen), Honig vom Dach (Stadtimkerei), Singen ohne Vorsingen (offene Chöre), Mit Pfote im Unterricht (Schulhunde); A2 Neues aus Stadt und Land, Kurz berichtet, Meldungen der Woche, Aus Kultur und Alltag (je 5 Meldungen); A3 Zu Fuß ins Büro, Mit den Händen sprechen (Gebärdensprache), Wie riecht Geschichte? (Duftmuseum), Abends ins Freibad; A4 Tag der offenen Tür (Sprachschule), Neuer Kursbeginn (VHS), Antwort auf eine Beschwerde (Hotel), Neu in der Bibliothek.
+- **Kesik metinde noktalama (öğretmen düzeltmesi):** set 2–5'te kesik kelimeden sonra gelen nokta/virgül eksikti, cümleler birbirine karışıyordu. Resmî ZB2'deki gibi (çözüm „ie,“; „Fehlende Trennstriche und Satzzeichen werden nicht als Fehler gewertet“) noktalama cevaba eklendi (16 boşluk), yazılması isteğe bağlı; not: „Kesik kenardaki nokta ve virgüller de eksik kısma aittir …“. `check-exams`: sonraki satır büyük harfli bir işlev kelimesiyle başlıyorsa ya da metin bitiyorsa cevap noktalamayla bitmeli.
+- **Yazım notu:** „Gerçek sınav bazı küçük yazım hatalarında daha toleranslıdır.“ eklendi (TR/DE/EN); ÖSD'nin diğer toleransları bilerek uygulanmıyor (öğretmen kararı).
+
+### ÖSD Zertifikat B2 Lesen: format tablosu (onaylı)
+
+Kaynak: ZB2 Modellsatz (2026/08: LV ve tam ZIP), Durchführungsbestimmungen 10/2023. Lesen 90 dk, 4 Aufgabe, 40 madde; her Aufgabe 5 puana çevrilir (toplam 20, geçme 10; 10'un altı = yazılı modülün tamamı geçilmez). Sözlük serbest. Sitede bölüm adı „Aufgabe“ (`partLabel: 'aufgabe'`), süreler tahmini (25/20/20/15).
+
+| Aufgabe | Görev | Madde → puan | Sitede |
+|---|---|---|---|
+| 1 | Uzun gazete makalesi, A/B/C (+ Beispiel 0) | 5 → 5 | `abc`, örnek 0 |
+| 2 | 5 kısa metin, 10 başlık (A–K, J yok); aynı başlık birden fazla metne verilebilir | 5 → 5 | `zuordnung`, `gaps`, `none: false`, `reuseLabels: true` |
+| 3 | Sağ kenarı kesik makale; örnekler a, b, c; her boşluk en fazla 3 harf | 20 → 5 (20–18 = 5, 17–15 = 4, 14–11 = 3, 10–7 = 2, 6–4 = 1) | yeni `luecke` + `margin` düzeni |
+| 4 | Mektupta boşluk, örnek (0); her boşluk tek kelime; anlamca ve dilbilgisi olarak uyan her cevap doğru | 10 → 5 (10–9 = 5, 8–7 = 4 …) | yeni `luecke` |
+
+- **Yazım kuralı (öğretmen kararı, aynen):** büyük-küçük harf ve ß/ss kabul, a/ä, o/ö, u/ü kabul değil. ÖSD'nin resmî listesindeki diğer toleranslar (çift ünsüz, k/ck, ai/ei, v/f, d/t …) otomatik uygulanmıyor; gerekirse `accept` listesine yazılır. Sondaki kısa çizgi isteğe bağlı. Kural ve Enter notu talimatın altında (TR/DE/EN).
+- **Aufgabe 2 notu:** „Aynı başlık birden fazla metne verilebilir; her metin ayrı puanlanır.“ (`reuseLabels`).
+- **Oynatıcı (`js/exam-task.js`):** metin içinde yazma kutusu (`aria-label` „Boşluk n“), Enter bir sonraki boşluğa, son boşlukta „Kontrol et“e (kendisi kontrol etmez); kontrolden sonra kutu yeşil/kırmızı, yanlışın yanında çözüm, sağ sütunda öğrencinin cevabı, diğer kabul edilenler, Türkçe açıklama. Dil değişince yazılanlar kalır. Puan sitede madde sayısı olarak (ör. 17 / 20); ÖSD puan çevirisi gösterilmiyor.
+- **Kontrol (`scripts/check-exams.mjs`):** `luecke` cevap/`accept` boş olamaz, tekrar edemez (aynı kuralla karşılaştırılır), boşluk metinde olmalı; `margin` satırında en fazla bir boşluk ve satır sonunda; harfli örnek yalnızca `margin`'de. Biçim: `docs/sinav-setleri.md`.
+- **Pilot setler (resmî ve sitedeki konular tekrarlanmadı):** A1 „Würfeln statt Wischen“ (Brettspiele bei Erwachsenen; cevaplar a, c, c, a, b); A2 „Meldungen aus dem Alltag“ (Hitze in Schulen, Ehrenamt-Studie, Fahrradreservierung, Tiroler Bergdorf-Prämie, handyfreie Konzerte; D, A, H, K, F); A3 „Ohren statt Augen“ (Hörbücher); A4 „Arbeiten im Stiegenhaus“ (Hausverwaltung). Metinler Avusturya/Almanya/İsviçre kaynaklı gibi işaretli (ÖSD'deki gibi).
+- **ÖSD B2 kartı açık:** Lesen'de pilot setler; Hören, Schreiben, Sprechen „Yakında“. Tanıtım sayfaları: „ÖSD (B1, B2)“ (veriden).
+- **Test:** `tests/exams/oesd-b2.mjs` (Aufgabe 3 ve 4'ün her setinde çözümler ve her alternatif tam puan; yanlış/doğru/boş, büyük harf, ß, umlaut, Enter, dil değişimi, tekrar çöz, Aufgabe 2'de aynı başlık, 390 px açık/koyu), `tests/exams/oesd.mjs`, `next.mjs`, `player.mjs`; `check-exams`, `check-html-escape`, `check-versions`, `build-pages --check`. Sürümler: app.js v62 (main de v61 kullandığı için), exam-task.js v14, exam-task.css v10, examsData.js v32.
+
+## 2026-12-01 · ÖSD PR 1: B1 → Goethe B1 yönlendirmesi (dal `claude/oesd-b1-yonlendirme`, birleştirildi (#159))
 
 ÖSD planı (onaylı): her seviye/bölüm ayrı dal ve PR; sıra B1 yönlendirmesi → B2 → C1 → A2 → A1, her seviyede önce Lesen, sonra Schreiben. Resmî Modellsätze `osd.at`'tan (ortamın izin listesine `osd.at` ve `www.osd.at` eklendi).
 

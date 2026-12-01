@@ -1,0 +1,170 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 3,
+  "set": "set-4",
+  "title": "Wie riecht Geschichte?",
+  "minutes": 20,
+  "context": "Situation: Sie haben eine Kopie des folgenden Zeitungsartikels bekommen. Leider ist der rechte Rand abgeschnitten.",
+  "instructions": "Rekonstruieren Sie den Text, indem Sie die fehlenden Wörter bzw. Wortteile am rechten Rand ergänzen (siehe Beispiele a, b, c). Es gibt für jede Lücke eine Lösung mit maximal 3 Buchstaben.",
+  "groups": [
+    {
+      "layout": "margin",
+      "texts": [
+        {
+          "id": "artikel",
+          "byline": "[aus einer österreichischen Zeitschrift]",
+          "paragraphs": [
+            "Ein Museum für Gerü{{a=che}}",
+            "öffnet in Li{{b=nz}}",
+            "seine Tür{{c=en}}",
+            "Linz. Wie riecht eigentlich ein Bahnh{{1}}",
+            "im Jahr 1900? Diese Frage beantwor{{2}}",
+            "ein neues Museum, das im Her{{3}}",
+            "in der Linzer Altstadt eröffnet wi{{4}}",
+            "In zwölf Räumen können Besucherin{{5}}",
+            "und Besucher an Glasröhren riech{{6}}",
+            "aus denen Düfte aus verschiedenen Epoch{{7}}",
+            "strömen. Dazu gehören frisch gebacken{{8}}",
+            "Brot, Kohle, alte Bücher und sog{{9}}",
+            "der Geruch einer Apothe{{10}}",
+            "Die Düfte wurden von ei{{11}}",
+            "Chemikerin nach historischen Beschreibung{{12}}",
+            "nachgebaut. Das Museum möchte zei{{13}}",
+            "wie stark Gerüche unsere Erinnerung{{14}}",
+            "beeinflussen. Für Schulklass{{15}}",
+            "gibt es eigene Führungen, bei de{{16}}",
+            "die Kinder auch selbst einen Duft misch{{17}}",
+            "dürfen. Der Eintritt kostet für Erwachse{{18}}",
+            "acht Euro, für Kinder ist er frei. Das Mus{{19}}",
+            "ist täglich außer Montag geöff{{20}}"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "of",
+          "explanation": "„ein Bahnh… im Jahr 1900“: der Bahnhof (tren istasyonu), „ein“ ile eril tekil yalın hâl. Eksik olan „of“."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "tet",
+          "explanation": "„Diese Frage beantwor… ein neues Museum“: Nesne başta, özne „ein neues Museum“ tekil: „beantwortet“ (cevaplıyor)."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "bst",
+          "explanation": "„das im Her… … eröffnet wird“: Zaman: „im Herbst“ (sonbaharda). im = in dem, der Herbst eril."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "rd.",
+          "explanation": "„das … eröffnet wi…“: Pasif şimdiki zaman: werden + Partizip II. İlgi zamiri „das“ (= Museum) tekil: „eröffnet wird“, yan cümlede fiil sonda. Nokta de kesik kısımda (yeni cümle başlıyor); yazmasan da yanlış sayılmaz."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "nen",
+          "explanation": "„können Besucherin… und Besucher“: Kadın ve erkek ziyaretçiler, çoğul: die Besucherin → Besucherinnen."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "en,",
+          "explanation": "„können … an Glasröhren riech…“: Modal fiil „können“ + mastar: „riechen“ (koklamak). Virgül de kesik kısımda (cümle virgülle devam ediyor); yazmasan da yanlış sayılmaz."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "en",
+          "explanation": "„aus verschiedenen Epoch…“: „aus“ Dativ ister, „verschiedenen“ çoğul: die Epoche → aus verschiedenen Epochen."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "es",
+          "explanation": "„frisch gebacken… Brot“: das Brot nötr, artikelsiz Nominativ: sıfat -es alır: „frisch gebackenes Brot“."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "ar",
+          "explanation": "„und sog… der Geruch einer Apotheke“: Şaşırtıcı bir örnek: „sogar“ (hatta)."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "ke.",
+          "explanation": "„einer Apothe…“: Genitiv: die Apotheke (eczane) → „einer Apotheke“. Eksik olan „ke“. Nokta de kesik kısımda (yeni cümle başlıyor); yazmasan da yanlış sayılmaz."
+        },
+        {
+          "number": 11,
+          "type": "luecke",
+          "answer": "ner",
+          "explanation": "„von ei… Chemikerin“: „von“ Dativ ister; die Chemikerin dişil: „von einer Chemikerin“ (pasifte eylemi yapan)."
+        },
+        {
+          "number": 12,
+          "type": "luecke",
+          "answer": "en",
+          "explanation": "„nach historischen Beschreibung…“: „nach“ Dativ ister, „historischen“ çoğul: die Beschreibung → Beschreibungen."
+        },
+        {
+          "number": 13,
+          "type": "luecke",
+          "answer": "gen,",
+          "explanation": "„möchte zei…“: Modal fiil „möchte“ + mastar: „zeigen“ (göstermek). Virgül de kesik kısımda (cümle virgülle devam ediyor); yazmasan da yanlış sayılmaz."
+        },
+        {
+          "number": 14,
+          "type": "luecke",
+          "answer": "en",
+          "explanation": "„unsere Erinnerung… beeinflussen“: „unsere“ çoğul Akkusativ: die Erinnerung → „unsere Erinnerungen“ (anılarımız)."
+        },
+        {
+          "number": 15,
+          "type": "luecke",
+          "answer": "en",
+          "explanation": "„Für Schulklass… gibt es eigene Führungen“: „für“ Akkusativ ister; artikelsiz çoğul: die Schulklasse → „für Schulklassen“."
+        },
+        {
+          "number": 16,
+          "type": "luecke",
+          "answer": "nen",
+          "explanation": "„Führungen, bei de… die Kinder …“: İlgi cümlesi: „bei“ Dativ ister, öncül „Führungen“ çoğul → İlgi zamiri „denen“."
+        },
+        {
+          "number": 17,
+          "type": "luecke",
+          "answer": "en",
+          "explanation": "„einen Duft misch… dürfen“: Modal fiil „dürfen“ + mastar „mischen“ (karıştırmak); yan cümlede mastar modal fiilden önce."
+        },
+        {
+          "number": 18,
+          "type": "luecke",
+          "answer": "ne",
+          "explanation": "„für Erwachse…“: İsimleşmiş sıfat: der/die Erwachsene; artikelsiz çoğul Akkusativ: „für Erwachsene“."
+        },
+        {
+          "number": 19,
+          "type": "luecke",
+          "answer": "eum",
+          "explanation": "„Das Mus… ist … geöffnet“: das Museum (müze), cümlenin öznesi. Satırda „Mus“ var; eksik „eum“."
+        },
+        {
+          "number": 20,
+          "type": "luecke",
+          "answer": "net.",
+          "explanation": "„ist … geöff…“: Durum pasifi: sein + Partizip II: öffnen → „geöffnet“ (açık). Nokta de kesik kısımda (yeni cümle başlıyor); yazmasan da yanlış sayılmaz."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 4,
+  "set": "set-4",
+  "title": "Antwort auf eine Beschwerde",
+  "minutes": 15,
+  "context": "Situation: Im folgenden Antwortschreiben eines Hotels fehlen einige Wörter.",
+  "instructions": "Lesen Sie den Text und ergänzen Sie die fehlenden Wörter (1 – 10). Die Lösungen müssen sinngemäß passen und grammatikalisch korrekt sein. Es gibt für jede Lücke eine Lösung mit einem Wort. Keine Lücke darf leer bleiben.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "brief",
+          "title": "Ihr Aufenthalt im Hotel Seeblick",
+          "paragraphs": [
+            "Sehr geehrter Herr Yılmaz,",
+            "vielen Dank {{0=für}} Ihre E-Mail vom 12. August. Es tut uns sehr leid, dass Ihr Aufenthalt in unserem Hotel nicht {{1}} Erwartungen entsprochen hat.",
+            "Sie haben völlig recht: Das Zimmer hätte bei Ihrer Ankunft sauber {{2}} müssen. Wir haben {{3}} unserem Reinigungsteam gesprochen und die Abläufe so geändert, {{4}} so etwas nicht wieder vorkommt.",
+            "Auch der Lärm der Baustelle neben dem Hotel war für Sie {{5}} unangenehm. Leider hatten wir {{6}} keinen Einfluss, aber wir hätten Sie vor Ihrer Buchung darüber informieren {{7}}.",
+            "Als kleine Entschuldigung möchten wir Ihnen {{8}} Gutschein für zwei Übernachtungen schenken, den Sie bis Ende nächsten Jahres einlösen {{9}}. Wir würden uns freuen, Sie {{10}} bei uns begrüßen zu dürfen.",
+            "Mit freundlichen Grüßen",
+            "Sabine Moser",
+            "Hotel Seeblick, Gmunden"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "Ihren",
+          "accept": [
+            "den"
+          ],
+          "explanation": "„nicht … Erwartungen entsprochen hat“: „entsprechen“ Dativ ister; die Erwartungen çoğul Dativ: „Ihren Erwartungen“ (beklentilerinize). „den Erwartungen“ da doğru."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "sein",
+          "explanation": "„Das Zimmer hätte … sauber … müssen“: Konjunktiv II geçmiş + modal fiil: hätte + mastar + müssen. „sauber sein“ (temiz olmak) → „hätte sauber sein müssen“ (temiz olması gerekirdi)."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "mit",
+          "explanation": "„Wir haben … unserem Reinigungsteam gesprochen“: „mit jemandem sprechen“ (biriyle konuşmak), „mit“ Dativ: unserem Team."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "dass",
+          "explanation": "„die Abläufe so geändert, … so etwas nicht wieder vorkommt“: Kalıp „so …, dass“ (öyle ki, … -sın diye); fiil „vorkommt“ sonda."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "sehr",
+          "accept": [
+            "sicher",
+            "sicherlich",
+            "natürlich",
+            "besonders"
+          ],
+          "explanation": "„war für Sie … unangenehm“: Sıfat „unangenehm“u güçlendiren ya da yorumlayan bir zarf: „sehr“ (çok). „besonders“, „sicher“, „sicherlich“, „natürlich“ da anlamca uygun."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "darauf",
+          "explanation": "„Leider hatten wir … keinen Einfluss“: Kalıp „Einfluss auf etwas haben“; önceki cümledeki şantiyeye geri dönen zamir-zarf: „darauf“ (buna)."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "sollen",
+          "accept": [
+            "müssen"
+          ],
+          "explanation": "„wir hätten Sie … darüber informieren …“: Konjunktiv II geçmiş + modal fiil: „hätten … informieren sollen“ (bilgilendirmemiz gerekirdi). „müssen“ da doğru."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "einen",
+          "explanation": "„möchten wir Ihnen … Gutschein … schenken“: der Gutschein eril, Akkusativ nesne, ilk kez söz ediliyor: belirsiz artikel „einen“."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "können",
+          "explanation": "„den Sie bis Ende nächsten Jahres einlösen …“: İlgi cümlesinde modal fiil sonda: „einlösen können“ (kullanabileceğiniz)."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "wieder",
+          "accept": [
+            "erneut",
+            "bald"
+          ],
+          "explanation": "„Sie … bei uns begrüßen zu dürfen“: Misafir daha önce otelde kaldı, bu yüzden „wieder“ (tekrar). „erneut“ (yeniden) ve „bald“ (yakında) da uygun."
+        }
+      ]
+    }
+  ]
+}

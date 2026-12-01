@@ -1,0 +1,197 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-3",
+  "title": "Kurz berichtet",
+  "minutes": 20,
+  "reuseLabels": true,
+  "instructions": "Lesen Sie die 10 Überschriften und die 5 Texte. Suchen Sie dann zu jedem Text (1 – 5) die passende Überschrift (A – K). Pro Text gibt es nur eine richtige Lösung.",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "text-1",
+          "title": "Text 1",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Jeden ersten Mittwoch im Monat zeigt ein Linzer Kino ab sofort um 10 Uhr vormittags einen aktuellen Film für Seniorinnen und Senioren. Die Karte kostet sechs Euro, Kaffee und Kuchen sind im Preis inbegriffen. Der Saal ist heller beleuchtet als sonst, und die Lautstärke ist etwas niedriger eingestellt. Bei der ersten Vorstellung waren alle 120 Plätze besetzt, viele Gäste kamen in kleinen Gruppen aus Pensionistenklubs."
+          ]
+        },
+        {
+          "id": "text-2",
+          "title": "Text 2",
+          "byline": "[aus einem deutschen Magazin]",
+          "paragraphs": [
+            "Bei extremer Hitze verschickt der Deutsche Wetterdienst künftig auch Warnungen per Push-Nachricht. Wer die kostenlose App installiert, wird informiert, sobald in seinem Landkreis Temperaturen über 32 Grad erwartet werden. Die Nachricht enthält auch Tipps, zum Beispiel, wie man die Wohnung kühl hält oder wann man besser im Haus bleibt. Bisher gab es solche Warnungen nur für Sturm und Gewitter."
+          ]
+        },
+        {
+          "id": "text-3",
+          "title": "Text 3",
+          "byline": "[aus einer Schweizer Zeitung]",
+          "paragraphs": [
+            "Wer im Restaurant seinen Teller nicht leer isst, kann die Reste in vielen Berner Lokalen jetzt ganz selbstverständlich mitnehmen. 60 Restaurants beteiligen sich an der Aktion und stellen dafür wiederverwendbare Boxen zur Verfügung, die man beim nächsten Besuch zurückbringt. Ziel ist es, weniger Lebensmittel wegzuwerfen. Laut den Wirten hatten sich viele Gäste bisher geschämt, nach einer Box zu fragen."
+          ]
+        },
+        {
+          "id": "text-4",
+          "title": "Text 4",
+          "byline": "[aus einer österreichischen Zeitschrift]",
+          "paragraphs": [
+            "Die theoretische Führerscheinprüfung findet in Österreich ab dem nächsten Jahr nur noch am Tablet statt. Die Fragen werden auf dem Bildschirm angezeigt, manche auch als kurze Videos von Verkehrssituationen. Die Prüfung kann in mehreren Sprachen abgelegt werden, darunter Türkisch, Englisch und Bosnisch/Kroatisch/Serbisch. Die bisherigen Prüfungsbögen aus Papier werden nicht mehr verwendet."
+          ]
+        },
+        {
+          "id": "text-5",
+          "title": "Text 5",
+          "byline": "[aus einer deutschen Zeitung]",
+          "paragraphs": [
+            "Brot und Brötchen vom Vortag verkauft eine Leipziger Bäckerei-Kette jetzt in allen Filialen zum halben Preis. Die Ware liegt in einem eigenen Regal und ist deutlich gekennzeichnet. Die Bäckerei will damit verhindern, dass am Abend große Mengen in den Müll wandern. Was trotzdem übrig bleibt, holt eine Tafel ab und gibt es an bedürftige Menschen weiter."
+          ]
+        },
+        {
+          "id": "h-a",
+          "label": "A",
+          "paragraphs": [
+            "Der Sommer wird immer heißer"
+          ]
+        },
+        {
+          "id": "h-b",
+          "label": "B",
+          "paragraphs": [
+            "Kino am Vormittag für ältere Menschen"
+          ]
+        },
+        {
+          "id": "h-c",
+          "label": "C",
+          "paragraphs": [
+            "Bäcker finden keine Lehrlinge"
+          ]
+        },
+        {
+          "id": "h-d",
+          "label": "D",
+          "paragraphs": [
+            "Reste zum Mitnehmen: Restaurants gegen Verschwendung"
+          ]
+        },
+        {
+          "id": "h-e",
+          "label": "E",
+          "paragraphs": [
+            "Immer weniger Menschen gehen ins Kino"
+          ]
+        },
+        {
+          "id": "h-f",
+          "label": "F",
+          "paragraphs": [
+            "Theorieprüfung künftig am Bildschirm"
+          ]
+        },
+        {
+          "id": "h-g",
+          "label": "G",
+          "paragraphs": [
+            "Brot von gestern zum halben Preis"
+          ]
+        },
+        {
+          "id": "h-h",
+          "label": "H",
+          "paragraphs": [
+            "Restaurants verkleinern ihre Portionen"
+          ]
+        },
+        {
+          "id": "h-i",
+          "label": "I",
+          "paragraphs": [
+            "Hitzewarnung direkt aufs Handy"
+          ]
+        },
+        {
+          "id": "h-k",
+          "label": "K",
+          "paragraphs": [
+            "Weniger junge Menschen machen den Führerschein"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Text 1",
+          "answer": "B",
+          "evidence": [
+            {
+              "text": "text-1",
+              "quote": "um 10 Uhr vormittags einen aktuellen Film für Seniorinnen und Senioren"
+            }
+          ],
+          "explanation": "Bir sinema her ayın ilk çarşambası sabah 10'da yaşlılar için film gösteriyor: B. E tuzak: Sinemaya giden insanların azaldığı söylenmiyor; tersine ilk gösterimde 120 yerin hepsi dolu."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Text 2",
+          "answer": "I",
+          "evidence": [
+            {
+              "text": "text-2",
+              "quote": "verschickt der Deutsche Wetterdienst künftig auch Warnungen per Push-Nachricht"
+            }
+          ],
+          "explanation": "Meteoroloji servisi aşırı sıcakta artık uygulamadan uyarı gönderiyor: I („Hitzewarnung direkt aufs Handy“). A tuzak: Yazların daha da ısındığına dair bir ifade yok; haber yeni uyarı hizmetiyle ilgili."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Text 3",
+          "answer": "D",
+          "evidence": [
+            {
+              "text": "text-3",
+              "quote": "kann die Reste in vielen Berner Lokalen jetzt ganz selbstverständlich mitnehmen"
+            }
+          ],
+          "explanation": "Bern'deki restoranlarda artık artan yemek kutuyla eve götürülebiliyor, amaç israfı azaltmak: D. H tuzak: Porsiyonların küçültülmesinden söz edilmiyor; tabağı bitiremeyen kalanı götürüyor."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Text 4",
+          "answer": "F",
+          "evidence": [
+            {
+              "text": "text-4",
+              "quote": "nur noch am Tablet statt"
+            }
+          ],
+          "explanation": "Sürücü belgesinin teori sınavı artık sadece tablette yapılacak: F. K tuzak: Gençlerin daha az ehliyet aldığına dair bir bilgi yok; metin sınavın biçimini anlatıyor."
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Text 5",
+          "answer": "G",
+          "evidence": [
+            {
+              "text": "text-5",
+              "quote": "zum halben Preis"
+            }
+          ],
+          "explanation": "Bir fırın zinciri dünkü ekmeği yarı fiyatına satıyor: G. C tuzak: Fırıncıların çırak bulamaması metinde yok; konu ekmeğin çöpe gitmemesi."
+        }
+      ]
+    }
+  ]
+}

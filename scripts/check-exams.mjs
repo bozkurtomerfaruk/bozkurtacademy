@@ -19,14 +19,23 @@ const TYPES = {
   // TestDaF digital Aufgabe 7: the wrong sentences of a summary (answer is a list); Aufgabe 2: position of a paragraph.
   fehlerauswahl: question => Object.keys(question.options || {}),
   reihenfolge: question => (Array.isArray(question.options) ? question.options : []).map(String),
+  // ÖSD B2 Aufgabe 3 and 4: a typed word or word part; "answer" is shown as the solution, "accept" lists further right answers.
+  luecke: question => [question.answer, ...(Array.isArray(question.accept) ? question.accept : [])],
   zuordnung: (question, group) => [...group.texts.filter(text => text.label).map(text => text.label), ...(group.none === false ? [] : [group.none || '0'])]
 };
 const errors = [];
-const words = value => String(value).replace(/\{\{\d+\}\}/g, ' ').replace(/\{\{0=|\}\}/g, ' ').split(/\s+/).filter(Boolean).length;
+const words = value => String(value).replace(/\{\{\d+\}\}/g, ' ').replace(/\{\{[0a-z]=|\}\}/g, ' ').split(/\s+/).filter(Boolean).length;
+// Same comparison as js/exam-task.js (ÖSD spelling rule): case and ß/ss do not count, umlauts do; a final hyphen is optional.
+const fillKey = value => String(value ?? '').trim().replace(/\s+/g, ' ').toLocaleLowerCase('de').replace(/ß/g, 'ss').replace(/[.,;:!?]+$/, '').replace(/-$/, '');
 // Searchable pieces of a text: plain paragraphs and the cells of { rows } tables, keyed by position.
 const pieces = text => (text.paragraphs || []).flatMap((p, i) => typeof p === 'string' ? [{ key: `${i}`, value: p }]
   : Array.isArray(p?.rows) ? p.rows.flatMap((row, r) => row.map((cell, c) => ({ key: `${i}:${r}:${c}`, value: cell }))) : []);
 let sets = 0, questions = 0, writings = 0;
+// Capitalised words that start a sentence but are not nouns (articles, pronouns, conjunctions, adverbs, prepositions).
+const SENTENCE_START = new Set(('Der Die Das Den Dem Des Ein Eine Einen Einem Einer Ich Du Er Sie Es Wir Ihr Man Viele Manche Andere Alle Einige ' +
+  'Wer Was Wie Wo Wann Warum Als Wenn Weil Ob Dass Aber Und Oder Doch Denn Auch Damit Dafür Dazu Davon Dabei Deshalb Daher Außerdem ' +
+  'Zudem Trotzdem Allerdings Jedoch Nun Jetzt Heute Bisher Seit Ab In Im Am An Auf Für Mit Bei Nach Vor Von Laut Zu Um Unter Über ' +
+  'Bis Durch Gegen Ohne Während Diese Dieser Dieses Jede Jeder Jedes Sein Seine Ihre Unser Unsere Besonders Immer Schon Noch Dort Hier So').split(' '));
 // telc C1 model answers reach different conclusions (teacher's decision): at least two for, two against, one conditional.
 const telcC1Stances = [];
 // TestDaF digital Aufgabe 1 model answers too (teacher's decision): at least two for, two against, one conditional.
@@ -423,6 +432,7 @@ for (const exam of data.exams) for (const level of exam.levels || []) for (const
       // "instructions" is optional there (Goethe B1 Teil 2 has only the task line).
       if (section.id === 'schreiben') { if (set.kind === 'form') checkForm(set, fail); else checkWriting(set, fail); writings++; continue; }
       if (!set.instructions) fail('"instructions" missing');
+      if (set.reuseLabels !== undefined && set.reuseLabels !== true) fail('"reuseLabels" must be true or left out');
       if (!Array.isArray(set.groups) || !set.groups.length) { fail('"groups" missing'); continue; }
 
       const numbers = [];
@@ -440,6 +450,26 @@ for (const exam of data.exams) for (const level of exam.levels || []) for (const
           const valid = p => (typeof p === 'string' && p.trim()) || (p && typeof p === 'object' && ((typeof p.heading === 'string' && p.heading.trim()) || cells(p.rows)));
           if (!Array.isArray(text.paragraphs) || !text.paragraphs.some(p => typeof p === 'string' || p?.rows) || !text.paragraphs.every(valid)) fail(`${where}: text ${text.id} needs paragraphs (text, { heading } or { rows: [[…, …]] })`);
         }
+        // "margin" (ÖSD B2 Aufgabe 3): one line per paragraph; a gap, if any, ends the line; lettered examples {{a=…}} only here.
+        const lines = (group.texts || []).flatMap(text => (text.paragraphs || []).filter(p => typeof p === 'string'));
+        if (group.layout === 'margin') {
+          for (const line of lines) {
+            const marks = line.match(/\{\{[^}]*\}\}/g) || [];
+            if (marks.length > 1 || (marks.length === 1 && !/\{\{(\d+|[a-z]=[^}]+)\}\}$/.test(line))) fail(`${where}: a margin line has at most one gap, at its end: "${line}"`);
+          }
+          // A cut-off line ends inside a word; punctuation right after that word belongs to the missing part, i.e. to the
+          // answer (ZB2 Modellsatz: solution "ie,"). When the next line starts a new sentence (a capitalised function word)
+          // or the text ends, the answer must end with . ! ? : or ; (commas inside a sentence are checked by hand).
+          lines.forEach((line, i) => {
+            // {{7}} (answer in the question) or a filled example {{a=ro:}}
+            const gap = line.match(/\{\{(\d+|[a-z])(?:=([^}]+))?\}\}$/);
+            if (!gap) return;
+            const answer = gap[2] ?? String((group.questions || []).find(q => String(q.number) === gap[1])?.answer || '');
+            const next = lines[i + 1];
+            const first = next === undefined ? '' : next.split(/\s+/)[0];
+            if ((next === undefined || SENTENCE_START.has(first)) && !/[.!?:;]$/.test(answer)) fail(`${where}: gap ${gap[1]}: ${next === undefined ? 'the text ends' : `"${first}" starts a new sentence`} – the answer "${answer}" must end with a full stop (punctuation after the cut word belongs to the answer)`);
+          });
+        } else if (lines.some(line => /\{\{[a-z]=/.test(line))) fail(`${where}: lettered example gaps {{a=…}} belong to the "margin" layout`);
         if (group.none !== undefined && group.none !== false && (typeof group.none !== 'string' || !group.none.trim() || group.texts.some(text => text.label === group.none))) fail(`${where}: "none" must be false or a short label that is not an ad label`);
         // Gaps {{10}} (Goethe B2 Teil 2): every gap belongs to exactly one question of the group and vice versa.
         const gaps = group.texts.flatMap(text => pieces(text).flatMap(piece => [...piece.value.matchAll(/\{\{(\d+)\}\}/g)].map(m => Number(m[1]))));
@@ -465,12 +495,21 @@ for (const exam of data.exams) for (const level of exam.levels || []) for (const
             if (!Array.isArray(question.answer) || question.answer.length !== 3 || new Set(question.answer).size !== 3) fail(`${label}: answer must list three different wrong sentences`);
             if ((question.breaks || []).some(key => !keys.includes(key))) fail(`${label}: breaks must be sentence letters`);
           }
+          if (question.type === 'luecke') {
+            const list = TYPES.luecke(question);
+            if (!list.every(value => typeof value === 'string' && value.trim() && value === value.trim() && value.length <= 40)) fail(`${label}: answer and accept must be non-empty words (at most 40 characters)`);
+            if (new Set(list.map(fillKey)).size !== list.length) fail(`${label}: accept repeats an answer (case and ß/ss do not count)`);
+            if (question.accept !== undefined && !Array.isArray(question.accept)) fail(`${label}: accept must be a list`);
+            const gap = group.texts.some(text => pieces(text).some(piece => piece.value.includes(`{{${question.number}}}`)));
+            if (!question.example && !gap) fail(`${label}: no gap {{${question.number}}} in the text`);
+          }
           if (question.type === 'reihenfolge' && !(Array.isArray(question.options) && question.options.length >= 3)) fail(`${label}: positions must be a list of at least three numbers`);
           if (![].concat(question.answer).every(value => TYPES[question.type](question, group).includes(value))) fail(`${label}: answer ${JSON.stringify(question.answer)} is not an option`);
           if (!question.explanation || question.explanation.length < 40) fail(`${label}: explanation missing or too short`);
-          if (!question.example) [].concat(question.answer).forEach(value => { answers[value] = (answers[value] || 0) + 1; });
+          if (!question.example && question.type !== 'luecke') [].concat(question.answer).forEach(value => { answers[value] = (answers[value] || 0) + 1; });
           const evidence = question.evidence || [];
-          if (!evidence.length && !(question.type === 'zuordnung' && question.answer === (group.none || '0'))) fail(`${label}: evidence missing`);
+          // A typed gap is its own evidence: the explanation names the word and its trigger.
+          if (!evidence.length && question.type !== 'luecke' && !(question.type === 'zuordnung' && question.answer === (group.none || '0'))) fail(`${label}: evidence missing`);
           for (const item of evidence) {
             const text = group.texts.find(entry => entry.id === item.text);
             if (!text) { fail(`${label}: evidence points to unknown text ${item.text}`); continue; }

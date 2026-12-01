@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-5",
+  "title": "Mit Pfote im Unterricht",
+  "minutes": 25,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A oder B oder C) markieren. Für jede Aufgabe (1 – 5) gibt es nur eine richtige Lösung (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Mit Pfote im Unterricht",
+          "byline": "Schulhunde sollen das Lernen erleichtern · [aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Wenn Frieda morgens um acht das Klassenzimmer betritt, wird es in der 3b einer Linzer Mittelschule sofort ruhiger. Frieda ist eine sechsjährige Labradorhündin und begleitet ihre Besitzerin, die Deutschlehrerin Claudia Ebner, zweimal pro Woche in den Unterricht. Schulhunde wie sie gibt es in Österreich mittlerweile an mehreren hundert Schulen.",
+            {
+              "heading": "Ruhe im Klassenzimmer"
+            },
+            "Lehrkräfte berichten, dass sich das Klima in der Klasse verändert, wenn ein Hund anwesend ist. „Die Kinder wissen, dass Frieda keinen Lärm mag. Also achten sie selbst darauf, leise zu sein“, erzählt Ebner. Schüchterne Kinder lesen dem Hund manchmal leichter vor als der ganzen Klasse, und wer Frieda Wasser geben oder mit ihr in der Pause spazieren gehen darf, übernimmt Verantwortung.",
+            "Damit ein Hund in die Schule darf, müssen allerdings strenge Voraussetzungen erfüllt sein. Das Tier muss eine Prüfung ablegen, in der getestet wird, ob es auch bei Lärm und Gedränge gelassen bleibt. Auch die Lehrerin oder der Lehrer besucht eine Ausbildung. Vor dem ersten Schultag des Hundes müssen außerdem die Schulleitung und die Eltern zustimmen, und es wird geklärt, ob Kinder in der Klasse an einer Tierhaarallergie leiden.",
+            {
+              "heading": "Nicht alle sind begeistert"
+            },
+            "Kritische Stimmen kommen vor allem von Eltern, deren Kinder Angst vor Hunden haben. Hier setzen viele Schulen auf langsame Gewöhnung: Zuerst sieht das Kind den Hund nur aus der Ferne, später darf es ihn streicheln. Gezwungen wird niemand. Tierschützer weisen außerdem darauf hin, dass der Schulalltag für einen Hund anstrengend ist. Ein Schulhund sollte deshalb höchstens zwei- bis dreimal pro Woche und nie länger als einige Stunden in der Klasse sein.",
+            "Wissenschaftlich ist die Wirkung von Schulhunden noch nicht vollständig untersucht. Erste Studien deuten jedoch darauf hin, dass Kinder in Anwesenheit eines Hundes weniger gestresst sind und sich länger konzentrieren können. Für Claudia Ebner zählt aber vor allem das, was sie jede Woche beobachtet: „Seit Frieda da ist, kommen manche Kinder lieber in die Schule.“"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "Frieda",
+          "options": {
+            "a": "ist seit sechs Jahren an der Schule.",
+            "b": "kommt regelmäßig mit ihrer Besitzerin in den Unterricht.",
+            "c": "gehört der Schule."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "begleitet ihre Besitzerin"
+            }
+          ],
+          "explanation": "Örnek: Frieda haftada iki kez sahibi olan öğretmenle derse geliyor: b. a tuzak: Frieda altı yaşında, altı yıldır okulda değil. c yanlış: Köpek okulun değil, Claudia Ebner'in."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Wenn Frieda in der Klasse ist,",
+          "options": {
+            "a": "sorgen die Kinder selbst für Ruhe.",
+            "b": "lesen alle Kinder dem Hund vor.",
+            "c": "müssen die Kinder sie füttern."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Also achten sie selbst darauf, leise zu sein"
+            }
+          ],
+          "explanation": "Çocuklar Frieda'nın gürültüyü sevmediğini bildikleri için kendileri sessiz olmaya dikkat ediyor: a. Köpeğe yalnızca bazı utangaç çocuklar „manchmal“ kitap okuyor, hepsi değil (b). Su vermek ya da gezdirmek bir izin/sorumluluk, zorunluluk değil (c)."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Bevor ein Hund in die Schule darf,",
+          "options": {
+            "a": "muss nur die Lehrkraft eine Prüfung machen.",
+            "b": "müssen auch die Eltern einverstanden sein.",
+            "c": "dürfen keine Kinder mit Allergie in der Klasse sein."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "die Schulleitung und die Eltern zustimmen"
+            }
+          ],
+          "explanation": "Köpek okula gelmeden önce okul yönetimi ve veliler onay vermeli („zustimmen“): b. a yanlış: Sınava köpek giriyor, öğretmen bir eğitim alıyor. c fazla kesin: Alerji olup olmadığı yalnızca „geklärt“, yani kontrol ediliyor."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "Kinder, die Angst vor Hunden haben,",
+          "options": {
+            "a": "müssen den Hund gleich am ersten Tag streicheln.",
+            "b": "dürfen nicht in eine Klasse mit Hund.",
+            "c": "können sich langsam an das Tier gewöhnen."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Hier setzen viele Schulen auf langsame Gewöhnung"
+            }
+          ],
+          "explanation": "Okullar korkan çocuklar için yavaş alışmayı tercih ediyor: önce uzaktan görmek, sonra sevmek: c. a ters: „Gezwungen wird niemand“, kimse zorlanmıyor. Bu çocukların sınıftan çıkarıldığı (b) söylenmiyor."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "Tierschützer meinen, dass",
+          "options": {
+            "a": "Hunde nicht jeden Tag in die Schule gehen sollten.",
+            "b": "Schulhunde verboten werden sollten.",
+            "c": "der Schulalltag für die Kinder zu anstrengend ist."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "höchstens zwei- bis dreimal pro Woche"
+            }
+          ],
+          "explanation": "Hayvanseverlere göre okul günü köpek için yorucu; bu yüzden köpek haftada en fazla iki-üç kez sınıfta olmalı: a. Yasak (b) istenmiyor. c tuzak: Yorucu olan çocuklar için değil, köpek için („für einen Hund anstrengend“)."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Über die Wirkung von Schulhunden",
+          "options": {
+            "a": "gibt es bereits viele eindeutige Studien.",
+            "b": "weiß man noch nicht alles.",
+            "c": "sagen Studien, dass Kinder mehr gestresst sind."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "noch nicht vollständig untersucht"
+            }
+          ],
+          "explanation": "Etkisi bilimsel olarak „noch nicht vollständig untersucht“, yani henüz her şey bilinmiyor: b. a ters: Sadece ilk çalışmalar var. c ters: Bu çalışmalara göre çocuklar köpek varken daha az stresli."
+        }
+      ]
+    }
+  ]
+}

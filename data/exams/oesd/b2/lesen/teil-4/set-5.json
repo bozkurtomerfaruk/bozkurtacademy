@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 4,
+  "set": "set-5",
+  "title": "Neu in der Bibliothek",
+  "minutes": 15,
+  "context": "Situation: Im folgenden Schreiben einer Stadtbibliothek fehlen einige Wörter.",
+  "instructions": "Lesen Sie den Text und ergänzen Sie die fehlenden Wörter (1 – 10). Die Lösungen müssen sinngemäß passen und grammatikalisch korrekt sein. Es gibt für jede Lücke eine Lösung mit einem Wort. Keine Lücke darf leer bleiben.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "brief",
+          "title": "Ausleihen ohne Warteschlange",
+          "paragraphs": [
+            "Liebe Leserinnen und Leser,",
+            "ab 1. September {{0=können}} Sie Bücher und Filme in der Stadtbibliothek selbst ausleihen und zurückgeben. Dafür haben wir an {{1}} Standorten neue Geräte aufgestellt. Sie brauchen dazu nur Ihren Bibliotheksausweis {{2}} Ihre PIN. {{3}} Sie noch keine PIN haben, erhalten Sie diese an der Information.",
+            "Die Geräte sind einfach zu bedienen: Sie legen die Bücher {{4}} die Fläche vor dem Bildschirm, und das Gerät erkennt sie automatisch. Selbstverständlich hilft Ihnen unser Personal {{5}}, wenn Sie Fragen haben.",
+            "Durch das neue System haben unsere Mitarbeiterinnen und Mitarbeiter mehr Zeit {{6}} Beratung und Veranstaltungen. Außerdem verlängern {{7}} die Öffnungszeiten: Die Bibliothek ist {{8}} auch am Samstagnachmittag bis 17 Uhr geöffnet.",
+            "Weitere Informationen finden Sie auf unserer Website {{9}} in einem Faltblatt, das an der Information {{10}}.",
+            "Wir freuen uns auf Ihren Besuch!",
+            "Ihr Team der Stadtbibliothek"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "allen",
+          "accept": [
+            "unseren"
+          ],
+          "explanation": "„an … Standorten“: „an“ + Dativ çoğul: die Standorte → „an allen Standorten“ (bütün şubelerde). „an unseren Standorten“ da doğru."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "und",
+          "explanation": "„nur Ihren Bibliotheksausweis … Ihre PIN“: İki gereken şeyi bağlayan bağlaç: „und“."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "Falls",
+          "accept": [
+            "Wenn",
+            "Sofern"
+          ],
+          "explanation": "„… Sie noch keine PIN haben, erhalten Sie …“: Fiil „haben“ sonda, yan cümle; ana cümle fiille başlıyor („erhalten Sie“). Anlam koşul: „Falls“ (eğer). „Wenn“ ve „Sofern“ da doğru."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "auf",
+          "explanation": "„Sie legen die Bücher … die Fläche“: Yön bildiren „legen“ + „auf“ + Akkusativ: „auf die Fläche“ (yüzeyin üzerine)."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "gerne",
+          "accept": [
+            "gern",
+            "weiterhin",
+            "jederzeit"
+          ],
+          "explanation": "„hilft Ihnen unser Personal …“: Cümle tamam, boşluk bir zarf istiyor: „gerne“ (memnuniyetle). „gern“, „weiterhin“ (eskisi gibi) ve „jederzeit“ (her zaman) da uygun."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "für",
+          "explanation": "„mehr Zeit … Beratung und Veranstaltungen“: „Zeit für etwas haben“ (bir şeye vakti olmak), „für“ + Akkusativ."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "wir",
+          "explanation": "„Außerdem verlängern … die Öffnungszeiten“: Fiil „verlängern“ ikinci sırada, özne eksik; mektubu yazan kütüphane: „wir“."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "nun",
+          "accept": [
+            "jetzt",
+            "künftig"
+          ],
+          "explanation": "„Die Bibliothek ist … auch am Samstagnachmittag … geöffnet“: Yeni durumu bildiren zaman zarfı: „nun“ (artık). „jetzt“ ve „künftig“ (bundan sonra) da doğru."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "oder",
+          "accept": [
+            "und"
+          ],
+          "explanation": "„auf unserer Website … in einem Faltblatt“: İki bilgi kaynağını bağlayan bağlaç: „oder“ (ya da). „und“ da anlamca uygun."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "ausliegt",
+          "accept": [
+            "bereitliegt",
+            "liegt"
+          ],
+          "explanation": "„in einem Faltblatt, das an der Information …“: İlgi cümlesi, fiil sonda; broşür bilgilendirme masasında duruyor: „ausliegt“ (sergileniyor, alınabilir). „bereitliegt“ ve „liegt“ da uygun."
+        }
+      ]
+    }
+  ]
+}

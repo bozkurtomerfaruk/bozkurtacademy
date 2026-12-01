@@ -1,0 +1,148 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-2",
+  "title": "Stau am Gipfel",
+  "minutes": 25,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A oder B oder C) markieren. Für jede Aufgabe (1 – 5) gibt es nur eine richtige Lösung (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Stau am Gipfel",
+          "byline": "Warum es in den Alpen immer enger wird · [aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Wer an einem schönen Samstag im August auf einen der bekannten Gipfel in den österreichischen Alpen steigt, ist selten allein. Auf beliebten Routen bilden sich an engen Stellen Warteschlangen, und auf den Parkplätzen im Tal stehen die Autos schon um sieben Uhr früh dicht an dicht. Der Alpenverein schätzt, dass sich die Zahl der Bergwanderinnen und Bergwanderer in den letzten fünfzehn Jahren fast verdoppelt hat.",
+            {
+              "heading": "Die Bilder machen Lust"
+            },
+            "Eine wichtige Rolle spielen dabei soziale Medien. „Früher hat man von einem schönen Platz durch Freunde erfahren, heute sieht man ihn tausendfach im Netz“, sagt der Bergführer Thomas Brugger aus dem Zillertal. Fotos von Sonnenaufgängen über Bergseen lockten auch Menschen an, die kaum Erfahrung im Gebirge hätten. Viele unterschätzten, wie lange ein Abstieg dauere oder wie schnell das Wetter umschlagen könne.",
+            "Die Folgen spüren vor allem die Bergrettung und die Hüttenwirte. Die Zahl der Einsätze ist deutlich gestiegen, und häufig werden die Retterinnen und Retter nicht wegen Verletzungen gerufen, sondern weil Wanderer erschöpft sind oder sich verirrt haben. „Manche rufen schon an, wenn sie den Weg nicht mehr sicher finden – das ist im Grunde richtig, aber es zeigt, wie schlecht viele vorbereitet sind“, berichtet eine Sprecherin der Bergrettung.",
+            {
+              "heading": "Hütten am Limit"
+            },
+            "Auch auf den Hütten wird es eng. Die Hüttenwirtin Maria Kofler, die seit zwanzig Jahren eine Hütte auf 2200 Metern führt, freut sich zwar über die vielen Gäste, sieht aber auch Probleme: Wasser ist auf dieser Höhe knapp, und jeder zusätzliche Müllsack muss mit der Materialseilbahn ins Tal gebracht werden. Seit dem letzten Sommer kann man bei ihr nur noch mit Reservierung übernachten.",
+            "Einige Regionen versuchen inzwischen, die Besucherströme zu lenken. Im Salzburger Land zeigt eine App an, wie voll die Parkplätze an den Ausgangspunkten gerade sind, und schlägt weniger bekannte Touren vor. Andere Gemeinden setzen auf Wanderbusse, die vom Bahnhof direkt zu den Wegen fahren. Von Zugangsbeschränkungen, wie es sie in manchen Nationalparks in den USA gibt, hält man in Österreich dagegen wenig: Die Berge sollen für alle offen bleiben.",
+            "Thomas Brugger sieht die Entwicklung trotz allem nicht nur negativ. „Es ist doch schön, dass so viele Menschen die Natur genießen wollen“, sagt er. Wichtig sei nur, dass sie sich vorher informierten – über die Route, das Wetter und die eigene Kondition. Sein Rat: lieber früh aufbrechen, unter der Woche gehen und auf den Gipfel auch einmal verzichten, wenn es zu spät wird."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "In den österreichischen Alpen",
+          "options": {
+            "a": "ist es im August meistens ruhig.",
+            "b": "sind viel mehr Menschen unterwegs als früher.",
+            "c": "gibt es zu wenige Parkplätze für Hotels."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "fast verdoppelt hat"
+            }
+          ],
+          "explanation": "Örnek: Alpenverein'e göre dağ yürüyüşçülerinin sayısı on beş yılda neredeyse ikiye katlanmış („fast verdoppelt“): b. a metnin tersi (Ağustos'ta zirvelerde kuyruk var); c'de oteller hiç geçmiyor, otoparklar yürüyüşçülerle dolu."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Laut Thomas Brugger",
+          "options": {
+            "a": "posten erfahrene Bergsteiger kaum Fotos.",
+            "b": "kommen wegen Fotos im Internet auch unerfahrene Wanderer in die Berge.",
+            "c": "sollte man nur mit Freunden wandern."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "lockten auch Menschen an, die kaum Erfahrung im Gebirge hätten"
+            }
+          ],
+          "explanation": "Brugger'a göre internetteki gün doğumu fotoğrafları „auch Menschen an, die kaum Erfahrung im Gebirge hätten“ çekiyor: deneyimsiz yürüyüşçüler, b. Arkadaşlar (c) yalnızca eskiden bir yeri öğrenme yolu olarak geçiyor; deneyimli dağcıların fotoğraf paylaşıp paylaşmadığı (a) söylenmiyor."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Die Bergrettung",
+          "options": {
+            "a": "wird oft gerufen, weil Wanderer müde sind oder den Weg verloren haben.",
+            "b": "hat heute weniger Einsätze als früher.",
+            "c": "ärgert sich über die Anrufe der Wanderer."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "weil Wanderer erschöpft sind oder sich verirrt haben"
+            }
+          ],
+          "explanation": "Kurtarma ekibi çoğu zaman yaralanma yüzünden değil, yürüyüşçüler yorulduğu („erschöpft“) ya da yolunu kaybettiği („sich verirrt“) için çağrılıyor: a. b ters: Görev sayısı „deutlich gestiegen“. c de yanlış: Sözcü aramayı „im Grunde richtig“ buluyor."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "Maria Kofler",
+          "options": {
+            "a": "möchte weniger Gäste auf ihrer Hütte.",
+            "b": "baut eine neue Seilbahn für den Müll.",
+            "c": "lässt Gäste nur noch nach Reservierung übernachten."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "nur noch mit Reservierung übernachten"
+            }
+          ],
+          "explanation": "Geçen yazdan beri Maria Kofler'in kulübesinde „nur noch mit Reservierung“ kalınabiliyor: c. a ters: Misafirlere seviniyor („freut sich zwar über die vielen Gäste“). Teleferik (b) zaten var ve çöpü vadiye taşıyor; yeni bir teleferikten söz edilmiyor."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "In Österreich",
+          "options": {
+            "a": "gibt es schon Zugangsbeschränkungen wie in den USA.",
+            "b": "sollen die Berge weiterhin für alle zugänglich sein.",
+            "c": "werden die Wanderbusse wieder abgeschafft."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Die Berge sollen für alle offen bleiben"
+            }
+          ],
+          "explanation": "ABD'deki gibi giriş kısıtlamaları Avusturya'da pek benimsenmiyor, dağlar herkese açık kalmalı: b. a tuzak: Kısıtlamalar ABD'deki bazı milli parklarda var, Avusturya'da değil. Yürüyüş otobüsleri (c) kaldırılmıyor, bazı belediyeler onlara güveniyor („setzen auf“)."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Thomas Brugger rät,",
+          "options": {
+            "a": "nur am Wochenende zu wandern.",
+            "b": "immer bis zum Gipfel zu gehen.",
+            "c": "eine Tour gut vorzubereiten."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "dass sie sich vorher informierten"
+            }
+          ],
+          "explanation": "Brugger'a göre önemli olan önceden rota, hava ve kondisyon hakkında bilgi edinmek („sich vorher informieren“): c. a ve b onun tavsiyesinin tersi: Hafta içi gitmeyi ve gerekirse zirveden vazgeçmeyi („auf den Gipfel … verzichten“) öneriyor."
+        }
+      ]
+    }
+  ]
+}

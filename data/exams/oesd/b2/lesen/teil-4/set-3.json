@@ -1,0 +1,113 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 4,
+  "set": "set-3",
+  "title": "Neuer Kursbeginn",
+  "minutes": 15,
+  "context": "Situation: Im folgenden Schreiben einer Volkshochschule fehlen einige Wörter.",
+  "instructions": "Lesen Sie den Text und ergänzen Sie die fehlenden Wörter (1 – 10). Die Lösungen müssen sinngemäß passen und grammatikalisch korrekt sein. Es gibt für jede Lücke eine Lösung mit einem Wort. Keine Lücke darf leer bleiben.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "brief",
+          "title": "Ihr Kurs „Italienisch für Anfänger“",
+          "paragraphs": [
+            "Sehr geehrte Frau Novak,",
+            "{{0=vielen}} Dank für Ihre Anmeldung zum Kurs „Italienisch für Anfänger“. Leider müssen wir Ihnen mitteilen, {{1}} sich der Kursbeginn verschiebt. Unsere Kursleiterin ist erkrankt und kann den Kurs erst {{2}} dem 3. Oktober übernehmen.",
+            "Der Kurs findet {{3}} nicht mehr in Raum 12, sondern in Raum 4 im Erdgeschoss statt. Dieser Raum ist größer und {{4}} eine moderne technische Ausstattung.",
+            "Sollte Ihnen der neue Termin nicht passen, können Sie sich kostenlos {{5}} oder einen anderen Kurs {{6}}. Die bereits bezahlte Kursgebühr bekommen Sie in diesem Fall selbstverständlich {{7}}.",
+            "Bitte geben Sie uns bis Freitag Bescheid, {{8}} Sie weiterhin am Kurs teilnehmen möchten. Für Fragen stehen wir Ihnen gerne {{9}} Verfügung.",
+            "Wir entschuldigen uns {{10}} die Unannehmlichkeiten.",
+            "Mit freundlichen Grüßen",
+            "Thomas Haas",
+            "Volkshochschule Floridsdorf"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "dass",
+          "explanation": "„Leider müssen wir Ihnen mitteilen, … sich der Kursbeginn verschiebt“: „mitteilen“ (bildirmek) fiilinden sonra içerik bildiren yan cümle; fiil „verschiebt“ sonda: „dass“."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "ab",
+          "accept": [
+            "nach"
+          ],
+          "explanation": "„kann den Kurs erst … dem 3. Oktober übernehmen“: Başlangıç zamanı: „ab dem 3. Oktober“ (3 Ekim'den itibaren), „ab“ + Dativ. „erst nach dem 3. Oktober“ de anlamca ve dilbilgisi olarak doğru."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "außerdem",
+          "accept": [
+            "zudem",
+            "nun",
+            "jetzt",
+            "künftig"
+          ],
+          "explanation": "„Der Kurs findet … nicht mehr in Raum 12 … statt“: Tarihten sonra ikinci bir değişiklik geliyor: „außerdem“ (ayrıca). Zaman bildiren „nun“, „jetzt“, „künftig“ ve „zudem“ da anlamca uygun."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "hat",
+          "accept": [
+            "bietet",
+            "besitzt"
+          ],
+          "explanation": "„Dieser Raum ist größer und … eine moderne technische Ausstattung“: Özne „dieser Raum“ (tekil), Akkusativ nesne için fiil: „hat“ (sahip). „bietet“ ve „besitzt“ da doğru."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "abmelden",
+          "explanation": "„können Sie sich kostenlos …“: Dönüşlü „sich“ ve modal fiil „können“ bir mastar istiyor; anlam: kurstan kaydını sildirmek: „sich abmelden“."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "wählen",
+          "accept": [
+            "buchen",
+            "besuchen"
+          ],
+          "explanation": "„oder einen anderen Kurs …“: „können“ ile ikinci mastar, nesne „einen anderen Kurs“: „wählen“ (seçmek). „buchen“ ve „besuchen“ da anlamca uygun."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "zurück",
+          "explanation": "„Die … Kursgebühr bekommen Sie … selbstverständlich …“: Ayrılabilir fiil „zurückbekommen“ (geri almak); önek cümlenin sonuna gider: „bekommen … zurück“."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "ob",
+          "explanation": "„Bitte geben Sie uns Bescheid, … Sie … teilnehmen möchten“: Evet/hayır cevabı beklenen dolaylı soru: „ob“ (-ıp -mayacağınızı)."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "zur",
+          "explanation": "„stehen wir Ihnen gerne … Verfügung“: Sabit kalıp „zur Verfügung stehen“ (hizmetinde olmak): zur = zu der, die Verfügung."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "für",
+          "explanation": "„Wir entschuldigen uns … die Unannehmlichkeiten“: Kalıp „sich für etwas entschuldigen“ (bir şey için özür dilemek), „für“ + Akkusativ."
+        }
+      ]
+    }
+  ]
+}

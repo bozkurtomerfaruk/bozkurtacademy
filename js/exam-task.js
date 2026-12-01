@@ -8,7 +8,7 @@
   const fill = (key, values) => t(key).replace(/\{(\w+)\}/g, (_, name) => values[name] ?? '');
   const lang = () => window.BA?.lang || 'tr';
   const esc = value => window.baHtml.escapeHtml(value); // ortak kaçışlayıcı: js/html.js
-  // html-safe-names: mark() paragraphs status solution evidence outcome badge prompt note locked options result navActions()
+  // html-safe-names: mark() paragraphs status solution evidence outcome badge prompt note locked options result navActions() also notesHtml() fillResultHtml() fillHtml()
 
   // Answer words stay German in every interface language, as on the exam paper.
   const FIXED_OPTIONS = {
@@ -33,11 +33,20 @@
   const scored = set => questionsOf(set).filter(({ question }) => !question.example);
   // fehlerauswahl (TestDaF digital Aufgabe 7): several wrong sentences are chosen in one summary; each one is a point.
   const multi = question => question.type === 'fehlerauswahl';
+  // luecke (ÖSD B2 Aufgabe 3 and 4): a word or word part typed into a gap in the text. As in the ÖSD rules,
+  // upper/lower case and ß/ss do not count, umlauts do (a/ä, o/ö, u/ü). A hyphen or punctuation mark at the end
+  // ("ent-", "nte.") is optional: in the cut-off text it belongs to the missing part (ÖSD: missing hyphens and
+  // punctuation are not mistakes).
+  const isFill = question => question.type === 'luecke';
+  const fillKey = value => String(value ?? '').trim().replace(/\s+/g, ' ').toLocaleLowerCase('de').replace(/ß/g, 'ss').replace(/[.,;:!?]+$/, '').replace(/-$/, '');
+  const accepted = question => [question.answer, ...(question.accept || [])];
+  const fillRight = (question, given) => fillKey(given) !== '' && accepted(question).some(value => fillKey(value) === fillKey(given));
   const weight = question => multi(question) ? question.answer.length : 1;
   const points = (question, given) => multi(question)
     ? (Array.isArray(given) ? given.filter(value => question.answer.includes(value)).length : 0)
+    : isFill(question) ? (fillRight(question, given) ? 1 : 0)
     : given === question.answer ? 1 : 0;
-  const isEmpty = given => given == null || (Array.isArray(given) && !given.length);
+  const isEmpty = given => given == null || (Array.isArray(given) && !given.length) || (typeof given === 'string' && !given.trim());
   const total = set => scored(set).reduce((sum, { question }) => sum + weight(question), 0);
 
   function optionsFor(question, group) {
@@ -56,6 +65,7 @@
   const pairTitle = (group, label) => group.texts.find(text => text.label === label)?.title || '';
 
   function answerText(question, group, value) {
+    if (isFill(question)) return `„${value}“`;
     if (question.type === 'abc') return `${value}) ${question.options[value]}`;
     if (multi(question)) return [].concat(value).map(item => `„${question.options[item]}“`).join(' · ');
     if (question.type === 'reihenfolge') return `Position ${value}`;
@@ -70,7 +80,19 @@
   }
 
   /* Texts, with the sentences that answers rely on wrapped so they can be highlighted after checking. */
-  function textHtml(text, group) {
+  // A typed gap (luecke) inside the text: number, input and, after checking, the solution next to a wrong answer.
+  function fillHtml(question, state) {
+    const number = String(question.number);
+    const given = state.answers[number] ?? '';
+    const done = state.checked;
+    const outcome = !done ? '' : isEmpty(given) ? ' is-empty' : fillRight(question, given) ? ' is-right' : ' is-wrong';
+    const size = Math.max(4, ...accepted(question).map(value => String(value).length + 2));
+    const solution = done && !fillRight(question, given) ? `<span class="task-fill-solution" lang="de"><span class="visually-hidden">${esc(t('taskFillSolution'))} </span>${esc(question.answer)}</span>` : '';
+    return `<span class="task-fill${outcome}" data-fill="${esc(number)}"><span class="task-gap-no" aria-hidden="true">${esc(number)}</span><input class="task-fill-input" type="text" size="${Number(size)}" maxlength="40" value="${esc(given)}" data-task-answer="${esc(number)}" aria-label="${esc(fill('taskFillLabel', { n: number }))}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next"${done ? ' disabled' : ''}>${solution}</span>`;
+  }
+
+  function textHtml(text, group, state) {
+    const fills = new Map(group.questions.filter(isFill).map(question => [String(question.number), question]));
     const marks = group.questions.flatMap(question => (question.evidence || [])
       .filter(item => item.text === text.id)
       .map((item, index) => ({ quote: item.quote, number: question.number, id: `task-ev-${question.number}-${index}` })));
@@ -90,7 +112,9 @@
       // The replacements run on text that esc() has already escaped; sentence and number need no second escape.
       return (html + esc(paragraph.slice(from)))
         .replace(/\{\{0=(.+?)\}\}/g, (all, sentence) => `<span class="task-gap is-example"><span class="task-gap-no">0</span> ${sentence}</span>`) /* html-safe: zaten esc() edilmiş metin */
-        .replace(/\{\{(\d+)\}\}/g, (all, number) => `<span class="task-gap" data-gap="${Number(number)}"><span class="task-gap-no">${Number(number)}</span><span class="visually-hidden"> ${esc(t('taskGap'))}</span><span class="task-gap-pick"></span></span>`);
+        // {{a=ren}}: a lettered example of a typed gap (ÖSD B2 Aufgabe 3), already filled in.
+        .replace(/\{\{([a-z])=(.+?)\}\}/g, (all, letter, value) => `<span class="task-fill is-example"><span class="task-gap-no">${letter}</span><span class="task-fill-example">${value}</span></span>`) /* html-safe: zaten esc() edilmiş metin */
+        .replace(/\{\{(\d+)\}\}/g, (all, number) => fills.has(String(Number(number))) ? fillHtml(fills.get(String(Number(number))), state) : `<span class="task-gap" data-gap="${Number(number)}"><span class="task-gap-no">${Number(number)}</span><span class="visually-hidden"> ${esc(t('taskGap'))}</span><span class="task-gap-pick"></span></span>`);
     };
     const paragraphs = text.paragraphs.map(paragraph => {
       // { "heading": "Ruhezeiten" } is a subheading inside the text (rules, notices).
@@ -108,6 +132,15 @@
     </article>`;
   }
 
+  function fillResultHtml(question, given) {
+    const right = fillRight(question, given);
+    const status = `<p class="task-result-status">${esc(t(isEmpty(given) ? 'taskUnanswered' : right ? 'taskRight' : 'taskWrong'))}</p>`;
+    const solution = right ? '' : `<p class="task-solution">${esc(fill('taskCorrectAnswer', { answer: `„${question.answer}“` }))}</p>`;
+    const others = accepted(question).filter(value => fillKey(value) !== fillKey(right ? given : question.answer));
+    const also = others.length ? `<p class="task-also">${esc(fill(right ? 'taskFillAlsoRight' : 'taskFillAlso', { list: others.map(value => `„${value}“`).join(', ') }))}</p>` : '';
+    return `<div class="task-result">${status}${solution}${also}<p class="task-explanation" lang="tr">${esc(question.explanation)}</p></div>`;
+  }
+
   function resultHtml(question, group, given) {
     const right = points(question, given) === weight(question);
     const partial = multi(question) && !right && !isEmpty(given) ? ` (${points(question, given)} / ${weight(question)})` : '';
@@ -120,6 +153,16 @@
 
   function questionHtml(question, group, state) {
     const number = String(question.number);
+    // A typed gap is answered in the text; here only its result appears after checking.
+    if (isFill(question)) {
+      if (!state.checked) return '';
+      const given = state.answers[number];
+      const outcome = isEmpty(given) ? ' is-empty' : fillRight(question, given) ? ' is-right' : ' is-wrong';
+      return `<div class="task-q task-q--luecke${outcome}" data-q="${esc(number)}">
+        <p class="task-q-head"><span class="task-q-no">${esc(number)}</span>${isEmpty(given) ? '' : `<span class="task-q-prompt" lang="de">${esc(fill('taskFillGiven', { answer: String(given).trim() }))}</span>`}</p>
+        ${fillResultHtml(question, given)}
+      </div>`;
+    }
     const given = question.example ? question.answer : state.answers[number];
     const done = state.checked;
     const outcome = !done || question.example ? '' : isEmpty(given) ? ' is-empty' : points(question, given) === weight(question) ? ' is-right' : ' is-wrong';
@@ -167,7 +210,7 @@
 
   function groupHtml(group, state) {
     return `<section class="task-group task-group--${esc(group.layout || 'article')}">
-      <div class="task-texts" lang="de" aria-label="${esc(t('taskTextsLabel'))}">${group.texts.map(text => textHtml(text, group)).join('')}</div>
+      <div class="task-texts" lang="de" aria-label="${esc(t('taskTextsLabel'))}">${group.texts.map(text => textHtml(text, group, state)).join('')}</div>
       <div class="task-questions" aria-label="${esc(t('taskQuestionsLabel'))}">
         ${group.question ? `<p class="task-stem" lang="de">${esc(group.question)}</p>` : ''}
         ${group.questions.map(question => questionHtml(question, group, state)).join('')}
@@ -218,6 +261,16 @@
     });
   }
 
+  // Short notes for the learner under the instructions (interface language): the ÖSD spelling rule for typed gaps,
+  // and "reuseLabels" when one heading may fit more than one text (ÖSD B2 Aufgabe 2).
+  function notesHtml(set) {
+    const notes = [];
+    if (questionsOf(set).some(({ question }) => isFill(question))) notes.push(t('taskFillHint'), t('taskFillTolerance'));
+    if (set.groups.some(group => group.layout === 'margin' && group.questions.some(isFill))) notes.push(t('taskFillPunctuation'));
+    if (set.reuseLabels) notes.push(t('taskReuseLabels'));
+    return notes.length ? `<ul class="task-notes">${notes.map(note => `<li>${esc(note)}</li>`).join('')}</ul>` : '';
+  }
+
   function draw(container, set, path) {
     const state = states[path];
     const meta = [fill('taskMinutes', { n: set.minutes }), fill('taskQuestionCount', { n: total(set) })];
@@ -227,6 +280,7 @@
         <p class="task-meta">${meta.map(item => `<span>${esc(item)}</span>`).join('')}</p>
         ${set.context ? `<p class="task-context" lang="de">${esc(set.context)}</p>` : ''}
         <p class="task-instructions" lang="de">${esc(set.instructions)}</p>
+        ${notesHtml(set)}
         <div aria-live="polite">${summaryHtml(set, state, path)}</div>
       </div>
       ${set.groups.map(group => groupHtml(group, state)).join('')}
@@ -266,6 +320,22 @@
         input.closest('.task-options')?.querySelectorAll('.task-option').forEach(option =>
           option.classList.toggle('is-chosen', option.contains(input)));
       }
+    });
+    // Typed gaps keep their answer while typing; Enter moves to the next gap (the last one to "Kontrol et").
+    container.addEventListener('input', event => {
+      const input = event.target.closest('input.task-fill-input[data-task-answer]');
+      const state = states[container.dataset.taskPath];
+      if (!input || !state || state.checked) return;
+      if (input.value.trim() === '') delete state.answers[input.dataset.taskAnswer];
+      else state.answers[input.dataset.taskAnswer] = input.value;
+    });
+    container.addEventListener('keydown', event => {
+      const input = event.target.closest('input.task-fill-input');
+      if (!input || event.key !== 'Enter' || event.isComposing) return;
+      event.preventDefault();
+      const all = [...container.querySelectorAll('input.task-fill-input:not([disabled])')];
+      const next = all[all.indexOf(input) + 1] || container.querySelector('[data-task-check]');
+      next?.focus();
     });
     container.addEventListener('click', event => {
       const current = container.dataset.taskPath;

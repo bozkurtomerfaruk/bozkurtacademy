@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-4",
+  "title": "Singen ohne Vorsingen",
+  "minutes": 25,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A oder B oder C) markieren. Für jede Aufgabe (1 – 5) gibt es nur eine richtige Lösung (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Singen ohne Vorsingen",
+          "byline": "Offene Chöre haben Wartelisten · [aus einer österreichischen Wochenzeitung]",
+          "paragraphs": [
+            "Jeden Dienstagabend stehen in einem Klassenzimmer einer Grazer Volksschule rund vierzig Erwachsene im Halbkreis und singen. Unter ihnen sind eine Ärztin, ein Busfahrer, zwei Studentinnen und ein pensionierter Bankdirektor. Noten lesen kann kaum jemand von ihnen, und genau das ist das Konzept: Der Chor „Offene Stimmen“ nimmt alle auf, ohne Vorsingen und ohne Vorkenntnisse.",
+            {
+              "heading": "Popsongs statt Kirchenlieder"
+            },
+            "Solche offenen Chöre gibt es inzwischen in vielen Städten Österreichs, Deutschlands und der Schweiz. Während klassische Kirchenchöre und Gesangsvereine seit Jahren über fehlenden Nachwuchs klagen, haben die neuen Chöre oft Wartelisten. Gesungen wird, was Spaß macht: Popsongs, Volkslieder aus aller Welt, manchmal auch ein Stück aus einer Oper. Die Lieder werden nicht aus Noten, sondern durch Vorsingen und Nachsingen gelernt.",
+            "Die Chorleiterin Elena Hofer hat für den Erfolg eine einfache Erklärung: „Viele Menschen haben in der Schule gehört, dass sie nicht singen können, und sich danach nie wieder getraut. Bei uns erleben sie, dass ihre Stimme in der Gruppe gut klingt.“ Wer einmal falsch singe, falle im Chor kaum auf, und mit der Zeit werde fast jede und jeder sicherer.",
+            {
+              "heading": "Gut für Körper und Seele"
+            },
+            "Dass Singen guttut, ist auch wissenschaftlich gut belegt. Studien zeigen, dass beim gemeinsamen Singen Stresshormone sinken und der Atem tiefer wird. Ein Forschungsteam aus Wien hat außerdem beobachtet, dass sich der Herzschlag der Sängerinnen und Sänger während eines Liedes aneinander anpasst. Manche Krankenhäuser bieten deshalb bereits Chöre für Menschen mit Lungenerkrankungen an.",
+            "Natürlich hat das offene Konzept auch Grenzen. Für anspruchsvolle Konzerte mit Orchester fehlen vielen Mitgliedern die nötigen Kenntnisse, und manche erfahrenen Sängerinnen wechseln nach einiger Zeit in einen traditionellen Chor. Elena Hofer sieht darin kein Problem: „Wir sind für viele der erste Schritt. Wenn jemand danach mehr will, freut mich das.“ Ihr Ziel bleibt bescheiden: Am Ende jeder Probe sollen alle mit besserer Laune nach Hause gehen, als sie gekommen sind."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "Der Chor „Offene Stimmen“",
+          "options": {
+            "a": "probt in einer Musikschule.",
+            "b": "nimmt nur Menschen auf, die Noten lesen können.",
+            "c": "steht allen Interessierten offen."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "nimmt alle auf, ohne Vorsingen und ohne Vorkenntnisse"
+            }
+          ],
+          "explanation": "Örnek: Koro herkesi seçmesiz ve ön bilgisiz kabul ediyor: c. Provalar bir müzik okulunda değil, bir ilkokul sınıfında (a). b ters: Üyelerin neredeyse hiçbiri nota okuyamıyor."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Offene Chöre",
+          "options": {
+            "a": "haben oft mehr Interessierte als freie Plätze.",
+            "b": "singen vor allem Kirchenmusik.",
+            "c": "lernen ihre Lieder aus Noten."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "haben die neuen Chöre oft Wartelisten"
+            }
+          ],
+          "explanation": "Yeni korolarda çoğu zaman bekleme listesi („Wartelisten“) var, yani yerden fazla ilgilenen var: a. Kilise müziği (b) üye bulmakta zorlanan klasik korolara ait. c ters: Şarkılar notadan değil, dinleyip tekrar ederek öğreniliyor."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Laut Elena Hofer",
+          "options": {
+            "a": "können viele Menschen wirklich nicht singen.",
+            "b": "haben manche wegen schlechter Erfahrungen in der Schule aufgehört zu singen.",
+            "c": "fallen falsche Töne im Chor sofort auf."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Viele Menschen haben in der Schule gehört, dass sie nicht singen können"
+            }
+          ],
+          "explanation": "Hofer'e göre birçok kişi okulda şarkı söyleyemediğini duymuş ve bir daha denememiş: b. a tuzak: Bu, insanlara söylenen şey, Hofer'in görüşü değil; koroda seslerinin iyi çıktığını görüyorlar. c ters: Yanlış ses „kaum auf“, yani pek fark edilmiyor."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "Die Forschung zeigt, dass beim gemeinsamen Singen",
+          "options": {
+            "a": "das Herz schneller schlägt.",
+            "b": "Krankenhäuser Chöre gründen müssen.",
+            "c": "der Stress abnimmt."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Stresshormone sinken"
+            }
+          ],
+          "explanation": "Araştırmalara göre birlikte şarkı söylerken stres hormonları düşüyor („Stresshormone sinken“): c. Kalp atışlarının hızlandığı değil, birbirine uyum sağladığı (a) gözlemlenmiş. Hastaneler koro „sunuyor“; bunu yapmak zorunda oldukları (b) söylenmiyor."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "Manche erfahrenen Mitglieder",
+          "options": {
+            "a": "verlassen den offenen Chor nach einiger Zeit.",
+            "b": "leiten später selbst einen Chor.",
+            "c": "singen bei Konzerten mit Orchester mit."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "wechseln nach einiger Zeit in einen traditionellen Chor"
+            }
+          ],
+          "explanation": "Bazı deneyimli şarkıcılar bir süre sonra geleneksel bir koroya geçiyor, yani açık korodan ayrılıyor: a. Koro yönetmek (b) söz konusu değil. Orkestralı konserler (c) için birçok üyenin bilgisi yetmiyor; açık koro böyle konserler vermiyor."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Elena Hofer wünscht sich vor allem, dass",
+          "options": {
+            "a": "der Chor bekannter wird.",
+            "b": "die Mitglieder nach der Probe gut gelaunt sind.",
+            "c": "alle Mitglieder Noten lernen."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "mit besserer Laune nach Hause gehen"
+            }
+          ],
+          "explanation": "Hofer'in mütevazı hedefi: Herkes provadan geldiğinden daha iyi bir ruh hâliyle eve gitsin: b. Koronun tanınması (a) ya da nota öğrenmek (c) hedef olarak söylenmiyor; nota bilmemek tam tersine konseptin parçası."
+        }
+      ]
+    }
+  ]
+}

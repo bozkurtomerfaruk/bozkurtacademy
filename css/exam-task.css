@@ -131,3 +131,25 @@
 #page-exams .task-next{gap:10px;text-align:left}
 #page-exams .task-next-text{display:grid;gap:2px;line-height:1.2}
 #page-exams .task-next-text small{font-size:var(--ba-small);font-weight:500;opacity:.85}
+
+/* Typed gaps (luecke, ÖSD B2 Aufgabe 3 and 4): number and input inside the text; after checking right/wrong and the solution. */
+#page-exams .task-notes{display:grid;gap:4px;margin:0;padding:0 0 0 20px;color:var(--ba-ink);font-size:var(--ba-small)}
+#page-exams .task-fill{display:inline-flex;align-items:center;gap:4px;margin:0 2px;vertical-align:baseline}
+#page-exams .task-fill-input{width:auto;min-width:0;max-width:100%;padding:2px 6px;border:0;border-bottom:2px solid var(--ba-accent);border-radius:var(--ba-radius-small) var(--ba-radius-small) 0 0;background:var(--ba-paper-2);color:var(--ba-ink);font:inherit;font-weight:600;line-height:1.4}
+#page-exams .task-fill-input:focus-visible{outline:2px solid var(--ba-accent);outline-offset:2px}
+#page-exams .task-fill-input:disabled{opacity:1;-webkit-text-fill-color:currentColor}
+#page-exams .task-fill.is-right .task-fill-input{border-bottom-color:var(--ba-right);background:var(--ba-right-bg);color:var(--ba-right)}
+#page-exams .task-fill:is(.is-wrong,.is-empty) .task-fill-input{border-bottom-color:var(--ba-wrong);background:var(--ba-wrong-bg);color:var(--ba-wrong);text-decoration:line-through}
+#page-exams .task-fill.is-empty .task-fill-input{text-decoration:none}
+#page-exams .task-fill-solution{padding:1px 6px;border-radius:var(--ba-radius-small);background:var(--ba-right-bg);color:var(--ba-right);font-weight:600}
+#page-exams .task-fill.is-example .task-fill-example{padding:1px 6px;border-bottom:2px dashed var(--ba-accent);font-weight:600}
+#page-exams .task-also{margin:0 0 6px;font-size:var(--ba-small)}
+/* "margin": a text whose right edge was cut off (ÖSD B2 Aufgabe 3). Each paragraph is one line; its gap sits at the cut edge. */
+#page-exams .task-group--margin .task-text p{display:flex;align-items:center;gap:8px;margin:0;padding:3px 0;border-bottom:1px solid var(--ba-line);line-height:1.5}
+#page-exams .task-group--margin .task-text p:last-child{border-bottom:0}
+#page-exams .task-group--margin .task-fill{flex:none;margin-left:auto;padding-left:10px;border-left:2px dashed var(--ba-muted)}
+#page-exams .task-group--margin .task-fill-input{width:4.5em}
+#page-exams .task-group--margin .task-fill.is-example .task-fill-example{display:inline-block;min-width:4.5em}
+@media(max-width:620px){
+  #page-exams .task-group--margin .task-text p{font-size:var(--ba-small)}
+}

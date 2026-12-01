@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-3",
+  "title": "Honig vom Dach",
+  "minutes": 25,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A oder B oder C) markieren. Für jede Aufgabe (1 – 5) gibt es nur eine richtige Lösung (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Honig vom Dach",
+          "byline": "Warum immer mehr Menschen in der Stadt Bienen halten · [aus einem österreichischen Magazin]",
+          "paragraphs": [
+            "Auf dem Dach eines Bürohauses in der Wiener Innenstadt summt es. Zwischen Lüftungsschächten und Solarpaneelen stehen sechs bunte Holzkisten, in denen etwa 300.000 Bienen leben. Sie gehören dem Hobbyimker Lukas Steiner, der hauptberuflich als Steuerberater arbeitet. Wie er halten in österreichischen Städten immer mehr Menschen Bienen – auf Balkonen, in Schrebergärten und eben auf Dächern.",
+            {
+              "heading": "Mehr Blüten als auf dem Land"
+            },
+            "Dass Bienen in der Stadt gut zurechtkommen, überrascht viele. Doch Fachleute erklären, dass Parks, Alleen und private Gärten oft eine größere Vielfalt an Blüten bieten als landwirtschaftliche Flächen, auf denen über Kilometer nur eine einzige Pflanze wächst. Außerdem werden in der Stadt weniger Pflanzenschutzmittel eingesetzt. „Mein Stadthonig schmeckt jedes Jahr anders, weil die Bienen so viele verschiedene Pflanzen besuchen“, erzählt Steiner.",
+            "Ganz ohne Kritik ist der Trend allerdings nicht. Die Biologin Andrea Wallner gibt zu bedenken, dass Honigbienen mit Wildbienen um Nahrung konkurrieren. Von den rund 700 Wildbienenarten in Österreich ist etwa die Hälfte gefährdet. „Wer wirklich etwas für die Natur tun will, sollte zuerst Blumen pflanzen und erst dann an einen Bienenstock denken“, meint sie. Gerade in dicht besiedelten Vierteln gebe es manchmal schon zu viele Völker auf zu wenig Fläche.",
+            {
+              "heading": "Kurse sind ausgebucht"
+            },
+            "Trotzdem sind die Imkerkurse der Volkshochschulen und Imkervereine seit Jahren ausgebucht. Wer anfangen möchte, muss nicht nur Zeit, sondern auch Geld investieren: Ein Bienenstock mit Ausrüstung kostet mehrere hundert Euro. Außerdem müssen Imkerinnen und Imker ihre Völker bei der Behörde melden und regelmäßig auf Krankheiten kontrollieren.",
+            "Für Lukas Steiner ist das Imkern vor allem ein Ausgleich zum Büroalltag. „Wenn ich bei den Bienen bin, kann ich an nichts anderes denken. Da muss man ruhig und konzentriert arbeiten, sonst wird man gestochen“, sagt er und lacht. Den Honig verkauft er nicht, sondern verschenkt ihn an Kolleginnen, Kollegen und Nachbarn. Einige von ihnen haben inzwischen begonnen, auf ihren Balkonen bienenfreundliche Blumen zu pflanzen."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "Lukas Steiner",
+          "options": {
+            "a": "arbeitet als Imker in einem Bürohaus.",
+            "b": "hält in seiner Freizeit Bienen.",
+            "c": "verkauft Solarpaneele."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Hobbyimker Lukas Steiner, der hauptberuflich als Steuerberater arbeitet"
+            }
+          ],
+          "explanation": "Örnek: Steiner'in asıl mesleği vergi danışmanlığı, arıcılık bir hobi („Hobbyimker“): b. a tuzak: Arılar bir ofis binasının çatısında, ama arıcılık onun işi değil. Güneş panelleri (c) yalnızca çatıda duruyor."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Bienen in der Stadt",
+          "options": {
+            "a": "finden oft mehr verschiedene Blüten als auf dem Land.",
+            "b": "leiden besonders unter Pflanzenschutzmitteln.",
+            "c": "produzieren jedes Jahr den gleichen Honig."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "oft eine größere Vielfalt an Blüten bieten als landwirtschaftliche Flächen"
+            }
+          ],
+          "explanation": "Uzmanlara göre parklar ve bahçeler tarım alanlarından daha fazla çiçek çeşidi sunuyor: a. b ters: Şehirde daha az tarım ilacı kullanılıyor. c de ters: Steiner'in balı „jedes Jahr anders“ tadıyor."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Andrea Wallner meint, dass",
+          "options": {
+            "a": "Wildbienen in Österreich nicht gefährdet sind.",
+            "b": "Honigbienen den Wildbienen Nahrung wegnehmen können.",
+            "c": "man in der Stadt keine Bienen halten sollte."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Honigbienen mit Wildbienen um Nahrung konkurrieren"
+            }
+          ],
+          "explanation": "Wallner, bal arılarının yabani arılarla besin için yarıştığını („um Nahrung konkurrieren“) söylüyor: b. a ters: Yabani arı türlerinin yaklaşık yarısı tehlikede. c fazla kesin: O, önce çiçek dikilmesini öneriyor, arı tutmayı tamamen yasaklamıyor."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "Wer mit dem Imkern beginnen will,",
+          "options": {
+            "a": "bekommt sofort einen Kursplatz.",
+            "b": "braucht keine Erlaubnis der Behörde.",
+            "c": "muss mit Kosten rechnen."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Ein Bienenstock mit Ausrüstung kostet mehrere hundert Euro"
+            }
+          ],
+          "explanation": "Başlamak isteyen zaman ve para ayırmalı; bir kovan ve ekipman birkaç yüz Euro tutuyor: c. a ters: Kurslar yıllardır dolu („ausgebucht“). b de yanlış: Kovanlar resmî makama bildirilmeli („bei der Behörde melden“)."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "Für Lukas Steiner ist das Imkern",
+          "options": {
+            "a": "eine gute Möglichkeit, sich vom Beruf zu erholen.",
+            "b": "eine zusätzliche Einnahmequelle.",
+            "c": "eine gefährliche Arbeit."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "vor allem ein Ausgleich zum Büroalltag"
+            }
+          ],
+          "explanation": "Steiner için arıcılık „vor allem ein Ausgleich zum Büroalltag“, yani ofis hayatına karşı dinlenme: a. Balı satmıyor, hediye ediyor; bu yüzden b yanlış. Arı sokması konusunda gülerek konuşuyor; tehlikeli bir iş olduğunu (c) söylemiyor."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Einige Nachbarn von Lukas Steiner",
+          "options": {
+            "a": "haben selbst Bienenstöcke gekauft.",
+            "b": "pflanzen jetzt Blumen für Bienen.",
+            "c": "verkaufen seinen Honig."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "auf ihren Balkonen bienenfreundliche Blumen zu pflanzen"
+            }
+          ],
+          "explanation": "Bal hediye edilen komşulardan bazıları balkonlarına arı dostu çiçekler dikmeye başlamış: b. Kendi kovanlarını aldıkları (a) ya da balı sattıkları (c) yazmıyor; balı Steiner hediye ediyor."
+        }
+      ]
+    }
+  ]
+}

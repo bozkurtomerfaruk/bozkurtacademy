@@ -1,0 +1,151 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-1",
+  "title": "Würfeln statt Wischen",
+  "minutes": 25,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A oder B oder C) markieren. Für jede Aufgabe (1 – 5) gibt es nur eine richtige Lösung (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Würfeln statt Wischen",
+          "byline": "Warum Erwachsene das Brettspiel neu entdecken · [aus einer österreichischen Wochenzeitung]",
+          "paragraphs": [
+            "Lange galt das Brettspiel als Beschäftigung für verregnete Sonntage im Familienkreis oder als Erinnerung an die Kindheit, die irgendwo zwischen Wintermantel und Fotoalben im Kasten verstaubt. Doch seit einigen Jahren erlebt es ein erstaunliches Comeback – und zwar nicht in erster Linie bei Kindern, sondern bei Erwachsenen zwischen 25 und 45. In Wien, Graz und Linz eröffnen Spielcafés, in denen man für ein paar Euro einen ganzen Abend lang aus Hunderten von Spielen wählen kann, und auf Fachmessen drängen sich die Besucherinnen und Besucher vor den Tischen, an denen Neuheiten ausprobiert werden.",
+            {
+              "heading": "Lieber Tisch als Bildschirm"
+            },
+            "„Viele unserer Gäste sitzen den ganzen Arbeitstag vor einem Bildschirm“, erzählt Sandra Pichler, die seit vier Jahren ein Spielcafé im siebten Wiener Gemeindebezirk führt. „Am Abend wollen sie etwas in der Hand halten und den Menschen gegenüber in die Augen schauen.“ Genau darin sieht die Soziologin Teresa Haider den Kern des Trends: Beim gemeinsamen Spielen entstehe eine Form von Nähe, die in sozialen Netzwerken kaum möglich sei. Man lache, ärgere sich, verhandle und verliere – und das alles am selben Tisch.",
+            "Neu ist die Lust am Spielen freilich nicht. Schon vor mehr als 4000 Jahren wurden in Mesopotamien Spielbretter aus Holz und Stein gefertigt, und im Wien des 19. Jahrhunderts traf man sich im Kaffeehaus zu Schach und Kartenspiel. Verändert haben sich vor allem die Spiele selbst: Statt reinem Würfelglück verlangen moderne Titel Planung, Geduld und manchmal stundenlange Verhandlungen.",
+            {
+              "heading": "Gemeinsam gegen das Spiel"
+            },
+            "Besonders gefragt sind sogenannte kooperative Spiele, bei denen nicht gegeneinander, sondern gemeinsam gegen das Spiel gespielt wird. Die Gruppe muss zum Beispiel eine Epidemie eindämmen oder ein sinkendes Schiff retten. „Für Menschen, die im Beruf ohnehin genug Konkurrenz erleben, ist das eine Erleichterung“, sagt Haider. Wer verliert, verliert hier nicht allein.",
+            "Auch wirtschaftlich lohnt sich der Trend. Die Branche meldet seit Jahren steigende Umsätze, kleine Verlage finanzieren neue Spiele über Crowdfunding, und manche Autorinnen und Autoren können inzwischen vom Erfinden leben. Allerdings, so warnt der Spieleautor Markus Lindner, sei der Markt unübersichtlich geworden: Jedes Jahr kämen allein im deutschsprachigen Raum über tausend Neuheiten heraus, von denen viele schon nach wenigen Monaten wieder aus den Regalen verschwunden seien.",
+            {
+              "heading": "Niemand muss zwanzig Seiten lesen"
+            },
+            "Kritische Stimmen gibt es ebenfalls. Manche Pädagoginnen und Pädagogen bemängeln, dass komplexe Spiele mit dicken Regelheften vor allem Menschen ansprechen, die ohnehin gut ausgebildet sind und viel freie Zeit haben. Sandra Pichler versucht, dem entgegenzuwirken: In ihrem Café erklärt ein sogenannter Spielelotse an jedem Tisch die Regeln, sodass niemand erst eine Anleitung von zwanzig Seiten durcharbeiten muss. „Das Wichtigste ist, dass sich die Leute trauen anzufangen“, sagt sie."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "Brettspiele",
+          "options": {
+            "a": "werden heute vor allem von Kindern gespielt.",
+            "b": "sind seit einigen Jahren bei Erwachsenen wieder beliebt.",
+            "c": "gibt es heute fast nur noch in Spielcafés."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "nicht in erster Linie bei Kindern, sondern bei Erwachsenen zwischen 25 und 45"
+            }
+          ],
+          "explanation": "Örnek: Metin, oyunların „nicht in erster Linie bei Kindern, sondern bei Erwachsenen“ arasında geri döndüğünü söylüyor. a bunun tersini söylüyor; c'de „fast nur noch“ metinde yok, kafeler yalnızca bir örnek."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Viele Gäste des Spielcafés",
+          "options": {
+            "a": "suchen nach der Arbeit am Bildschirm den direkten Kontakt mit anderen.",
+            "b": "spielen am liebsten online mit Freunden.",
+            "c": "kommen vor allem am Wochenende mit ihren Kindern."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "den Menschen gegenüber in die Augen schauen"
+            }
+          ],
+          "explanation": "Sandra Pichler'e göre misafirler gün boyu ekran başında oturuyor ve akşam „den Menschen gegenüber in die Augen schauen“ istiyor: yüz yüze temas, yani a. b metindeki karşıtlığın tersi (ekran değil masa); c'deki çocuklu hafta sonu, makalenin başındaki eski Brettspiel imajına ait."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Laut dem Text",
+          "options": {
+            "a": "wurden die ersten Brettspiele im 19. Jahrhundert in Wien erfunden.",
+            "b": "spielt das Glück bei modernen Spielen eine größere Rolle als früher.",
+            "c": "haben sich vor allem die Spiele selbst verändert."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Verändert haben sich vor allem die Spiele selbst"
+            }
+          ],
+          "explanation": "Metin „Verändert haben sich vor allem die Spiele selbst“ diyor: c. a yanlış: Mesopotamya'da 4000 yıldan fazla önce bile oyun tahtaları yapılıyormuş; 19. yüzyıl Viyana'sında ise kahvehanede satranç ve kâğıt oynanıyormuş, oyun icat edilmemiş. b de ters: bugünkü oyunlar „statt reinem Würfelglück“ plan ve sabır istiyor."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "Kooperative Spiele",
+          "options": {
+            "a": "sind für große Gruppen besonders schwierig.",
+            "b": "werden vor allem in Firmen gespielt.",
+            "c": "gefallen Menschen, die beruflich viel Konkurrenz erleben."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "die im Beruf ohnehin genug Konkurrenz erleben, ist das eine Erleichterung"
+            }
+          ],
+          "explanation": "Teresa Haider, işte zaten çok rekabet yaşayanlar için bu oyunların „eine Erleichterung“ (rahatlama) olduğunu söylüyor: c. Grubun büyüklüğünden (a) ya da firmalarda oynanmasından (b) hiç söz edilmiyor; „Beruf“ kelimesi b'yi çekici kılan bir tuzak."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "Markus Lindner meint, dass",
+          "options": {
+            "a": "jedes Jahr sehr viele Spiele erscheinen, die bald wieder vergessen sind.",
+            "b": "Spieleautorinnen und -autoren kaum Geld verdienen.",
+            "c": "Crowdfunding den kleinen Verlagen schadet."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "über tausend Neuheiten heraus, von denen viele schon nach wenigen Monaten wieder aus den Regalen verschwunden seien"
+            }
+          ],
+          "explanation": "Lindner pazarın karmaşıklaştığını, her yıl binden fazla yeni oyun çıktığını ve çoğunun birkaç ay sonra raflardan kaybolduğunu söylüyor: a. b ters: metne göre bazı yazarlar artık bu işten geçinebiliyor. c'deki Crowdfunding küçük yayınevlerinin finansman yolu, zarar verdiği söylenmiyor."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Sandra Pichler",
+          "options": {
+            "a": "verkauft in ihrem Café nur Spiele mit kurzen Regeln.",
+            "b": "möchte ihren Gästen den Einstieg ins Spielen erleichtern.",
+            "c": "findet komplexe Spiele für ihre Gäste ungeeignet."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "„Das Wichtigste ist, dass sich die Leute trauen anzufangen“"
+            }
+          ],
+          "explanation": "Pichler'in kafesinde bir „Spielelotse“ kuralları anlatıyor; kimse yirmi sayfa okumak zorunda kalmıyor, çünkü onun için en önemlisi insanların başlamaya cesaret etmesi: b. Kafede oyun satıldığı (a) ya da karmaşık oyunları uygun bulmadığı (c) yazmıyor; eleştiri pedagoglardan geliyor."
+        }
+      ]
+    }
+  ]
+}

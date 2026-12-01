@@ -302,11 +302,21 @@ const GATE_STATS = (() => {
   const cefr = new Set();
   for (const exam of w.BA_EXAMS.exams) {
     if (exam.comingSoon) continue;
-    exams.push(exam.id === 'goethe' ? 'Goethe' : exam.id === 'telc' ? 'telc' : exam.id === 'dtz' ? 'DTZ' : exam.id === 'testdaf' ? 'TestDaF' : exam.name);
+    const name = exam.id === 'goethe' ? 'Goethe' : exam.id === 'telc' ? 'telc' : exam.id === 'dtz' ? 'DTZ' : exam.id === 'testdaf' ? 'TestDaF' : exam.name;
+    // Some levels still "Yakında" (ÖSD): name the open ones, e.g. "ÖSD (B1)"; the list grows with js/examsData.js.
+    const open = exam.levels.filter(level => !level.comingSoon);
+    const partial = open.length < exam.levels.length;
+    exams.push(partial ? `${name} (${open.map(level => level.code || w.BA_EXAMS.levels[level.id]?.code || level.id.toUpperCase()).join(', ')})` : name);
     const detail = { id: exam.id, name: exam.name, sets: 0, levels: [] };
-    for (const level of exam.levels) {
+    for (const level of open) {
+      // Ortak sınav (ÖSD B1 = Goethe B1): kendi seti yok, hedef sınavın setleri kullanılır.
+      if (level.redirect) {
+        const target = w.BA_EXAMS.exams.find(e => e.id === level.redirect.exam);
+        detail.levels.push({ id: level.id, redirect: { exam: target?.id === 'goethe' ? 'Goethe' : target?.name || level.redirect.exam, level: level.redirect.level.toUpperCase() } });
+        continue;
+      }
       const sections = [];
-      for (const section of level.sections) {
+      for (const section of level.sections || []) {
         const counts = section.teile.map(teil => (teil.exercises || []).filter(x => x?.set).length).filter(Boolean);
         if (!counts.length) continue;
         const total = counts.reduce((a, b) => a + b, 0);
@@ -341,11 +351,11 @@ function gateStats(lang) {
 
 // Sınav dökümü: her sınav bir kart, her seviye bir satır ("Lesen: 5 Teil × 5 set"). Sayılar js/examsData.js'ten.
 const GATE_EXAM_TEXT = {
-  tr: { teil: n => `${n} Teil`, set: n => `${n} set`, task: n => `${n} görev`, total: n => `toplam ${n}`, sets: n => `${n} set ve görev`,
+  tr: { joint: x => `${x} ile aynı ortak sınav: ${x} setleriyle çalışılır`, teil: n => `${n} Teil`, set: n => `${n} set`, task: n => `${n} görev`, total: n => `toplam ${n}`, sets: n => `${n} set ve görev`,
     levels: { digital: 'Dijital', papier: 'Kâğıt', 'a2-b1': 'A2–B1' } },
-  de: { teil: n => `${n} ${n === 1 ? 'Teil' : 'Teile'}`, set: n => `${n} ${n === 1 ? 'Set' : 'Sets'}`, task: n => `${n} ${n === 1 ? 'Aufgabe' : 'Aufgaben'}`, total: n => `insgesamt ${n}`, sets: n => `${n} Sets und Aufgaben`,
+  de: { joint: x => `Gemeinsame Prüfung mit ${x}: Übung mit den ${x.replace(/ /g, '-')}-Sets`, teil: n => `${n} ${n === 1 ? 'Teil' : 'Teile'}`, set: n => `${n} ${n === 1 ? 'Set' : 'Sets'}`, task: n => `${n} ${n === 1 ? 'Aufgabe' : 'Aufgaben'}`, total: n => `insgesamt ${n}`, sets: n => `${n} Sets und Aufgaben`,
     levels: { digital: 'Digital', papier: 'Papier', 'a2-b1': 'A2–B1' } },
-  en: { teil: n => `${n} ${n === 1 ? 'part' : 'parts'}`, set: n => `${n} ${n === 1 ? 'set' : 'sets'}`, task: n => `${n} ${n === 1 ? 'task' : 'tasks'}`, total: n => `${n} in total`, sets: n => `${n} sets and tasks`,
+  en: { joint: x => `The same joint exam as ${x}: practise with the ${x} sets`, teil: n => `${n} ${n === 1 ? 'part' : 'parts'}`, set: n => `${n} ${n === 1 ? 'set' : 'sets'}`, task: n => `${n} ${n === 1 ? 'task' : 'tasks'}`, total: n => `${n} in total`, sets: n => `${n} sets and tasks`,
     levels: { digital: 'Digital', papier: 'Paper', 'a2-b1': 'A2–B1' } }
 };
 const SECTION_NAMES = { lesen: 'Lesen', sprachbausteine: 'Sprachbausteine', schreiben: 'Schreiben', hoeren: 'Hören', sprechen: 'Sprechen' };
@@ -354,6 +364,7 @@ function gateExams(lang) {
   const cards = GATE_STATS.examDetails.map(exam => {
     const rows = exam.levels.map(level => {
       const label = T.levels[level.id] || level.id.toUpperCase();
+      if (level.redirect) return `<div><dt>${esc(label)}</dt><dd><ul><li>${esc(T.joint(`${level.redirect.exam} ${level.redirect.level}`))}</li></ul></dd></div>`;
       const parts = level.sections.map(sec => {
         const unit = sec.id === 'schreiben' ? T.task : T.set;
         const count = sec.teile === 1 ? unit(sec.total) : sec.per ? `${T.teil(sec.teile)} × ${unit(sec.per)}` : `${T.teil(sec.teile)}, ${T.total(unit(sec.total))}`;
@@ -361,11 +372,14 @@ function gateExams(lang) {
       }).join('');
       return `<div><dt>${esc(label)}</dt><dd><ul>${parts}</ul></dd></div>`;
     }).join('');
-    return `\n            <article class="gt-exam" data-exam="${esc(exam.id)}"><h3>${esc(exam.name)}</h3><p class="gt-exam-meta">${esc(T.sets(exam.sets))}</p><dl>${rows}</dl></article>`;
+    const redirects = exam.levels.filter(level => level.redirect);
+    const meta = exam.sets ? T.sets(exam.sets) : redirects.map(level => `${level.id.toUpperCase()} = ${level.redirect.exam} ${level.redirect.level}`).join(' · ');
+    return `\n            <article class="gt-exam" data-exam="${esc(exam.id)}"><h3>${esc(exam.name)}</h3><p class="gt-exam-meta">${esc(meta)}</p><dl>${rows}</dl></article>`;
   }).join('');
   return `\n          <div class="gt-exam-grid">${cards}\n          </div>\n          `;
 }
-const gateQuestions = lang => `${GATE_STATS.questions >= 500 ? (Math.floor(GATE_STATS.questions / 500) * 500).toLocaleString({ tr: 'tr-TR', de: 'de-DE', en: 'en-GB' }[lang]) : GATE_STATS.questions}+`;
+// Almanca metin "Mehr als 9.500 solcher Aufgaben" der; orada sayının sonunda + olmaz.
+const gateQuestions = lang => `${GATE_STATS.questions >= 500 ? (Math.floor(GATE_STATS.questions / 500) * 500).toLocaleString({ tr: 'tr-TR', de: 'de-DE', en: 'en-GB' }[lang]) : GATE_STATS.questions}${lang === 'de' ? '' : '+'}`;
 
 function fill(html, name, content, file) {
   const re = new RegExp(`(<!-- ba:${name} -->)[\\s\\S]*?(<!-- /ba:${name} -->)`);

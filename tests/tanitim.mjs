@@ -45,11 +45,14 @@ const overflow = (page) => page.evaluate(() => document.documentElement.scrollWi
 // Veriden beklenen sınav dökümü (scripts/build-pages.mjs ile aynı kural: set içeren Teil'ler).
 const w = {};
 vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'js/examsData.js'), 'utf8'), { window: w });
+// Ortak sınav seviyeleri (redirect, ör. ÖSD B1 = Goethe B1) kendi satırıyla görünür; "Yakında" seviyeler görünmez.
+const hasSet = (l) => (l.sections || []).some((s) => s.teile.some((t) => (t.exercises || []).some((x) => x?.set)));
 const expected = w.BA_EXAMS.exams.filter((e) => !e.comingSoon).map((e) => ({
   id: e.id,
-  levels: e.levels.filter((l) => l.sections.some((s) => s.teile.some((t) => (t.exercises || []).some((x) => x?.set)))).length,
-  sets: e.levels.reduce((n, l) => n + l.sections.reduce((m, s) => m + s.teile.reduce((k, t) => k + (t.exercises || []).filter((x) => x?.set).length, 0), 0), 0)
-}));
+  levels: e.levels.filter((l) => !l.comingSoon && (l.redirect || hasSet(l))).length,
+  sets: e.levels.reduce((n, l) => n + (l.sections || []).reduce((m, s) => m + s.teile.reduce((k, t) => k + (t.exercises || []).filter((x) => x?.set).length, 0), 0), 0),
+  redirects: e.levels.filter((l) => !l.comingSoon && l.redirect).map((l) => `${l.id.toUpperCase()} = ${l.redirect.exam === 'goethe' ? 'Goethe' : l.redirect.exam} ${l.redirect.level.toUpperCase()}`)
+})).filter((e) => e.levels > 0);
 
 const PAGES = [
   { lang: 'tr', path: '/almanca-alistirmalari/', login: 'Öğrenci girişi', contact: '/iletisim/', right: 'Doğru!', wrong: 'Doğrusu:', ai: 'Yapay Zekâ', more: 'soru öğrencilerime açık' },
@@ -87,7 +90,7 @@ for (const P of PAGES) {
         ok(ctas >= 3, `${P.lang}: görünür deneme dersi düğmesi ${ctas} (en az 3)`);
         ok((await page.locator('.lp-actions [data-gt-login]').textContent()).trim() === P.login, `${P.lang}: giriş düğmesi "${P.login}"`);
         const cards = await page.evaluate(() => [...document.querySelectorAll('.gt-exam')].map((c) => ({ id: c.dataset.exam, levels: c.querySelectorAll('dl > div').length, meta: c.querySelector('.gt-exam-meta').textContent })));
-        ok(cards.length === expected.length && expected.every((e) => { const c = cards.find((x) => x.id === e.id); return c && c.levels === e.levels && c.meta.includes(String(e.sets)); }),
+        ok(cards.length === expected.length && expected.every((e) => { const c = cards.find((x) => x.id === e.id); return c && c.levels === e.levels && (e.sets ? c.meta.includes(String(e.sets)) : e.redirects.every((r) => c.meta.includes(r))); }),
           `${P.lang}: sınav dökümü js/examsData.js ile aynı (${cards.map((c) => `${c.id}:${c.levels}`).join(' ')})`);
         const stats = await page.locator('.gt-stats').textContent();
         ok(stats.includes('A1–B2') && stats.includes('A1–C1'), `${P.lang}: sayı şeridinde A1–B2 alıştırma ve A1–C1 sınav ayrı`);
@@ -103,6 +106,8 @@ for (const P of PAGES) {
           `${P.lang}: seçmeli yanlış → "${P.wrong} wohne" ve açıklama`);
         ok(await page.locator('[data-gt-cta]').isVisible() && (await page.locator('[data-gt-cta]').textContent()).includes(P.more) && /\d/.test(await page.locator('[data-gt-cta] strong').textContent()),
           `${P.lang}: cevaptan sonra "${P.more}" çağrısı, soru sayısı veriden`);
+        if (P.lang === 'de') { const t = (await page.locator('[data-gt-cta] p').textContent()).replace(/\s+/g, ' '); ok(/Mehr als \d{1,3}(\.\d{3})* solcher Aufgaben/.test(t) && !t.includes('+'), `de: "Mehr als <Zahl> solcher Aufgaben" ohne + (${t.slice(0, 40)})`); }
+        if (cards.some((c) => c.id === 'oesd')) ok(cards.find((c) => c.id === 'oesd').meta === 'B1 = Goethe B1', `${P.lang}: ÖSD kartı "B1 = Goethe B1"`);
         ok(await q1.locator('input[value="wohne"]').isDisabled(), `${P.lang}: kontrol sonrası seçenekler kilitli`);
         await q1.locator('[data-gt-retry]').click();
         await q1.locator('input[value="wohne"]').check({ force: true });

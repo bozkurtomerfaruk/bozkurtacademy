@@ -45,10 +45,13 @@
     if (exam.skipLevel) {
       route.level = exam.levels[0] || null;
     } else {
-      route.level = exam.levels.find(item => item.id === rest[0]) || null;
+      route.level = exam.levels.find(item => item.id === rest[0] && !item.comingSoon) || null;
       rest = rest.slice(1);
     }
     if (!route.level) return route;
+    // ÖSD B1 is the Goethe B1 exam: #exams/oesd/b1/lesen/1/set-1 opens #exams/goethe/b1/lesen/1/set-1.
+    const redirect = route.level.redirect;
+    if (redirect) return parseRoute(hashFor(redirect.exam, redirect.level, ...rest));
 
     route.section = route.level.sections.find(item => item.id === rest[0]) || null;
     if (!route.section) return route;
@@ -87,7 +90,8 @@
     return { ...shared, ...own };
   }
   const levelCode = level => loc(levelMeta(level).code);
-  const levelBadges = exam => exam.levelRange ? [exam.levelRange] : exam.levels.map(levelCode);
+  // Levels that are still "Yakında" are left out of the exam card's badges.
+  const levelBadges = exam => exam.levelRange ? [exam.levelRange] : exam.levels.filter(level => !level.comingSoon).map(levelCode);
 
   // Exam-level options: a format step instead of levels (TestDaF), "Aufgabe" instead of "Teil".
   const isFormat = exam => exam?.levelStep === 'format';
@@ -206,15 +210,23 @@
     const cards = exam.levels.map(level => {
       const meta = levelMeta(level);
       const code = loc(meta.code);
-      return `<li><a class="exam-card exam-level-card" href="${escapeHtml(hashFor(exam.id, level.id))}" aria-label="${escapeHtml(fill('examChooseLabel', { name: `${code} – ${loc(meta.name)}` }))}">
+      const redirect = level.redirect;
+      const action = level.comingSoon ? t('examSoon') : (redirect ? loc(redirect.action) : t('examViewSections'));
+      const body = `
         <span class="exam-level-badge">${escapeHtml(code)}</span>
         <div class="exam-level-body">
+          ${level.comingSoon ? `<span class="exam-card-top"><span></span><span class="exam-badge">${escapeHtml(t('examSoon'))}</span></span>` : ''}
           <h3>${escapeHtml(loc(meta.name))}</h3>
           ${level.officialName ? `<span class="exam-card-kicker">${escapeHtml(level.officialName)}</span>` : ''}
-          <p>${escapeHtml(loc(meta.description))}</p>
-          <span class="exam-card-foot">${stars(meta.difficulty)}<span class="exam-card-action">${escapeHtml(t('examViewSections'))} <span aria-hidden="true">→</span></span></span>
-        </div>
-      </a></li>`;
+          <p>${escapeHtml(redirect ? loc(redirect.note) : loc(meta.description))}</p>
+          <span class="exam-card-foot">${stars(meta.difficulty)}<span class="exam-card-action">${escapeHtml(action)}${level.comingSoon ? '' : ' <span aria-hidden="true">→</span>'}</span></span>
+        </div>`;
+      if (level.comingSoon) {
+        return `<li><div class="exam-card exam-level-card is-soon" aria-disabled="true" aria-label="${escapeHtml(fill('examSoonLabel', { name: `${exam.name} ${code}` }))}">${body}</div></li>`;
+      }
+      const href = redirect ? hashFor(redirect.exam, redirect.level) : hashFor(exam.id, level.id);
+      const label = redirect ? `${code} – ${loc(redirect.action)}` : fill('examChooseLabel', { name: `${code} – ${loc(meta.name)}` });
+      return `<li><a class="exam-card exam-level-card" href="${escapeHtml(href)}" aria-label="${escapeHtml(label)}">${body}</a></li>`;
     }).join('');
     return heading(t('examChooseLevel'), fill('examChooseLevelSub', { exam: exam.name }), hashFor())
       + `<ul class="exam-grid" role="list">${cards}</ul>`;
@@ -311,7 +323,7 @@
     if (!root || !data) return;
     const route = parseRoute(location.hash);
 
-    // Keep the address tidy when it pointed to something that does not exist (or to ÖSD).
+    // Keep the address tidy when it pointed to something that does not exist (or to ÖSD B1, which is Goethe B1).
     if (location.hash.startsWith('#exams/') && routeHash(route) !== location.hash) {
       history.replaceState({ ...(history.state || {}), baPage: 'exams' }, '', routeHash(route));
     }

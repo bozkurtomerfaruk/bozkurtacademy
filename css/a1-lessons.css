@@ -145,7 +145,3 @@
 #page-grammar .a1-box p{margin:6px 0 0;line-height:1.6;color:var(--ba-ink)}
 .a1-related-level{flex:none;margin-right:auto;padding:2px 8px;border-radius:999px;background:var(--ba-paper-2);font-family:var(--ba-sans,inherit);font-size:var(--ba-small);font-weight:700}
 /* Öğrenci kapısı notu (js/student-gate.js); onaylı öğrenci ve öğretmende css/base.css gizler. */
-.a1-practice-gate{font-size:var(--ba-small);line-height:1.6}
-.a1-practice-gate .ba-lock{margin-right:4px}
-.a1-practice-gate a{color:var(--ba-accent);font-weight:600}
-html[data-ba-access="open"] .a1-practice-gate{display:none}

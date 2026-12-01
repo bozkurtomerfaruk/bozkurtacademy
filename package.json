@@ -25,7 +25,9 @@
     "test:ders-defteri": "firebase emulators:exec --only auth,firestore --project demo-bozkurtacademy \"node --test tests/ders-defteri.test.mjs && node tests/ders-defteri-account.mjs\"",
     "test:kaynak": "firebase emulators:exec --only auth,firestore --project demo-bozkurtacademy \"node tests/kaynak-account.mjs\"",
     "test:odev-asistani": "firebase emulators:exec --only auth,firestore --project demo-bozkurtacademy \"node --test tests/odev-asistani.test.mjs && node tests/odev-asistani-account.mjs\"",
-    "test:kutuphane": "firebase emulators:exec --only auth,firestore --project demo-bozkurtacademy \"node tests/kutuphane-account.mjs\""
+    "test:kutuphane": "firebase emulators:exec --only auth,firestore --project demo-bozkurtacademy \"node tests/kutuphane-account.mjs\"",
+    "shots:tanitim": "firebase emulators:exec --only auth,firestore --project demo-bozkurtacademy \"node scripts/gate-screenshots.mjs\"",
+    "test:tanitim": "node tests/tanitim.mjs"
   },
   "devDependencies": {
     "@firebase/rules-unit-testing": "5.0.2",

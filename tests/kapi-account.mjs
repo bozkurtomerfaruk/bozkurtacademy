@@ -112,12 +112,11 @@ const at = (page) => { const u = new URL(page.url()); return { path: u.pathname,
   ok(await page.locator('a.btn.primary[href="/iletisim/"]').count() > 0, 'ziyaretçi: iletişim düğmesi');
   ok(/\d+\+/.test(await page.locator('.gt-stats').innerText()), 'ziyaretçi: içerik sayıları görünüyor');
 
-  // Vitrin: konu listesi açık, kilit rozeti var; konuya tıklayınca tanıtım sayfası.
+  // Vitrin: konu listesi açık, kilit simgesi ya da "öğrencilere özel" notu yok; konuya tıklayınca tanıtım sayfası.
   await page.goto(`${BASE}/#exercises`); await settle(page);
   ok(at(page).path === '/', 'ziyaretçi: #exercises vitrini açık');
-  ok(await page.locator('.exercise-discovery-topic .ba-lock').first().isVisible(), 'ziyaretçi: konu kartında kilit rozeti');
-  ok(await page.locator('#page-exercises .ba-gate-banner').isVisible(), 'ziyaretçi: alıştırma sayfasında "öğrencilere özel" notu');
-  ok(await page.locator('.nav-link[data-ba-gated]').count() === 1, 'ziyaretçi: menüde kilitli "Alıştırmalar"');
+  ok(await page.locator('.exercise-discovery-topic').count() > 0 && await page.locator('.ba-lock, .ba-gate-banner').count() === 0, 'ziyaretçi: konu kartlarında kilit rozeti ve sayfada "öğrencilere özel" notu yok');
+  ok(await page.locator('[data-ba-gated]').count() === 0, 'ziyaretçi: menüde "Alıştırmalar" kilitsiz');
   await page.locator('.exercise-discovery-topic.ready').first().click(); await settle(page, 1000);
   ok(at(page).path === '/almanca-alistirmalari/' && /^#exercises\/A1\/[a-z-]+$/.test(at(page).devam || ''), `ziyaretçi: konu kartı → tanıtım sayfası (${at(page).devam})`);
   await page.goBack(); await settle(page, 1000);
@@ -130,15 +129,15 @@ const at = (page) => { const u = new URL(page.url()); return { path: u.pathname,
   if (await pkg.count()) { await pkg.click(); await settle(page, 1000); ok(at(page).path === '/almanca-alistirmalari/', 'ziyaretçi: arama sonucundaki paket → tanıtım sayfası'); }
   else ok(false, 'ziyaretçi: aramada paket sonucu bulunamadı');
 
-  // Sınav vitrini açık; set düğmesi kilitli ve tanıtım sayfasına gider.
+  // Sınav vitrini açık, kilit rozeti yok; set düğmesi tanıtım sayfasına gider.
   await page.goto(`${BASE}/#exams/goethe/b1/lesen`); await settle(page);
-  ok(at(page).path === '/' && await page.locator('.exam-set .ba-lock').first().isVisible(), 'ziyaretçi: sınav setleri listesi açık, kilitli');
+  ok(at(page).path === '/' && await page.locator('.exam-set').count() > 0 && await page.locator('.ba-lock').count() === 0, 'ziyaretçi: sınav setleri listesi açık, kilit rozeti yok');
   await page.locator('.exam-set a.exam-start').first().click(); await settle(page, 1000);
   ok(at(page).path === '/almanca-alistirmalari/' && at(page).devam === '#exams/goethe/b1/lesen/1/set-1', 'ziyaretçi: set düğmesi → tanıtım sayfası');
 
   // Gramer dersindeki düğme.
   await page.goto(`${BASE}/almanca-gramer/a1/artikel/`); await settle(page, 800);
-  ok(await page.locator('.a1-practice-gate').isVisible(), 'ziyaretçi: gramer dersinde "öğrencilere özel" notu');
+  ok(await page.locator('.a1-practice-gate, .ba-lock').count() === 0, 'ziyaretçi: gramer dersinde kilit notu yok');
   await page.locator('[data-a1-practice]').click(); await settle(page, 1200);
   ok(at(page).path === '/almanca-alistirmalari/' && at(page).devam === '#exercises/A1/artikel', 'ziyaretçi: "alıştırmaları" düğmesi → tanıtım sayfası');
 
@@ -200,7 +199,6 @@ for (const [lang, want] of [['de', '/de/deutsch-uebungen/'], ['en', '/en/german-
   await page.click('#loginSubmit'); await settle(page, 4000);
   ok(at(page).path === '/' && /^#exercises/.test(at(page).hash) && await page.locator('#exerciseSetView').isVisible(), `onaylı: girişten sonra alıştırmaya döndü (${page.url()})`);
   ok(await page.evaluate(() => document.documentElement.dataset.baAccess) === 'open', 'onaylı: erişim açık');
-  ok(await page.locator('#page-exercises .ba-gate-banner').isHidden(), 'onaylı: kilit notu gizli');
   // Kötü niyetli next yok sayılır.
   await page.goto(`${BASE}/#exercises/A1/artikel/kontext-1/q2`); await settle(page, 3000);
   ok(await page.locator('#exerciseQuizView').isVisible() && (await page.locator('#quizQuestion').innerText()).trim().length > 0, 'onaylı: soru bağlantısı açılıyor');

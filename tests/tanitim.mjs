@@ -88,6 +88,12 @@ for (const P of PAGES) {
       if (width === 390 && theme === 'light') {
         const ctas = await page.locator(`main a.btn[href="${P.contact}"]:visible`).count();
         ok(ctas >= 3, `${P.lang}: görünür deneme dersi düğmesi ${ctas} (en az 3)`);
+        if (P.lang === 'tr') {
+          // TR'de deneme dersi düğmeleri tek ifade: "Deneme dersi için yaz" (başında "Ücretsiz" olabilir).
+          const labels = (await page.locator(`main a.btn[href="${P.contact}"]`).allTextContents()).map((x) => x.trim());
+          ok(labels.length >= 4 && labels.every((x) => x === 'Deneme dersi için yaz' || x === 'Ücretsiz deneme dersi için yaz'), `tr: deneme dersi düğmeleri tutarlı (${[...new Set(labels)].join(' | ')})`);
+          ok((await page.locator('[data-gt-cta] a.btn').textContent()).trim() === 'Deneme dersi için yaz', 'tr: örnek soru kutusundan sonraki düğme "Deneme dersi için yaz"');
+        }
         ok((await page.locator('.lp-actions [data-gt-login]').textContent()).trim() === P.login, `${P.lang}: giriş düğmesi "${P.login}"`);
         const cards = await page.evaluate(() => [...document.querySelectorAll('.gt-exam')].map((c) => ({ id: c.dataset.exam, levels: c.querySelectorAll('dl > div').length, meta: c.querySelector('.gt-exam-meta').textContent })));
         ok(cards.length === expected.length && expected.every((e) => { const c = cards.find((x) => x.id === e.id); return c && c.levels === e.levels && (e.sets ? c.meta.includes(String(e.sets)) : e.redirects.every((r) => c.meta.includes(r))); }),

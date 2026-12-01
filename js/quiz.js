@@ -179,6 +179,13 @@
     document.head.appendChild(link);
   }
 
+  // Öğrenci kapısı (js/student-gate.js): bir konunun soru dosyası yalnızca onaylı öğrenciye ve öğretmene indirilir.
+  // Diğerleri tanıtım sayfasına gider; dönüş adresi #exercises/<seviye>/<konu>[/<paket>[/q<n>]].
+  function gateOpen(level, topic, exercise, question){
+    const ids=[level, topic, exercise, question ? 'q'+question : null].filter(Boolean).map(v=>encodeURIComponent(String(v)));
+    return window.BA_GATE?.ensure ? window.BA_GATE.ensure('#'+['exercises',...ids].join('/')) : Promise.resolve(false);
+  }
+
   async function loadJSON(path){
     const response = await fetch(path, {cache:'no-store'});
     if(!response.ok) throw new Error(`${response.status} ${response.statusText}`);
@@ -233,6 +240,11 @@
 
   // Ortak kaçışlayıcı: js/html.js (bu dosyadan önce yüklenir).
   function escapeHtml(value){ return window.baHtml.escapeHtml(value); }
+  // Öğrenci kapısı (js/student-gate.js): vitrindeki konu, paket ve seviye sonu kartlarında kilit rozeti.
+  // Onaylı öğrenci ve öğretmende css/base.css gizler (html[data-ba-access="open"]).
+  function lockBadge(){
+    return `<span class="ba-lock"><svg class="ba-lock-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="4" y="10" width="16" height="12" rx="2.5" fill="currentColor"/></svg><span>${escapeHtml(t('gateLock'))}</span></span>`;
+  }
 
   function exerciseHistoryState(view){
   return {
@@ -354,7 +366,7 @@
         <p class="ba-subresults-sub">${escapeHtml(t('hubPackagesSub'))}</p>
         <div class="ba-toc">${packages.slice(0,SUB_LIMIT).map(item=>`
           <a class="ba-toc-item" href="#exercises/${encodeURIComponent(item.level)}/${encodeURIComponent(item.topic)}/${encodeURIComponent(item.id)}" data-hub-package>
-            <span class="ba-toc-top"><span class="ba-toc-level">${escapeHtml(item.level)}</span></span>
+            <span class="ba-toc-top"><span class="ba-toc-level">${escapeHtml(item.level)}</span>${lockBadge() /* html-safe: sabit SVG + escapeHtml */}</span>
             <h4>${escapeHtml(localize(item.title))}</h4>
             <p>${escapeHtml(item.topicTitle)}</p>
             <span class="ba-toc-action">${escapeHtml(t('hubPackageOpen'))}</span>
@@ -370,7 +382,7 @@
         data-hub-topic="${escapeHtml(topic.id)}" data-hub-topic-level="${escapeHtml(level.id)}" ${ready?'':'disabled'}>
         <div class="exercise-discovery-topic-top ba-toc-top">
           <span class="exercise-discovery-topic-level ba-toc-level">${escapeHtml(level.id)}</span>
-          ${ready ? '' : `<span class="exercise-discovery-status soon">${escapeHtml(t('hubSoon'))}</span>`}
+          ${ready ? lockBadge() : `<span class="exercise-discovery-status soon">${escapeHtml(t('hubSoon'))}</span>` /* html-safe: sabit SVG + escapeHtml */}
         </div>
         <h3>${escapeHtml(localize(topic.title))}</h3>
         <p>${escapeHtml(localize(topic.description))}</p>
@@ -414,7 +426,7 @@
       ${cards ? `<div class="exercise-discovery-grid ba-toc">${cards}</div>` : ''}
       ${!query && state.level?.levelExam ? `<section class="le-card" aria-labelledby="leCardTitle">
         <div>
-          <p class="le-card-kicker">${escapeHtml(fill('leCardKicker',{level:state.level.id}))}</p>
+          <p class="le-card-kicker">${escapeHtml(fill('leCardKicker',{level:state.level.id}))} ${lockBadge() /* html-safe: sabit SVG + escapeHtml */}</p>
           <h3 id="leCardTitle">${escapeHtml(fill('leCardTitle',{level:state.level.id}))}</h3>
           <p>${escapeHtml(fill('leCardText',{level:state.level.id}))}</p>
         </div>
@@ -506,6 +518,7 @@
     try{
       const meta=state.level.topics.find(topic=>topic.id===topicId);
       if(!meta?.path) return;
+      if(!await gateOpen(state.level?.id, topicId)) return;
       state.topicMeta=meta;
       state.topicData=await loadJSON(meta.path);
       state.exercise=null;
@@ -1105,6 +1118,7 @@ function startNextExercise(){
     }
 
     try{
+      if(!await gateOpen(level.id, meta.id, view==='quiz' ? histState.exercise : null, view==='quiz' ? histState.question : null)) return;
       state.topicMeta=meta;
       state.topicData=await loadJSON(meta.path);
       state.exercise=null;
@@ -1198,6 +1212,8 @@ return;
     window.BA.showPage('exercises');
     state.level=level;
     await openTopic(topicId,true);
+    // Öğrenci kapısı tanıtım sayfasına yönlendirdiyse hata gösterilmez.
+    if(window.BA_GATE?.status!=='open') return;
     if(state.topicData?.id!==topicId) throw new Error('Exercise topic could not be loaded');
   }
 };

@@ -4,6 +4,7 @@
 // Ekran görüntüleri: S=<klasör> verilirse oraya (390 px menü açık / 1440 px, açık/koyu).
 import path from 'path';
 import { createRequire } from 'module';
+import { openGateBrowser } from './gate-open.mjs';
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PW || 'playwright');
 const B = process.env.BASE || 'http://localhost:8765';
@@ -11,7 +12,8 @@ const shotDir = process.env.S || '';
 
 const fails = [];
 const ok = (cond, label) => { console.log((cond ? 'ok   ' : 'FAIL ') + label); if (!cond) fails.push(label); };
-const browser = await chromium.launch();
+// Ziyaretçi olarak alıştırma açılır: öğrenci kapısı bu testte açık başlar (tests/gate-open.mjs).
+const browser = openGateBrowser(await chromium.launch());
 const errors = [];
 // Firebase isteklerini say (gstatic SDK, Firestore, Auth). Dış istekler engellenir ama sayılır.
 const FIREBASE = /gstatic\.com\/firebasejs|firestore\.googleapis|identitytoolkit|securetoken/;

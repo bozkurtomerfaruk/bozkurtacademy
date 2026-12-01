@@ -70,7 +70,7 @@ async function connect(){
   const [{ auth, configured, db, fs, emulator }, { TEACHER_UID, AI_WORKER_URL }, { registerStrings }] = await Promise.all([
     import('./firebase.js'), import('./config.js'), import('./i18n.js')
   ]);
-  if(!configured) return;
+  if(!configured){ gate('error'); return; }
   registerStrings();
   const user = await new Promise((resolve) => {
     const stop = auth.onAuthStateChanged((u) => { stop(); resolve(u); });
@@ -78,17 +78,22 @@ async function connect(){
   if(!user){
     try{ localStorage.removeItem(HINT); }catch(_){}
     setNav(null);
+    gate('visitor');
     writingBlocked = 'wtVisitorNotSaved';
     writingQueue.splice(0).forEach((d) => writingStatus(d, 'wtVisitorNotSaved', 'error'));
     return;
   }
   if(user.uid === TEACHER_UID){
     setNav('teacher');
+    gate('open');
     return;
   }
   setNav('student');
-  const profile = await fs.getDoc(fs.doc(db, 'users', user.uid)).then((s) => s.data()).catch(() => null);
+  let readFailed = false;
+  const profile = await fs.getDoc(fs.doc(db, 'users', user.uid)).then((s) => s.data()).catch((error) => { console.warn(error); readFailed = true; return null; });
   const active = profile?.status === 'active' && (!profile.minor || profile.parentConsent?.given === true);
+  // Öğrenci kapısı (js/student-gate.js): alıştırmalar ve sınav setleri yalnızca açık hesapta.
+  gate(active ? 'open' : readFailed ? 'error' : 'pending');
   if(!active){
     writingBlocked = 'wtNotActive';
     writingQueue.splice(0).forEach((d) => writingStatus(d, 'wtNotActive', 'error'));
@@ -195,4 +200,8 @@ async function submitWriting({ db, fs, uid, detail }){
   }
 }
 
-if(hint) connect().catch((error) => console.error(error));
+// Öğrenci kapısına (js/student-gate.js) hesabın durumunu bildirir.
+function gate(status){ window.BA_GATE?.settle?.(status); }
+
+if(hint) connect().catch((error) => { console.error(error); gate('error'); });
+else gate('visitor');

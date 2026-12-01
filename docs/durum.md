@@ -2,6 +2,17 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
+## 2026-12-01 · Öğrenci kapısı: alıştırmalar ve sınav setleri yalnızca onaylı öğrencilere (dal `claude/brave-hopper-c5dtey`, PR açık, birleştirilmedi)
+
+- **Kapı (`js/student-gate.js`):** alıştırma paketleri (`#exercises/<seviye>/<konu>…`), sınav setleri (`#exams/…/set-n`, Schreiben ve form dahil) ve seviye sonu sınavı (`#seviye-sonu…`) yalnızca öğretmene ve aktif öğrenciye (16 yaş altında veli onayıyla) açılır. Seviye/konu listeleri ve sınav adımları vitrin olarak açık, kilit rozetli. Ziyaretçi `<head>` içinde, sayfa çizilmeden ve Firebase yüklenmeden tanıtım sayfasına gider; daha önce giriş yapılmışsa `session.js` durumu bildirir (`BA_GATE.settle`). Soru indiren her yer (`quiz.js`, `exams.js`, `level-exam.js`) önce `BA_GATE.ensure` bekler.
+- **Tanıtım sayfası:** `/almanca-alistirmalari/`, `/de/deutsch-uebungen/` ("Sie"), `/en/german-exercises/`; sayılar veriden (`<!-- ba:gate-stats -->`), sitemap ve hreflang otomatik. Onay bekleyen öğrenciye "Hesabın öğretmen onayı bekliyor" (du), veli onayı / kapalı hesap / eksik kayıt için ayrı mesaj, onaylı öğrenciye "Hesabın açık" + devam bağlantısı. Giriş bağlantıları `giris.html?next=/#…` ile tıklanan alıştırmaya döner (yalnızca kapı adresleri kabul edilir).
+- **Metinler:** menüde ve alt bilgide kilit, alıştırma/sınav sayfalarında "öğrencilere özel" notu, gramer derslerindeki alıştırma kutusu, ana sayfa, kurs/ders/SSS sayfaları (TR/DE/EN), blog yazıları ve gizlilik metni (yeni veri yok; yalnızca onay durumunun okunması) güncellendi. "Ücretsiz deneme dersi" kaldı, fiyat bilgisi yok.
+- **Testler:** `node --test tests/student-gate.test.mjs` (npm test'e eklendi), `npm run test:kapi` (ziyaretçi, onay bekleyen, veli onayı bekleyen, onaylı, öğretmen; derin bağlantılar; 390/1440 açık/koyu TR/DE/EN). Ziyaretçi olarak alıştırma açan eski tarayıcı testleri `tests/gate-open.mjs` ile kapıyı açık başlatır (yalnızca testte; sitede atlatma ayarı yok).
+- **Bilmen gereken:** Kapı arayüzde. `data/*.json` (sorular ve cevaplar) GitHub Pages'te ve herkese açık depoda indirilebilir kalıyor.
+- **İleride değerlendirilebilir (yapılmadı): gerçek koruma.** Sorular Firestore'a taşınır, kurallar yalnızca aktif öğrenciye ve öğretmene okuma izni verir. Tahmini Spark kullanımı: ~1.340 belge (956 paket, ~380 set, 4 seviye sonu havuzu), ~15 MB (en büyük dosya 357 KB < 1 MiB). Paket açma = 1 okuma + kuraldaki `get()` için 1 okuma; 50 öğrenci × günde 30 paket ≈ 3.000 okuma (günlük 50.000'in %6'sı), 300 öğrencide ≈ %36. Çıkış ayda ~1 GB (10 GiB'ın ~%10'u). İlk yükleme ~1.340 yazma (günlük 20.000'in %7'si). Engeller: depo herkese açık olduğu için sorular ayrı, gizli bir veri deposuna taşınmalı (geçmişte yayımlanan sürümler geri alınamaz); yükleme ya öğretmen tarayıcısından (kural: yalnızca öğretmen yazar) ya da GitHub Actions'ta yeni bir servis hesabı rolüyle; Hören ses dosyaları Firebase Storage olmadan açık kalır; içerik denetim betikleri yeni kaynağa uyarlanır.
+
+## 2026-12-01 · TestDaF dijital Schreiben: Aufgabe 1 + Aufgabe 2, 10 set (dal `claude/great-allen-6ixsha`, PR 1, birleştirilmedi)
+
 ## 2026-12-01 · Kâğıt TestDaF Schreiben: iki grafik + tartışma, 5 set (dal `claude/great-allen-6ixsha`, PR 2, birleştirilmedi)
 
 Eksik Schreiben sınavları sırası: telc A2 ✓ → telc B2 ✓ → Goethe C1 ✓ → telc C1 ✓ → TestDaF dijital ✓ (#156) → **TestDaF kâğıt (PR 2)**. Bununla bütün sınavların Schreiben bölümleri tamamlanıyor.

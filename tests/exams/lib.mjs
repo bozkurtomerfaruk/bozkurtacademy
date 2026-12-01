@@ -5,9 +5,12 @@ import fs from 'fs';
 import os from 'os';
 import path from 'path';
 import { createRequire } from 'module';
+import { openGateBrowser } from '../gate-open.mjs';
 
 const require = createRequire(import.meta.url);
-export const { chromium } = require(process.env.PW || 'playwright');
+// Sınav setleri ziyaretçi olarak açılır: öğrenci kapısı bu testlerde açık başlar (tests/gate-open.mjs).
+const playwright = require(process.env.PW || 'playwright');
+export const chromium = { launch: async (...args) => openGateBrowser(await playwright.chromium.launch(...args)) };
 export const B = process.env.BASE || 'http://localhost:8765/index.html';
 
 // Screenshots go to $S when it is set, otherwise to a fresh temp folder outside the repo.

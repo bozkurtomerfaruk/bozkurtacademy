@@ -2,6 +2,13 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
+## 2026-12-01 · Otomatik yayın: paneldeki Worker ayarları ve action güncellemesi (dal `claude/nice-einstein-pyps9c`, PR açık, birleştirilmedi)
+
+- İlk elle `kontrol` çalıştırması: test ve rules yeşil; worker beklendiği gibi durdu (tahminî değerler). Paneldeki değerler `worker/wrangler.jsonc`'a kondu: `compatibility_date` 2026-11-08, `preview_urls` false, observability (logs açık, invocation logs, persist; traces kapalı, `redact_query_string` false). Bu değerlerle yayın öncesi karşılaştırma sorunsuz.
+- Node 20 ve setup-java v4 uyarıları: bütün workflow'larda `actions/setup-node` v4.4.0 → v7.1.0, `actions/setup-java` v4.9.1 → v6.2.0 (ikisi de node24, SHA ile sabit). Kırıcı değişiklikler (registry-url/always-auth, otomatik önbellek) bizim kullanımı etkilemiyor; yayın işlerinde `package-manager-cache: false`.
+- Testler: `npm run test:deploy` 13/13, `wrangler deploy --dry-run`, actionlint temiz.
+- **Sıradaki:** birleşince Actions → "Otomatik yayın" → `ikisi` + `kontrol` (ikisi de yeşil olmalı), sonra `yayinla` (telc C1 Worker güncellemesi de gider), sonra `OTOMATIK_YAYIN = acik`.
+
 ## 2026-11-30 · A1 Satzbau: ders + 20 paket (200 soru), konu hazır (dal `claude/wonderful-goodall-docq13`, birleştirildi (#152))
 
 - **Kapsam (isteğin, sadece A1, Nebensatz yok):** fiil 2. sırada; zaman/yerle başlayan cümlede özne fiilden sonra ("Heute ich gehe", "Ich morgen nach Berlin fahre" hatalarına özel kutu); Ja/Nein- ve W-soruları; Satzklammer (modal fiil + mastar, ayrılabilen fiilin ön eki, Perfekt'te Partizip); und/aber/oder/denn (0. sıra); Imperativ; önce zaman sonra yer, nicht'in temel yeri (Negation dersine bağlantı).

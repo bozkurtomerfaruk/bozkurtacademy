@@ -1,0 +1,197 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-5",
+  "title": "Aus Kultur und Alltag",
+  "minutes": 20,
+  "reuseLabels": true,
+  "instructions": "Lesen Sie die 10 Überschriften und die 5 Texte. Suchen Sie dann zu jedem Text (1 – 5) die passende Überschrift (A – K). Pro Text gibt es nur eine richtige Lösung.",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "text-1",
+          "title": "Text 1",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "In der Stadtbibliothek Klagenfurt kann man seit Kurzem nicht nur Bücher, sondern auch Samen ausleihen. In kleinen Tüten liegen Samen von Tomaten, Bohnen, Kräutern und Blumen bereit. Wer etwas mitnimmt, wird gebeten, nach der Ernte einen Teil der neuen Samen zurückzubringen. So soll die Sammlung von Jahr zu Jahr wachsen. Kurse zum Gärtnern bietet die Bibliothek aber nicht an."
+          ]
+        },
+        {
+          "id": "text-2",
+          "title": "Text 2",
+          "byline": "[aus einem deutschen Magazin]",
+          "paragraphs": [
+            "Immer weniger Menschen lesen eine gedruckte Tageszeitung. Laut einer aktuellen Umfrage informieren sich zwei Drittel der unter 40-Jährigen fast nur noch über das Smartphone, viele davon über die Apps der Zeitungen. Die Verlage setzen deshalb verstärkt auf digitale Abonnements. Gedruckte Ausgaben wird es aber auch in Zukunft geben, vor allem am Wochenende."
+          ]
+        },
+        {
+          "id": "text-3",
+          "title": "Text 3",
+          "byline": "[aus einer Schweizer Zeitung]",
+          "paragraphs": [
+            "Die Gemeinde Wil schaltet die Straßenbeleuchtung in Wohnquartieren ab sofort zwischen ein und fünf Uhr nachts aus. Die Gemeinde spart damit jährlich rund 40.000 Franken an Stromkosten. Auch Tiere wie Fledermäuse und Insekten profitieren von der Dunkelheit. An Hauptstraßen, Fußgängerstreifen und Bahnhöfen bleiben die Lampen weiterhin die ganze Nacht eingeschaltet."
+          ]
+        },
+        {
+          "id": "text-4",
+          "title": "Text 4",
+          "byline": "[aus einer österreichischen Zeitschrift]",
+          "paragraphs": [
+            "Wer in Wien einen großen Einkauf oder einen Umzugskarton transportieren muss, braucht dafür nicht unbedingt ein Auto. In mehreren Bezirken können Bewohnerinnen und Bewohner jetzt kostenlos Lastenräder ausleihen – für einen halben oder ganzen Tag. Reserviert wird über eine Website, abgeholt werden die Räder in Geschäften und Vereinslokalen in der Nähe. Die Stadt finanziert das Projekt zunächst für zwei Jahre."
+          ]
+        },
+        {
+          "id": "text-5",
+          "title": "Text 5",
+          "byline": "[aus einer deutschen Zeitung]",
+          "paragraphs": [
+            "Im Tiergarten Nürnberg können Besucherinnen und Besucher in den Sommermonaten an Führungen in der Dunkelheit teilnehmen. Mit Taschenlampen geht es dann zu Tieren, die vor allem nachts aktiv sind, etwa zu Eulen, Fledermäusen und Wölfen. Die Führungen dauern zwei Stunden und sind für Kinder ab acht Jahren geeignet. Wegen der großen Nachfrage sollte man rechtzeitig reservieren."
+          ]
+        },
+        {
+          "id": "h-a",
+          "label": "A",
+          "paragraphs": [
+            "Die Zeitung kommt aufs Handy"
+          ]
+        },
+        {
+          "id": "h-b",
+          "label": "B",
+          "paragraphs": [
+            "Zoo muss früher schließen"
+          ]
+        },
+        {
+          "id": "h-c",
+          "label": "C",
+          "paragraphs": [
+            "Mehr Licht für sichere Straßen"
+          ]
+        },
+        {
+          "id": "h-d",
+          "label": "D",
+          "paragraphs": [
+            "Samen aus der Bibliothek"
+          ]
+        },
+        {
+          "id": "h-e",
+          "label": "E",
+          "paragraphs": [
+            "Den Zoo bei Nacht erleben"
+          ]
+        },
+        {
+          "id": "h-f",
+          "label": "F",
+          "paragraphs": [
+            "Radfahren in Wien wird teurer"
+          ]
+        },
+        {
+          "id": "h-g",
+          "label": "G",
+          "paragraphs": [
+            "Zeitungen erhöhen ihre Preise"
+          ]
+        },
+        {
+          "id": "h-h",
+          "label": "H",
+          "paragraphs": [
+            "Lastenrad statt Auto – kostenlos"
+          ]
+        },
+        {
+          "id": "h-i",
+          "label": "I",
+          "paragraphs": [
+            "Bibliothek bietet Gartenkurse an"
+          ]
+        },
+        {
+          "id": "h-k",
+          "label": "K",
+          "paragraphs": [
+            "Dunkle Nächte sparen Strom"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Text 1",
+          "answer": "D",
+          "evidence": [
+            {
+              "text": "text-1",
+              "quote": "auch Samen ausleihen"
+            }
+          ],
+          "explanation": "Kütüphaneden artık tohum da ödünç alınabiliyor: D („Samen aus der Bibliothek“). I tuzak: Metnin sonunda kütüphanenin bahçecilik kursu vermediği açıkça yazıyor."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Text 2",
+          "answer": "A",
+          "evidence": [
+            {
+              "text": "text-2",
+              "quote": "fast nur noch über das Smartphone"
+            }
+          ],
+          "explanation": "Kırk yaş altındakilerin üçte ikisi haberleri neredeyse sadece akıllı telefondan okuyor: A („Die Zeitung kommt aufs Handy“). G tuzak: Gazete fiyatlarının artmasından söz edilmiyor."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Text 3",
+          "answer": "K",
+          "evidence": [
+            {
+              "text": "text-3",
+              "quote": "zwischen ein und fünf Uhr nachts aus"
+            }
+          ],
+          "explanation": "Wil belediyesi gece 1 ile 5 arasında sokak lambalarını söndürüyor ve elektrikten tasarruf ediyor: K („Dunkle Nächte sparen Strom“). C ters: Daha fazla değil, daha az ışık var."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Text 4",
+          "answer": "H",
+          "evidence": [
+            {
+              "text": "text-4",
+              "quote": "kostenlos Lastenräder ausleihen"
+            }
+          ],
+          "explanation": "Viyana'nın bazı semtlerinde yük bisikletleri ücretsiz ödünç alınabiliyor: H. F ters: Bisiklet kullanmak pahalanmıyor; ödünç alma bedava ve şehir projeyi finanse ediyor."
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Text 5",
+          "answer": "E",
+          "evidence": [
+            {
+              "text": "text-5",
+              "quote": "an Führungen in der Dunkelheit teilnehmen"
+            }
+          ],
+          "explanation": "Hayvanat bahçesi yazın karanlıkta rehberli turlar düzenliyor: E („Den Zoo bei Nacht erleben“). B tuzak: Hayvanat bahçesinin erken kapandığı değil, tam tersine geceleri de ziyaret edilebildiği anlatılıyor."
+        }
+      ]
+    }
+  ]
+}

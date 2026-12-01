@@ -2,9 +2,11 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
-## 2026-12-01 · ÖSD B2 Lesen: yeni serbest yazım türü + pilot set (dal `claude/oesd-b2-lesen`, PR açık, birleştirilmedi)
+## 2026-12-01 · ÖSD B2 Lesen: yeni serbest yazım türü + 20 set (dal `claude/oesd-b2-lesen`, PR #161 açık, birleştirilmedi)
 
-**Pilot:** her Aufgabe için 1 set. Aufgabe 3 ve 4'ün kabul edilen cevapları öğretmen onayına sunuldu; onaydan sonra kalan 4 set yazılacak (Aufgabe başına toplam 5).
+**Durum:** Aufgabe başına 5 set (20 set, 200 madde). Pilot set-1'lerin kabul listeleri onaylandı (Aufgabe 3 olduğu gibi; Aufgabe 4: 8'den Geduld/Nachsicht çıktı (dişil, „um Ihr …“ nötr ister), Entgegenkommen eklendi; 3 „gegen“ ve 4 „dem“ kabul edilmiyor, açıklamada bis + Akk. / ab + Dat.; 5'e stark ve teilweise eklendi). Set 2–5'in Aufgabe 3 ve 4 kabul listeleri öğretmen onayında.
+- **Set 2–5 konuları:** A1 Stau am Gipfel (Alpen), Honig vom Dach (Stadtimkerei), Singen ohne Vorsingen (offene Chöre), Mit Pfote im Unterricht (Schulhunde); A2 Neues aus Stadt und Land, Kurz berichtet, Meldungen der Woche, Aus Kultur und Alltag (je 5 Meldungen); A3 Zu Fuß ins Büro, Mit den Händen sprechen (Gebärdensprache), Wie riecht Geschichte? (Duftmuseum), Abends ins Freibad; A4 Tag der offenen Tür (Sprachschule), Neuer Kursbeginn (VHS), Antwort auf eine Beschwerde (Hotel), Neu in der Bibliothek.
+- **Yazım notu:** „Gerçek sınav bazı küçük yazım hatalarında daha toleranslıdır.“ eklendi (TR/DE/EN); ÖSD'nin diğer toleransları bilerek uygulanmıyor (öğretmen kararı).
 
 ### ÖSD Zertifikat B2 Lesen: format tablosu (onaylı)
 
@@ -23,7 +25,7 @@ Kaynak: ZB2 Modellsatz (2026/08: LV ve tam ZIP), Durchführungsbestimmungen 10/2
 - **Kontrol (`scripts/check-exams.mjs`):** `luecke` cevap/`accept` boş olamaz, tekrar edemez (aynı kuralla karşılaştırılır), boşluk metinde olmalı; `margin` satırında en fazla bir boşluk ve satır sonunda; harfli örnek yalnızca `margin`'de. Biçim: `docs/sinav-setleri.md`.
 - **Pilot setler (resmî ve sitedeki konular tekrarlanmadı):** A1 „Würfeln statt Wischen“ (Brettspiele bei Erwachsenen; cevaplar a, c, c, a, b); A2 „Meldungen aus dem Alltag“ (Hitze in Schulen, Ehrenamt-Studie, Fahrradreservierung, Tiroler Bergdorf-Prämie, handyfreie Konzerte; D, A, H, K, F); A3 „Ohren statt Augen“ (Hörbücher); A4 „Arbeiten im Stiegenhaus“ (Hausverwaltung). Metinler Avusturya/Almanya/İsviçre kaynaklı gibi işaretli (ÖSD'deki gibi).
 - **ÖSD B2 kartı açık:** Lesen'de pilot setler; Hören, Schreiben, Sprechen „Yakında“. Tanıtım sayfaları: „ÖSD (B1, B2)“ (veriden).
-- **Test:** `tests/exams/oesd-b2.mjs` (yanlış/doğru/boş, büyük harf, ß, umlaut, Enter, dil değişimi, tekrar çöz, Aufgabe 2'de aynı başlık, 390 px açık/koyu), `tests/exams/oesd.mjs`, `next.mjs`, `player.mjs`; `check-exams`, `check-html-escape`, `check-versions`, `build-pages --check`. Sürümler: app.js v61, exam-task.js v14, exam-task.css v10, examsData.js v32.
+- **Test:** `tests/exams/oesd-b2.mjs` (Aufgabe 3 ve 4'ün her setinde çözümler ve her alternatif tam puan; yanlış/doğru/boş, büyük harf, ß, umlaut, Enter, dil değişimi, tekrar çöz, Aufgabe 2'de aynı başlık, 390 px açık/koyu), `tests/exams/oesd.mjs`, `next.mjs`, `player.mjs`; `check-exams`, `check-html-escape`, `check-versions`, `build-pages --check`. Sürümler: app.js v61, exam-task.js v14, exam-task.css v10, examsData.js v32.
 
 ## 2026-12-01 · ÖSD PR 1: B1 → Goethe B1 yönlendirmesi (dal `claude/oesd-b1-yonlendirme`, birleştirildi (#159))
 

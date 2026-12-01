@@ -1,0 +1,174 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 3,
+  "set": "set-2",
+  "title": "Zu Fuß ins Büro",
+  "minutes": 20,
+  "context": "Situation: Sie haben eine Kopie des folgenden Zeitungsartikels bekommen. Leider ist der rechte Rand abgeschnitten.",
+  "instructions": "Rekonstruieren Sie den Text, indem Sie die fehlenden Wörter bzw. Wortteile am rechten Rand ergänzen (siehe Beispiele a, b, c). Es gibt für jede Lücke eine Lösung mit maximal 3 Buchstaben.",
+  "groups": [
+    {
+      "layout": "margin",
+      "texts": [
+        {
+          "id": "artikel",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Zu Fuß ins Bü{{a=ro}}",
+            "Gehen liegt i{{b=m}}",
+            "Tren{{c=d}}",
+            "Graz. Immer mehr Österreicherinnen u{{1}}",
+            "Österreicher gehen zu Fuß zur Arb{{2}}",
+            "Laut einer neuen Erhebung legt berei{{3}}",
+            "jede fünfte berufstätige Person i{{4}}",
+            "den Städten ihren Arbeitsweg ga{{5}}",
+            "oder teilweise zu Fuß zurück. V{{6}}",
+            "zehn Jahren war es nur jede zeh{{7}}",
+            "Als Gründe nennen die Befragten vo{{8}}",
+            "allem die Gesundheit und die steigen{{9}}",
+            "Kosten für Benzin und Parkplät{{10}}",
+            "Viele schätzen außerdem, dass s{{11}}",
+            "unterwegs abschalten und den Ko{{12}}",
+            "frei bekommen. Verkehrsexperten ford{{13}}",
+            "nun breitere Gehsteige und me{{14}}",
+            "Ampeln mit längeren Grünphas{{15}}",
+            "Die Stadt Graz hat bereits angekünd{{16}}",
+            "im kommenden Jahr zwei Millio{{17}}",
+            "Euro in sichere Fußwege z{{18}}",
+            "investieren. Davon sollen vor all{{19}}",
+            "Schulkinder und ältere Mensch{{20}}",
+            "profitieren."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "nd",
+          "explanation": "„Österreicherinnen u… Österreicher“: Kadın ve erkek biçimi bağlaçla birleşiyor: „und“. Satırda „u“ var, eksik olan „nd“."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "eit",
+          "explanation": "„zu Fuß zur Arb…“: „zur“ = zu + der, dişil bir isim bekliyor: die Arbeit (iş). „zur Arbeit gehen“ işe gitmek."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "ts",
+          "explanation": "„legt berei… jede fünfte … Person … zurück“: Zaman zarfı „bereits“ (şimdiden, artık). Satırda „berei“ var; „ts“ eksik."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "n",
+          "explanation": "„i… den Städten“: Yer bildiren edat „in“ + Dativ çoğul: in den Städten (şehirlerde). Yalnızca „n“ eksik."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "nz",
+          "explanation": "„ga… oder teilweise“: „ganz oder teilweise“ (tamamen ya da kısmen) karşıtlık çifti. Satırdaki „ga“ „nz“ ile „ganz“ olur."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "or",
+          "explanation": "„V… zehn Jahren war es …“: Geçmiş zaman bildiren „vor“ + Dativ: vor zehn Jahren (on yıl önce). Fiil „war“ geçmişi gösteriyor."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "nte",
+          "explanation": "„nur jede zeh…“: Önceki cümledeki „jede fünfte“ ile paralel sıra sayısı: jede zehnte (her onuncu). „jede“ dişil, sıra sayısı -te ekini alır."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "r",
+          "explanation": "„vo… allem die Gesundheit“: Kalıp „vor allem“ (özellikle). Satırda „vo“ var; eksik olan „r“."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "den",
+          "explanation": "„die steigen… Kosten“: İsimden önce sıfat olarak kullanılan Partizip I: steigend + -e(n). „die … Kosten“ çoğul, belirli artikelden sonra -en: „die steigenden Kosten“. Eksik olan „den“."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "ze",
+          "explanation": "„für Benzin und Parkplät…“: der Parkplatz → çoğul die Parkplätze (ä ile). Satırda zaten „Parkplät“ var; eksik olan „ze“."
+        },
+        {
+          "number": 11,
+          "type": "luecke",
+          "answer": "ie",
+          "explanation": "„dass s… unterwegs abschalten“: Yan cümlenin öznesi, önceki „Viele“ye geri dönüyor: „sie“ (onlar). Fiil „abschalten“ çoğul."
+        },
+        {
+          "number": 12,
+          "type": "luecke",
+          "answer": "pf",
+          "explanation": "„den Ko… frei bekommen“: Deyim „den Kopf frei bekommen“ (kafasını boşaltmak). der Kopf, Akkusativ „den Kopf“."
+        },
+        {
+          "number": 13,
+          "type": "luecke",
+          "answer": "ern",
+          "accept": [
+            "erten"
+          ],
+          "explanation": "„Verkehrsexperten ford… nun breitere Gehsteige“: Özne çoğul („Verkehrsexperten“), fiil „fordern“ (talep etmek), şimdiki zaman: „fordern“. Geçmiş zaman „forderten“ da anlamca ve dilbilgisi olarak doğru."
+        },
+        {
+          "number": 14,
+          "type": "luecke",
+          "answer": "hr",
+          "explanation": "„und me… Ampeln“: Miktar bildiren „mehr“ (daha fazla): mehr Ampeln. Satırda „me“ var; eksik „hr“."
+        },
+        {
+          "number": 15,
+          "type": "luecke",
+          "answer": "en",
+          "explanation": "„mit längeren Grünphas…“: „mit“ Dativ ister; „längeren“ çoğul sıfat: die Grünphase → çoğul Dativ „Grünphasen“."
+        },
+        {
+          "number": 16,
+          "type": "luecke",
+          "answer": "igt",
+          "explanation": "„hat bereits angekünd…“: Perfekt: hat + Partizip II. ankündigen → angekündigt (duyurdu). Eksik olan „igt“."
+        },
+        {
+          "number": 17,
+          "type": "luecke",
+          "answer": "nen",
+          "explanation": "„zwei Millio… Euro“: İki milyon: die Million → çoğul „Millionen“. „zwei“den sonra çoğul gerekir."
+        },
+        {
+          "number": 18,
+          "type": "luecke",
+          "answer": "u",
+          "explanation": "„in … Fußwege z… investieren“: „angekündigt, … zu investieren“: Mastar cümlesi „zu + Infinitiv“. Fiil „investieren“ sonda, önünde „zu“."
+        },
+        {
+          "number": 19,
+          "type": "luecke",
+          "answer": "em",
+          "explanation": "„vor all…“: Yine „vor allem“ (özellikle) kalıbı. Satırda „all“ var; eksik olan „em“."
+        },
+        {
+          "number": 20,
+          "type": "luecke",
+          "answer": "en",
+          "explanation": "„ältere Mensch…“: der Mensch zayıf (n-) isim, çoğulu „Menschen“. „ältere“ çoğul sıfat (artikelsiz) ve fiil „profitieren“ çoğul."
+        }
+      ]
+    }
+  ]
+}

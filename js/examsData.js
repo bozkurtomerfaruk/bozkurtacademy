@@ -1325,19 +1325,31 @@ window.BA_EXAMS = {
               {
                 title: { tr: 'Kısa metinler · başlık eşleştirme', de: 'Kurze Texte · Überschriften zuordnen', en: 'Short texts · matching headings' },
                 exercises: [
-                  { set: 'set-1', title: 'Meldungen aus dem Alltag' }
+                  { set: 'set-1', title: 'Meldungen aus dem Alltag' },
+                  { set: 'set-2', title: 'Neues aus Stadt und Land' },
+                  { set: 'set-3', title: 'Kurz berichtet' },
+                  { set: 'set-4', title: 'Meldungen der Woche' },
+                  { set: 'set-5', title: 'Aus Kultur und Alltag' }
                 ]
               }, // Aufgabe 2
               {
                 title: { tr: 'Kenarı kesik metin · kelime parçası yazma', de: 'Abgeschnittener Text · Wortteile ergänzen', en: 'Cut-off text · completing word parts' },
                 exercises: [
-                  { set: 'set-1', title: 'Ohren statt Augen' }
+                  { set: 'set-1', title: 'Ohren statt Augen' },
+                  { set: 'set-2', title: 'Zu Fuß ins Büro' },
+                  { set: 'set-3', title: 'Mit den Händen sprechen' },
+                  { set: 'set-4', title: 'Wie riecht Geschichte?' },
+                  { set: 'set-5', title: 'Abends ins Freibad' }
                 ]
               }, // Aufgabe 3
               {
                 title: { tr: 'Boşluklu mektup · tek kelime yazma', de: 'Brief mit Lücken · ein Wort ergänzen', en: 'Letter with gaps · one word per gap' },
                 exercises: [
-                  { set: 'set-1', title: 'Arbeiten im Stiegenhaus' }
+                  { set: 'set-1', title: 'Arbeiten im Stiegenhaus' },
+                  { set: 'set-2', title: 'Tag der offenen Tür' },
+                  { set: 'set-3', title: 'Neuer Kursbeginn' },
+                  { set: 'set-4', title: 'Antwort auf eine Beschwerde' },
+                  { set: 'set-5', title: 'Neu in der Bibliothek' }
                 ]
               }, // Aufgabe 4
             ] },

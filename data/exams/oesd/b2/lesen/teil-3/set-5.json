@@ -1,0 +1,170 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 3,
+  "set": "set-5",
+  "title": "Abends ins Freibad",
+  "minutes": 20,
+  "context": "Situation: Sie haben eine Kopie des folgenden Zeitungsartikels bekommen. Leider ist der rechte Rand abgeschnitten.",
+  "instructions": "Rekonstruieren Sie den Text, indem Sie die fehlenden Wörter bzw. Wortteile am rechten Rand ergänzen (siehe Beispiele a, b, c). Es gibt für jede Lücke eine Lösung mit maximal 3 Buchstaben.",
+  "groups": [
+    {
+      "layout": "margin",
+      "texts": [
+        {
+          "id": "artikel",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Freibäder länger geöff{{a=net}}",
+            "Schwimmen bis 22 U{{b=hr}}",
+            "an heißen Tag{{c=en}}",
+            "Wien. An besonders heißen Sommerta{{1}}",
+            "bleiben fünf Wiener Freibäder a{{2}}",
+            "Juli bis 22 Uhr geöffnet. Die St{{3}}",
+            "reagiert damit auf die steigende Za{{4}}",
+            "von Hitzetagen, an denen viele Mensch{{5}}",
+            "erst am Abend ins Bad geh{{6}}",
+            "können. Die längeren Öffnungszeit{{7}}",
+            "gelten immer dann, wenn d{{8}}",
+            "Wetterdienst Temperaturen v{{9}}",
+            "über 30 Grad vorhersagt. Für d{{10}}",
+            "Abendstunden gibt es einen günstiger{{11}}",
+            "Tarif. Zusätzliches Personal wi{{12}}",
+            "eingestellt, damit auch spät a{{13}}",
+            "Abend genug Bademeister am Beck{{14}}",
+            "stehen. Anrainer müssen si{{15}}",
+            "keine Sorgen machen: Musik i{{16}}",
+            "nach 20 Uhr nicht erla{{17}}",
+            "In den Hallenbädern ändert si{{18}}",
+            "nichts, sie haben wie gewo{{19}}",
+            "bis 21.30 Uhr geöffn{{20}}"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "gen",
+          "explanation": "„An besonders heißen Sommerta…“: „an“ + Dativ çoğul (günler): der Sommertag → an … Sommertagen."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "b",
+          "explanation": "„a… Juli“: Başlangıç zamanı: „ab Juli“ (Temmuz'dan itibaren). Eksik olan yalnızca „b“."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "adt",
+          "explanation": "„Die St… reagiert“: die Stadt (şehir), tekil dişil özne; fiil „reagiert“ tekil."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "hl",
+          "explanation": "„auf die steigende Za… von Hitzetagen“: die Zahl (sayı): „die steigende Zahl“, „reagieren auf“ + Akkusativ."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "en",
+          "explanation": "„viele Mensch…“: der Mensch zayıf isim, çoğul „Menschen“; „viele“ çoğul ister."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "en",
+          "explanation": "„ins Bad geh… können“: Modal fiil „können“ + mastar: „gehen“; yan cümlede mastar modal fiilden önce."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "en",
+          "explanation": "„Die längeren Öffnungszeit… gelten“: die Öffnungszeit → çoğul „Öffnungszeiten“; fiil „gelten“ çoğul."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "er",
+          "explanation": "„wenn d… Wetterdienst … vorhersagt“: der Wetterdienst (meteoroloji servisi), eril yalın hâl: „der“."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "on",
+          "explanation": "„Temperaturen v… über 30 Grad“: Değer bildiren „von“: „Temperaturen von über 30 Grad“ (30 derecenin üzerinde sıcaklıklar)."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "ie",
+          "explanation": "„Für d… Abendstunden“: „für“ Akkusativ ister; çoğul „die Abendstunden“."
+        },
+        {
+          "number": 11,
+          "type": "luecke",
+          "answer": "en",
+          "explanation": "„einen günstiger… Tarif“: Karşılaştırma sıfatı „günstiger“, „einen … Tarif“ eril Akkusativ: -en eki → „einen günstigeren Tarif“."
+        },
+        {
+          "number": 12,
+          "type": "luecke",
+          "answer": "rd",
+          "explanation": "„Zusätzliches Personal wi… eingestellt“: Pasif: werden + Partizip II. Özne „Personal“ tekil: „wird eingestellt“."
+        },
+        {
+          "number": 13,
+          "type": "luecke",
+          "answer": "m",
+          "explanation": "„spät a… Abend“: am = an dem, der Abend: „am Abend“ (akşamleyin)."
+        },
+        {
+          "number": 14,
+          "type": "luecke",
+          "answer": "en",
+          "explanation": "„am Beck…“: das Becken (havuz): „am Becken“. Satırda „Beck“ var; eksik „en“."
+        },
+        {
+          "number": 15,
+          "type": "luecke",
+          "answer": "ch",
+          "explanation": "„Anrainer müssen si… keine Sorgen machen“: Dönüşlü kalıp „sich Sorgen machen“ (endişelenmek); özne çoğul → „sich“."
+        },
+        {
+          "number": 16,
+          "type": "luecke",
+          "answer": "st",
+          "explanation": "„Musik i… nach 20 Uhr nicht erlaubt“: Özne „Musik“ tekil: „ist … erlaubt“ (sein + Partizip II, durum)."
+        },
+        {
+          "number": 17,
+          "type": "luecke",
+          "answer": "ubt",
+          "explanation": "„ist … nicht erla…“: erlauben → Partizip II „erlaubt“ (izinli)."
+        },
+        {
+          "number": 18,
+          "type": "luecke",
+          "answer": "ch",
+          "explanation": "„ändert si… nichts“: Dönüşlü fiil „sich ändern“ (değişmek): „es ändert sich nichts“."
+        },
+        {
+          "number": 19,
+          "type": "luecke",
+          "answer": "hnt",
+          "explanation": "„wie gewo…“: Kalıp „wie gewohnt“ (her zamanki gibi). Eksik olan „hnt“."
+        },
+        {
+          "number": 20,
+          "type": "luecke",
+          "answer": "et",
+          "explanation": "„haben … bis 21.30 Uhr geöffn…“: „geöffnet haben“ (açık olmak): öffnen → „geöffnet“."
+        }
+      ]
+    }
+  ]
+}

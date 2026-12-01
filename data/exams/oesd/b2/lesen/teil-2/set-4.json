@@ -1,0 +1,197 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-4",
+  "title": "Meldungen der Woche",
+  "minutes": 20,
+  "reuseLabels": true,
+  "instructions": "Lesen Sie die 10 Überschriften und die 5 Texte. Suchen Sie dann zu jedem Text (1 – 5) die passende Überschrift (A – K). Pro Text gibt es nur eine richtige Lösung.",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "text-1",
+          "title": "Text 1",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Wer im Grazer Stadtpark eine Pause macht, kann dabei jetzt auch sein Handy aufladen. Die Stadt hat zehn Parkbänke mit kleinen Solarmodulen und USB-Anschlüssen ausgestattet. Der Strom wird tagsüber gespeichert, sodass das Laden auch am Abend möglich ist. Wenn sich das Projekt bewährt, sollen im nächsten Jahr weitere Bänke in anderen Parks folgen. Neue Parkanlagen sind dagegen derzeit nicht geplant."
+          ]
+        },
+        {
+          "id": "text-2",
+          "title": "Text 2",
+          "byline": "[aus einem deutschen Magazin]",
+          "paragraphs": [
+            "Gärtnern ist gut für die Psyche. Eine Studie mit 300 Teilnehmenden zeigt, dass Menschen, die zweimal pro Woche in einem Gemeinschaftsgarten arbeiteten, nach sechs Monaten deutlich weniger gestresst waren als eine Vergleichsgruppe. Besonders stark war der Effekt bei Personen, die vorher kaum Kontakt zu anderen hatten. Die Forschenden empfehlen Städten deshalb, mehr Flächen für gemeinsames Gärtnern zur Verfügung zu stellen."
+          ]
+        },
+        {
+          "id": "text-3",
+          "title": "Text 3",
+          "byline": "[aus einer österreichischen Zeitschrift]",
+          "paragraphs": [
+            "Für Kinder und Jugendliche unter 16 Jahren gilt in Wien ab Mai eine Helmpflicht auf E-Scootern. Das gilt sowohl für eigene Geräte als auch für Leih-Scooter. Wer ohne Helm erwischt wird, muss zwar keine Strafe zahlen, die Polizei informiert aber die Eltern. Die Stadt reagiert damit auf die steigende Zahl von Unfällen mit Kopfverletzungen bei jungen Fahrerinnen und Fahrern."
+          ]
+        },
+        {
+          "id": "text-4",
+          "title": "Text 4",
+          "byline": "[aus einer Schweizer Zeitung]",
+          "paragraphs": [
+            "Ferien auf dem Bauernhof werden bei Schweizer Familien immer beliebter. Die Zahl der Übernachtungen auf Höfen ist im letzten Jahr um 15 Prozent gestiegen. Besonders gefragt sind Angebote, bei denen Kinder beim Füttern der Tiere oder bei der Ernte helfen dürfen. Für viele Bauernfamilien sind die Gäste inzwischen eine wichtige zusätzliche Einnahmequelle."
+          ]
+        },
+        {
+          "id": "text-5",
+          "title": "Text 5",
+          "byline": "[aus einer deutschen Zeitung]",
+          "paragraphs": [
+            "Ein Kölner Softwareunternehmen bezahlt seinen Beschäftigten künftig die Hälfte eines neuen Fahrrads, wenn sie damit zur Arbeit fahren. Bis zu 1500 Euro gibt die Firma dazu, auch für E-Bikes. Im Gegenzug sollen die Mitarbeiterinnen und Mitarbeiter mindestens drei Jahre im Betrieb bleiben. Die Geschäftsführerin hofft, dass dadurch weniger Parkplätze gebraucht werden und die Belegschaft gesünder bleibt."
+          ]
+        },
+        {
+          "id": "h-a",
+          "label": "A",
+          "paragraphs": [
+            "Helm für junge E-Scooter-Fahrer Pflicht"
+          ]
+        },
+        {
+          "id": "h-b",
+          "label": "B",
+          "paragraphs": [
+            "Leih-Scooter werden verboten"
+          ]
+        },
+        {
+          "id": "h-c",
+          "label": "C",
+          "paragraphs": [
+            "Firma zahlt Zuschuss fürs Dienstrad"
+          ]
+        },
+        {
+          "id": "h-d",
+          "label": "D",
+          "paragraphs": [
+            "Bauern verlangen höhere Preise"
+          ]
+        },
+        {
+          "id": "h-e",
+          "label": "E",
+          "paragraphs": [
+            "Gartenarbeit tut der Seele gut"
+          ]
+        },
+        {
+          "id": "h-f",
+          "label": "F",
+          "paragraphs": [
+            "Graz bekommt einen neuen Stadtpark"
+          ]
+        },
+        {
+          "id": "h-g",
+          "label": "G",
+          "paragraphs": [
+            "Weniger Unfälle mit dem Fahrrad"
+          ]
+        },
+        {
+          "id": "h-h",
+          "label": "H",
+          "paragraphs": [
+            "Strom von der Sonne auf der Parkbank"
+          ]
+        },
+        {
+          "id": "h-i",
+          "label": "I",
+          "paragraphs": [
+            "Immer weniger Gärten in den Städten"
+          ]
+        },
+        {
+          "id": "h-k",
+          "label": "K",
+          "paragraphs": [
+            "Urlaub zwischen Kühen und Hühnern"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Text 1",
+          "answer": "H",
+          "evidence": [
+            {
+              "text": "text-1",
+              "quote": "sein Handy aufladen"
+            }
+          ],
+          "explanation": "Graz'daki park banklarında güneş enerjisiyle telefon şarj edilebiliyor: H. A tuzak: Metin „Neue Parkanlagen sind … nicht geplant“ diyor, yani yeni park yok."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Text 2",
+          "answer": "E",
+          "evidence": [
+            {
+              "text": "text-2",
+              "quote": "deutlich weniger gestresst waren"
+            }
+          ],
+          "explanation": "Ortak bahçede çalışanlar altı ay sonra belirgin biçimde daha az stresli: E („Gartenarbeit tut der Seele gut“). I tuzak: Şehirlerde bahçelerin azaldığı söylenmiyor; tersine araştırmacılar daha fazla alan istiyor."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Text 3",
+          "answer": "A",
+          "evidence": [
+            {
+              "text": "text-3",
+              "quote": "eine Helmpflicht auf E-Scootern"
+            }
+          ],
+          "explanation": "Viyana'da 16 yaşından küçükler için e-scooter'da kask zorunlu: A. B tuzak: Kiralık scooter'lar yasaklanmıyor, kask kuralı onlar için de geçerli."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Text 4",
+          "answer": "K",
+          "evidence": [
+            {
+              "text": "text-4",
+              "quote": "um 15 Prozent gestiegen"
+            }
+          ],
+          "explanation": "Çiftlikte tatil İsviçreli aileler arasında giderek daha popüler; geceleme sayısı yüzde 15 artmış: K. D tuzak: Çiftçilerin daha yüksek fiyat istediğine dair bir şey yok; misafirler ek gelir olarak anılıyor."
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Text 5",
+          "answer": "C",
+          "evidence": [
+            {
+              "text": "text-5",
+              "quote": "bezahlt seinen Beschäftigten künftig die Hälfte eines neuen Fahrrads"
+            }
+          ],
+          "explanation": "Bir yazılım şirketi çalışanlarına yeni bisikletin yarısını ödüyor: C („Firma zahlt Zuschuss fürs Dienstrad“). G tuzak: Bisiklet kazalarının azaldığı söylenmiyor; şirket otopark ve sağlık açısından fayda bekliyor."
+        }
+      ]
+    }
+  ]
+}

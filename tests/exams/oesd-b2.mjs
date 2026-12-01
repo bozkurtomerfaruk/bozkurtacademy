@@ -31,7 +31,7 @@ const inputs = page.locator('input.task-fill-input');
 ok(await inputs.count() === 20, '20 typed gaps');
 ok(await page.locator('.task-group--margin .task-fill.is-example').count() === 3, 'examples a, b, c are filled in');
 const notes = await page.locator('.task-notes').textContent();
-ok(notes.includes('ß/ss') && notes.includes('a/ä'), 'spelling rule shown under the instructions');
+ok(notes.includes('ß/ss') && notes.includes('a/ä') && notes.includes('Gerçek sınav bazı küçük yazım hatalarında daha toleranslıdır.'), 'spelling rule and the note about the real exam under the instructions');
 ok(notes.includes('Enter') && notes.indexOf('Enter') < notes.indexOf('ß/ss'), 'hint about the boxes and Enter, above the spelling rule');
 ok(await page.locator('#examTask [data-q]').count() === 0, 'no separate questions before checking');
 // Gap 1 has its label, Enter moves on.
@@ -89,6 +89,22 @@ ok(await selects.count() === 5 && (await selects.first().locator('option').count
 for (let i = 0; i < 5; i++) await selects.nth(i).selectOption('D');
 await page.click('[data-task-check]'); await page.waitForTimeout(700);
 ok((await score(page)).startsWith('1 / 5'), `the same heading can be chosen more than once (${await score(page)})`);
+
+// Every set of Aufgabe 3 and 4: the solutions give full marks, and so does every accepted alternative (in upper case).
+for (const n of [3, 4]) for (let set = 1; set <= 5; set++) {
+  const data = JSON.parse(fs.readFileSync(`data/exams/oesd/b2/lesen/teil-${n}/set-${set}.json`, 'utf8'));
+  const qs = data.groups[0].questions;
+  const rounds = [qs.map(q => q.answer), qs.map(q => (q.accept || [q.answer]).at(-1).toUpperCase())];
+  for (const [r, values] of rounds.entries()) {
+    // The second round starts again with "Tekrar çöz" (the same address keeps the checked state).
+    if (r) await page.click('[data-task-retry]'); else await page.goto(B + `#exams/oesd/b2/lesen/${n}/set-${set}`);
+    await page.waitForTimeout(500);
+    const boxes = page.locator('input.task-fill-input');
+    for (let i = 0; i < values.length; i++) await boxes.nth(i).fill(values[i]);
+    await page.click('[data-task-check]'); await page.waitForTimeout(300);
+    ok((await score(page)).startsWith(`${qs.length} / ${qs.length}`), `Aufgabe ${n} set-${set}: ${r ? 'alternatives' : 'solutions'} give full marks (${await score(page)})`);
+  }
+}
 
 // Phone width, light and dark: no horizontal overflow; screenshots.
 for (const theme of ['light', 'dark']) {

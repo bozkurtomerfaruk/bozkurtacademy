@@ -1,0 +1,197 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-2",
+  "title": "Neues aus Stadt und Land",
+  "minutes": 20,
+  "reuseLabels": true,
+  "instructions": "Lesen Sie die 10 Überschriften und die 5 Texte. Suchen Sie dann zu jedem Text (1 – 5) die passende Überschrift (A – K). Pro Text gibt es nur eine richtige Lösung.",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "text-1",
+          "title": "Text 1",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Die Stadtbibliothek Innsbruck wird ab Jänner auch am Sonntag von 10 bis 16 Uhr geöffnet sein. Damit reagiert die Stadt auf eine Umfrage, in der sich viele Berufstätige längere Öffnungszeiten gewünscht hatten. Am Sonntag stehen allerdings keine Beratung und keine Veranstaltungen auf dem Programm: Bücher, Zeitschriften und Filme können über Automaten selbst ausgeliehen und zurückgegeben werden. Die Ausleihe bleibt wie bisher kostenlos."
+          ]
+        },
+        {
+          "id": "text-2",
+          "title": "Text 2",
+          "byline": "[aus einem deutschen Magazin]",
+          "paragraphs": [
+            "Wer seine Mittagspause wirklich als Pause nutzt, arbeitet am Nachmittag konzentrierter. Das zeigt eine Befragung von 2500 Büroangestellten. Wer mittags den Schreibtisch verließ, einen kurzen Spaziergang machte oder mit Kolleginnen und Kollegen essen ging, machte am Nachmittag weniger Fehler als jene, die beim Essen weiter E-Mails beantworteten. Fast ein Drittel der Befragten gab allerdings an, regelmäßig am Arbeitsplatz zu essen."
+          ]
+        },
+        {
+          "id": "text-3",
+          "title": "Text 3",
+          "byline": "[aus einer Schweizer Zeitung]",
+          "paragraphs": [
+            "Laubbläser dürfen in der Stadt Zürich künftig nur noch zwischen Oktober und Dezember und nur an Werktagen eingesetzt werden. Viele Anwohnerinnen und Anwohner hatten sich über den Lärm beschwert, außerdem wirbeln die Geräte Staub und kleine Tiere auf. Für Profis wie Gärtnereien gibt es Ausnahmen, wenn sie leise Elektrogeräte verwenden. Private Gartenbesitzer sollen dagegen wieder zum Rechen greifen."
+          ]
+        },
+        {
+          "id": "text-4",
+          "title": "Text 4",
+          "byline": "[aus einer österreichischen Zeitschrift]",
+          "paragraphs": [
+            "An einer Salzburger Schule werden Schulbücher seit diesem Herbst nicht mehr weggeworfen, sondern getauscht. Am Ende des Schuljahres geben die Schülerinnen und Schüler ihre gut erhaltenen Bücher in der Bibliothek ab, im September können sie die Bücher der nächsten Klasse kostenlos mitnehmen. Der Elternverein hat die Idee entwickelt und organisiert die Tauschbörse. Er schätzt, dass eine Familie dadurch pro Kind rund 80 Euro im Jahr spart."
+          ]
+        },
+        {
+          "id": "text-5",
+          "title": "Text 5",
+          "byline": "[aus einer deutschen Zeitung]",
+          "paragraphs": [
+            "In der Innenstadt von Freiburg stehen seit dem Frühjahr zwölf neue Trinkbrunnen. Wer Durst hat, kann dort von April bis Oktober kostenlos Leitungswasser trinken oder seine Flasche auffüllen. Die Stadt will damit vor allem älteren Menschen und Kindern an heißen Tagen helfen. Außerdem soll weniger Müll durch Plastikflaschen entstehen. Das Wasser wird regelmäßig kontrolliert und hat dieselbe Qualität wie zu Hause aus dem Wasserhahn."
+          ]
+        },
+        {
+          "id": "h-a",
+          "label": "A",
+          "paragraphs": [
+            "Laubbläser nur noch zu bestimmten Zeiten erlaubt"
+          ]
+        },
+        {
+          "id": "h-b",
+          "label": "B",
+          "paragraphs": [
+            "Bibliotheken verlangen künftig Gebühren"
+          ]
+        },
+        {
+          "id": "h-c",
+          "label": "C",
+          "paragraphs": [
+            "Lesen auch am Wochenende"
+          ]
+        },
+        {
+          "id": "h-d",
+          "label": "D",
+          "paragraphs": [
+            "Kantinen sollen gesünder kochen"
+          ]
+        },
+        {
+          "id": "h-e",
+          "label": "E",
+          "paragraphs": [
+            "Kostenloses Trinkwasser in der Innenstadt"
+          ]
+        },
+        {
+          "id": "h-f",
+          "label": "F",
+          "paragraphs": [
+            "Mehr Bäume für Zürichs Straßen"
+          ]
+        },
+        {
+          "id": "h-g",
+          "label": "G",
+          "paragraphs": [
+            "Wer Pause macht, arbeitet besser"
+          ]
+        },
+        {
+          "id": "h-h",
+          "label": "H",
+          "paragraphs": [
+            "Schulbücher nur noch digital"
+          ]
+        },
+        {
+          "id": "h-i",
+          "label": "I",
+          "paragraphs": [
+            "Mineralwasser wird teurer"
+          ]
+        },
+        {
+          "id": "h-k",
+          "label": "K",
+          "paragraphs": [
+            "Schulbücher tauschen statt kaufen"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Text 1",
+          "answer": "C",
+          "evidence": [
+            {
+              "text": "text-1",
+              "quote": "auch am Sonntag von 10 bis 16 Uhr geöffnet sein"
+            }
+          ],
+          "explanation": "Kütüphane Ocak'tan itibaren pazar günü de açık: C. B tuzak: Metin ödünç almanın „wie bisher kostenlos“ kaldığını söylüyor, yani ücret yok."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Text 2",
+          "answer": "G",
+          "evidence": [
+            {
+              "text": "text-2",
+              "quote": "machte am Nachmittag weniger Fehler"
+            }
+          ],
+          "explanation": "Öğle arasını gerçekten mola olarak kullananlar öğleden sonra daha az hata yapıyor: G („Wer Pause macht, arbeitet besser“). D tuzak: Kantin yemeği ve sağlıklı beslenme metinde geçmiyor; konu molanın kendisi."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Text 3",
+          "answer": "A",
+          "evidence": [
+            {
+              "text": "text-3",
+              "quote": "nur noch zwischen Oktober und Dezember und nur an Werktagen eingesetzt werden"
+            }
+          ],
+          "explanation": "Zürih'te yaprak üfleyiciler artık sadece belli aylarda ve iş günlerinde kullanılabiliyor: A. F tuzak: Ağaçlar ve sokaklar geçiyor gibi görünse de metinde yeni ağaç dikilmesinden söz edilmiyor."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Text 4",
+          "answer": "K",
+          "evidence": [
+            {
+              "text": "text-4",
+              "quote": "nicht mehr weggeworfen, sondern getauscht"
+            }
+          ],
+          "explanation": "Okul kitapları atılmıyor, öğrenciler arasında değiştiriliyor: K („Schulbücher tauschen statt kaufen“). H tuzak: Dijital kitaplardan hiç söz edilmiyor; kitaplar basılı ve kütüphanede toplanıyor."
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Text 5",
+          "answer": "E",
+          "evidence": [
+            {
+              "text": "text-5",
+              "quote": "kostenlos Leitungswasser trinken oder seine Flasche auffüllen"
+            }
+          ],
+          "explanation": "Şehir merkezindeki yeni çeşmelerden herkes ücretsiz su içebiliyor: E. I tuzak: Pet şişeler çöp konusu olarak geçiyor ama maden suyunun pahalanmasından (I) söz edilmiyor."
+        }
+      ]
+    }
+  ]
+}

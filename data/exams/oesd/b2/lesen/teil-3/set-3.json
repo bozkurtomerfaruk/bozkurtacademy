@@ -1,0 +1,171 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 3,
+  "set": "set-3",
+  "title": "Mit den Händen sprechen",
+  "minutes": 20,
+  "context": "Situation: Sie haben eine Kopie des folgenden Zeitungsartikels bekommen. Leider ist der rechte Rand abgeschnitten.",
+  "instructions": "Rekonstruieren Sie den Text, indem Sie die fehlenden Wörter bzw. Wortteile am rechten Rand ergänzen (siehe Beispiele a, b, c). Es gibt für jede Lücke eine Lösung mit maximal 3 Buchstaben.",
+  "groups": [
+    {
+      "layout": "margin",
+      "texts": [
+        {
+          "id": "artikel",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Gebärdenspra{{a=che}}",
+            "wird beliebt{{b=er}}",
+            "Kurse sind vo{{c=ll}}",
+            "Wien. Österreichische Gebärdensprache ler{{1}}",
+            "immer mehr Menschen, die selbst g{{2}}",
+            "hören. Die Volkshochschulen mel{{3}}",
+            "für ihre Kurse dreimal so vie{{4}}",
+            "Anmeldungen wie vor fünf Jah{{5}}",
+            "Viele Teilnehmende haben gehörl{{6}}",
+            "Kolleginnen, Nachbarn oder Familienmitglie{{7}}",
+            "und möchten sich mit ih{{8}}",
+            "besser verständigen. And{{9}}",
+            "sind durch Videos im Internet a{{10}}",
+            "die Sprache aufmerksam gewor{{11}}",
+            "Die Österreichische Gebärdensprache i{{12}}",
+            "seit 2005 in der Verfassung a{{13}}",
+            "eigene Sprache anerkannt. Sie h{{14}}",
+            "eine eigene Grammatik und unterschei{{15}}",
+            "sich deutlich von d{{16}}",
+            "Deutschen Gebärdensprache. Der Verb{{17}}",
+            "der Gehörlosen begrüßt das Interes{{18}}",
+            "fordert aber mehr Unterri{{19}}",
+            "in Gebärdensprache an den Schul{{20}}",
+            "für hörende und gehörlose Kinder."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "nen",
+          "explanation": "„Gebärdensprache ler… immer mehr Menschen“: Fiil „lernen“ (öğrenmek), özne „immer mehr Menschen“ çoğul. Nesne başta olduğu için fiil ikinci sırada."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "ut",
+          "explanation": "„die selbst g… hören“: Kendisi iyi duyan insanlar: „gut hören“. Satırda „g“ var, „ut“ eksik."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "den",
+          "explanation": "„Die Volkshochschulen mel… … Anmeldungen“: Fiil „melden“ (bildirmek), özne çoğul („die Volkshochschulen“): „melden“."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "le",
+          "explanation": "„dreimal so vie… Anmeldungen wie“: Karşılaştırma „so viele … wie“ (… kadar çok). „Anmeldungen“ çoğul olduğu için „viele“."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "ren",
+          "explanation": "„vor fünf Jah…“: „vor“ + Dativ çoğul: das Jahr → (vor) fünf Jahren. Dativ çoğulda -n eki."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "ose",
+          "explanation": "„haben gehörl… Kolleginnen“: Sıfat „gehörlos“ (işitme engelli); artikelsiz çoğul Akkusativ: „gehörlose Kolleginnen“ (-e eki)."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "der",
+          "explanation": "„Familienmitglie…“: das Familienmitglied → çoğul „Familienmitglieder“ (-er). Önceki isimler de çoğul („Kolleginnen, Nachbarn“)."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "nen",
+          "explanation": "„sich mit ih… … verständigen“: „mit“ Dativ ister; „sie“ (onlar: bu kişiler) Dativ'de „ihnen“: mit ihnen."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "ere",
+          "explanation": "„And… sind durch Videos … aufmerksam geworden“: „Viele … Andere …“ karşıtlığı: „Andere“ (diğerleri). Fiil „sind“ çoğul."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "uf",
+          "explanation": "„a… die Sprache aufmerksam geworden“: Kalıp „auf etwas aufmerksam werden“ (bir şeyi fark etmek): auf + Akkusativ „auf die Sprache“."
+        },
+        {
+          "number": 11,
+          "type": "luecke",
+          "answer": "den",
+          "explanation": "„sind … aufmerksam gewor…“: Perfekt: sein + Partizip II, werden → „geworden“."
+        },
+        {
+          "number": 12,
+          "type": "luecke",
+          "answer": "st",
+          "explanation": "„Die … Gebärdensprache i… seit 2005 … anerkannt“: Durum pasifi: „ist … anerkannt“. Özne tekil, „sein“ → „ist“."
+        },
+        {
+          "number": 13,
+          "type": "luecke",
+          "answer": "ls",
+          "explanation": "„a… eigene Sprache anerkannt“: „als etwas anerkannt sein“ (… olarak tanınmak): „als eigene Sprache“."
+        },
+        {
+          "number": 14,
+          "type": "luecke",
+          "answer": "at",
+          "explanation": "„Sie h… eine eigene Grammatik“: Özne „sie“ (= die Gebärdensprache, tekil): „hat“ (sahip). „Sie“ burada nezaket hitabı değil, tekil dişil zamir."
+        },
+        {
+          "number": 15,
+          "type": "luecke",
+          "answer": "det",
+          "explanation": "„und unterschei… sich deutlich“: Fiil „sich unterscheiden“, özne tekil („sie“): „unterscheidet“. Eksik olan „det“."
+        },
+        {
+          "number": 16,
+          "type": "luecke",
+          "answer": "er",
+          "explanation": "„von d… Deutschen Gebärdensprache“: „sich von etwas unterscheiden“, „von“ Dativ ister: die Sprache → von der … Sprache."
+        },
+        {
+          "number": 17,
+          "type": "luecke",
+          "answer": "and",
+          "explanation": "„Der Verb… der Gehörlosen begrüßt“: Özne „der Verband“ (birlik, dernek), tekil eril; fiil „begrüßt“ tekil."
+        },
+        {
+          "number": 18,
+          "type": "luecke",
+          "answer": "se",
+          "explanation": "„begrüßt das Interes…“: das Interesse (ilgi), Akkusativ nesne. Satırda „Interes“ var; eksik „se“."
+        },
+        {
+          "number": 19,
+          "type": "luecke",
+          "answer": "cht",
+          "explanation": "„fordert aber mehr Unterri…“: der Unterricht (ders, eğitim): „mehr Unterricht“. Eksik olan „cht“."
+        },
+        {
+          "number": 20,
+          "type": "luecke",
+          "answer": "en",
+          "explanation": "„an den Schul…“: „an“ + Dativ çoğul: die Schule → an den Schulen (okullarda)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 4,
+  "set": "set-2",
+  "title": "Tag der offenen Tür",
+  "minutes": 15,
+  "context": "Situation: In der folgenden Einladung einer Sprachschule fehlen einige Wörter.",
+  "instructions": "Lesen Sie den Text und ergänzen Sie die fehlenden Wörter (1 – 10). Die Lösungen müssen sinngemäß passen und grammatikalisch korrekt sein. Es gibt für jede Lücke eine Lösung mit einem Wort. Keine Lücke darf leer bleiben.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "brief",
+          "title": "Einladung zum Tag der offenen Tür",
+          "paragraphs": [
+            "Liebe Kursteilnehmerinnen und Kursteilnehmer,",
+            "wir laden Sie herzlich {{0=zu}} unserem Tag der offenen Tür am Samstag, dem 14. März, ein. Von 10 bis 16 Uhr können Sie unsere neuen Räume besichtigen, {{1}} wir nach dem Umbau im Winter bezogen haben. Unsere Lehrerinnen und Lehrer stellen Ihnen außerdem das Kursprogramm {{2}} das Sommersemester vor.",
+            "Wer möchte, kann an einer kostenlosen Probestunde teilnehmen. {{3}} ist keine Anmeldung nötig – kommen Sie einfach vorbei! Für Kinder gibt es ein eigenes Programm, {{4}} auch Eltern in Ruhe eine Probestunde besuchen können.",
+            "An unserem Infostand beraten wir Sie gerne zu Sprachprüfungen. Viele unserer Kursteilnehmenden bereiten sich {{5}} eine Prüfung vor. Dort erfahren Sie auch, {{6}} die nächsten Prüfungstermine sind.",
+            "Natürlich ist auch für Essen und Trinken gesorgt: Kursteilnehmende aus {{7}} Welt bieten Spezialitäten aus ihren Heimatländern an.",
+            "Wir würden {{8}} sehr freuen, Sie bei uns begrüßen zu dürfen. Bringen Sie gerne auch Freunde {{9}} Familie mit!",
+            "{{10}} freundlichen Grüßen",
+            "Ihr Team der Sprachschule Lingua"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "die",
+          "accept": [
+            "welche"
+          ],
+          "explanation": "„unsere neuen Räume …, … wir … bezogen haben“: Fiil sonda, bu bir ilgi cümlesi. Öncül „Räume“ çoğul, ilgi cümlesinde „beziehen“in nesnesi (Akkusativ): „die“. „welche“ da aynı işlevde ve doğru."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "für",
+          "explanation": "„das Kursprogramm … das Sommersemester“: Hangi dönem için olduğu: „für das Sommersemester“. „für“ Akkusativ ister: das Semester."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "Dafür",
+          "accept": [
+            "Hierfür",
+            "Dazu"
+          ],
+          "explanation": "„… ist keine Anmeldung nötig“: Boşluk önceki cümleye (deneme dersine) geri dönen bir zarf istiyor: „Dafür“ (bunun için). Fiil „ist“ ikinci sırada, yani boşluk tek başına ilk öğe. „Hierfür“ ve „Dazu“ da doğru."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "sodass",
+          "accept": [
+            "damit"
+          ],
+          "explanation": "„ein eigenes Programm, … auch Eltern … besuchen können“: Fiil sonda, yan cümle; anlam sonuç/amaç: çocuklar için program var, böylece ebeveynler rahatça derse girebiliyor. „sodass“ (böylece) ya da „damit“ (… için)."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "auf",
+          "explanation": "„bereiten sich … eine Prüfung vor“: Sabit kalıp „sich auf etwas vorbereiten“ (bir şeye hazırlanmak), „auf“ + Akkusativ."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "wann",
+          "explanation": "„Dort erfahren Sie auch, … die nächsten Prüfungstermine sind“: Dolaylı soru; konu sınav tarihleri, yani zaman: „wann“ (ne zaman)."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "aller",
+          "explanation": "„Kursteilnehmende aus … Welt“: Sabit kalıp „aus aller Welt“ (dünyanın her yerinden). „aus“ Dativ, die Welt dişil → „aller“."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "uns",
+          "explanation": "„Wir würden … sehr freuen“: Dönüşlü fiil „sich freuen“; özne „wir“ → dönüşlü zamir „uns“."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "und",
+          "accept": [
+            "oder"
+          ],
+          "explanation": "„Bringen Sie gerne auch Freunde … Familie mit“: İki nesneyi bağlayan bağlaç: „und“. „oder“ da anlamca uygun ve doğru."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "Mit",
+          "explanation": "„… freundlichen Grüßen“: Resmî mektubun sabit kapanış kalıbı „Mit freundlichen Grüßen“ (saygılarımla). „mit“ Dativ çoğul: Grüßen."
+        }
+      ]
+    }
+  ]
+}

@@ -400,16 +400,16 @@ await minor2.waitForSelector('.wt-status.success', { timeout: 15000 }).catch(() 
 ok(await minor2.locator('[data-wf]').count() === 0 && await minor2.locator('[data-wt-model]').count() === 1 && (await latestWriting('ogrenci3')).aiSkip === 'consent', 'onaysız öğrencide akış eskisi gibi; neden kaydedildi (aiSkip: consent)');
 await mctx2.close();
 
-// 8j. Ziyaretçi: Firebase, Worker ve geri bildirim modülü hiç yüklenmez.
+// 8j. Ziyaretçi: öğrenci kapısı (js/student-gate.js) görevi açmaz, tanıtım sayfasına gönderir; Firebase, Worker ve
+// geri bildirim modülü hiç yüklenmez.
 {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
   const page = await ctx.newPage();
   const requests = [];
   page.on('request', (r) => requests.push(r.url()));
-  await page.goto(TASK); await page.waitForSelector('#wtText');
-  await page.fill('#wtText', TEXT); await page.click('[data-wt-submit]'); await page.waitForTimeout(1500);
-  ok(!requests.some((u) => /firebasejs|firestore|identitytoolkit|:8080|:9099|:8787|writing-feedback\.js|account\/firebase\.js/.test(u)), 'ziyaretçide Firebase, Worker ve geri bildirim modülü yüklenmedi');
-  ok(await page.locator('[data-wt-model]').count() === 1 && await page.locator('.is-pending').count() === 0 && (await page.textContent('[data-wt-again]')).trim() === 'Yeniden yaz', 'ziyaretçi örnek cevabı hemen görüyor');
+  await page.goto(TASK); await page.waitForTimeout(1500);
+  ok(new URL(page.url()).pathname === '/almanca-alistirmalari/', 'ziyaretçi Schreiben görevini açamıyor (tanıtım sayfası)');
+  ok(!requests.some((u) => /firebasejs|firestore|identitytoolkit|:8080|:9099|:8787|writing-feedback\.js|account\/firebase\.js|\/data\/exams\//.test(u)), 'ziyaretçide Firebase, Worker, geri bildirim modülü ve görev dosyası yüklenmedi');
   await ctx.close();
 }
 await setLimit('ogrenci1', 1);

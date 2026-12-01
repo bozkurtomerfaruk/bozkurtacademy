@@ -6,6 +6,7 @@ import fs from 'fs';
 import os from 'os';
 import path from 'path';
 import { createRequire } from 'module';
+import { openGateBrowser } from './gate-open.mjs';
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PW || 'playwright');
 const ORIGIN = process.env.ORIGIN || 'http://localhost:8765';
@@ -21,7 +22,8 @@ const fails = [];
 const ok = (cond, label) => { console.log((cond ? 'ok   ' : 'FAIL ') + label); if (!cond) fails.push(label); };
 const errors = [];
 const watch = p => { p.on('pageerror', e => errors.push(e.message)); p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource|ERR_|net::/.test(m.text())) errors.push(m.text()); }); };
-const browser = await chromium.launch();
+// Ziyaretçi olarak alıştırma açılır: öğrenci kapısı bu testte açık başlar (tests/gate-open.mjs).
+const browser = openGateBrowser(await chromium.launch());
 const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
 watch(page);
 const overflow = p => p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);

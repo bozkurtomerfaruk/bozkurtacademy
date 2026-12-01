@@ -1,7 +1,9 @@
 // ÖSD card: B1 leads to the Goethe B1 sets (same joint exam), the other levels are "Yakında".
 // Old or typed ÖSD B1 addresses open the matching Goethe B1 address. Mobile overflow and dark mode.
 // Run like the other exam tests (static server on port 8765): node tests/exams/oesd.mjs
+import { createRequire } from 'module';
 import { chromium, B, shot, shotDir, checker } from './lib.mjs';
+const require = createRequire(import.meta.url);
 const browser = await chromium.launch();
 const { ok, done } = checker();
 const errors = [];
@@ -70,6 +72,19 @@ for (const scheme of ['light', 'dark']) {
   await m.screenshot({ path: shot(`oesd-levels-390-${scheme}.png`), fullPage: true });
   await mctx.close();
 }
+
+// The student gate stays closed for visitors (the other checks run with the gate open, see lib.mjs):
+// a redirected ÖSD B1 set address leads to the page for visitors, the level step stays open.
+const raw = await require(process.env.PW || 'playwright').chromium.launch();
+const vctx = await raw.newContext();
+const v = await vctx.newPage();
+await v.goto(B + '#exams/oesd'); await v.waitForTimeout(900);
+ok(await v.locator('.exam-level-card').count() === 5, 'visitor: ÖSD levels are visible');
+await v.goto(B + '#exams/oesd/b1/lesen/1/set-1'); await v.waitForTimeout(1200);
+const at = new URL(v.url());
+// After signing in the student comes back to the Goethe B1 set (the address is already redirected).
+ok(at.pathname === '/almanca-alistirmalari/' && at.searchParams.get('devam') === '#exams/goethe/b1/lesen/1/set-1',`visitor: ÖSD B1 set → page for visitors (${at.pathname}${at.search})`);
+await raw.close();
 
 console.log('screenshots', shotDir);
 await browser.close();

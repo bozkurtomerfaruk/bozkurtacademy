@@ -3,6 +3,8 @@ import { auth, configured, fa } from './firebase.js';
 import { TEACHER_UID } from './config.js';
 import { registerStrings, t, lang } from './i18n.js';
 import { $, authErrorKey, clearHint, loadProfile, setHint, setStatus, validEmail } from './common.js';
+// Öğrenci kapısının yardımcıları (globalThis.BA_GATE.safeNext): girişten sonra alıştırmaya geri dönüş.
+import '../student-gate.js?v=1';
 
 registerStrings();
 
@@ -19,21 +21,26 @@ function showError(error){
   setStatus(status, 'error', t(authErrorKey(error)));
 }
 
-// Girişten sonra: öğretmen → öğretmen paneli, kaydı olan öğrenci → panel, kaydı yoksa → kaydı tamamla.
+// Tanıtım sayfasından (/almanca-alistirmalari/) gelindiyse tıklanan alıştırmaya dön: giris.html?next=/%23exercises/A1/artikel.
+// Yalnızca kapının arkasındaki site içi adresler kabul edilir (js/student-gate.js → safeNext).
+const nextParam = new URLSearchParams(location.search).get('next') || '';
+const gateNext = globalThis.BA_GATE?.safeNext(nextParam) || '';
+
+// Girişten sonra: öğretmen → öğretmen paneli, kaydı olan öğrenci → panel (ya da tıkladığı alıştırma), kaydı yoksa → kaydı tamamla.
 async function route(user){
   if(user.uid === TEACHER_UID){
     setHint('teacher');
     // Yönetim sayfalarından gelindiyse oraya dön (ör. giris.html?next=/yonetim/yorumlar/). Yalnızca bu sitenin
     // /yonetim/ yolları kabul edilir, başka adreslere yönlendirme yapılmaz.
-    const next = new URLSearchParams(location.search).get('next') || '';
-    location.replace(/^\/yonetim\/[a-z-]+\/$/.test(next) ? next : 'ogretmen.html');
+    location.replace(/^\/yonetim\/[a-z-]+\/$/.test(nextParam) ? nextParam : gateNext || 'ogretmen.html');
     return;
   }
   // Kurallar henüz yayınlanmamışsa okuma reddedilir; o zaman da kayıt yok sayılır ve UID gösterilir.
   const profile = await loadProfile(user.uid).catch((error) => { console.warn(error); return null; });
   if(profile){
     setHint('student');
-    location.replace('panel.html');
+    // Onay bekleyen öğrenci de alıştırma adresine döner; kapı onu "onay bekliyor" bilgisine yönlendirir.
+    location.replace(gateNext || 'panel.html');
     return;
   }
   // Kayıt tamamlanmamış: kayıt sayfası "kaydı tamamla" moduna geçer.
@@ -47,7 +54,7 @@ function showSignedIn(user){
   $('signedInBox').hidden = false;
   $('loginArea').hidden = true;
   $('signedInEmail').textContent = user.email || '';
-  $('goPanelLink').href = user.uid === TEACHER_UID ? 'ogretmen.html' : 'panel.html';
+  $('goPanelLink').href = gateNext || (user.uid === TEACHER_UID ? 'ogretmen.html' : 'panel.html');
 }
 
 if(!configured){

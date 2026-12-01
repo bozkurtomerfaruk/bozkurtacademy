@@ -256,8 +256,10 @@
     // Veriden gelen adres yalnızca https: ya da göreli olabilir (javascript:, data:, http: → bağlantı boş kalır).
     const href = exercise.set ? routeHash({ ...route, teil: teilNumber, set: exercise }) : window.baHtml.safeUrl(exercise.href);
     const external = /^https:\/\//i.test(href) && !href.startsWith(location.origin);
+    // Öğrenci kapısının arkasındaki setlerde kilit rozeti (onaylı öğrenci ve öğretmende css/base.css gizler).
+    const locked = window.BA_GATE?.isGatedHash(href) ? ` <span class="ba-lock"><svg class="ba-lock-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="4" y="10" width="16" height="12" rx="2.5" fill="currentColor"/></svg><span>${escapeHtml(t('gateLock'))}</span></span>` : '';
     return `<li class="exam-set">
-      <span class="exam-set-title">${escapeHtml(title)}</span>
+      <span class="exam-set-title">${escapeHtml(title)}${locked /* html-safe: sabit SVG + escapeHtml */}</span>
       <a class="btn primary exam-start" href="${escapeHtml(href)}"${external ? ' target="_blank" rel="noopener noreferrer"' : ''}
         aria-label="${escapeHtml(fill('examStartLabel', { name: `${teilLabel} – ${title}` }) + (external ? ` (${t('examNewTab')})` : ''))}">${escapeHtml(t('examStart'))}</a>
     </li>`;
@@ -345,7 +347,13 @@
     root.dataset.step = route.set ? 'task' : String(current);
     // Schreiben sets are writing tasks (js/writing-task.js); every other section plays questions (js/exam-task.js).
     const player = route.section?.id === 'schreiben' ? window.BAWritingTask : window.BAExamTask;
-    if (route.set) player?.render(root.querySelector('#examTask'), { path: setPath(route), preserve: sameRoute, nav: nextStep(route) });
+    // Öğrenci kapısı (js/student-gate.js): set dosyası yalnızca onaylı öğrenciye ve öğretmene indirilir; diğerleri tanıtım sayfasına gider.
+    if (route.set) {
+      const task = root.querySelector('#examTask');
+      const options = { path: setPath(route), preserve: sameRoute, nav: nextStep(route) };
+      const open = window.BA_GATE?.ensure ? window.BA_GATE.ensure(routeHash(route)) : Promise.resolve(false);
+      open.then(ok => { if (ok && task.isConnected) player?.render(task, options); });
+    }
 
     const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
     if (focusNext) {

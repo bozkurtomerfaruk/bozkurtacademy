@@ -12,6 +12,7 @@ import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
 import { createRequire } from 'node:module';
+import { openGate, openGateBrowser } from './gate-open.mjs';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PW || 'playwright');
@@ -68,7 +69,8 @@ async function listDocs(collection){
 // ---------- yardımcılar ----------
 const fails = [];
 const ok = (cond, label) => { console.log((cond ? 'ok   ' : 'FAIL ') + label); if(!cond) fails.push(label); };
-const browser = await chromium.launch();
+// Ziyaretçi olarak alıştırma açılır: öğrenci kapısı bu testte açık başlar (tests/gate-open.mjs).
+const browser = openGateBrowser(await chromium.launch());
 const GIF = Buffer.from('R0lGODlhAQABAAAAACw=', 'base64');
 
 // Taklit Google Identity Services: gerçek betik gibi accounts.google.com/gsi/style yükler ve belirteç verir.
@@ -136,6 +138,8 @@ async function context({ live = true, theme = 'light', emulator = false, extraIn
     log.unknown.push(req.url());
     return route.abort();
   });
+  // Bu yönlendirici her isteği karşıladığı için kapıyı açan yönlendirme ondan sonra yeniden kaydedilir (sonraki önce çalışır).
+  await openGate(ctx);
   const page = await ctx.newPage();
   const watch = (p) => {
     p.on('pageerror', (e) => log.errors.push(e.message));

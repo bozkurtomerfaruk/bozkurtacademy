@@ -188,11 +188,12 @@ ok((await listDocs('users/ogrenci1/writings')).length === 1, 'sınırda yeni met
 await panel.screenshot({ path: path.join(shotDir, 'sinir-390.png'), fullPage: true });
 await pctx.close();
 
-// 6. Onaylanmamış hesap: metin kaydedilmez, bilgi notu.
+// 6. Onaylanmamış hesap: öğrenci kapısı (js/student-gate.js) görevi hiç açmaz; tanıtım sayfasına "onay bekliyor" ile gider.
 const { ctx: qctx, page: pending } = await newPage();
 await signIn(pending, 'bekleyen@example.com', 'ogrenci123', 'student');
-const pendingNote = await writeAndSubmit(pending);
-ok(pendingNote.includes('henüz onaylanmadığı'), `onaysız hesapta "kaydedilmedi" notu (${pendingNote})`);
+await pending.goto(`${BASE}/index.html#exams/goethe/b1/schreiben/1/set-1`); await pending.waitForTimeout(3000);
+const pendingUrl = new URL(pending.url());
+ok(pendingUrl.pathname === '/almanca-alistirmalari/' && pendingUrl.searchParams.get('durum') === 'onay-bekliyor', `onaysız hesap görevi açamıyor (${pending.url()})`);
 ok((await listDocs('users/ogrenci2/writings')).length === 0, 'onaysız hesabın metni kaydedilmedi');
 await qctx.close();
 

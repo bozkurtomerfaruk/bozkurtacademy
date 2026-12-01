@@ -40,7 +40,7 @@
   <link rel="preload" href="/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css?v=13" />
-  <link rel="stylesheet" href="/css/base.css?v=15" />
+  <link rel="stylesheet" href="/css/base.css?v=16" />
   <link rel="stylesheet" href="/css/landing.css?v=1" />
   <script type="application/ld+json">
   {
@@ -208,10 +208,10 @@
           },
           {
             "@type": "Question",
-            "name": "Sitedeki gramer konuları ve alıştırmalar ücretsiz mi?",
+            "name": "Sitedeki gramer konuları ve alıştırmalar herkese açık mı?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Evet. Gramer konu anlatımları , alıştırmalar ve sınav deneme setleri herkese açık ve ücretsiz. Her alıştırma sorusunun cevabında bir açıklama bulunur."
+              "text": "Gramer konu anlatımları , seviye testi ve alfabe oyunu herkese açık ve ücretsiz. Alıştırma paketleri ve sınav deneme setleri ise onayladığım öğrencilerime özel; ayrıntılar bu sayfada ."
             }
           },
           {
@@ -219,7 +219,7 @@
             "name": "Alıştırmaları çözmek için hesap açmam gerekiyor mu?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Hayır. Alıştırmaları, gramer anlatımlarını ve deneme setlerini hesap açmadan kullanabilirsin."
+              "text": "Evet. Alıştırmalar ve deneme setleri öğrencilerime özel; hesabını onayladıktan sonra giriş yapınca açılır. Gramer anlatımlarını ve seviye testini hesap açmadan kullanabilirsin. Nasıl öğrencim olacağını bu sayfada anlattım."
             }
           }
         ]
@@ -242,7 +242,7 @@
           <a class="nav-link" href="/" data-i18n="navHome">Ana Sayfa</a>
           <a class="nav-link" href="/online-almanca-dersi/" data-i18n="navLessons">Almanca Dersleri</a>
           <a class="nav-link" href="/almanca-gramer/" data-i18n="navGrammar">Gramer</a>
-          <a class="nav-link" href="/#exercises" data-i18n="navExercises">Alıştırmalar</a>
+          <a class="nav-link" href="/#exercises" data-ba-gated data-i18n="navExercises">Alıştırmalar</a>
           <a class="nav-link" href="/almanca-sinav-hazirlik/" data-i18n="navExams">Sınav Hazırlığı</a>
           <a class="nav-link" href="/blog/" data-i18n="navBlog">Blog</a>
           <a class="nav-link" href="/hakkimda/" data-i18n="navAbout">Hakkımda</a>
@@ -360,12 +360,12 @@
         <h2 id="materyal">Ücretsiz materyaller</h2>
         <div class="lp-faq">
           <details class="lp-faq-item">
-            <summary>Sitedeki gramer konuları ve alıştırmalar ücretsiz mi?</summary>
-            <div class="lp-faq-answer"><p>Evet. <a href="/almanca-gramer/">Gramer konu anlatımları</a>, <a href="/#exercises">alıştırmalar</a> ve <a href="/#exams">sınav deneme setleri</a> herkese açık ve ücretsiz. Her alıştırma sorusunun cevabında bir açıklama bulunur.</p></div>
+            <summary>Sitedeki gramer konuları ve alıştırmalar herkese açık mı?</summary>
+            <div class="lp-faq-answer"><p><a href="/almanca-gramer/">Gramer konu anlatımları</a>, seviye testi ve alfabe oyunu herkese açık ve ücretsiz. <a href="/#exercises">Alıştırma paketleri</a> ve <a href="/#exams">sınav deneme setleri</a> ise onayladığım öğrencilerime özel; ayrıntılar <a href="/almanca-alistirmalari/">bu sayfada</a>.</p></div>
           </details>
           <details class="lp-faq-item">
             <summary>Alıştırmaları çözmek için hesap açmam gerekiyor mu?</summary>
-            <div class="lp-faq-answer"><p>Hayır. Alıştırmaları, gramer anlatımlarını ve deneme setlerini hesap açmadan kullanabilirsin.</p></div>
+            <div class="lp-faq-answer"><p>Evet. Alıştırmalar ve deneme setleri öğrencilerime özel; hesabını onayladıktan sonra giriş yapınca açılır. Gramer anlatımlarını ve seviye testini hesap açmadan kullanabilirsin. Nasıl öğrencim olacağını <a href="/almanca-alistirmalari/">bu sayfada</a> anlattım.</p></div>
           </details>
         </div>
       </section>
@@ -382,9 +382,9 @@
     <footer>
       <div class="footer-brand"><img src="/images/logo-mark.svg" width="64" height="64" alt="" class="footer-logo brand-logo-light"><img src="/images/logo-mark-dark.svg" width="64" height="64" alt="" class="footer-logo brand-logo-dark"><div><strong>Bozkurt Academy</strong><br><span data-i18n="footerText">Online Almanca dersleri ve öğrenme materyalleri</span></div></div>
       <nav class="footer-pages" aria-label="Site sayfaları" data-i18n-aria="footerPages">
-          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupLessons">Dersler</p><ul><li><a href="/online-almanca-dersi/" data-i18n="footerOnline">Online Almanca dersi</a></li><li><a href="/almanca-ozel-ders/" data-i18n="footerPrivate">Almanca özel ders</a></li><li><a href="/almanca-grup-dersi/" data-i18n="footerGroup">Almanca grup dersi</a></li><li><a href="/almanca-sinav-hazirlik/" data-i18n="footerExamPrep">Sınav hazırlık</a></li></ul></div>
+          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupLessons">Dersler</p><ul><li><a href="/online-almanca-dersi/" data-i18n="footerOnline">Online Almanca dersi</a></li><li><a href="/almanca-ozel-ders/" data-i18n="footerPrivate">Almanca özel ders</a></li><li><a href="/almanca-grup-dersi/" data-i18n="footerGroup">Almanca grup dersi</a></li><li><a href="/almanca-sinav-hazirlik/" data-i18n="footerExamPrep">Sınav hazırlık</a></li><li><a href="/almanca-alistirmalari/" data-ba-gated data-i18n="footerStudentPractice">Alıştırmalar ve sınav setleri</a></li></ul></div>
           <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupLevels">Seviyeler</p><ul><li><a href="/a1-almanca-kursu/" data-i18n="footerA1">A1 Almanca kursu</a></li><li><a href="/a2-almanca-kursu/" data-i18n="footerA2">A2 Almanca kursu</a></li><li><a href="/b1-almanca-kursu/" data-i18n="footerB1">B1 Almanca kursu</a></li><li><a href="/b2-almanca-kursu/" data-i18n="footerB2">B2 Almanca kursu</a></li></ul></div>
-          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupFree">Ücretsiz çalış</p><ul><li><a href="/almanca-gramer/" data-i18n="footerGrammar">Gramer konuları</a></li><li><a href="/#exercises" data-i18n="footerExercises">Alıştırmalar</a></li><li><a href="/#exams" data-i18n="footerExamSets">Sınav deneme setleri</a></li><li><a href="/#seviye-testi" data-i18n="footerPlacement">Seviye testi</a></li><li><a href="/almanca-alfabe/" data-i18n="footerAlphabet">Almanca alfabe oyunu</a></li></ul></div>
+          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupFree">Ücretsiz çalış</p><ul><li><a href="/almanca-gramer/" data-i18n="footerGrammar">Gramer konuları</a></li><li><a href="/#seviye-testi" data-i18n="footerPlacement">Seviye testi</a></li><li><a href="/almanca-alfabe/" data-i18n="footerAlphabet">Almanca alfabe oyunu</a></li></ul></div>
           <div class="footer-group"><p class="footer-group-title">Bozkurt Academy</p><ul><li><a href="/hakkimda/" data-i18n="navAbout">Hakkımda</a></li><li><a href="/blog/" data-i18n="navBlog">Blog</a></li><li><a href="/sss/" aria-current="page" data-i18n="footerFaq">Sıkça sorulan sorular</a></li><li><a href="/iletisim/" data-i18n="navContact">İletişim</a></li></ul></div>
       </nav>
       <div class="footer-meta">
@@ -397,7 +397,7 @@
     </footer>
     <a class="ba-sticky-cta btn primary" href="/iletisim/" data-i18n="ctaFreeInfo">Ücretsiz bilgi al</a>
     <!-- /ba:footer --></div><!-- ba:scripts -->
-  <script src="/js/app.js?v=59"></script>
+  <script src="/js/app.js?v=60"></script>
   <script src="/js/theme.js?v=10"></script>
   <script defer data-goatcounter="https://bozkurtacademy.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' src="/js/vendor/count.js?v=2.7.0"></script>
   <script defer src="/js/analytics.js?v=7"></script>

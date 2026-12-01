@@ -254,9 +254,11 @@
     return m ? m[1].toUpperCase() : null;
   }
 
-  function show(hash, { focus = true } = {}) {
+  // Öğrenci kapısı (js/student-gate.js): sınav yalnızca onaylı öğrenciye ve öğretmene açılır; diğerleri tanıtım sayfasına gider.
+  async function show(hash, { focus = true } = {}) {
     const lv = route(hash);
     if (!lv) return;
+    if (!(window.BA_GATE?.ensure && await window.BA_GATE.ensure(`#seviye-sonu/${lv}`))) return;
     if (!document.getElementById('page-seviye-sonu')?.classList.contains('active')) {
       window.BA?.showPage('seviye-sonu', { historyMode: 'none', scroll: false });
     }

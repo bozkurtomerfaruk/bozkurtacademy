@@ -182,8 +182,9 @@ ok((await listDocs(`users/${TEACHER}/results`)).length === 0, 'öğretmen hesab�
 await tctx.close();
 const { ctx: qctx, page: pending } = await newPage();
 await signIn(pending, 'bekleyen@example.com', 'ogrenci123', 'student');
-await pending.goto(`${BASE}/index.html#exams/goethe/a1/lesen/1/set-1`); await pending.waitForTimeout(1500);
-await pending.click('[data-task-check]'); await pending.waitForTimeout(1500);
+// Öğrenci kapısı (js/student-gate.js): onaysız hesap seti hiç açamaz, tanıtım sayfasına "onay bekliyor" ile gider.
+await pending.goto(`${BASE}/index.html#exams/goethe/a1/lesen/1/set-1`); await pending.waitForTimeout(3000);
+ok(new URL(pending.url()).pathname === '/almanca-alistirmalari/' && new URL(pending.url()).searchParams.get('durum') === 'onay-bekliyor', 'onaysız hesap seti açamıyor (tanıtım sayfası, onay bekliyor)');
 ok((await listDocs('users/ogrenci2/results')).length === 0, 'onaysız hesabın sonucu kaydedilmiyor');
 await qctx.close();
 

@@ -222,7 +222,7 @@ html[data-theme="dark"] .academy-theme .brand-logo-dark{display:block}
 @media(min-width:1021px){
   .academy-theme .topbar .nav{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px}
   .academy-theme .topbar .nav-links{display:flex;justify-content:center;flex-wrap:nowrap;gap:2px}
-  .academy-theme .topbar .nav-link{white-space:nowrap;padding:8px}
+  .academy-theme .topbar .nav-link{white-space:nowrap;padding:8px 7px}
 }
 @media(min-width:1021px) and (max-width:1499px){
   .academy-theme .topbar .nav-link{padding:8px 5px;font-size:14px}
@@ -321,3 +321,16 @@ html[data-theme="dark"] .academy-theme .brand-logo-dark{display:block}
 .academy-theme .ba-lang-note-close{flex:none;width:44px;height:44px;margin:-6px -8px -6px 0;border:0;border-radius:var(--ba-radius-small);background:transparent;color:var(--ba-muted);font-size:1.5rem;line-height:1;cursor:pointer}
 .academy-theme .ba-lang-note-close:hover{color:var(--ba-ink);background:var(--ba-paper)}
 .academy-theme .ba-lang-note-close:focus-visible{outline:2px solid var(--ba-focus);outline-offset:2px}
+
+/* Öğrenci kapısı (js/student-gate.js): kilit rozeti, vitrin notu, menüde kilit ve "kontrol ediliyor" bildirimi.
+   html[data-ba-access="open"]: onaylı öğrenci ya da öğretmen; kilitler gizlenir. */
+.academy-theme .ba-lock{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border:1px solid var(--ba-line-strong);border-radius:999px;background:var(--ba-paper-2);color:var(--ba-muted);font-family:var(--ba-sans);font-size:.78rem;font-weight:600;line-height:1.4;white-space:nowrap;vertical-align:middle}
+.academy-theme .ba-lock-icon{width:12px;height:12px;flex:none}
+.academy-theme .ba-gate-banner{display:flex;align-items:flex-start;gap:10px;margin:16px 0 0;padding:12px 14px;border:1px solid var(--ba-line);border-left:3px solid var(--ba-accent);border-radius:var(--ba-radius-small);background:var(--ba-paper);color:var(--ba-ink);font-family:var(--ba-sans);font-size:var(--ba-small);line-height:1.55;max-width:760px}
+.academy-theme .ba-gate-banner .ba-lock-icon{width:16px;height:16px;margin-top:3px;color:var(--ba-accent)}
+.academy-theme .ba-gate-banner p{margin:0;min-width:0;overflow-wrap:anywhere}
+.academy-theme .ba-gate-banner a{color:var(--ba-accent);font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.academy-theme [data-ba-gated]::after{content:"";display:inline-block;width:.62em;height:.62em;margin-left:.28em;vertical-align:-.02em;background:currentColor;opacity:.7;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10V7a5 5 0 0 1 10 0v3' fill='none' stroke='black' stroke-width='2.4'/%3E%3Crect x='4' y='10' width='16' height='12' rx='2.5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10V7a5 5 0 0 1 10 0v3' fill='none' stroke='black' stroke-width='2.4'/%3E%3Crect x='4' y='10' width='16' height='12' rx='2.5'/%3E%3C/svg%3E") center/contain no-repeat}
+html[data-ba-access="open"] .academy-theme :is(.ba-lock,.ba-gate-banner),html[data-ba-access="open"] .academy-theme [data-ba-gated]::after{display:none}
+.academy-theme .ba-gate-notice{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;max-width:calc(100% - 32px);padding:10px 16px;border:1px solid var(--ba-line-strong);border-radius:var(--ba-radius-small);background:var(--ba-paper);color:var(--ba-ink);font-family:var(--ba-sans);font-size:var(--ba-small);box-shadow:0 8px 24px rgba(0,0,0,.14)}
+.academy-theme .ba-gate-notice[data-kind="error"]{border-color:var(--ba-wrong);background:var(--ba-wrong-bg)}

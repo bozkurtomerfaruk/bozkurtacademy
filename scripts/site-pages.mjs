@@ -123,8 +123,19 @@ export const PAGES = [
     nav: 'exams',
     crumb: 'Almanca Sınav Hazırlık',
     title: 'Goethe ve telc Almanca Sınav Hazırlık | Bozkurt Academy',
-    description: 'Goethe, telc, ÖSD, DTZ ve TestDaF sınav hazırlık: görev türleri, okuma, dinleme, yazma ve konuşma çalışması. Online birebir ders ve ücretsiz deneme setleri.',
+    description: 'Goethe, telc, ÖSD, DTZ ve TestDaF sınav hazırlık: görev türleri, okuma, dinleme, yazma ve konuşma çalışması. Online birebir ders ve öğrencilere özel deneme setleri.',
     schema: [service('/almanca-sinav-hazirlik/', 'Almanca Sınav Hazırlık', 'Goethe, telc, ÖSD, DTZ ve TestDaF sınavlarına yönelik online hazırlık dersleri.', 'Almanca sınav hazırlık')]
+  },
+  {
+    path: '/almanca-alistirmalari/',
+    group: 'practice',
+    nav: 'exercises',
+    crumb: 'Almanca Alıştırmaları',
+    title: 'Almanca Alıştırmaları ve Sınav Setleri: Öğrencilere Özel | Bozkurt Academy',
+    description: 'A1–B2 Almanca alıştırma paketleri, Goethe, telc, DTZ ve TestDaF sınav setleri ve seviye sonu sınavları öğrencilerime özel. Ücretsiz deneme dersiyle başla.',
+    // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar veriden: <!-- ba:gate-stats --> (scripts/build-pages.mjs).
+    css: ['/css/gate.css?v=1'],
+    js: ['/js/student-gate.js?v=1', '/js/gate-page.js?v=1'],
   },
   {
     path: '/hakkimda/',
@@ -282,8 +293,20 @@ export const PAGES = [
     nav: 'exams',
     crumb: 'Prüfungsvorbereitung',
     title: 'Prüfungsvorbereitung Deutsch: Goethe, telc, DTZ | Bozkurt Academy',
-    description: 'Vorbereitung auf Goethe, telc, ÖSD, DTZ und TestDaF sowie auf Klassenarbeiten: Aufgabentypen, Lesen, Hören, Schreiben und Sprechen. Online-Einzelunterricht und kostenlose Übungssätze.',
+    description: 'Vorbereitung auf Goethe, telc, ÖSD, DTZ und TestDaF sowie auf Klassenarbeiten: Aufgabentypen, Lesen, Hören, Schreiben und Sprechen. Online-Einzelunterricht und Übungssätze für meine Schüler.',
     schema: [service('/de/pruefungsvorbereitung-deutsch/', 'Prüfungsvorbereitung Deutsch', 'Online-Vorbereitung auf Goethe, telc, ÖSD, DTZ und TestDaF.', 'Prüfungsvorbereitung Deutsch', { contact: '/de/kontakt/', lang: 'de' })]
+  },
+  {
+    path: '/de/deutsch-uebungen/',
+    lang: 'de',
+    group: 'practice',
+    nav: 'exercises',
+    crumb: 'Deutsch-Übungen',
+    title: 'Deutsch-Übungen und Prüfungssets für meine Schüler | Bozkurt Academy',
+    description: 'Übungspakete von A1 bis B2, Prüfungssets für Goethe, telc, DTZ und TestDaF sowie Abschlusstests – exklusiv für meine Schülerinnen und Schüler. Starten Sie mit einer kostenlosen Probestunde.',
+    // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar veriden: <!-- ba:gate-stats --> (scripts/build-pages.mjs).
+    css: ['/css/gate.css?v=1'],
+    js: ['/js/student-gate.js?v=1', '/js/gate-page.js?v=1'],
   },
 
   // ---- Aşama 2 / PR 2: ders sayfaları (İngilizce) ----
@@ -330,8 +353,20 @@ export const PAGES = [
     nav: 'exams',
     crumb: 'Exam preparation',
     title: 'German Exam Preparation: Goethe, telc, TestDaF | Bozkurt Academy',
-    description: 'Prepare for Goethe, telc, ÖSD, DTZ and TestDaF with real task types: reading, listening, writing and speaking. One-to-one online lessons and free practice sets.',
+    description: 'Prepare for Goethe, telc, ÖSD, DTZ and TestDaF with real task types: reading, listening, writing and speaking. One-to-one online lessons and practice sets for my students.',
     schema: [service('/en/german-exam-preparation/', 'German Exam Preparation', 'Online preparation for Goethe, telc, ÖSD, DTZ and TestDaF German exams.', 'German exam preparation', { contact: '/en/contact/', lang: 'en' })]
+  },
+  {
+    path: '/en/german-exercises/',
+    lang: 'en',
+    group: 'practice',
+    nav: 'exercises',
+    crumb: 'German exercises',
+    title: 'German Exercises and Exam Practice Sets for Students | Bozkurt Academy',
+    description: 'A1–B2 German exercise packages, Goethe, telc, DTZ and TestDaF practice sets and end-of-level tests – exclusively for my students. Start with a free trial lesson.',
+    // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar veriden: <!-- ba:gate-stats --> (scripts/build-pages.mjs).
+    css: ['/css/gate.css?v=1'],
+    js: ['/js/student-gate.js?v=1', '/js/gate-page.js?v=1'],
   },
 
   // ---- Aşama 2 / PR 3: A1–B2 kurs sayfaları (Almanca, sonra İngilizce) ----
@@ -440,7 +475,7 @@ export const PAGES = [
     updated: '2026-11-16',
     crumb: 'Häufige Fragen',
     title: 'Häufige Fragen zum Online-Deutschunterricht | Bozkurt Academy',
-    description: 'Antworten auf häufige Fragen: Ablauf und Dauer der Stunden, kostenlose erste Stunde, Einzel- oder Gruppenunterricht, Schulunterstützung, Preis, Prüfungen und kostenlose Übungen.'
+    description: 'Antworten auf häufige Fragen: Ablauf und Dauer der Stunden, kostenlose erste Stunde, Einzel- oder Gruppenunterricht, Schulunterstützung, Preis, Prüfungen und Übungen auf der Website.'
   },
   {
     path: '/en/faq/',
@@ -449,6 +484,6 @@ export const PAGES = [
     updated: '2026-11-16',
     crumb: 'FAQ',
     title: 'FAQ: Online German Lessons | Bozkurt Academy',
-    description: 'Answers to common questions: how lessons work, the free first lesson, one-to-one or group lessons, prices, exams and free practice material.'
+    description: 'Answers to common questions: how lessons work, the free first lesson, one-to-one or group lessons, prices, exams and practice material.'
   }
 ];

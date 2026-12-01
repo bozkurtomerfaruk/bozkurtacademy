@@ -1,0 +1,14 @@
+/* Öğrenci kapısının tanıtım sayfası (/almanca-alistirmalari/ ve dil sürümleri). Renkler css/base.css --ba-* belirteçlerinden. */
+.academy-theme .gt-kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:4px 12px;border:1px solid var(--ba-line-strong);border-radius:999px;color:var(--ba-accent);font-family:var(--ba-sans);font-size:var(--ba-small);font-weight:700;letter-spacing:.02em}
+.academy-theme .gt-kicker .ba-lock-icon{width:14px;height:14px}
+.academy-theme .gt-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px;margin:28px 0 0;padding:0}
+.academy-theme .gt-stats>div{display:flex;flex-direction:column-reverse;gap:2px;padding:14px 16px;border:1px solid var(--ba-line);border-radius:var(--ba-radius-small);background:var(--ba-paper-2);min-width:0}
+.academy-theme .gt-stats dt{margin:0;color:var(--ba-muted);font-family:var(--ba-sans);font-size:var(--ba-small);overflow-wrap:anywhere}
+.academy-theme .gt-stats dd{margin:0;color:var(--ba-ink);font-family:var(--ba-serif);font-size:clamp(1.5rem,3vw,2rem);line-height:1.15}
+.academy-theme .gt-exams{margin:14px 0 0;color:var(--ba-muted);font-family:var(--ba-sans);font-size:var(--ba-small)}
+.academy-theme .gt-status{margin:20px 0 0;padding:16px 18px;border:1px solid var(--ba-line-strong);border-left:4px solid var(--ba-accent);border-radius:var(--ba-radius-small);background:var(--ba-paper-2);color:var(--ba-ink);max-width:640px}
+.academy-theme .gt-status[hidden]{display:none}
+.academy-theme .gt-status strong{display:block;font-family:var(--ba-sans);font-size:1.05rem;margin-bottom:4px}
+.academy-theme .gt-status p{margin:0 0 4px;font-family:var(--ba-sans);font-size:var(--ba-small);line-height:1.55}
+.academy-theme .gt-status .btn{margin-top:10px}
+.academy-theme .gt-status[data-state="open"]{border-left-color:var(--ba-right);background:var(--ba-right-bg)}

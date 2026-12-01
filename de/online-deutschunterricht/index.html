@@ -40,7 +40,7 @@
   <link rel="preload" href="/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css?v=13" />
-  <link rel="stylesheet" href="/css/base.css?v=15" />
+  <link rel="stylesheet" href="/css/base.css?v=16" />
   <link rel="stylesheet" href="/css/landing.css?v=1" />
   <script type="application/ld+json">
   {
@@ -147,7 +147,7 @@
             "name": "Wie wird zwischen den Stunden wiederholt?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Mit den kostenlosen Übungen auf der Website; zu jeder Antwort gibt es eine kurze Erklärung. Diese Erklärungen und die Grammatikerklärungen sind auf Türkisch."
+              "text": "Mit den Übungen auf der Website, die nach der Freischaltung Ihres Kontos offen sind; zu jeder Antwort gibt es eine kurze Erklärung. Diese Erklärungen und die Grammatikerklärungen sind auf Türkisch."
             }
           }
         ]
@@ -170,7 +170,7 @@
           <a class="nav-link" href="/" data-i18n="navHome">Startseite</a>
           <a class="nav-link active" href="/de/online-deutschunterricht/" aria-current="page" data-i18n="navLessons">Unterricht</a>
           <a class="nav-link" href="/almanca-gramer/" data-i18n="navGrammar">Grammatik</a>
-          <a class="nav-link" href="/#exercises" data-i18n="navExercises">Übungen</a>
+          <a class="nav-link" href="/#exercises" data-ba-gated data-i18n="navExercises">Übungen</a>
           <a class="nav-link" href="/de/pruefungsvorbereitung-deutsch/" data-i18n="navExams">Prüfungen</a>
           <a class="nav-link" href="/blog/" data-i18n="navBlog">Blog</a>
           <a class="nav-link" href="/de/ueber-mich/" data-i18n="navAbout">Über mich</a>
@@ -246,7 +246,7 @@
           <li><h3>Niveau und Ziel</h3><p>In der kostenlosen ersten Stunde sprechen wir über Niveau, Ziel und schwierige Themen. Vorher können Sie auch den kostenlosen <a href="/#seviye-testi">Einstufungstest</a> machen.</p></li>
           <li><h3>Persönlicher Plan</h3><p>Nächste Klassenarbeit, neue Stelle, Ausbildung oder Prüfung: Reihenfolge und Tempo richten sich nach dem Ziel.</p></li>
           <li><h3>Erklären und anwenden</h3><p>Jede Stunde bringt eine neue Struktur mit Beispielen, danach wird sie in Gesprächen und kurzen Texten benutzt.</p></li>
-          <li><h3>Wiederholen</h3><p>Ältere Themen bleiben durch kurze Wiederholungen frisch. Zwischen den Stunden gibt es <a href="/#exercises">Übungen nach Niveau</a> und <a href="/almanca-gramer/">Grammatikerklärungen auf Türkisch</a>.</p></li>
+          <li><h3>Wiederholen</h3><p>Ältere Themen bleiben durch kurze Wiederholungen frisch. Zwischen den Stunden gibt es für meine Schülerinnen und Schüler <a href="/#exercises">Übungen nach Niveau</a> und <a href="/almanca-gramer/">Grammatikerklärungen auf Türkisch</a>.</p></li>
         </ol>
       </section>
 
@@ -315,7 +315,7 @@
           </details>
           <details class="lp-faq-item">
             <summary>Wie wird zwischen den Stunden wiederholt?</summary>
-            <div class="lp-faq-answer"><p>Mit den kostenlosen <a href="/#exercises">Übungen</a> auf der Website; zu jeder Antwort gibt es eine kurze Erklärung. Diese Erklärungen und die <a href="/almanca-gramer/">Grammatikerklärungen</a> sind auf Türkisch.</p></div>
+            <div class="lp-faq-answer"><p>Mit den <a href="/#exercises">Übungen</a> auf der Website, die nach der Freischaltung Ihres Kontos offen sind; zu jeder Antwort gibt es eine kurze Erklärung. Diese Erklärungen und die <a href="/almanca-gramer/">Grammatikerklärungen</a> sind auf Türkisch.</p></div>
           </details>
         </div>
       </section>
@@ -332,9 +332,9 @@
     <footer>
       <div class="footer-brand"><img src="/images/logo-mark.svg" width="64" height="64" alt="" class="footer-logo brand-logo-light"><img src="/images/logo-mark-dark.svg" width="64" height="64" alt="" class="footer-logo brand-logo-dark"><div><strong>Bozkurt Academy</strong><br><span data-i18n="footerText">Online-Deutschunterricht und Lernmaterialien</span></div></div>
       <nav class="footer-pages" aria-label="Seiten der Website" data-i18n-aria="footerPages">
-          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupLessons">Unterricht</p><ul><li><a href="/de/online-deutschunterricht/" aria-current="page" data-i18n="footerOnline">Online-Deutschunterricht</a></li><li><a href="/de/deutsch-einzelunterricht/" data-i18n="footerPrivate">Deutsch-Einzelunterricht</a></li><li><a href="/de/deutsch-gruppenkurs/" data-i18n="footerGroup">Deutsch in der Gruppe</a></li><li><a href="/de/pruefungsvorbereitung-deutsch/" data-i18n="footerExamPrep">Prüfungsvorbereitung</a></li></ul></div>
+          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupLessons">Unterricht</p><ul><li><a href="/de/online-deutschunterricht/" aria-current="page" data-i18n="footerOnline">Online-Deutschunterricht</a></li><li><a href="/de/deutsch-einzelunterricht/" data-i18n="footerPrivate">Deutsch-Einzelunterricht</a></li><li><a href="/de/deutsch-gruppenkurs/" data-i18n="footerGroup">Deutsch in der Gruppe</a></li><li><a href="/de/pruefungsvorbereitung-deutsch/" data-i18n="footerExamPrep">Prüfungsvorbereitung</a></li><li><a href="/de/deutsch-uebungen/" data-ba-gated data-i18n="footerStudentPractice">Übungen und Prüfungssets</a></li></ul></div>
           <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupLevels">Niveaus</p><ul><li><a href="/de/deutschkurs-a1/" data-i18n="footerA1">Deutschkurs A1</a></li><li><a href="/de/deutschkurs-a2/" data-i18n="footerA2">Deutschkurs A2</a></li><li><a href="/de/deutschkurs-b1/" data-i18n="footerB1">Deutschkurs B1</a></li><li><a href="/de/deutschkurs-b2/" data-i18n="footerB2">Deutschkurs B2</a></li></ul></div>
-          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupFree">Kostenlos üben</p><ul><li><a href="/almanca-gramer/" data-i18n="footerGrammar">Grammatikthemen</a></li><li><a href="/#exercises" data-i18n="footerExercises">Übungen</a></li><li><a href="/#exams" data-i18n="footerExamSets">Prüfungstraining</a></li><li><a href="/#seviye-testi" data-i18n="footerPlacement">Einstufungstest</a></li><li><a href="/almanca-alfabe/" data-i18n="footerAlphabet">Alphabet-Spiel</a></li></ul></div>
+          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupFree">Kostenlos üben</p><ul><li><a href="/almanca-gramer/" data-i18n="footerGrammar">Grammatikthemen</a></li><li><a href="/#seviye-testi" data-i18n="footerPlacement">Einstufungstest</a></li><li><a href="/almanca-alfabe/" data-i18n="footerAlphabet">Alphabet-Spiel</a></li></ul></div>
           <div class="footer-group"><p class="footer-group-title">Bozkurt Academy</p><ul><li><a href="/de/ueber-mich/" data-i18n="navAbout">Über mich</a></li><li><a href="/blog/" data-i18n="navBlog">Blog</a></li><li><a href="/de/faq/" data-i18n="footerFaq">Häufige Fragen</a></li><li><a href="/de/kontakt/" data-i18n="navContact">Kontakt</a></li></ul></div>
       </nav>
       <div class="footer-meta">
@@ -347,7 +347,7 @@
     </footer>
     <a class="ba-sticky-cta btn primary" href="/de/kontakt/" data-i18n="ctaFreeInfo">Kostenlos anfragen</a>
     <!-- /ba:footer --></div><!-- ba:scripts -->
-  <script src="/js/app.js?v=58"></script>
+  <script src="/js/app.js?v=59"></script>
   <script src="/js/theme.js?v=10"></script>
   <script defer data-goatcounter="https://bozkurtacademy.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' src="/js/vendor/count.js?v=2.7.0"></script>
   <script defer src="/js/analytics.js?v=7"></script>

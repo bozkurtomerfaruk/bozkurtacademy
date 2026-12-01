@@ -4,6 +4,7 @@ import fs from 'fs';
 import os from 'os';
 import path from 'path';
 import { createRequire } from 'module';
+import { openGateBrowser } from './gate-open.mjs';
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PW || 'playwright');
 const B = process.env.BASE || 'http://localhost:8765/index.html';
@@ -12,7 +13,8 @@ const shotDir = process.env.S || fs.mkdtempSync(path.join(os.tmpdir(), 'search-s
 const fails = [];
 const ok = (cond, label) => { console.log((cond ? 'ok   ' : 'FAIL ') + label); if (!cond) fails.push(label); };
 const errors = [];
-const browser = await chromium.launch();
+// Ziyaretçi olarak alıştırma açılır: öğrenci kapısı bu testte açık başlar (tests/gate-open.mjs).
+const browser = openGateBrowser(await chromium.launch());
 const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
 page.on('pageerror', e => errors.push(e.message));
 page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });

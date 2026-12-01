@@ -34,7 +34,7 @@
   <link rel="preload" href="/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css?v=13" />
-  <link rel="stylesheet" href="/css/base.css?v=15" />
+  <link rel="stylesheet" href="/css/base.css?v=16" />
   <link rel="stylesheet" href="/css/landing.css?v=1" />
   <link rel="stylesheet" href="/css/alfabe.css?v=2" />
   <script type="application/ld+json">
@@ -143,7 +143,7 @@
           <a class="nav-link" href="/" data-i18n="navHome">Ana Sayfa</a>
           <a class="nav-link" href="/online-almanca-dersi/" data-i18n="navLessons">Almanca Dersleri</a>
           <a class="nav-link" href="/almanca-gramer/" data-i18n="navGrammar">Gramer</a>
-          <a class="nav-link" href="/#exercises" data-i18n="navExercises">Alıştırmalar</a>
+          <a class="nav-link" href="/#exercises" data-ba-gated data-i18n="navExercises">Alıştırmalar</a>
           <a class="nav-link" href="/almanca-sinav-hazirlik/" data-i18n="navExams">Sınav Hazırlığı</a>
           <a class="nav-link" href="/blog/" data-i18n="navBlog">Blog</a>
           <a class="nav-link" href="/hakkimda/" data-i18n="navAbout">Hakkımda</a>
@@ -210,7 +210,7 @@
         <h2 id="ilgili">Sonra ne çalışabilirim?</h2>
         <ul class="lp-related">
           <li><a href="/almanca-gramer/a1/artikel/"><strong>Artikel: der, die, das</strong><span>A1 gramer konusu</span></a></li>
-          <li><a href="/#exercises"><strong>Alıştırmalar</strong><span>Artikel Evleri oyunu dahil</span></a></li>
+          <li><a href="/#artikel-evleri"><strong>Artikel Evleri</strong><span>Çocuklar için artikel oyunu</span></a></li>
           <li><a href="/a1-almanca-kursu/"><strong>A1 Almanca kursu</strong><span>Sıfırdan başlayanlar için</span></a></li>
         </ul>
       </section>
@@ -226,9 +226,9 @@
     <footer>
       <div class="footer-brand"><img src="/images/logo-mark.svg" width="64" height="64" alt="" class="footer-logo brand-logo-light"><img src="/images/logo-mark-dark.svg" width="64" height="64" alt="" class="footer-logo brand-logo-dark"><div><strong>Bozkurt Academy</strong><br><span data-i18n="footerText">Online Almanca dersleri ve öğrenme materyalleri</span></div></div>
       <nav class="footer-pages" aria-label="Site sayfaları" data-i18n-aria="footerPages">
-          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupLessons">Dersler</p><ul><li><a href="/online-almanca-dersi/" data-i18n="footerOnline">Online Almanca dersi</a></li><li><a href="/almanca-ozel-ders/" data-i18n="footerPrivate">Almanca özel ders</a></li><li><a href="/almanca-grup-dersi/" data-i18n="footerGroup">Almanca grup dersi</a></li><li><a href="/almanca-sinav-hazirlik/" data-i18n="footerExamPrep">Sınav hazırlık</a></li></ul></div>
+          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupLessons">Dersler</p><ul><li><a href="/online-almanca-dersi/" data-i18n="footerOnline">Online Almanca dersi</a></li><li><a href="/almanca-ozel-ders/" data-i18n="footerPrivate">Almanca özel ders</a></li><li><a href="/almanca-grup-dersi/" data-i18n="footerGroup">Almanca grup dersi</a></li><li><a href="/almanca-sinav-hazirlik/" data-i18n="footerExamPrep">Sınav hazırlık</a></li><li><a href="/almanca-alistirmalari/" data-ba-gated data-i18n="footerStudentPractice">Alıştırmalar ve sınav setleri</a></li></ul></div>
           <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupLevels">Seviyeler</p><ul><li><a href="/a1-almanca-kursu/" data-i18n="footerA1">A1 Almanca kursu</a></li><li><a href="/a2-almanca-kursu/" data-i18n="footerA2">A2 Almanca kursu</a></li><li><a href="/b1-almanca-kursu/" data-i18n="footerB1">B1 Almanca kursu</a></li><li><a href="/b2-almanca-kursu/" data-i18n="footerB2">B2 Almanca kursu</a></li></ul></div>
-          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupFree">Ücretsiz çalış</p><ul><li><a href="/almanca-gramer/" data-i18n="footerGrammar">Gramer konuları</a></li><li><a href="/#exercises" data-i18n="footerExercises">Alıştırmalar</a></li><li><a href="/#exams" data-i18n="footerExamSets">Sınav deneme setleri</a></li><li><a href="/#seviye-testi" data-i18n="footerPlacement">Seviye testi</a></li><li><a href="/almanca-alfabe/" aria-current="page" data-i18n="footerAlphabet">Almanca alfabe oyunu</a></li></ul></div>
+          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupFree">Ücretsiz çalış</p><ul><li><a href="/almanca-gramer/" data-i18n="footerGrammar">Gramer konuları</a></li><li><a href="/#seviye-testi" data-i18n="footerPlacement">Seviye testi</a></li><li><a href="/almanca-alfabe/" aria-current="page" data-i18n="footerAlphabet">Almanca alfabe oyunu</a></li></ul></div>
           <div class="footer-group"><p class="footer-group-title">Bozkurt Academy</p><ul><li><a href="/hakkimda/" data-i18n="navAbout">Hakkımda</a></li><li><a href="/blog/" data-i18n="navBlog">Blog</a></li><li><a href="/sss/" data-i18n="footerFaq">Sıkça sorulan sorular</a></li><li><a href="/iletisim/" data-i18n="navContact">İletişim</a></li></ul></div>
       </nav>
       <div class="footer-meta">
@@ -241,7 +241,7 @@
     </footer>
     <a class="ba-sticky-cta btn primary" href="/iletisim/" data-i18n="ctaFreeInfo">Ücretsiz bilgi al</a>
     <!-- /ba:footer --></div><!-- ba:scripts -->
-  <script src="/js/app.js?v=58"></script>
+  <script src="/js/app.js?v=59"></script>
   <script src="/js/theme.js?v=10"></script>
   <script src="/js/html.js?v=1"></script>
   <script src="/js/alfabe-logic.js?v=3"></script>

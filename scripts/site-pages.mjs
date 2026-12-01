@@ -131,11 +131,11 @@ export const PAGES = [
     group: 'practice',
     nav: 'exercises',
     crumb: 'Almanca Alıştırmaları',
-    title: 'Almanca Alıştırmaları ve Sınav Setleri: Öğrencilere Özel | Bozkurt Academy',
-    description: 'A1–B2 Almanca alıştırma paketleri, Goethe, telc, DTZ ve TestDaF sınav setleri ve seviye sonu sınavları öğrencilerime özel. Ücretsiz deneme dersiyle başla.',
-    // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar veriden: <!-- ba:gate-stats --> (scripts/build-pages.mjs).
-    css: ['/css/gate.css?v=1'],
-    js: ['/js/student-gate.js?v=1', '/js/gate-page.js?v=1'],
+    title: 'Almanca Alıştırma ve Sınav Setleri A1–C1, Yapay Zekâ Geri Bildirimi | Bozkurt Academy',
+    description: 'A1–B2 gramer alıştırmaları, C1’e kadar Goethe, telc, DTZ ve TestDaF sınav setleri, yazmada yapay zekâ ile anında Türkçe geri bildirim. Deneme dersi ücretsiz.',
+    // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar ve sınav dökümü veriden: ba:gate-stats, ba:gate-exams, ba:gate-questions (scripts/build-pages.mjs); örnek sorular js/gate-demo.js.
+    css: ['/css/gate.css?v=2'],
+    js: ['/js/student-gate.js?v=1', '/js/gate-page.js?v=1', '/js/gate-demo.js?v=1'],
   },
   {
     path: '/hakkimda/',
@@ -302,11 +302,11 @@ export const PAGES = [
     group: 'practice',
     nav: 'exercises',
     crumb: 'Deutsch-Übungen',
-    title: 'Deutsch-Übungen und Prüfungssets für meine Schüler | Bozkurt Academy',
-    description: 'Übungspakete von A1 bis B2, Prüfungssets für Goethe, telc, DTZ und TestDaF sowie Abschlusstests – exklusiv für meine Schülerinnen und Schüler. Starten Sie mit einer kostenlosen Probestunde.',
-    // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar veriden: <!-- ba:gate-stats --> (scripts/build-pages.mjs).
-    css: ['/css/gate.css?v=1'],
-    js: ['/js/student-gate.js?v=1', '/js/gate-page.js?v=1'],
+    title: 'Deutsch-Übungen und Prüfungssets A1–C1 mit KI-Feedback | Bozkurt Academy',
+    description: 'Grammatikübungen A1–B2, Prüfungssets bis C1 (Goethe, telc, DTZ, TestDaF) und sofortiges KI-Feedback zu Schreibaufgaben. Kostenlose Probestunde.',
+    // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar ve sınav dökümü veriden: ba:gate-stats, ba:gate-exams, ba:gate-questions (scripts/build-pages.mjs); örnek sorular js/gate-demo.js.
+    css: ['/css/gate.css?v=2'],
+    js: ['/js/student-gate.js?v=1', '/js/gate-page.js?v=1', '/js/gate-demo.js?v=1'],
   },
 
   // ---- Aşama 2 / PR 2: ders sayfaları (İngilizce) ----
@@ -362,11 +362,11 @@ export const PAGES = [
     group: 'practice',
     nav: 'exercises',
     crumb: 'German exercises',
-    title: 'German Exercises and Exam Practice Sets for Students | Bozkurt Academy',
-    description: 'A1–B2 German exercise packages, Goethe, telc, DTZ and TestDaF practice sets and end-of-level tests – exclusively for my students. Start with a free trial lesson.',
-    // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar veriden: <!-- ba:gate-stats --> (scripts/build-pages.mjs).
-    css: ['/css/gate.css?v=1'],
-    js: ['/js/student-gate.js?v=1', '/js/gate-page.js?v=1'],
+    title: 'German Exercises and Exam Sets A1–C1 with AI Feedback | Bozkurt Academy',
+    description: 'A1–B2 grammar exercises, exam sets up to C1 for Goethe, telc, DTZ and TestDaF, and instant AI feedback on writing tasks. Free trial lesson.',
+    // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar ve sınav dökümü veriden: ba:gate-stats, ba:gate-exams, ba:gate-questions (scripts/build-pages.mjs); örnek sorular js/gate-demo.js.
+    css: ['/css/gate.css?v=2'],
+    js: ['/js/student-gate.js?v=1', '/js/gate-page.js?v=1', '/js/gate-demo.js?v=1'],
   },
 
   // ---- Aşama 2 / PR 3: A1–B2 kurs sayfaları (Almanca, sonra İngilizce) ----

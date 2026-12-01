@@ -17,7 +17,7 @@ import { CSP } from './csp.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const check = process.argv.includes('--check');
 const SITEMAP_DATE = '2026-11-04';
-const V = { themeInit: 1, html: 1, style: 13, base: 16, landing: 1, app: 60, theme: 10, analytics: 7, a1lessons: 23, a1css: 10, grammarPages: 3, blog: 6 };
+const V = { themeInit: 1, html: 1, style: 13, base: 17, landing: 1, app: 61, theme: 10, analytics: 7, a1lessons: 24, a1css: 11, grammarPages: 3, blog: 6 };
 const OG_IMAGE = `${SITE}/images/og-bozkurt-academy.jpg`;
 
 const SECURITY = `
@@ -37,8 +37,7 @@ const NAV = [
   { key: 'home', label: 'Ana Sayfa', i18n: 'navHome', href: '/', spa: '#home' },
   { key: 'lessons', label: 'Almanca Dersleri', i18n: 'navLessons', href: '/online-almanca-dersi/' },
   { key: 'grammar', label: 'Gramer', i18n: 'navGrammar', href: '/almanca-gramer/' },
-  // gated: öğrenci kapısının arkasında (js/student-gate.js); menüde kilit simgesi (css/base.css → [data-ba-gated]).
-  { key: 'exercises', label: 'Alıştırmalar', i18n: 'navExercises', href: '/#exercises', spa: '#exercises', gated: true },
+  { key: 'exercises', label: 'Alıştırmalar', i18n: 'navExercises', href: '/#exercises', spa: '#exercises' },
   { key: 'exams', label: 'Sınav Hazırlığı', i18n: 'navExams', href: '/almanca-sinav-hazirlik/' },
   { key: 'blog', label: 'Blog', i18n: 'navBlog', href: '/blog/' },
   { key: 'about', label: 'Hakkımda', i18n: 'navAbout', href: '/hakkimda/' },
@@ -81,7 +80,6 @@ function header({ spa = false, current = null, langSwitch = true, lang = 'tr' } 
     const href = isSpa ? n.spa : localHref(n.href, lang);
     const attrs = [`class="nav-link${(spa ? n.key === 'home' : n.key === current) ? ' active' : ''}"`, `href="${href}"`];
     if (isSpa) attrs.push(`data-page="${n.key}"`);
-    if (n.gated) attrs.push('data-ba-gated');
     if (!spa && n.key === current) attrs.push('aria-current="page"');
     attrs.push(`data-i18n="${n.i18n}"`);
     return `          <a ${attrs.join(' ')}>${L(lang, n.i18n, n.label)}</a>`;
@@ -116,7 +114,7 @@ ${links}
 // [başlık, çeviri anahtarı, [[adres, yazı, çeviri anahtarı, kilitli], …]] – çeviriler js/app.js'te (footer…).
 // Alıştırmalar ve sınav setleri yalnızca onaylı öğrencilere açık: alt bilgide tanıtım sayfasına (kilit simgesiyle) gider.
 const FOOTER_GROUPS = [
-  ['Dersler', 'footerGroupLessons', [['/online-almanca-dersi/', 'Online Almanca dersi', 'footerOnline'], ['/almanca-ozel-ders/', 'Almanca özel ders', 'footerPrivate'], ['/almanca-grup-dersi/', 'Almanca grup dersi', 'footerGroup'], ['/almanca-sinav-hazirlik/', 'Sınav hazırlık', 'footerExamPrep'], ['/almanca-alistirmalari/', 'Alıştırmalar ve sınav setleri', 'footerStudentPractice', true]]],
+  ['Dersler', 'footerGroupLessons', [['/online-almanca-dersi/', 'Online Almanca dersi', 'footerOnline'], ['/almanca-ozel-ders/', 'Almanca özel ders', 'footerPrivate'], ['/almanca-grup-dersi/', 'Almanca grup dersi', 'footerGroup'], ['/almanca-sinav-hazirlik/', 'Sınav hazırlık', 'footerExamPrep'], ['/almanca-alistirmalari/', 'Alıştırmalar ve sınav setleri', 'footerStudentPractice']]],
   ['Seviyeler', 'footerGroupLevels', [['/a1-almanca-kursu/', 'A1 Almanca kursu', 'footerA1'], ['/a2-almanca-kursu/', 'A2 Almanca kursu', 'footerA2'], ['/b1-almanca-kursu/', 'B1 Almanca kursu', 'footerB1'], ['/b2-almanca-kursu/', 'B2 Almanca kursu', 'footerB2']]],
   ['Ücretsiz çalış', 'footerGroupFree', [['/almanca-gramer/', 'Gramer konuları', 'footerGrammar'], ['/#seviye-testi', 'Seviye testi', 'footerPlacement'], ['/almanca-alfabe/', 'Almanca alfabe oyunu', 'footerAlphabet']]],
   ['Bozkurt Academy', null, [['/hakkimda/', 'Hakkımda', 'navAbout'], ['/blog/', 'Blog', 'navBlog'], ['/sss/', 'Sıkça sorulan sorular', 'footerFaq'], ['/iletisim/', 'İletişim', 'navContact']]]
@@ -124,9 +122,9 @@ const FOOTER_GROUPS = [
 
 function footer({ current = null, sticky = true, lang = 'tr' } = {}) {
   const i18n = key => key ? ` data-i18n="${key}"` : '';
-  const groups = FOOTER_GROUPS.map(([title, titleKey, links]) => `          <div class="footer-group"><p class="footer-group-title"${i18n(titleKey)}>${titleKey ? L(lang, titleKey, title) : title}</p><ul>${links.map(([href, label, key, gated]) => {
+  const groups = FOOTER_GROUPS.map(([title, titleKey, links]) => `          <div class="footer-group"><p class="footer-group-title"${i18n(titleKey)}>${titleKey ? L(lang, titleKey, title) : title}</p><ul>${links.map(([href, label, key]) => {
     const local = localHref(href, lang);
-    return `<li><a href="${local}"${local === current ? ' aria-current="page"' : ''}${gated ? ' data-ba-gated' : ''}${i18n(key)}>${L(lang, key, label)}</a></li>`;
+    return `<li><a href="${local}"${local === current ? ' aria-current="page"' : ''}${i18n(key)}>${L(lang, key, label)}</a></li>`;
   }).join('')}</ul></div>`).join('\n');
   const cta = localHref('/iletisim/', lang);
   return `
@@ -299,6 +297,9 @@ const GATE_STATS = (() => {
   vm.runInNewContext(read('js/examsData.js'), { window: w });
   let sets = 0;
   const exams = [];
+  // Sınav dökümü (<!-- ba:gate-exams -->): her sınav ve seviye için bölüm başına Teil ve set sayısı.
+  const examDetails = [];
+  const cefr = new Set();
   for (const exam of w.BA_EXAMS.exams) {
     if (exam.comingSoon) continue;
     const name = exam.id === 'goethe' ? 'Goethe' : exam.id === 'telc' ? 'telc' : exam.id === 'dtz' ? 'DTZ' : exam.id === 'testdaf' ? 'TestDaF' : exam.name;
@@ -306,10 +307,32 @@ const GATE_STATS = (() => {
     const open = exam.levels.filter(level => !level.comingSoon);
     const partial = open.length < exam.levels.length;
     exams.push(partial ? `${name} (${open.map(level => level.code || w.BA_EXAMS.levels[level.id]?.code || level.id.toUpperCase()).join(', ')})` : name);
-    for (const level of exam.levels) for (const section of level.sections) for (const teil of section.teile) sets += (teil.exercises || []).filter(x => x?.set).length;
+    const detail = { id: exam.id, name: exam.name, sets: 0, levels: [] };
+    for (const level of open) {
+      // Ortak sınav (ÖSD B1 = Goethe B1): kendi seti yok, hedef sınavın setleri kullanılır.
+      if (level.redirect) {
+        const target = w.BA_EXAMS.exams.find(e => e.id === level.redirect.exam);
+        detail.levels.push({ id: level.id, redirect: { exam: target?.id === 'goethe' ? 'Goethe' : target?.name || level.redirect.exam, level: level.redirect.level.toUpperCase() } });
+        continue;
+      }
+      const sections = [];
+      for (const section of level.sections || []) {
+        const counts = section.teile.map(teil => (teil.exercises || []).filter(x => x?.set).length).filter(Boolean);
+        if (!counts.length) continue;
+        const total = counts.reduce((a, b) => a + b, 0);
+        sections.push({ id: section.id, teile: counts.length, per: counts.every(n => n === counts[0]) ? counts[0] : null, total });
+        sets += total;
+        detail.sets += total;
+      }
+      if (!sections.length) continue;
+      for (const id of level.id.toUpperCase().split('-')) if (/^[ABC][12]$/.test(id)) cefr.add(id);
+      detail.levels.push({ id: level.id, sections });
+    }
+    if (detail.levels.length) examDetails.push(detail);
   }
   const levels = catalog.levels.map(l => l.id);
-  return { levels: levels.length, range: `${levels[0]}–${levels.at(-1)}`, topics, packages, questions, sets, levelExams, exams };
+  const examLevels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].filter(l => cefr.has(l));
+  return { levels: levels.length, range: `${levels[0]}–${levels.at(-1)}`, examRange: `${examLevels[0]}–${examLevels.at(-1)}`, topics, packages, questions, sets, levelExams, exams, examDetails };
 })();
 const floorTo = (n, step) => Math.floor(n / step) * step;
 function gateStats(lang) {
@@ -317,14 +340,46 @@ function gateStats(lang) {
   const num = n => n.toLocaleString({ tr: 'tr-TR', de: 'de-DE', en: 'en-GB' }[lang]);
   const plus = (n, step) => `${num(floorTo(n, step))}+`;
   const L10N = {
-    tr: [['Seviye', s.range], ['Gramer konusu', num(s.topics)], ['Alıştırma paketi', plus(s.packages, 50)], ['Soru', plus(s.questions, 500)], ['Sınav seti', plus(s.sets, 10)], ['Seviye sonu sınavı', num(s.levelExams)]],
-    de: [['Niveaus', s.range], ['Grammatikthemen', num(s.topics)], ['Übungspakete', plus(s.packages, 50)], ['Aufgaben', plus(s.questions, 500)], ['Prüfungssets', plus(s.sets, 10)], ['Abschlusstests', num(s.levelExams)]],
-    en: [['Levels', s.range], ['Grammar topics', num(s.topics)], ['Exercise packages', plus(s.packages, 50)], ['Questions', plus(s.questions, 500)], ['Exam practice sets', plus(s.sets, 10)], ['End-of-level tests', num(s.levelExams)]]
+    tr: [['Gramer alıştırmaları', s.range], ['Sınav setleri', s.examRange], ['Gramer konusu', num(s.topics)], ['Alıştırma paketi', plus(s.packages, 50)], ['Soru', plus(s.questions, 500)], ['Sınav seti ve yazma görevi', plus(s.sets, 10)], ['Seviye sonu sınavı', num(s.levelExams)]],
+    de: [['Grammatikübungen', s.range], ['Prüfungssets', s.examRange], ['Grammatikthemen', num(s.topics)], ['Übungspakete', plus(s.packages, 50)], ['Aufgaben', plus(s.questions, 500)], ['Prüfungssets und Schreibaufgaben', plus(s.sets, 10)], ['Abschlusstests', num(s.levelExams)]],
+    en: [['Grammar exercises', s.range], ['Exam practice sets', s.examRange], ['Grammar topics', num(s.topics)], ['Exercise packages', plus(s.packages, 50)], ['Questions', plus(s.questions, 500)], ['Exam sets and writing tasks', plus(s.sets, 10)], ['End-of-level tests', num(s.levelExams)]]
   }[lang];
   const exams = { tr: 'Sınavlar', de: 'Prüfungen', en: 'Exams' }[lang];
   return `\n          <dl class="gt-stats">${L10N.map(([dt, dd]) => `<div><dt>${esc(dt)}</dt><dd>${esc(dd)}</dd></div>`).join('')}</dl>
           <p class="gt-exams"><strong>${exams}:</strong> ${esc(s.exams.join(' · '))}</p>\n          `;
 }
+
+// Sınav dökümü: her sınav bir kart, her seviye bir satır ("Lesen: 5 Teil × 5 set"). Sayılar js/examsData.js'ten.
+const GATE_EXAM_TEXT = {
+  tr: { joint: x => `${x} ile aynı ortak sınav: ${x} setleriyle çalışılır`, teil: n => `${n} Teil`, set: n => `${n} set`, task: n => `${n} görev`, total: n => `toplam ${n}`, sets: n => `${n} set ve görev`,
+    levels: { digital: 'Dijital', papier: 'Kâğıt', 'a2-b1': 'A2–B1' } },
+  de: { joint: x => `Gemeinsame Prüfung mit ${x}: Übung mit den ${x.replace(/ /g, '-')}-Sets`, teil: n => `${n} ${n === 1 ? 'Teil' : 'Teile'}`, set: n => `${n} ${n === 1 ? 'Set' : 'Sets'}`, task: n => `${n} ${n === 1 ? 'Aufgabe' : 'Aufgaben'}`, total: n => `insgesamt ${n}`, sets: n => `${n} Sets und Aufgaben`,
+    levels: { digital: 'Digital', papier: 'Papier', 'a2-b1': 'A2–B1' } },
+  en: { joint: x => `The same joint exam as ${x}: practise with the ${x} sets`, teil: n => `${n} ${n === 1 ? 'part' : 'parts'}`, set: n => `${n} ${n === 1 ? 'set' : 'sets'}`, task: n => `${n} ${n === 1 ? 'task' : 'tasks'}`, total: n => `${n} in total`, sets: n => `${n} sets and tasks`,
+    levels: { digital: 'Digital', papier: 'Paper', 'a2-b1': 'A2–B1' } }
+};
+const SECTION_NAMES = { lesen: 'Lesen', sprachbausteine: 'Sprachbausteine', schreiben: 'Schreiben', hoeren: 'Hören', sprechen: 'Sprechen' };
+function gateExams(lang) {
+  const T = GATE_EXAM_TEXT[lang];
+  const cards = GATE_STATS.examDetails.map(exam => {
+    const rows = exam.levels.map(level => {
+      const label = T.levels[level.id] || level.id.toUpperCase();
+      if (level.redirect) return `<div><dt>${esc(label)}</dt><dd><ul><li>${esc(T.joint(`${level.redirect.exam} ${level.redirect.level}`))}</li></ul></dd></div>`;
+      const parts = level.sections.map(sec => {
+        const unit = sec.id === 'schreiben' ? T.task : T.set;
+        const count = sec.teile === 1 ? unit(sec.total) : sec.per ? `${T.teil(sec.teile)} × ${unit(sec.per)}` : `${T.teil(sec.teile)}, ${T.total(unit(sec.total))}`;
+        return `<li><strong>${esc(SECTION_NAMES[sec.id] || sec.id)}</strong> ${esc(count)}</li>`;
+      }).join('');
+      return `<div><dt>${esc(label)}</dt><dd><ul>${parts}</ul></dd></div>`;
+    }).join('');
+    const redirects = exam.levels.filter(level => level.redirect);
+    const meta = exam.sets ? T.sets(exam.sets) : redirects.map(level => `${level.id.toUpperCase()} = ${level.redirect.exam} ${level.redirect.level}`).join(' · ');
+    return `\n            <article class="gt-exam" data-exam="${esc(exam.id)}"><h3>${esc(exam.name)}</h3><p class="gt-exam-meta">${esc(meta)}</p><dl>${rows}</dl></article>`;
+  }).join('');
+  return `\n          <div class="gt-exam-grid">${cards}\n          </div>\n          `;
+}
+// Almanca metin "Mehr als 9.500 solcher Aufgaben" der; orada sayının sonunda + olmaz.
+const gateQuestions = lang => `${GATE_STATS.questions >= 500 ? (Math.floor(GATE_STATS.questions / 500) * 500).toLocaleString({ tr: 'tr-TR', de: 'de-DE', en: 'en-GB' }[lang]) : GATE_STATS.questions}${lang === 'de' ? '' : '+'}`;
 
 function fill(html, name, content, file) {
   const re = new RegExp(`(<!-- ba:${name} -->)[\\s\\S]*?(<!-- /ba:${name} -->)`);
@@ -368,7 +423,11 @@ for (const page of PAGES) {
   html = fill(html, 'breadcrumb', breadcrumb(page), file);
   html = fill(html, 'footer', footer({ current: page.path, sticky: !page.noStickyCta, lang }), file);
   html = fill(html, 'scripts', scripts(page), file);
-  if (page.group === 'practice') html = fill(html, 'gate-stats', gateStats(lang), file);
+  if (page.group === 'practice') {
+    html = fill(html, 'gate-stats', gateStats(lang), file);
+    html = fill(html, 'gate-exams', gateExams(lang), file);
+    html = fill(html, 'gate-questions', gateQuestions(lang), file);
+  }
   if (page.noPlaceholders) {
     // İçerik: talimat yorumunun bittiği yerden "İÇERİK SONU"na kadar (yorumun içindeki örnek parantezler sayılmaz).
     const start = html.indexOf('-->', html.indexOf('İÇERİK BAŞLANGICI'));

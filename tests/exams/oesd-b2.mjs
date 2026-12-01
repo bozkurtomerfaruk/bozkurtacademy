@@ -106,6 +106,18 @@ for (const n of [3, 4]) for (let set = 1; set <= 5; set++) {
   }
 }
 
+// Punctuation after a cut word belongs to the answer (Aufgabe 3 set 2, gap 7 "nte."): it is shown in the solution,
+// typing it is optional; the note about it appears only with the cut-off text.
+await page.goto(B + '#exams/oesd/b2/lesen/3/set-2'); await page.waitForTimeout(600);
+ok((await page.locator('.task-notes').textContent()).includes('nokta ve virgüller'), 'Aufgabe 3: note about punctuation at the cut edge');
+const p7 = page.locator('input.task-fill-input');
+await p7.nth(6).fill('nte'); await p7.nth(9).fill('Ze.');
+await page.click('[data-task-check]'); await page.waitForTimeout(400);
+ok((await page.locator('.task-fill[data-fill="7"]').getAttribute('class')).includes('is-right') && (await page.locator('.task-fill[data-fill="10"]').getAttribute('class')).includes('is-right'), 'answers with or without the full stop are right');
+ok((await page.locator('.task-fill[data-fill="2"] .task-fill-solution').textContent()).includes('eit.'), 'solution in the text shows the full stop');
+await page.goto(B + '#exams/oesd/b2/lesen/4/set-2'); await page.waitForTimeout(600);
+ok(!(await page.locator('.task-notes').textContent()).includes('nokta ve virgüller'), 'Aufgabe 4: no punctuation note');
+
 // Phone width, light and dark: no horizontal overflow; screenshots.
 for (const theme of ['light', 'dark']) {
   const c = await browser.newContext({ viewport: { width: 390, height: 844 } });

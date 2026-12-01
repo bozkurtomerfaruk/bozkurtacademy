@@ -34,9 +34,11 @@
   // fehlerauswahl (TestDaF digital Aufgabe 7): several wrong sentences are chosen in one summary; each one is a point.
   const multi = question => question.type === 'fehlerauswahl';
   // luecke (ÖSD B2 Aufgabe 3 and 4): a word or word part typed into a gap in the text. As in the ÖSD rules,
-  // upper/lower case and ß/ss do not count, umlauts do (a/ä, o/ö, u/ü). A hyphen at the end ("ent-") is optional.
+  // upper/lower case and ß/ss do not count, umlauts do (a/ä, o/ö, u/ü). A hyphen or punctuation mark at the end
+  // ("ent-", "nte.") is optional: in the cut-off text it belongs to the missing part (ÖSD: missing hyphens and
+  // punctuation are not mistakes).
   const isFill = question => question.type === 'luecke';
-  const fillKey = value => String(value ?? '').trim().replace(/\s+/g, ' ').toLocaleLowerCase('de').replace(/ß/g, 'ss').replace(/-$/, '');
+  const fillKey = value => String(value ?? '').trim().replace(/\s+/g, ' ').toLocaleLowerCase('de').replace(/ß/g, 'ss').replace(/[.,;:!?]+$/, '').replace(/-$/, '');
   const accepted = question => [question.answer, ...(question.accept || [])];
   const fillRight = (question, given) => fillKey(given) !== '' && accepted(question).some(value => fillKey(value) === fillKey(given));
   const weight = question => multi(question) ? question.answer.length : 1;
@@ -264,6 +266,7 @@
   function notesHtml(set) {
     const notes = [];
     if (questionsOf(set).some(({ question }) => isFill(question))) notes.push(t('taskFillHint'), t('taskFillTolerance'));
+    if (set.groups.some(group => group.layout === 'margin' && group.questions.some(isFill))) notes.push(t('taskFillPunctuation'));
     if (set.reuseLabels) notes.push(t('taskReuseLabels'));
     return notes.length ? `<ul class="task-notes">${notes.map(note => `<li>${esc(note)}</li>`).join('')}</ul>` : '';
   }

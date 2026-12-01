@@ -1,0 +1,272 @@
+{
+  "format": 1,
+  "exam": "testdaf",
+  "level": "papier",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-1",
+  "title": "Feste Lesezeiten an Schulen?",
+  "minutes": 60,
+  "kind": "writing",
+  "register": "neutral",
+  "textType": "grafik",
+  "situation": "Schreiben Sie einen Text zum folgenden Thema.",
+  "context": "„Feste Lesezeiten an Schulen?“",
+  "task": "Beschreiben Sie,",
+  "points": [
+    "wie sich das tägliche Lesen von Jugendlichen in ihrer Freizeit entwickelt hat und",
+    "wie sich die tägliche Lesezeit in verschiedenen Altersgruppen entwickelt hat."
+  ],
+  "quotes": [
+    "„Schulen sollten jeden Tag eine feste Lesezeit einführen, denn nur wer regelmäßig liest, lernt auch gut zu lesen.“",
+    "„Lesen lässt sich nicht verordnen: Wer zum Lesen gezwungen wird, verliert erst recht die Lust daran.“"
+  ],
+  "instructions": "Geben Sie beide Aussagen mit eigenen Worten wieder.\nNehmen Sie Stellung zu beiden Aussagen und begründen Sie Ihre Meinung.\nGehen Sie auch auf die Situation in Ihrem Heimatland ein.",
+  "timing": [
+    "Zeit: 60 Minuten",
+    "Zusätzlich 5 Minuten für die Anleitung",
+    "Beschreibung der Grafiken: Nehmen Sie sich maximal 20 Minuten.",
+    "Argumentation: Nehmen Sie sich nicht mehr als 40 Minuten."
+  ],
+  "charts": [
+    {
+      "type": "line",
+      "title": "Jugendliche, die täglich in ihrer Freizeit lesen",
+      "unit": "12- bis 19-Jährige, Anteil in Prozent",
+      "categoryLabel": "Jahr",
+      "categories": [
+        "2005",
+        "2009",
+        "2013",
+        "2017",
+        "2021",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "gedruckte Bücher",
+          "values": [
+            42,
+            39,
+            35,
+            31,
+            28,
+            26
+          ]
+        },
+        {
+          "name": "E-Books",
+          "values": [
+            3,
+            5,
+            8,
+            11,
+            13,
+            15
+          ]
+        }
+      ],
+      "source": "Quelle: fiktive Daten"
+    },
+    {
+      "type": "bar",
+      "title": "Lesezeit pro Tag",
+      "unit": "in Minuten, nach Altersgruppe",
+      "categoryLabel": "Altersgruppe",
+      "categories": [
+        "10–12 Jahre",
+        "13–15 Jahre",
+        "16–19 Jahre",
+        "20–29 Jahre"
+      ],
+      "series": [
+        {
+          "name": "2015",
+          "values": [
+            41,
+            29,
+            24,
+            26
+          ]
+        },
+        {
+          "name": "2025",
+          "values": [
+            34,
+            22,
+            17,
+            21
+          ]
+        }
+      ],
+      "source": "Quelle: fiktive Daten"
+    }
+  ],
+  "words": {
+    "target": 300,
+    "min": 250,
+    "max": 350,
+    "recommended": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Grafikler: İki grafiği de açıkladım: basılı kitap okuyanlar 42'den 26'ya düştü, e-kitap okuyanlar 3'ten 15'e çıktı; okuma süresi bütün yaş gruplarında azaldı, en çok 16–19 yaşta (24 → 17 dakika). Bütün sayıları sıralamadım, eğilimi gösterdim. Veriler uydurmadır (fiktive Daten); sadece alıştırma için."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Görüşler: İki görüşü de kendi sözlerimle aktardım (düzenli okumak gerekir / zorlamak okuma sevgisini öldürür); görüşlerdeki cümleleri kopyalamadım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Kendi görüşüm: İki görüş hakkında da tavır aldım ve gerekçe verdim (evde kitabı olmayan çocuklar, okulda kendi seçtiği kitap). Görüşün kendisi puanlanmaz; önemli olan gerekçe."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Heimatland: Türkiye'deki durumla karşılaştırdım; bilmediğim sayıları uydurmadım, genel ve dikkatli yazdım (Soweit ich weiß …)."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Gesamteindruck: Giriş grafiklerle başlıyor, grafikten tartışmaya geçiş cümlesi var (Vor diesem Hintergrund wird diskutiert, ob …), sonuç paragrafı var. Sürede: grafikler en fazla 20, tartışma en fazla 40 dakika."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Sprachliche Realisierung: Grafik dili (ist von … auf … gesunken; Am stärksten fällt der Rückgang … aus) ve tartışma dili (Ich halte … für ernst zu nehmen, teile aber …) doğru."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Kendi sözlerinle: \"nur wer regelmäßig liest\" yerine \"nur durch regelmäßiges Üben\", \"verliert die Lust\" yerine \"zerstört die Freude\" gibi başka ifadeler kullandım."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Grafiken beschreiben",
+      "items": [
+        {
+          "de": "Die erste Grafik zeigt, … / Aus der zweiten Grafik geht hervor, dass …",
+          "tr": "İlk grafik …'i gösteriyor / İkinci grafikten … anlaşılıyor"
+        },
+        {
+          "de": "… ist von … auf … gestiegen / gesunken.",
+          "tr": "… …'den …'e yükseldi / düştü"
+        },
+        {
+          "de": "… hat sich etwa verdoppelt / halbiert.",
+          "tr": "… yaklaşık iki katına çıktı / yarıya indi"
+        },
+        {
+          "de": "Am stärksten fällt der Rückgang bei … aus.",
+          "tr": "Düşüş en çok …'de"
+        }
+      ]
+    },
+    {
+      "group": "Vergleichen",
+      "items": [
+        {
+          "de": "Während …, …",
+          "tr": "… iken, …"
+        },
+        {
+          "de": "… liegt mit … Prozent deutlich über / unter …",
+          "tr": "… yüzde … ile …'in çok üstünde / altında"
+        },
+        {
+          "de": "Im Vergleich zu … / im Gegensatz zu …",
+          "tr": "…'e göre / …'in aksine"
+        }
+      ]
+    },
+    {
+      "group": "Überleitung zur Argumentation",
+      "items": [
+        {
+          "de": "Vor diesem Hintergrund wird diskutiert, ob …",
+          "tr": "Bu arka plan karşısında … tartışılıyor"
+        },
+        {
+          "de": "Angesichts dieser Entwicklung …",
+          "tr": "Bu gelişme karşısında …"
+        }
+      ]
+    },
+    {
+      "group": "Aussagen wiedergeben",
+      "items": [
+        {
+          "de": "Nach der ersten Aussage … / Die zweite Aussage warnt davor, dass …",
+          "tr": "Birinci görüşe göre … / İkinci görüş …'e karşı uyarıyor"
+        },
+        {
+          "de": "Die eine Seite fordert, … Die andere Seite betont, …",
+          "tr": "Bir taraf … istiyor. Öbür taraf … vurguluyor"
+        },
+        {
+          "de": "…, so die Befürworter, sei … (Konjunktiv I)",
+          "tr": "Savunuculara göre … (aktarmada Konjunktiv I)"
+        }
+      ]
+    },
+    {
+      "group": "Stellung nehmen",
+      "items": [
+        {
+          "de": "Ich halte … für ernst zu nehmen, teile aber …",
+          "tr": "…'i ciddiye alınması gereken buluyorum, ama …'e katılıyorum"
+        },
+        {
+          "de": "Beide Standpunkte haben ihre Berechtigung.",
+          "tr": "İki görüşün de haklı yanı var"
+        },
+        {
+          "de": "Meiner Meinung nach ist … der richtige Weg, sofern …",
+          "tr": "Bence … doğru yol, yeter ki …"
+        }
+      ]
+    },
+    {
+      "group": "Heimatland",
+      "items": [
+        {
+          "de": "In meinem Heimatland, der Türkei, …",
+          "tr": "Memleketim Türkiye'de …"
+        },
+        {
+          "de": "Anders als in … / Ähnlich wie in …",
+          "tr": "…'den farklı olarak / … gibi"
+        },
+        {
+          "de": "Nach meiner Erfahrung …",
+          "tr": "Benim deneyimime göre …"
+        }
+      ]
+    },
+    {
+      "group": "Kohärenz: Text gliedern",
+      "items": [
+        {
+          "de": "Zu diesen Zahlen gibt es unterschiedliche Positionen.",
+          "tr": "Bu sayılarla ilgili farklı görüşler var"
+        },
+        {
+          "de": "Dem stehen jedoch … gegenüber.",
+          "tr": "Buna karşılık … var"
+        },
+        {
+          "de": "Zusammenfassend / Insgesamt …",
+          "tr": "Özetle / Genel olarak …"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Die erste Grafik zeigt, wie viele Jugendliche zwischen 12 und 19 Jahren in ihrer Freizeit täglich lesen. Der Anteil derjenigen, die gedruckte Bücher lesen, ist von 42 Prozent im Jahr 2005 auf 26 Prozent im Jahr 2025 gesunken. Gleichzeitig stieg der Anteil der E-Book-Leser von 3 auf 15 Prozent, sodass insgesamt etwas weniger Jugendliche regelmäßig lesen als früher. Aus der zweiten Grafik geht hervor, dass die tägliche Lesezeit zwischen 2015 und 2025 in allen Altersgruppen zurückgegangen ist. Am stärksten fällt der Rückgang bei den 16- bis 19-Jährigen aus, die heute nur noch 17 statt 24 Minuten am Tag lesen.\nVor diesem Hintergrund wird diskutiert, ob Schulen feste Lesezeiten einführen sollten. Nach der ersten Aussage ist eine tägliche Lesezeit sinnvoll, weil man nur durch regelmäßiges Üben sicher und gern liest. Die zweite Aussage warnt dagegen, dass Zwang die Freude am Lesen eher zerstört.\nDas zweite Argument halte ich für ernst zu nehmen, ich teile aber die erste Position. Lesen ist die Grundlage für fast alle Schulfächer, und wer zu Hause keine Bücher hat, braucht die Schule als Ort, an dem Lesen selbstverständlich ist. Eine feste Lesezeit muss außerdem nicht nach Zwang aussehen: Wenn die Schülerinnen und Schüler ihre Lektüre selbst auswählen dürfen, auch Comics oder Sachtexte, kann daraus eine angenehme Gewohnheit werden.\nIn meinem Heimatland, der Türkei, wird ebenfalls oft beklagt, dass Jugendliche zu wenig lesen. Soweit ich weiß, haben einige Schulen deshalb kurze Lesepausen eingeführt, in denen alle gleichzeitig lesen, auch die Lehrkräfte. Nach meiner Erfahrung hängt der Erfolg vor allem davon ab, ob die Lehrkräfte selbst Begeisterung zeigen.\nZusammenfassend bin ich der Meinung, dass eine tägliche Lesezeit eine einfache und wirksame Maßnahme ist, sofern die Jugendlichen frei wählen dürfen, was sie lesen.",
+    "stance": "dafür",
+    "notes": [
+      "Biçim: iki görüş (Modelltest 02). Sonuç: lehte (dafür), ama karşı görüşün kaygısı ciddiye alınıyor ve bir koşulla cevaplanıyor (selbst auswählen).",
+      "Yapı: 1. paragraf iki grafik (en önemli sayılar ve eğilim), 2. paragraf geçiş + iki görüş kendi sözleriyle, 3. paragraf kendi görüş ve gerekçeler, 4. paragraf Türkiye, 5. paragraf sonuç.",
+      "Türkiye hakkında sayı uydurulmuyor; emin olunmayan bilgi \"Soweit ich weiß\" ile veriliyor.",
+      "Grafik dili: ist von … auf … gesunken; stieg von … auf …; Am stärksten fällt der Rückgang … aus; nur noch 17 statt 24 Minuten."
+    ]
+  }
+}

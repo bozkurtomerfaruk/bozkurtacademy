@@ -1,0 +1,261 @@
+{
+  "format": 1,
+  "exam": "testdaf",
+  "level": "papier",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-4",
+  "title": "Billige Mode teurer machen?",
+  "minutes": 60,
+  "kind": "writing",
+  "register": "neutral",
+  "textType": "grafik",
+  "situation": "Schreiben Sie einen Text zum folgenden Thema.",
+  "context": "„Billige Mode teurer machen?“",
+  "task": "Beschreiben Sie,",
+  "points": [
+    "wie sich die Zahl der gekauften Kleidungsstücke entwickelt hat und",
+    "wie sich die Nutzungsdauer von Kleidungsstücken entwickelt hat."
+  ],
+  "quotes": [
+    "„Billige Kleidung sollte durch eine Umweltabgabe teurer werden, damit weniger gekauft und weggeworfen wird.“",
+    "„Eine solche Abgabe trifft vor allem Menschen mit wenig Geld; nachhaltiger Konsum muss freiwillig bleiben.“"
+  ],
+  "instructions": "Geben Sie beide Aussagen mit eigenen Worten wieder.\nNehmen Sie Stellung zu beiden Aussagen und begründen Sie Ihre Meinung.\nGehen Sie auch auf die Situation in Ihrem Heimatland ein.",
+  "timing": [
+    "Zeit: 60 Minuten",
+    "Zusätzlich 5 Minuten für die Anleitung",
+    "Beschreibung der Grafiken: Nehmen Sie sich maximal 20 Minuten.",
+    "Argumentation: Nehmen Sie sich nicht mehr als 40 Minuten."
+  ],
+  "charts": [
+    {
+      "type": "line",
+      "title": "Gekaufte Kleidungsstücke pro Person und Jahr",
+      "unit": "Anzahl",
+      "categoryLabel": "Jahr",
+      "categories": [
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "Kleidungsstücke",
+          "values": [
+            34,
+            41,
+            49,
+            56,
+            58,
+            63
+          ]
+        }
+      ],
+      "source": "Quelle: fiktive Daten"
+    },
+    {
+      "type": "bar",
+      "title": "Wie oft wird ein Kleidungsstück getragen?",
+      "unit": "durchschnittliche Anzahl, nach Kleidungsart",
+      "categoryLabel": "Kleidungsart",
+      "categories": [
+        "T-Shirts",
+        "Hosen",
+        "Pullover",
+        "Jacken"
+      ],
+      "series": [
+        {
+          "name": "2000",
+          "values": [
+            62,
+            95,
+            70,
+            140
+          ]
+        },
+        {
+          "name": "2025",
+          "values": [
+            31,
+            48,
+            39,
+            82
+          ]
+        }
+      ],
+      "source": "Quelle: fiktive Daten"
+    }
+  ],
+  "words": {
+    "target": 300,
+    "min": 250,
+    "max": 350,
+    "recommended": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Grafikler: İki grafiği de açıkladım: kişi başı alınan giysi 34'ten 63'e çıktı (neredeyse iki katı); bir giysi çok daha az giyiliyor (T-Shirt 62 → 31, Jacken 140 → 82), yani kullanım süresi yaklaşık yarıya indi. Veriler uydurmadır (fiktive Daten); sadece alıştırma için."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Görüşler: İki görüşü de kendi sözlerimle aktardım (çevre vergisi / vergi düşük gelirlileri vurur, gönüllülük)."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Kendi görüşüm: İki görüş hakkında da tavır aldım: vergiyi savundum, ama sosyal itirazı ciddiye alıp bir çözüm önerdim (gelirle onarım ve ikinci el desteği). Görüşün kendisi puanlanmaz; önemli olan gerekçe."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Heimatland: Türkiye'deki durumla karşılaştırdım (tekstil sektörü, fiyatların artması); genel ve doğru yazdım, sayı uydurmadım."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Gesamteindruck: Giriş grafiklerle başlıyor, geçiş cümlesi var (Zu dieser Entwicklung gibt es zwei gegensätzliche Meinungen), sonuç paragrafı var. Sürede: grafikler en fazla 20, tartışma en fazla 40 dakika."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Sprachliche Realisierung: Grafik dili (fast auf das Doppelte; hat sich … etwa halbiert; 62-mal) ve gerekçe dili (spiegelt nicht … wider; wie die Zahlen zeigen) doğru."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Kendi sözlerinle: görüşleri aktarırken \"teurer werden\" yerine \"verteuern\", \"Menschen mit wenig Geld\" yerine \"Haushalte mit geringem Einkommen\" yazdım."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Grafiken beschreiben",
+      "items": [
+        {
+          "de": "Die erste Grafik zeigt, … / Aus der zweiten Grafik geht hervor, dass …",
+          "tr": "İlk grafik …'i gösteriyor / İkinci grafikten … anlaşılıyor"
+        },
+        {
+          "de": "… ist von … auf … gestiegen / gesunken.",
+          "tr": "… …'den …'e yükseldi / düştü"
+        },
+        {
+          "de": "… hat sich etwa verdoppelt / halbiert.",
+          "tr": "… yaklaşık iki katına çıktı / yarıya indi"
+        },
+        {
+          "de": "Am stärksten fällt der Rückgang bei … aus.",
+          "tr": "Düşüş en çok …'de"
+        }
+      ]
+    },
+    {
+      "group": "Vergleichen",
+      "items": [
+        {
+          "de": "Während …, …",
+          "tr": "… iken, …"
+        },
+        {
+          "de": "… liegt mit … Prozent deutlich über / unter …",
+          "tr": "… yüzde … ile …'in çok üstünde / altında"
+        },
+        {
+          "de": "Im Vergleich zu … / im Gegensatz zu …",
+          "tr": "…'e göre / …'in aksine"
+        }
+      ]
+    },
+    {
+      "group": "Überleitung zur Argumentation",
+      "items": [
+        {
+          "de": "Vor diesem Hintergrund wird diskutiert, ob …",
+          "tr": "Bu arka plan karşısında … tartışılıyor"
+        },
+        {
+          "de": "Angesichts dieser Entwicklung …",
+          "tr": "Bu gelişme karşısında …"
+        }
+      ]
+    },
+    {
+      "group": "Aussagen wiedergeben",
+      "items": [
+        {
+          "de": "Nach der ersten Aussage … / Die zweite Aussage warnt davor, dass …",
+          "tr": "Birinci görüşe göre … / İkinci görüş …'e karşı uyarıyor"
+        },
+        {
+          "de": "Die eine Seite fordert, … Die andere Seite betont, …",
+          "tr": "Bir taraf … istiyor. Öbür taraf … vurguluyor"
+        },
+        {
+          "de": "…, so die Befürworter, sei … (Konjunktiv I)",
+          "tr": "Savunuculara göre … (aktarmada Konjunktiv I)"
+        }
+      ]
+    },
+    {
+      "group": "Stellung nehmen",
+      "items": [
+        {
+          "de": "Ich halte … für ernst zu nehmen, teile aber …",
+          "tr": "…'i ciddiye alınması gereken buluyorum, ama …'e katılıyorum"
+        },
+        {
+          "de": "Beide Standpunkte haben ihre Berechtigung.",
+          "tr": "İki görüşün de haklı yanı var"
+        },
+        {
+          "de": "Meiner Meinung nach ist … der richtige Weg, sofern …",
+          "tr": "Bence … doğru yol, yeter ki …"
+        }
+      ]
+    },
+    {
+      "group": "Heimatland",
+      "items": [
+        {
+          "de": "In meinem Heimatland, der Türkei, …",
+          "tr": "Memleketim Türkiye'de …"
+        },
+        {
+          "de": "Anders als in … / Ähnlich wie in …",
+          "tr": "…'den farklı olarak / … gibi"
+        },
+        {
+          "de": "Nach meiner Erfahrung …",
+          "tr": "Benim deneyimime göre …"
+        }
+      ]
+    },
+    {
+      "group": "Kohärenz: Text gliedern",
+      "items": [
+        {
+          "de": "Zu diesen Zahlen gibt es unterschiedliche Positionen.",
+          "tr": "Bu sayılarla ilgili farklı görüşler var"
+        },
+        {
+          "de": "Dem stehen jedoch … gegenüber.",
+          "tr": "Buna karşılık … var"
+        },
+        {
+          "de": "Zusammenfassend / Insgesamt …",
+          "tr": "Özetle / Genel olarak …"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Die erste Grafik zeigt, dass die Zahl der Kleidungsstücke, die eine Person pro Jahr kauft, seit 2000 stark gestiegen ist: von 34 auf 63 Stück im Jahr 2025, also fast auf das Doppelte. Die zweite Grafik macht deutlich, dass Kleidung gleichzeitig viel kürzer genutzt wird. Ein T-Shirt wurde 2000 durchschnittlich 62-mal getragen, 2025 nur noch 31-mal. Bei Jacken sank die Zahl von 140 auf 82. In allen Kategorien hat sich die Nutzungsdauer damit ungefähr halbiert.\nZu dieser Entwicklung gibt es zwei gegensätzliche Meinungen. Die erste verlangt, preiswerte Kleidung mit einer Umweltabgabe zu verteuern, damit die Menschen weniger kaufen und weniger wegwerfen. Die zweite befürchtet, dass eine solche Abgabe besonders Haushalte mit geringem Einkommen belastet, und meint, jeder solle selbst entscheiden, ob er umweltbewusst einkauft.\nMeiner Meinung nach ist eine Abgabe der richtige Weg. Der niedrige Preis billiger Mode spiegelt nicht die tatsächlichen Kosten wider, denn die Umweltschäden durch Wasserverbrauch, Chemikalien und Müll bezahlt am Ende die Allgemeinheit. Freiwilligkeit allein hat, wie die Zahlen zeigen, bisher wenig bewirkt. Das soziale Argument nehme ich trotzdem ernst. Deshalb sollten die Einnahmen genutzt werden, um Reparaturen und Second-Hand-Angebote günstiger zu machen, damit auch Familien mit wenig Geld profitieren.\nIn meinem Heimatland, der Türkei, spielt die Textilindustrie eine große Rolle, und viele Menschen arbeiten in diesem Bereich. Gerade dort zeigt sich, dass der Druck, immer schneller und billiger zu produzieren, zulasten der Arbeitsbedingungen und der Umwelt geht. Gleichzeitig ist günstige Kleidung für viele Familien wichtig, weil die Preise in den letzten Jahren stark gestiegen sind.\nInsgesamt befürworte ich eine Umweltabgabe auf billige Kleidung, wenn sie sozial ausgeglichen wird.",
+    "stance": "dafür",
+    "notes": [
+      "Biçim: iki görüş (Modelltest 02). Sonuç: lehte (dafür); sosyal itiraz ciddiye alınıyor ve bir öneriyle cevaplanıyor (Einnahmen für Reparaturen und Second-Hand).",
+      "İki grafik birbirine bağlanıyor: daha çok alınıyor (34 → 63) ve daha az giyiliyor (62 → 31); sonuç cümlesi: hat sich … ungefähr halbiert.",
+      "Grafik tartışmada gerekçe olarak kullanılıyor: Freiwilligkeit allein hat, wie die Zahlen zeigen, bisher wenig bewirkt.",
+      "Türkiye paragrafı genel ve doğru bilgi veriyor; sayı uydurulmuyor."
+    ]
+  }
+}

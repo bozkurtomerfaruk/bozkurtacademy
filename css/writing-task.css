@@ -144,3 +144,6 @@
 #page-exams .wt-table th,#page-exams .wt-table td{padding:6px 8px;border-bottom:1px solid var(--ba-line);text-align:left;vertical-align:top}
 #page-exams .wt-table thead th{color:var(--ba-muted);font-weight:600}
 #page-exams .wt-table tbody th{font-weight:600}
+/* Kâğıt TestDaF: yönerge satırları ayrı satırlarda; resmî zaman notları küçük liste. */
+#page-exams .wt-instructions{white-space:pre-line}
+#page-exams .wt-timing{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0;padding:0;list-style:none;font-size:var(--ba-small);opacity:.9}

@@ -295,8 +295,16 @@ describe('Schreiben Worker', () => {
     assert.match(t1, /^Görev: TestDaF DIGITAL · Teil 1 · Open-Book-Klausuren\nMetin türü: Seminer tartışmasına katkı .+\nSeviye notu \(B2–C1\): .+hitap, imza ve selam gerekmez.+Konjunktiv II.+19,5.+sayıların grafikle uyuşup uyuşmadığını .+değerlendirme\.\nMetin:\nOb Klausuren …$/);
     const t2 = userMessage({ name: 'TestDaF DIGITAL · Teil 2 · Studienabbruch', type: TEXT_TYPES.summary }, 'Die Tabelle zeigt …');
     assert.match(t2, /\nMetin türü: Özet \(okuma metni ve grafikten bilgi aktarma\)\nSeviye notu \(B2–C1\)/);
-    for (const name of ['TestDaF PAPIER · Teil 1 · X', 'telc C1 · Teil 1 · X', 'Goethe C1 · Teil 1 · X']) assert.doesNotMatch(userMessage({ name, type: null }, 'x'), /Seviye notu \(B2–C1\)/, name);
+    for (const name of ['telc C1 · Teil 1 · X', 'Goethe C1 · Teil 1 · X']) assert.doesNotMatch(userMessage({ name, type: null }, 'x'), /Seviye notu \(B2–C1\)/, name);
+    assert.doesNotMatch(userMessage({ name: 'TestDaF PAPIER · Teil 1 · X', type: null }, 'x'), /seminer tartışmasına katkı/);
     assert.doesNotMatch(PROMPT, /TestDaF|Seminar|Grafik/);
+  });
+
+  test('kâğıt TestDaF notu sadece kâğıt TestDaF görevlerinde: iki grafik + tartışma, ülke ve sayılar değerlendirilmez', () => {
+    const p = userMessage({ name: 'TestDaF PAPIER · Teil 1 · Rente mit 70?', type: TEXT_TYPES.grafik }, 'Die erste Grafik zeigt …');
+    assert.match(p, /^Görev: TestDaF PAPIER · Teil 1 · Rente mit 70\?\nMetin türü: Grafik açıklaması ve tartışma yazısı .+\nSeviye notu \(B2–C1\): Metin önce iki grafiği açıklayan.+Konjunktiv I.+21,8 Jahre.+ülke hakkındaki bilgileri .+değerlendirme\.\nMetin:\nDie erste Grafik zeigt …$/);
+    assert.doesNotMatch(userMessage({ name: 'TestDaF DIGITAL · Teil 1 · X', type: null }, 'x'), /iki grafiği açıklayan/);
+    assert.doesNotMatch(PROMPT, /Heimatland|Türkei/);
   });
 
   test('telc C1 notu sadece telc C1 görevlerinde: seminer yazısı, hitap gerekmez; Goethe C1 notu ve genel talimat değişmez', () => {

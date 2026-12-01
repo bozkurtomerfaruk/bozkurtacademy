@@ -1,0 +1,184 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 3,
+  "set": "set-1",
+  "title": "Ohren statt Augen",
+  "minutes": 20,
+  "context": "Situation: Sie haben eine Kopie des folgenden Zeitungsartikels bekommen. Leider ist der rechte Rand abgeschnitten.",
+  "instructions": "Rekonstruieren Sie den Text, indem Sie die fehlenden Wörter bzw. Wortteile am rechten Rand ergänzen (siehe Beispiele a, b, c). Es gibt für jede Lücke eine Lösung mit maximal 3 Buchstaben.",
+  "groups": [
+    {
+      "layout": "margin",
+      "texts": [
+        {
+          "id": "artikel",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Immer mehr Menschen hö{{a=ren}}",
+            "Bücher, statt si{{b=e}}",
+            "zu lese{{c=n}}",
+            "Wien. Immer mehr Menschen in Österre{{1}}",
+            "greifen zum Kopfhörer statt zu{{2}}",
+            "Buch. Laut einer aktuellen Umfra{{3}}",
+            "nutzt bereits jede vierte Per{{4}}",
+            "regelmäßig Hörbücher oder Podcas{{5}}",
+            "mit literarischen Inhalten. Besond{{6}}",
+            "beliebt sind sie bei Pendlerinnen u{{7}}",
+            "Pendlern, die täglich mit Bus und Ba{{8}}",
+            "unterwegs sind. Aber auch b{{9}}",
+            "Kochen, beim Sport oder vor dem Einschla{{10}}",
+            "hören viele lieber zu, als selb{{11}}",
+            "zu lesen. Die Verlage reagieren a{{12}}",
+            "den Trend und veröffentlichen ih{{13}}",
+            "Neuerscheinungen oft gleichzeit{{14}}",
+            "als Buch und als Hörbuch. Kritik{{15}}",
+            "befürchten jedoch, dass das genaue Les{{16}}",
+            "dabei zu kurz kommt. Eine Studie d{{17}}",
+            "Universität Graz zeigt allerdings, da{{18}}",
+            "Zuhörende den Inhalt einer Geschich{{19}}",
+            "fast genauso gut verstehen wie Lese{{20}}",
+            "– wenn sie aufmerksam zuhören."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "ich",
+          "explanation": "„in Österre…“: Haber Viyana'dan, ülke adı Österreich. Satır sonundaki „Österre“ ancak „ich“ ile tamamlanır; „in“ edatından sonra ülke adı gelir (in Österreich)."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "m",
+          "explanation": "„greifen zum Kopfhörer statt zu… Buch“: Cümlede iki kez aynı yapı var: zu + dem = zum. „das Buch“ nötr, „zu“ datif ister, bu yüzden „zum Buch“; yalnızca „m“ eksik („zur“ dişil isimler içindir)."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "ge",
+          "explanation": "„Laut einer aktuellen Umfra…“: „laut“ + Genitiv/Dativ, „einer“ dişil tekil bir isim bekliyor: die Umfrage (anket). Çoğul „Umfragen“ olamaz, çünkü „einer“ tekil."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "son",
+          "explanation": "„jede vierte Per…“: „jede vierte Person“ (her dört kişiden biri). „jede“ dişil tekil; die Person dişildir ve cümlenin öznesidir („nutzt“ tekil fiil)."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "ts",
+          "explanation": "„Hörbücher oder Podcas…“: „Hörbücher“ çoğul, bağlaçtan sonraki isim de çoğul olmalı: Podcast → Podcasts (çoğul -s). Yalnızca „t“ yazarsan tekil kalır ve artikelsiz tekil isim burada olmaz."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "ers",
+          "explanation": "„Besond… beliebt“: Sıfatı güçlendiren zarf: besonders (özellikle). Satırda „Besond“ var; eksik olan „ers“. Cümle başında olduğu için büyük harfle başlıyor."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "nd",
+          "explanation": "„bei Pendlerinnen u… Pendlern“: İki ismi bağlayan bağlaç „und“. Kadın ve erkek biçimi birlikte yazılmış: Pendlerinnen und Pendlern (bei + Dativ çoğul -n)."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "hn",
+          "explanation": "„mit Bus und Ba…“: Toplu taşıma araçları: Bus und Bahn (sabit ikili). Satırda „Ba“ var; „Bahn“ için „hn“ eksik."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "eim",
+          "explanation": "„Aber auch b… Kochen, beim Sport“: Sonraki satırdaki „beim Sport“ aynı yapıyı tekrar ediyor: bei + dem = beim + isimleşmiş fiil (das Kochen). Eksik olan „eim“."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "fen",
+          "explanation": "„vor dem Einschla…“: „vor dem“ + isimleşmiş fiil: das Einschlafen (uykuya dalmak). Satırda „Einschla“ var; „fen“ eksik."
+        },
+        {
+          "number": 11,
+          "type": "luecke",
+          "answer": "st",
+          "accept": [
+            "er"
+          ],
+          "explanation": "„als selb… zu lesen“: „lieber zuhören, als selbst zu lesen“ (kendi okumak yerine dinlemek). „selbst“ en uygun cevap; konuşma dilindeki „selber“ de anlamca ve dilbilgisi olarak doğru olduğu için kabul edilir."
+        },
+        {
+          "number": 12,
+          "type": "luecke",
+          "answer": "uf",
+          "explanation": "„reagieren a… den Trend“: „reagieren auf + Akkusativ“ sabit fiil-edat birlikteliği (bir şeye tepki vermek). „den Trend“ akuzatif, edat „auf“."
+        },
+        {
+          "number": 13,
+          "type": "luecke",
+          "answer": "re",
+          "explanation": "„veröffentlichen ih… Neuerscheinungen“: Özne „die Verlage“ (çoğul) → iyelik „ihre“. „Neuerscheinungen“ çoğul akuzatif, bu yüzden „ihre“ (-e eki)."
+        },
+        {
+          "number": 14,
+          "type": "luecke",
+          "answer": "ig",
+          "explanation": "„oft gleichzeit…“: Zarf „gleichzeitig“ (aynı anda): kitap ve sesli kitap aynı anda çıkıyor. „-ig“ sıfat/zarf eki eksik."
+        },
+        {
+          "number": 15,
+          "type": "luecke",
+          "answer": "er",
+          "accept": [
+            "erinnen"
+          ],
+          "explanation": "„Kritik… befürchten“: Fiil „befürchten“ çoğul, bu yüzden özne çoğul bir kişi ismi olmalı: Kritiker (eleştirmenler). „Kritik“ tek başına (eleştiri) tekil ve kişi değil. „Kritikerinnen“ da doğru ve kabul edilir."
+        },
+        {
+          "number": 16,
+          "type": "luecke",
+          "answer": "en",
+          "explanation": "„das genaue Les…“: „das genaue Lesen“: artikel + sıfat + isimleşmiş fiil (dikkatli okuma). „das“ nötr; isimleşmiş fiil mastar hâlindedir: Lesen."
+        },
+        {
+          "number": 17,
+          "type": "luecke",
+          "answer": "er",
+          "accept": [
+            "ieser"
+          ],
+          "explanation": "„Eine Studie d… Universität Graz“: Genitiv: die Universität → der Universität (üniversitenin araştırması). „dieser“ da anlamca ve dilbilgisi olarak doğru olduğu için kabul edilir."
+        },
+        {
+          "number": 18,
+          "type": "luecke",
+          "answer": "ss",
+          "explanation": "„zeigt allerdings, da… Zuhörende … verstehen“: „zeigen, dass …“ yan cümlesi; fiil („verstehen“) sona gidiyor, bağlaç „dass“. ß/ss farkı sayılmaz, eski yazım „daß“ da doğru sayılır."
+        },
+        {
+          "number": 19,
+          "type": "luecke",
+          "answer": "te",
+          "explanation": "„den Inhalt einer Geschich…“: Genitiv, „einer“ dişil tekil: die Geschichte (hikâye) → einer Geschichte. Eksik olan „te“."
+        },
+        {
+          "number": 20,
+          "type": "luecke",
+          "answer": "nde",
+          "accept": [
+            "r",
+            "rinnen"
+          ],
+          "explanation": "„genauso gut verstehen wie Lese…“: „Zuhörende“ ile karşılaştırma: Lesende (okuyanlar, sıfat-fiilden isim). „Leser“ ve „Leserinnen“ da anlamca doğru olduğu için kabul edilir; „Lesen“ olmaz, çünkü kişi gerekiyor."
+        }
+      ]
+    }
+  ]
+}

@@ -88,7 +88,7 @@ test('sıradaki: verilen, çözülen ve yazılan atlanır; "son verilen" en yeni
   assert.equal(nextExamItem(track.lesen, examHistory()).last, null);
 });
 
-test('hedef sınav seçenekleri gerçek sınav verisinden: Goethe B1, telc B2, DTZ', async () => {
+test('hedef sınav seçenekleri gerçek sınav verisinden: Goethe B1, telc B2, DTZ, ÖSD B2 (ÖSD B1 değil)', async () => {
   globalThis.window = {};
   await import('../js/examsData.js');
   const data = globalThis.window.BA_EXAMS;
@@ -102,7 +102,8 @@ test('hedef sınav seçenekleri gerçek sınav verisinden: Goethe B1, telc B2, D
   }
   const labels = examTargets(data, { sets, tasks }).map((t) => t.label);
   for (const l of ['Goethe B1', 'telc B2', 'DTZ']) assert.ok(labels.includes(l), `${l} yok: ${labels.join(', ')}`);
-  assert.ok(!labels.some((l) => /ÖSD/.test(l)));
+  // ÖSD B1 is the Goethe B1 exam (redirect, no sets of its own); ÖSD B2 has its own sets.
+  assert.ok(labels.includes('ÖSD B2') && !labels.includes('ÖSD B1'), labels.join(', '));
 });
 
 test('kütüphane: dosya adından seviye ve konu önerisi', async () => {

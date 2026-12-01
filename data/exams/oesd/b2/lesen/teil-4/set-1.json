@@ -1,0 +1,114 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 4,
+  "set": "set-1",
+  "title": "Arbeiten im Stiegenhaus",
+  "minutes": 15,
+  "context": "Situation: Im folgenden Schreiben einer Hausverwaltung fehlen einige Wörter.",
+  "instructions": "Lesen Sie den Text und ergänzen Sie die fehlenden Wörter (1 – 10). Die Lösungen müssen sinngemäß passen und grammatikalisch korrekt sein. Es gibt für jede Lücke eine Lösung mit einem Wort. Keine Lücke darf leer bleiben.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "brief",
+          "title": "Renovierung des Stiegenhauses",
+          "paragraphs": [
+            "Sehr {{0=geehrte}} Mieterinnen und Mieter,",
+            "wie {{1}} bei der letzten Hausversammlung angekündigt, wird das Stiegenhaus Ihres Wohnhauses in der Gentzgasse 14 ab Montag, dem 4. Mai, renoviert. Die Arbeiten dauern voraussichtlich drei Wochen. In {{2}} Zeit werden die Wände neu gestrichen und die alten Lampen {{3}} moderne LED-Leuchten ersetzt.",
+            "Wir bitten Sie, Fahrräder, Kinderwagen und Schuhe bis spätestens Freitag, {{4}} 1. Mai, aus dem Stiegenhaus zu entfernen. Gegenstände, die danach noch im Gang stehen, muss die Malerfirma leider zur Seite räumen.",
+            "Der Aufzug kann während der Arbeiten {{5}} eingeschränkt benützt werden. {{6}} Sie auf den Aufzug angewiesen sind, melden Sie sich bitte bei uns – wir finden gemeinsam {{7}} Lösung.",
+            "Für den Lärm und den Staub bitten wir Sie schon jetzt um Ihr {{8}}. Bei Fragen erreichen Sie uns {{9}} der Telefonnummer 01 234 56 78.",
+            "Wir danken Ihnen für Ihre Mithilfe {{10}} freuen uns auf ein frisch renoviertes, helles Stiegenhaus.",
+            "Mit freundlichen Grüßen",
+            "Elisabeth Gruber",
+            "Hausverwaltung Gruber & Partner"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "bereits",
+          "accept": [
+            "schon"
+          ],
+          "explanation": "„wie … angekündigt“: Kalıp „wie bereits angekündigt“ (daha önce duyurulduğu gibi). Boşluk, duyurunun geçmişte (Hausversammlung'da) yapıldığını gösteren zamana dair bir zarf istiyor; „schon“ da aynı anlamda ve doğru."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "dieser",
+          "accept": [
+            "der"
+          ],
+          "explanation": "„In … Zeit“: in + Dativ, die Zeit dişil → „in dieser Zeit“ (bu süre içinde, yani üç haftalık çalışma süresi). Belirli artikel „der“ de doğru: „in der Zeit“."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "durch",
+          "explanation": "„die alten Lampen … moderne LED-Leuchten ersetzt“: Fiil kalıbı „etwas durch etwas ersetzen“ (bir şeyi başka bir şeyle değiştirmek). „durch“ Akkusativ ister: durch moderne LED-Leuchten."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "den",
+          "explanation": "„bis spätestens Freitag, … 1. Mai“: Tarih, gün adının açıklaması olarak eklenir: „bis Freitag, den 1. Mai“. „bis“ Akkusativ ister, bu yüzden artikel „den“."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "nur",
+          "accept": [
+            "leider",
+            "zeitweise"
+          ],
+          "explanation": "„kann … eingeschränkt benützt werden“: Asansör çalışma sırasında kısıtlı kullanılabilir. „nur eingeschränkt“ (sadece kısıtlı olarak) sabit kalıp. „leider“ (maalesef) ve „zeitweise“ (zaman zaman) da anlamca ve dilbilgisi olarak doğru."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "Wenn",
+          "accept": [
+            "Falls",
+            "Sofern"
+          ],
+          "explanation": "„… Sie auf den Aufzug angewiesen sind, melden Sie sich“: Fiil „sind“ sonda, yani bu bir yan cümle; anlam koşul: „Eğer asansöre ihtiyacınız varsa“. Bağlaç „Wenn“; „Falls“ ve „Sofern“ da koşul bildirir ve doğru."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "eine",
+          "explanation": "„wir finden gemeinsam … Lösung“: die Lösung dişil, Akkusativ (finden fiilinin nesnesi), belirsiz: „eine Lösung“ (bir çözüm). Henüz belirli bir çözüm olmadığı için belirsiz artikel."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "Verständnis",
+          "accept": [
+            "Geduld",
+            "Nachsicht"
+          ],
+          "explanation": "„bitten wir Sie … um Ihr …“: Kalıp „jemanden um Verständnis bitten“ (anlayış rica etmek). „Ihr“ nötr bir isim gösteriyor: das Verständnis. „Geduld“ (sabır) ve „Nachsicht“ (hoşgörü) anlamca uygun; büyük-küçük harf farkı zaten sayılmaz."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "unter",
+          "explanation": "„erreichen Sie uns … der Telefonnummer“: Telefon numarası için sabit edat „unter“ + Dativ: „unter der Telefonnummer …“ (… numarasından). „der“ burada Dativ dişil."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "und",
+          "explanation": "„Wir danken Ihnen … und freuen uns“: Aynı özneye („wir“) ait iki fiil („danken“, „freuen uns“) bağlanıyor; bağlaç „und“. Fiil hemen arkadan geldiği için yan cümle bağlacı olamaz."
+        }
+      ]
+    }
+  ]
+}

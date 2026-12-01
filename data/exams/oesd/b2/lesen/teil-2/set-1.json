@@ -1,0 +1,197 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-1",
+  "title": "Meldungen aus dem Alltag",
+  "minutes": 20,
+  "reuseLabels": true,
+  "instructions": "Lesen Sie die 10 Überschriften und die 5 Texte. Suchen Sie dann zu jedem Text (1 – 5) die passende Überschrift (A – K). Pro Text gibt es nur eine richtige Lösung.",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "text-1",
+          "title": "Text 1",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Wenn die Temperaturen im Juni über 30 Grad steigen, wird in vielen Klassenzimmern kaum noch gelernt. Das Bildungsministerium stellt daher in den kommenden zwei Jahren 40 Millionen Euro bereit, mit denen Schulen Außenjalousien, Sonnensegel für die Pausenhöfe und mobile Lüftungsgeräte anschaffen können. Bäume im Schulhof sollen zusätzlich Schatten spenden. Eine Verlängerung der Sommerferien, wie sie manche Elternvertreter gefordert hatten, lehnt das Ministerium dagegen ab: Die Unterrichtszeit sei schon jetzt knapp."
+          ]
+        },
+        {
+          "id": "text-2",
+          "title": "Text 2",
+          "byline": "[aus einem deutschen Magazin]",
+          "paragraphs": [
+            "Wer sich regelmäßig für andere engagiert, ist mit seinem Leben zufriedener. Zu diesem Ergebnis kommt eine Langzeitstudie, für die Forschende mehr als 8000 Menschen über zehn Jahre begleitet haben. Personen, die mindestens einmal pro Woche ehrenamtlich tätig waren – etwa im Sportverein, in der Nachbarschaftshilfe oder bei der Freiwilligen Feuerwehr –, gaben deutlich häufiger an, glücklich zu sein, und fühlten sich seltener einsam. Ob das Engagement zufrieden macht oder ob zufriedene Menschen sich eher engagieren, konnte die Studie allerdings nicht klären."
+          ]
+        },
+        {
+          "id": "text-3",
+          "title": "Text 3",
+          "byline": "[aus einer Schweizer Zeitung]",
+          "paragraphs": [
+            "Wer im Sommer mit dem Fahrrad im Fernverkehrszug reisen will, braucht ab Juni eine Reservierung. Die Bahn reagiert damit auf die Klagen vieler Fahrgäste: An schönen Wochenenden waren die Fahrradabteile oft so voll, dass Reisende mit Rad am Bahnsteig zurückbleiben mussten. Die Reservierung kostet zwei Franken und ist bis kurz vor der Abfahrt online erhältlich. In den Regionalzügen ändert sich nichts, dort können Fahrräder weiterhin ohne Platzkarte mitgenommen werden."
+          ]
+        },
+        {
+          "id": "text-4",
+          "title": "Text 4",
+          "byline": "[aus einer österreichischen Zeitschrift]",
+          "paragraphs": [
+            "Die Tiroler Gemeinde Hinterau hat in den letzten zwanzig Jahren fast ein Drittel ihrer Einwohnerinnen und Einwohner verloren. Nun will der Gemeinderat gegensteuern: Familien mit Kindern unter zehn Jahren, die ihren Hauptwohnsitz in den Ort verlegen, erhalten einmalig 5000 Euro. Zusätzlich übernimmt die Gemeinde zwei Jahre lang die Kosten für den Kindergarten. Der Bürgermeister hofft, dass so auch die Volksschule erhalten bleibt, die derzeit nur noch 23 Kinder besuchen."
+          ]
+        },
+        {
+          "id": "text-5",
+          "title": "Text 5",
+          "byline": "[aus einer deutschen Zeitung]",
+          "paragraphs": [
+            "Keine Displays in der Luft, kein Blitzlicht vor der Bühne: Immer mehr Bands bitten ihr Publikum, das Smartphone während des Konzerts wegzustecken. Bei einigen Tourneen werden die Geräte am Eingang sogar in kleine Taschen eingeschlossen, die sich erst beim Verlassen des Saals wieder öffnen lassen. Die Musikerinnen und Musiker wollen so erreichen, dass die Zuschauenden den Abend bewusst erleben, statt ihn zu filmen. Die Ticketpreise bleiben davon unberührt, die Taschen stellen die Veranstalter kostenlos zur Verfügung."
+          ]
+        },
+        {
+          "id": "h-a",
+          "label": "A",
+          "paragraphs": [
+            "Ehrenamt macht zufrieden"
+          ]
+        },
+        {
+          "id": "h-b",
+          "label": "B",
+          "paragraphs": [
+            "Immer weniger Freiwillige in den Vereinen"
+          ]
+        },
+        {
+          "id": "h-c",
+          "label": "C",
+          "paragraphs": [
+            "Sommerferien sollen länger werden"
+          ]
+        },
+        {
+          "id": "h-d",
+          "label": "D",
+          "paragraphs": [
+            "Schulen rüsten sich gegen die Sommerhitze"
+          ]
+        },
+        {
+          "id": "h-e",
+          "label": "E",
+          "paragraphs": [
+            "Konzertkarten werden immer teurer"
+          ]
+        },
+        {
+          "id": "h-f",
+          "label": "F",
+          "paragraphs": [
+            "Bühne frei – die Handys bleiben in der Tasche"
+          ]
+        },
+        {
+          "id": "h-g",
+          "label": "G",
+          "paragraphs": [
+            "Neue Radwege entlang der Bahnstrecke"
+          ]
+        },
+        {
+          "id": "h-h",
+          "label": "H",
+          "paragraphs": [
+            "Mit dem Rad in den Zug: im Sommer nur mit Platzkarte"
+          ]
+        },
+        {
+          "id": "h-i",
+          "label": "I",
+          "paragraphs": [
+            "Immer mehr Familien zieht es in die Städte"
+          ]
+        },
+        {
+          "id": "h-k",
+          "label": "K",
+          "paragraphs": [
+            "Bergdorf lockt junge Familien mit Prämie"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Text 1",
+          "answer": "D",
+          "evidence": [
+            {
+              "text": "text-1",
+              "quote": "mit denen Schulen Außenjalousien, Sonnensegel für die Pausenhöfe und mobile Lüftungsgeräte anschaffen können"
+            }
+          ],
+          "explanation": "Metin 1'in konusu, okulların sıcağa karşı aldığı önlemler: dış jaluziler, gölgelikler, havalandırma cihazları (D, „rüsten sich gegen die Sommerhitze“). C bir tuzak: Yaz tatilinin uzatılması metinde geçiyor ama Bakanlık bunu „lehnt … ab“, yani reddediyor."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Text 2",
+          "answer": "A",
+          "evidence": [
+            {
+              "text": "text-2",
+              "quote": "ist mit seinem Leben zufriedener"
+            }
+          ],
+          "explanation": "Araştırmanın sonucu: Düzenli gönüllü çalışanlar hayatlarından daha memnun („zufriedener“, „glücklich“). Bu, A başlığıyla aynı anlam. B'deki „immer weniger Freiwillige“ metinde hiç geçmiyor; dernekler sadece gönüllülük örneği olarak anılıyor."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Text 3",
+          "answer": "H",
+          "evidence": [
+            {
+              "text": "text-3",
+              "quote": "braucht ab Juni eine Reservierung"
+            }
+          ],
+          "explanation": "Yazın uzun mesafe trenlerinde bisiklet için rezervasyon (Platzkarte) gerekiyor: H. G de bisiklet ve tren içeriyor ama metinde yeni bisiklet yollarından söz edilmiyor; konu trende bisiklet taşımak."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Text 4",
+          "answer": "K",
+          "evidence": [
+            {
+              "text": "text-4",
+              "quote": "erhalten einmalig 5000 Euro"
+            }
+          ],
+          "explanation": "Nüfusu azalan Tirol köyü Hinterau, taşınan çocuklu ailelere tek seferlik 5000 Euro veriyor; bu „Prämie“ ve „Bergdorf“ (dağ köyü) ile K başlığı. I tuzak: Köyün nüfus kaybettiği yazıyor ama ailelerin şehre gittiği bir eğilim anlatılmıyor; metnin ana fikri teşvik."
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Text 5",
+          "answer": "F",
+          "evidence": [
+            {
+              "text": "text-5",
+              "quote": "bitten ihr Publikum, das Smartphone während des Konzerts wegzustecken"
+            }
+          ],
+          "explanation": "Gruplar konserde dinleyicilerden telefonlarını kaldırmalarını istiyor, bazı turnelerde telefonlar kilitli çantalara konuyor: F. E ters: Metne göre bilet fiyatları „unberührt“, yani değişmiyor ve çantalar ücretsiz."
+        }
+      ]
+    }
+  ]
+}

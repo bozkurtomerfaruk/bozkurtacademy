@@ -1276,10 +1276,11 @@ window.BA_EXAMS = {
       id: 'oesd',
       name: 'ÖSD',
       fullName: 'Österreichisches Sprachdiplom Deutsch',
+      partLabel: 'aufgabe',
       description: {
-        tr: 'Avusturya Dil Diploması sınavları. ÖSD B1, Goethe B1 ile aynı sınavdır; diğer seviyeler yakında.',
-        de: 'Die Prüfungen des Österreichischen Sprachdiploms. ÖSD B1 ist dieselbe Prüfung wie Goethe B1; weitere Niveaus folgen.',
-        en: 'The Austrian German Language Diploma exams. ÖSD B1 is the same exam as Goethe B1; other levels are coming soon.'
+        tr: 'Avusturya Dil Diploması sınavları. ÖSD B1, Goethe B1 ile aynı sınavdır; diğer seviyeler adım adım ekleniyor.',
+        de: 'Die Prüfungen des Österreichischen Sprachdiploms. ÖSD B1 ist dieselbe Prüfung wie Goethe B1; weitere Niveaus folgen nach und nach.',
+        en: 'The Austrian German Language Diploma exams. ÖSD B1 is the same exam as Goethe B1; more levels are being added step by step.'
       },
       levels: [
         { id: 'a1', officialName: 'ÖSD Zertifikat A1', comingSoon: true, sections: [] },
@@ -1300,7 +1301,53 @@ window.BA_EXAMS = {
           },
           sections: []
         },
-        { id: 'b2', officialName: 'ÖSD Zertifikat B2', comingSoon: true, sections: [] },
+        {
+          // ÖSD Zertifikat B2 (Modellsatz 2026/08, Durchführungsbestimmungen 10/2023): Lesen 90 min, 4 Aufgaben,
+          // 40 items converted to 5 points each (20 points, pass 10); Schreiben 90 min, 2 Aufgaben of 15 points.
+          id: 'b2',
+          officialName: 'ÖSD Zertifikat B2',
+          sections: [
+            { id: 'hoeren', teile: [
+              { title: null, exercises: [] }, // Aufgabe 1
+              { title: null, exercises: [] }, // Aufgabe 2
+            ] },
+            { id: 'lesen', teile: [
+              {
+                title: { tr: 'Gazete makalesi · A/B/C', de: 'Zeitungsartikel · A/B/C', en: 'Newspaper article · A/B/C' },
+                exercises: [
+                  { set: 'set-1', title: 'Würfeln statt Wischen' }
+                ]
+              }, // Aufgabe 1
+              {
+                title: { tr: 'Kısa metinler · başlık eşleştirme', de: 'Kurze Texte · Überschriften zuordnen', en: 'Short texts · matching headings' },
+                exercises: [
+                  { set: 'set-1', title: 'Meldungen aus dem Alltag' }
+                ]
+              }, // Aufgabe 2
+              {
+                title: { tr: 'Kenarı kesik metin · kelime parçası yazma', de: 'Abgeschnittener Text · Wortteile ergänzen', en: 'Cut-off text · completing word parts' },
+                exercises: [
+                  { set: 'set-1', title: 'Ohren statt Augen' }
+                ]
+              }, // Aufgabe 3
+              {
+                title: { tr: 'Boşluklu mektup · tek kelime yazma', de: 'Brief mit Lücken · ein Wort ergänzen', en: 'Letter with gaps · one word per gap' },
+                exercises: [
+                  { set: 'set-1', title: 'Arbeiten im Stiegenhaus' }
+                ]
+              }, // Aufgabe 4
+            ] },
+            { id: 'schreiben', teile: [
+              { title: null, exercises: [] }, // Aufgabe 1
+              { title: null, exercises: [] }, // Aufgabe 2
+            ] },
+            { id: 'sprechen', teile: [
+              { title: null, exercises: [] }, // Aufgabe 1
+              { title: null, exercises: [] }, // Aufgabe 2
+              { title: null, exercises: [] }, // Aufgabe 3
+            ] },
+          ]
+        },
         { id: 'c1', officialName: 'ÖSD Zertifikat C1', comingSoon: true, sections: [] }
       ]
     }

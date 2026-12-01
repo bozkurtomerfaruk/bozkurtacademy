@@ -301,7 +301,11 @@ const GATE_STATS = (() => {
   const exams = [];
   for (const exam of w.BA_EXAMS.exams) {
     if (exam.comingSoon) continue;
-    exams.push(exam.id === 'goethe' ? 'Goethe' : exam.id === 'telc' ? 'telc' : exam.id === 'dtz' ? 'DTZ' : exam.id === 'testdaf' ? 'TestDaF' : exam.name);
+    const name = exam.id === 'goethe' ? 'Goethe' : exam.id === 'telc' ? 'telc' : exam.id === 'dtz' ? 'DTZ' : exam.id === 'testdaf' ? 'TestDaF' : exam.name;
+    // Some levels still "Yakında" (ÖSD): name the open ones, e.g. "ÖSD (B1)"; the list grows with js/examsData.js.
+    const open = exam.levels.filter(level => !level.comingSoon);
+    const partial = open.length < exam.levels.length;
+    exams.push(partial ? `${name} (${open.map(level => level.code || w.BA_EXAMS.levels[level.id]?.code || level.id.toUpperCase()).join(', ')})` : name);
     for (const level of exam.levels) for (const section of level.sections) for (const teil of section.teile) sets += (teil.exercises || []).filter(x => x?.set).length;
   }
   const levels = catalog.levels.map(l => l.id);

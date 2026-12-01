@@ -29,6 +29,8 @@ const pieces = text => (text.paragraphs || []).flatMap((p, i) => typeof p === 's
 let sets = 0, questions = 0, writings = 0;
 // telc C1 model answers reach different conclusions (teacher's decision): at least two for, two against, one conditional.
 const telcC1Stances = [];
+// TestDaF digital Aufgabe 1 model answers too (teacher's decision): at least two for, two against, one conditional.
+const testdafStances = [];
 
 // Same word count as the counter in js/writing-task.js: letters/digits, joined by - or ' (B1-Prüfung is one word).
 const countWords = value => (String(value).match(/[\p{L}\p{N}]+(?:[-'’][\p{L}\p{N}]+)*/gu) || []).length;
@@ -39,7 +41,9 @@ function checkWriting(set, fail) {
   for (const key of ['title', 'situation', 'task']) if (!text(set[key])) fail(`"${key}" missing`);
   // textType: the kind of text (the AI check gets type-specific rules, worker/schreiben-kontrol.js) and the register it needs.
   // essay (telc C1 Hochschule): argumentative text for a seminar paper, no greeting or signature.
-  const REGISTER = { 'email-informal': 'du', sms: 'du', 'email-semiformal': 'Sie', 'email-formal': 'Sie', forum: 'neutral', essay: 'neutral' };
+  // seminar / summary (TestDaF digital Aufgabe 1 / 2): a post in a seminar discussion on the learning platform; a summary of a
+  // reading text and a chart.
+  const REGISTER = { 'email-informal': 'du', sms: 'du', 'email-semiformal': 'Sie', 'email-formal': 'Sie', forum: 'neutral', essay: 'neutral', seminar: 'neutral', summary: 'neutral' };
   if (!(set.textType in REGISTER)) fail(`"textType" must be one of ${Object.keys(REGISTER).join(', ')}`);
   else if (set.register !== REGISTER[set.textType]) fail(`"register" must be "${REGISTER[set.textType]}" for textType ${set.textType}`);
   // Content points (Goethe B1 Teil 1, A1/A2) or none (Goethe B1 Teil 2 and 3: the task says what to write).
@@ -60,6 +64,9 @@ function checkWriting(set, fail) {
   if (set.examChoice !== undefined && set.examChoice !== true && set.examChoice !== 'thema') fail('"examChoice" must be true or "thema" when present');
   // quotes (telc C1 Hochschule): two quotations for orientation, shown under the task.
   if (set.quotes !== undefined && !(Array.isArray(set.quotes) && set.quotes.length >= 2 && set.quotes.every(q => text(q) && /^„[^„“]+“$/.test(q)))) fail('"quotes" must list at least two quotations in „…“');
+  // reading (TestDaF digital Aufgabe 2): { title, paragraphs: [text, …] }, shown beside the chart.
+  if (set.reading !== undefined && !(set.textType === 'summary' && text(set.reading?.title) && Array.isArray(set.reading.paragraphs) && set.reading.paragraphs.length >= 2 && set.reading.paragraphs.every(text))) fail('"reading" needs title and at least two paragraphs (only for textType summary)');
+  if (set.chart !== undefined) checkChart(set.chart, fail);
   // words.veryShort: below this many words the counter warns that B1 can hardly be reached (DTZ: 40, g.a.s.t. FAQ).
   if (set.words?.veryShort !== undefined && !(Number.isInteger(set.words.veryShort) && set.words.veryShort > 0 && set.words.veryShort < set.words.min)) fail('"words.veryShort" must be a positive integer below "words.min"');
   // words.zeroBelow: below this many words the task scores 0 in the exam (Goethe A2: half of the required minimum); the counter says so.
@@ -201,6 +208,58 @@ function checkWriting(set, fail) {
     if (!list.some(item => /„Thema verfehlt“/.test(item?.tr || '') && /en az 350 kelime/i.test(item.tr))) fail('telc C1 checklist needs the item with "en az 350 kelime" and „Thema verfehlt“');
     if (!(set.redemittel || []).some(g => /^Kohärenz/.test(g?.group || ''))) fail('telc C1 Redemittel need a Kohärenz group');
   }
+  // TestDaF digital (official demo, teacher's reading of it): Schreiben two tasks of 30 minutes on different topics.
+  // Aufgabe 1: a post for a seminar discussion on the learning platform, no text or chart; discuss positive and negative aspects
+  // with reasons, one extra point ("Gehen Sie dabei auch auf … ein."), "Schreiben Sie mindestens 200 Wörter." (site: 200–280).
+  // Aufgabe 2: summarise a reading text and a chart along one question (causes/consequences or developments/reasons), in your own
+  // words ("Benutzen Sie eigene Formulierungen. Das Abschreiben von Textpassagen ist nicht erlaubt."), ca. 100–150 words.
+  if (set.exam === 'testdaf' && set.level === 'digital') {
+    if (set.minutes !== 30 || ![1, 2].includes(set.teil)) fail('TestDaF digital Schreiben has Aufgabe 1 and 2 of 30 minutes each');
+    if (set.points?.length) fail('TestDaF digital writing tasks have no content points (the task sentence says what to write)');
+    const list = Array.isArray(set.checklist) ? set.checklist : [];
+    const need = (criterion, start) => { if (!list.some(item => item?.criterion === criterion && String(item.tr || '').startsWith(start))) fail(`TestDaF digital checklist needs a ${criterion} item "${start}…"`); };
+    const model = String(set.model?.text || ''), n = countWords(model);
+    if (set.teil === 1) {
+      if (set.textType !== 'seminar' || set.reading || set.chart) fail('TestDaF digital Aufgabe 1 needs textType "seminar" and no reading text or chart');
+      if (!/^Sie nehmen an dem Seminar „[^“]+“ teil\. Auf der Lernplattform des Seminars diskutieren die Teilnehmenden die Frage: „[^“]+\?“ Schreiben Sie einen Beitrag zu dieser Diskussion\.$/.test(set.situation || '')) fail('TestDaF digital Aufgabe 1 situation: "Sie nehmen an dem Seminar „…“ teil. Auf der Lernplattform … die Frage: „…?“ Schreiben Sie einen Beitrag zu dieser Diskussion."');
+      if (!/^Erläutern und begründen Sie, welche positiven und negativen Aspekte .+\. Gehen Sie dabei auch auf .+ ein\.$/.test(set.task || '')) fail('TestDaF digital Aufgabe 1 task: "Erläutern und begründen Sie, welche positiven und negativen Aspekte … Gehen Sie dabei auch auf … ein."');
+      if (set.instructions !== 'Schreiben Sie mindestens 200 Wörter.') fail('TestDaF digital Aufgabe 1 instructions: "Schreiben Sie mindestens 200 Wörter."');
+      if (set.words?.min !== 200 || set.words?.target !== 230 || set.words?.max !== 280 || set.words?.atLeast !== true || set.words?.zeroBelow !== undefined) fail('TestDaF digital Aufgabe 1 needs words 200–280 (target 230), "atLeast" and no zeroBelow');
+      if (n < 205 || n > 260) fail(`TestDaF digital Aufgabe 1 model answer should have 205–260 words (has ${n})`);
+      if (model.split('\n').filter(Boolean).length < 3) fail('TestDaF digital Aufgabe 1 model answer needs paragraphs (introduction, both sides, conclusion)');
+      if (!['dafür', 'dagegen', 'bedingt'].includes(set.model?.stance)) fail('TestDaF digital Aufgabe 1 "model.stance" must be dafür, dagegen or bedingt');
+      else testdafStances.push(set.model.stance);
+      for (const [criterion, start] of [['aufgabe', 'Olumlu ve olumsuz yönler: '], ['aufgabe', 'Gerekçe ve örnek: '], ['aufgabe', 'Ek koşul: '], ['aufbau', 'Giriş ve sonuç: '], ['sprache', 'Üslup: ']]) need(criterion, start);
+      const extra = String(set.task || '').match(/Gehen Sie dabei auch auf (.+) ein\.$/)?.[1];
+      if (extra && !list.some(item => String(item?.tr || '').startsWith('Ek koşul: ') && item.tr.includes(`„${extra}“`))) fail('TestDaF digital Aufgabe 1: the "Ek koşul: …" item must quote the extra point „…“ from the task');
+    }
+    if (set.teil === 2) {
+      if (set.textType !== 'summary' || !set.reading || !set.chart) fail('TestDaF digital Aufgabe 2 needs textType "summary", a reading text and a chart');
+      const what = set.chart?.type === 'table' ? 'Tabelle' : 'Grafik';
+      const question = String(set.task || '').match(new RegExp(`^Fassen Sie die Informationen aus dem Text und der ${what} zu folgender Frage zusammen: (.+\\?)$`))?.[1];
+      if (!question) fail(`TestDaF digital Aufgabe 2 task: "Fassen Sie die Informationen aus dem Text und der ${what} zu folgender Frage zusammen: …?"`);
+      else if (!(/Ursachen/.test(question) && /Folgen/.test(question)) && !(/Entwicklung|entwickel/.test(question) && /Gründe/.test(question))) fail('TestDaF digital Aufgabe 2 question asks for Ursachen und Folgen or Entwicklungen und Gründe');
+      if (set.instructions !== 'Benutzen Sie eigene Formulierungen. Das Abschreiben von Textpassagen ist nicht erlaubt. Schreiben Sie ca. 100–150 Wörter.') fail('TestDaF digital Aufgabe 2 instructions: official sentences on own wording and "Schreiben Sie ca. 100–150 Wörter."');
+      if (set.words?.min !== 100 || set.words?.target !== 125 || set.words?.max !== 150 || set.words?.atLeast !== undefined || set.words?.zeroBelow !== undefined) fail('TestDaF digital Aufgabe 2 needs words 100–150 (target 125), no atLeast and no zeroBelow');
+      if (!/^Sie bereiten sich auf das Seminar „[^“]+“ vor\./.test(set.situation || '')) fail('TestDaF digital Aufgabe 2 situation starts with "Sie bereiten sich auf das Seminar „…“ vor."');
+      const reading = (set.reading?.paragraphs || []).join(' '), rw = countWords(reading);
+      if (rw < 120 || rw > 220) fail(`TestDaF digital Aufgabe 2 reading text should have 120–220 words (has ${rw})`);
+      if (n < 110 || n > 145) fail(`TestDaF digital Aufgabe 2 model answer should have 110–145 words (has ${n})`);
+      // The model answer must not copy: no sequence of five words from the reading text.
+      const seq = value => (String(value).toLowerCase().match(/[\p{L}\p{N}]+(?:[-'’][\p{L}\p{N}]+)*/gu) || []);
+      const source = seq(reading), grams = new Set(source.map((_, i) => source.slice(i, i + 5).join(' ')));
+      const mine = seq(model), copied = mine.map((_, i) => mine.slice(i, i + 5)).filter(g => g.length === 5).map(g => g.join(' ')).filter(g => grams.has(g));
+      if (copied.length) fail(`TestDaF digital Aufgabe 2 model answer copies from the reading text: "${copied[0]}"`);
+      // The model answer uses figures from the chart (written as in the chart, e.g. 24,5).
+      const figures = set.chart?.type === 'table' ? (set.chart.rows || []).flat().join(' ').match(/\d+(?:,\d+)?/g) || []
+        : (set.chart?.series || []).flatMap(s => s.values || []).map(v => Number(v).toLocaleString('de-DE', { maximumFractionDigits: 2 }));
+      const used = new Set(figures.filter(f => new RegExp(`(^|[^\\d,])${f.replace(',', '\\,')}(?![\\d]|,\\d)`).test(model)));
+      if (used.size < 2) fail('TestDaF digital Aufgabe 2 model answer should name at least two figures from the chart');
+      for (const [criterion, start] of [['aufgabe', 'Soru: '], ['aufgabe', 'Grafik: '], ['aufgabe', 'Metin: '], ['aufbau', 'Giriş ve bağlantı: '], ['sprache', 'Kendi sözlerinle: ']]) need(criterion, start);
+      if (!list.some(item => String(item?.tr || '').startsWith('Kendi sözlerinle: ') && /cümle kopyala/.test(item.tr))) fail('TestDaF digital Aufgabe 2: the "Kendi sözlerinle: …" item must say not to copy sentences from the text (cümle kopyalama)');
+      if (set.chart?.type !== 'table' && !list.some(item => String(item?.tr || '').startsWith('Grafik: ') && /fiktive Daten|uydurma/.test(item.tr))) fail('TestDaF digital Aufgabe 2: the "Grafik: …" item must say the data are invented (fiktive Daten)');
+    }
+  }
   // DTZ (g.a.s.t. practice sets): one semi-formal or formal message, four content points, no subject line, no word limit.
   if (set.exam === 'dtz') {
     if (!['email-semiformal', 'email-formal'].includes(set.textType)) fail('DTZ writing tasks are semi-formal or formal (email-semiformal, email-formal)');
@@ -223,6 +282,25 @@ function checkWriting(set, fail) {
     if (n < w.min || n > w.max) fail(`model answer has ${n} words, expected ${w.min}–${w.max}`);
   }
   if (!Array.isArray(set.model?.notes) || !set.model.notes.length || !set.model.notes.every(text)) fail('"model.notes" needs at least one note (Turkish)');
+}
+
+// Chart (TestDaF digital Aufgabe 2, js/writing-task.js): bar or line chart drawn as SVG with a table under "Tabloyu göster",
+// or a table. Data are invented and must say so ("Quelle: fiktive Daten"). Category labels stay short (they sit beside the bars).
+function checkChart(chart, fail) {
+  const text = value => typeof value === 'string' && value.trim();
+  if (!['bar', 'line', 'table'].includes(chart?.type)) { fail('"chart.type" must be bar, line or table'); return; }
+  if (!text(chart.title) || (chart.unit !== undefined && !text(chart.unit))) fail('"chart" needs a title (unit optional)');
+  if (chart.source !== 'Quelle: fiktive Daten') fail('"chart.source" must be "Quelle: fiktive Daten" (invented data)');
+  if (chart.type === 'table') {
+    const columns = chart.columns;
+    if (!(Array.isArray(columns) && columns.length >= 2 && columns.every(text))) fail('table chart needs at least two "columns"');
+    if (!(Array.isArray(chart.rows) && chart.rows.length >= 3 && chart.rows.every(row => Array.isArray(row) && row.length === columns?.length && row.every(text)))) fail('table chart needs at least three "rows" with one cell per column');
+    return;
+  }
+  const cats = chart.categories;
+  if (!(Array.isArray(cats) && cats.length >= 3 && cats.length <= 10 && cats.every(c => text(c) && c.length <= 18))) fail('chart "categories" needs 3–10 labels of at most 18 characters');
+  if (!text(chart.categoryLabel)) fail('chart needs "categoryLabel" (first column of the table)');
+  if (!(Array.isArray(chart.series) && chart.series.length >= 1 && chart.series.length <= 2 && chart.series.every(s => text(s?.name) && Array.isArray(s.values) && s.values.length === cats?.length && s.values.every(v => typeof v === 'number' && v >= 0)))) fail('chart needs one or two "series" { name, values } with one value per category');
 }
 
 // Form doldurma (kind "form", Goethe A1 Schreiben Teil 1; js/form-task.js): durum metni, görev, form satırları.
@@ -369,6 +447,11 @@ for (const exam of data.exams) for (const level of exam.levels || []) for (const
 if (telcC1Stances.length) {
   const count = stance => telcC1Stances.filter(s => s === stance).length;
   if (count('dafür') < 2 || count('dagegen') < 2 || count('bedingt') < 1) errors.push(`telc C1 model answers: need at least 2 dafür, 2 dagegen and 1 bedingt (found ${telcC1Stances.join(', ')})`);
+}
+
+if (testdafStances.length) {
+  const count = stance => testdafStances.filter(s => s === stance).length;
+  if (count('dafür') < 2 || count('dagegen') < 2 || count('bedingt') < 1) errors.push(`TestDaF digital Aufgabe 1 model answers: need at least 2 dafür, 2 dagegen and 1 bedingt (found ${testdafStances.join(', ')})`);
 }
 
 if (errors.length) {

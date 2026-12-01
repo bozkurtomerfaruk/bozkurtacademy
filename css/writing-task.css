@@ -114,3 +114,33 @@
 #page-exams .wt-ad figcaption{overflow-wrap:anywhere}
 #page-exams .wt-quotes{gap:10px}
 #page-exams .wt-quotes blockquote p{font-style:italic}
+/* TestDaF dijital Aufgabe 2: okuma metni ve grafik yan yana (dar ekranda alt alta). Grafik renkleri --ba-* token'larından:
+   1. seri --ba-accent (dolu daire), 2. seri --ba-der (kesikli çizgi, kare); her değer sayıyla da yazılı, tablo da var. */
+#page-exams .wt-material{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px;align-items:start}
+#page-exams .wt-reading,#page-exams .wt-chart{box-shadow:inset 0 0 0 2px var(--ba-line);min-width:0}
+#page-exams .wt-reading p:not(.wt-ad-title){margin:0;color:var(--ba-ink);line-height:1.6}
+#page-exams .wt-chart .wt-post-site{margin-top:-4px}
+#page-exams .wt-chart-plot svg{display:block;width:100%;max-width:460px;height:auto;overflow:visible}
+/* .wt-task p alan rengini (açık metin) verir; kâğıt renkli kartlardaki başlık ve alt satır kendi rengini alır. */
+#page-exams .wt-post p.wt-ad-title{color:var(--ba-ink)}
+#page-exams .wt-post p.wt-post-site{color:var(--ba-muted)}
+#page-exams .wt-chart text{font-family:var(--ba-sans);font-size:12px;fill:var(--ba-ink)}
+#page-exams .wt-chart .wt-c-tick{fill:var(--ba-muted);font-size:11.5px}
+#page-exams .wt-chart .wt-c-value{font-weight:700;font-variant-numeric:tabular-nums}
+#page-exams .wt-chart .wt-c-axis,#page-exams .wt-chart .wt-c-grid{stroke:var(--ba-line-strong);stroke-width:1}
+#page-exams .wt-chart .wt-c-grid{stroke:var(--ba-line)}
+#page-exams .wt-chart .wt-c-s1{fill:var(--ba-accent)}
+#page-exams .wt-chart .wt-c-s2{fill:var(--ba-der)}
+#page-exams .wt-chart .wt-c-line{fill:none;stroke-width:2.5;stroke-linejoin:round}
+#page-exams .wt-chart .wt-c-l1{stroke:var(--ba-accent)}
+#page-exams .wt-chart .wt-c-l2{stroke:var(--ba-der);stroke-dasharray:6 4}
+#page-exams .wt-legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0;padding:0;list-style:none;color:var(--ba-ink);font-size:var(--ba-small)}
+#page-exams .wt-legend li{display:inline-flex;align-items:center;gap:6px}
+#page-exams .wt-key{display:inline-block;width:18px;height:10px;border-radius:2px;background:var(--ba-accent)}
+#page-exams .wt-key-2{background:repeating-linear-gradient(90deg,var(--ba-der) 0 6px,transparent 6px 9px);box-shadow:inset 0 0 0 1px var(--ba-der)}
+#page-exams .wt-chart-data summary{min-height:44px;display:flex;align-items:center;color:var(--ba-ink);font-weight:600;cursor:pointer}
+#page-exams .wt-table-wrap{overflow-x:auto;max-width:100%}
+#page-exams .wt-table{width:100%;border-collapse:collapse;hyphens:auto;-webkit-hyphens:auto;color:var(--ba-ink);font-size:var(--ba-small);font-variant-numeric:tabular-nums}
+#page-exams .wt-table th,#page-exams .wt-table td{padding:6px 8px;border-bottom:1px solid var(--ba-line);text-align:left;vertical-align:top}
+#page-exams .wt-table thead th{color:var(--ba-muted);font-weight:600}
+#page-exams .wt-table tbody th{font-weight:600}

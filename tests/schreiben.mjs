@@ -541,10 +541,77 @@ for (const [l, title, submit, count] of [['de', 'Dein Text', 'Abschicken und Mus
   }
 }
 
+// 6l. TestDaF dijital: Aufgabe 1 seminer tartışmasına katkı (30 dk, en az 200 kelime, grafik yok); Aufgabe 2 okuma metni +
+// grafik/tablo özeti (30 dk, ca. 100–150, kopyalama yasağı). Grafik SVG, değerler sayıyla, "Tabloyu göster", fiktive Daten.
+{
+  const { ctx, page } = await newPage();
+  await page.goto(B + '#exams/testdaf/digital/schreiben'); await page.waitForTimeout(1000);
+  const list = await page.textContent('#examView');
+  ok(['Open-Book-Klausuren', 'Hochschulrankings', 'Studium generale als Pflicht', 'Organspende in Europa', 'Studienabbruch', 'Theater und ihr Publikum', 'Seminer tartışmasına katkı', 'Metin ve grafikten özet', 'Aufgabe 2'].every((x) => list.includes(x)), 'TestDaF dijital: 10 set, iki Aufgabe adı listede');
+  await page.goto(B + '#exams/testdaf/digital/schreiben/1/set-1'); await page.waitForTimeout(1000);
+  const task = await page.textContent('.wt-task');
+  ok(task.includes('Sie nehmen an dem Seminar „Hochschuldidaktik“ teil. Auf der Lernplattform') && (await page.textContent('.wt-task strong')).startsWith('Erläutern und begründen Sie, welche positiven und negativen Aspekte') && task.includes('Gehen Sie dabei auch auf die Folgen für die Prüfungsvorbereitung der Studierenden ein.') && await page.locator('.wt-chart, .wt-reading, .wt-points li').count() === 0, 'TestDaF A1: seminer durumu, resmî görev kalıbı + ek koşul, grafik ve madde yok');
+  ok((await page.textContent('.wt-instructions')) === 'Schreiben Sie mindestens 200 Wörter.' && (await page.textContent('.task-meta')).includes('30') && (await page.textContent('.task-meta')).includes('En az 200 kelime'), 'TestDaF A1: 30 dk, "mindestens 200 Wörter"');
+  const checks1 = await page.textContent('.wt-checklist');
+  ok(['Olumlu ve olumsuz yönler: ', 'Gerekçe ve örnek: ', 'Ek koşul: ', '„die Folgen für die Prüfungsvorbereitung der Studierenden“', 'Giriş ve sonuç: ', 'Üslup: '].every((x) => checks1.includes(x)), 'TestDaF A1: kontrol listesinde olumlu/olumsuz, gerekçe, ek koşul, giriş-sonuç, üslup');
+  for (const [n, cls] of [[199, 'is-very-short'], [200, 'is-ok'], [280, 'is-ok'], [281, 'is-long']]) {
+    await page.fill('#wtText', words(n));
+    ok((await page.getAttribute('[data-wt-state]', 'class')).includes(cls), `TestDaF A1: ${n} kelime → ${cls}`);
+  }
+  await page.fill('#wtText', words(90)); await page.focus('#wtText'); await page.keyboard.press('Enter'); await page.waitForTimeout(200);
+  ok(await page.locator('[data-wt-submit]').count() === 1 && (await page.inputValue('#wtText')).endsWith('\n'), 'TestDaF A1: Enter metne satır ekliyor, göndermiyor');
+  await page.click('[data-wt-submit]'); await page.waitForTimeout(400);
+  ok((await page.textContent('.wt-cols')).includes('Ob Klausuren grundsätzlich als Open-Book-Klausuren') && await page.locator('a.task-next[href="#exams/testdaf/digital/schreiben/1/set-2"]').count() === 1, 'TestDaF A1: kısa metinle de gönderiliyor; örnek cevap ve sonraki set');
+
+  // Aufgabe 2, çizgi grafik (iki seri): kesikli ikinci çizgi, kare işaret, açıklama, uç değerler, tablo.
+  await page.goto(B + '#exams/testdaf/digital/schreiben/2/set-1'); await page.waitForTimeout(1000);
+  ok((await page.textContent('.wt-task strong')).startsWith('Fassen Sie die Informationen aus dem Text und der Grafik zu folgender Frage zusammen:') && (await page.textContent('.wt-instructions')) === 'Benutzen Sie eigene Formulierungen. Das Abschreiben von Textpassagen ist nicht erlaubt. Schreiben Sie ca. 100–150 Wörter.', 'TestDaF A2: görev sorusu ve resmî kopyalama yasağı cümleleri');
+  ok((await page.textContent('.wt-reading')).includes('Wer entscheidet über die Organspende?') && await page.locator('.wt-reading p').count() === 4, 'TestDaF A2: okuma metni (başlık + 3 paragraf)');
+  const svg = page.locator('.wt-chart svg');
+  ok(await svg.getAttribute('role') === 'img' && (await svg.getAttribute('aria-label')) === 'Organspender pro Million Einwohner' && await page.locator('.wt-chart polyline').count() === 2 && await page.locator('.wt-chart circle').count() === 7 && await page.locator('.wt-chart rect').count() === 7, 'TestDaF A2: çizgi grafik, iki seri, daire ve kare işaretler, role=img + aria-label');
+  const plot = await page.textContent('.wt-chart-plot');
+  ok(['19,5', '25,8', '12,1', '12,6', '2012', '2024'].every((x) => plot.includes(x)) && (await page.textContent('.wt-legend')).includes('Länder mit Zustimmungslösung') && (await page.textContent('.wt-chart figcaption')) === 'Quelle: fiktive Daten', 'TestDaF A2: uç değerler ondalık virgülle, açıklama, "Quelle: fiktive Daten"');
+  const dash = await page.locator('.wt-c-l2').evaluate((el) => getComputedStyle(el).strokeDasharray);
+  ok(dash && dash !== 'none', `TestDaF A2: ikinci seri kesikli çizgi (${dash})`);
+  ok(!(await page.locator('.wt-chart-data').getAttribute('open')) && (await page.textContent('.wt-chart-data summary')) === 'Tabloyu göster', 'TestDaF A2: tablo kapalı, "Tabloyu göster"');
+  await page.click('.wt-chart-data summary');
+  const rows = await page.locator('.wt-chart-data tbody tr').allTextContents();
+  ok(rows.length === 7 && rows[0].includes('2012') && rows[0].includes('19,5') && rows[0].includes('12,1') && await page.locator('.wt-chart-data th[scope="col"]').count() === 3, 'TestDaF A2: tablo 7 satır, 3 sütun başlığı, değerler');
+  const checks2 = await page.textContent('.wt-checklist');
+  ok(['Soru: ', 'Grafik: ', 'fiktive Daten', 'Metin: ', 'Giriş ve bağlantı: ', 'Kendi sözlerinle: Metinden cümle kopyalamadım'].every((x) => checks2.includes(x)), 'TestDaF A2: kontrol listesinde soru, grafik, metin, bağlantı ve "metinden cümle kopyalama" maddeleri');
+  for (const [n, cls] of [[99, 'is-short'], [100, 'is-ok'], [150, 'is-ok'], [151, 'is-long']]) {
+    await page.fill('#wtText', words(n));
+    ok((await page.getAttribute('[data-wt-state]', 'class')).includes(cls), `TestDaF A2: ${n} kelime → ${cls}`);
+  }
+  await page.click('[data-wt-submit]'); await page.waitForTimeout(400);
+  ok((await page.textContent('.wt-cols')).includes('Die Grafik zeigt, dass Länder mit Widerspruchslösung') && await page.locator('.wt-chart svg').count() === 1, 'TestDaF A2: gönderince örnek cevap; görev ve grafik yerinde');
+
+  // Çubuk grafik (tek seri: açıklama yok; iki seri: açıklama) ve tablo görevi.
+  await page.goto(B + '#exams/testdaf/digital/schreiben/2/set-2'); await page.waitForTimeout(1000);
+  ok(await page.locator('.wt-chart rect.wt-c-s1').count() === 6 && await page.locator('.wt-legend').count() === 0 && (await page.textContent('.wt-chart-plot')).includes('84'), 'TestDaF A2 set-2: tek serili çubuk grafik, 6 çubuk, değerler yazılı');
+  await page.goto(B + '#exams/testdaf/digital/schreiben/2/set-3'); await page.waitForTimeout(1000);
+  ok(await page.locator('.wt-chart rect.wt-c-s2').count() === 5 && (await page.textContent('.wt-legend')).includes('2024'), 'TestDaF A2 set-3: iki serili çubuk grafik ve açıklama');
+  const colors = await page.evaluate(() => ['.wt-c-s1', '.wt-c-s2'].map((s) => getComputedStyle(document.querySelector('.wt-chart ' + s)).fill));
+  ok(colors[0] !== colors[1] && !colors.includes('rgb(0, 0, 0)'), `TestDaF A2: iki seri farklı token rengiyle (${colors.join(' / ')})`);
+  await page.goto(B + '#exams/testdaf/digital/schreiben/2/set-4'); await page.waitForTimeout(1000);
+  ok((await page.textContent('.wt-task strong')).includes('aus dem Text und der Tabelle') && await page.locator('.wt-chart table th[scope="col"]').count() === 3 && await page.locator('.wt-chart svg, .wt-chart-data').count() === 0, 'TestDaF A2 set-4: tablo görevi ("der Tabelle"), SVG ve ek tablo yok');
+  const titleColor = await page.evaluate(() => { const el = document.querySelector('.wt-reading .wt-ad-title'); return [getComputedStyle(el).color, getComputedStyle(el.closest('.wt-post')).backgroundColor]; });
+  ok(titleColor[0] !== titleColor[1], `TestDaF A2: okuma metni başlığı kâğıt rengi üstünde görünüyor (${titleColor.join(' / ')})`);
+  await ctx.close();
+  for (const [lang, name, table] of [['de', 'Beitrag zur Seminardiskussion', 'Als Tabelle anzeigen'], ['en', 'Seminar discussion post', 'Show as table']]) {
+    const { ctx: c2, page: p2 } = await newPage({ lang });
+    await p2.goto(B + '#exams/testdaf/digital/schreiben'); await p2.waitForTimeout(1000);
+    const view = await p2.textContent('#examView');
+    await p2.goto(B + '#exams/testdaf/digital/schreiben/2/set-5'); await p2.waitForTimeout(1000);
+    ok(view.includes(name) && (await p2.textContent('.wt-chart-data summary')) === table, `${lang}: TestDaF Aufgabe adı ve "${table}" çevrili`);
+    await c2.close();
+  }
+}
+
 // 7. 390 / 1440, açık / koyu.
 for (const width of [390, 1440]) {
   for (const theme of ['light', 'dark']) {
-    for (const teil of ['b1/schreiben/2/set-1', 'b1/schreiben/3/set-1', 'a1/schreiben/1/set-3', 'a1/schreiben/2/set-1', 'telc-b1', 'dtz', 'a2/schreiben/1/set-4', 'a2/schreiben/2/set-5', '#exams/telc/a1/schreiben/1/set-4', '#exams/telc/a1/schreiben/2/set-4', '#exams/telc/a2/schreiben/1/set-2', '#exams/telc/a2/schreiben/2/set-3', 'b2/schreiben/1/set-5', 'b2/schreiben/2/set-4', '#exams/telc/b2/schreiben/1/set-1', '#exams/telc/b2/schreiben/1/set-4', 'c1/schreiben/1/set-3', 'c1/schreiben/2/set-5', '#exams/telc/c1/schreiben/1/set-1', '#exams/telc/c1/schreiben/1/set-5']) {
+    for (const teil of ['b1/schreiben/2/set-1', 'b1/schreiben/3/set-1', 'a1/schreiben/1/set-3', 'a1/schreiben/2/set-1', 'telc-b1', 'dtz', 'a2/schreiben/1/set-4', 'a2/schreiben/2/set-5', '#exams/telc/a1/schreiben/1/set-4', '#exams/telc/a1/schreiben/2/set-4', '#exams/telc/a2/schreiben/1/set-2', '#exams/telc/a2/schreiben/2/set-3', 'b2/schreiben/1/set-5', 'b2/schreiben/2/set-4', '#exams/telc/b2/schreiben/1/set-1', '#exams/telc/b2/schreiben/1/set-4', 'c1/schreiben/1/set-3', 'c1/schreiben/2/set-5', '#exams/telc/c1/schreiben/1/set-1', '#exams/telc/c1/schreiben/1/set-5', '#exams/testdaf/digital/schreiben/1/set-4', '#exams/testdaf/digital/schreiben/2/set-1', '#exams/testdaf/digital/schreiben/2/set-3', '#exams/testdaf/digital/schreiben/2/set-4']) {
       const { ctx, page } = await newPage({ width, theme });
       await page.goto(B + (teil.startsWith('#') ? teil : teil === 'telc-b1' ? '#exams/telc/b1/schreiben/1/set-2' : teil === 'dtz' ? '#exams/dtz/schreiben/1/set-6' : `#exams/goethe/${teil}`)); await page.waitForTimeout(1200);
       const name = teil.replace(/^#exams\/(\w+)\//, '$1-').replace(/\/schreiben\/(\d)\/set-\d/, '-teil$1');

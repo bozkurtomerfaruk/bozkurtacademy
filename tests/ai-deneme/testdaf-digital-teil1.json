@@ -1,0 +1,95 @@
+{
+  "about": "Yapay zekâ denemesi (TestDaF dijital Aufgabe 1: öğrenme platformunda seminer tartışmasına katkı, olumlu ve olumsuz yönler, en az 200 kelime). errors: bulunması gereken hatalı yer (wrong) ve düzeltmede geçmesi gereken parça (fix; liste ise biri yeter); clean: doğru olan, işaretlenmemesi gereken yerler. Metinler kotayı korumak için kısaltıldı (gerçek sınavda en az 200 kelime). Bilerek doğru ileri yapılar var (Konjunktiv II ile aktarma ve varsayım, Passiv, mastar grubuyla başlayan cümle): yanlış alarm sınavı. tdd1-3 hatasız; hiçbir şey işaretlenmemeli. Çalıştırma: scripts/ai-deneme.mjs.",
+  "exam": "testdaf",
+  "level": "digital",
+  "teil": 1,
+  "texts": [
+    {
+      "id": "tdd1-1",
+      "set": "set-1",
+      "note": "Stattdessen ile başlayan cümlede fiil 2. sırada, während + Genitiv, özne-fiil uyumu (sie … müssen), deshalb'tan sonra fiil; doğru Konjunktiv II (müssten … ordnen) ve wer-cümlesi",
+      "text": "Ob Klausuren als Open-Book-Klausuren geschrieben werden sollten, wird in unserem Seminar intensiv diskutiert. Ich möchte zuerst die Vorteile und danach die Nachteile darstellen.\n\nEin großer Vorteil ist, dass Studierende ihr Wissen anwenden müssen. Wer seine Unterlagen benutzen darf, muss nicht alles auswendig lernen. Stattdessen er muss zeigen, dass er ein Problem lösen kann. Außerdem haben viele Studierende weniger Angst, weil der Druck geringer ist.\n\nAuf der anderen Seite verlieren manche Studierende viel Zeit, weil sie in ihren Notizen nach der richtigen Stelle suchen. Die Lehrenden müssen sich außerdem mehr Mühe geben, weil sie neue Aufgaben entwickeln muss.\n\nAuch die Vorbereitung würde sich verändern. Die Studierenden müssten während dem ganzen Semester ihre Unterlagen ordnen und Zusammenfassungen schreiben. Das ist kein Nachteil, denn man lernt dabei mehr als beim Auswendiglernen.\n\nInsgesamt überwiegen für mich die Vorteile, deshalb ich würde Open-Book-Klausuren in den meisten Fächern begrüßen.",
+      "errors": [
+        {
+          "wrong": "Stattdessen er muss",
+          "fix": [
+            "Stattdessen muss er",
+            "muss er"
+          ]
+        },
+        {
+          "wrong": "weil sie neue Aufgaben entwickeln muss",
+          "fix": [
+            "entwickeln müssen"
+          ]
+        },
+        {
+          "wrong": "während dem ganzen Semester",
+          "fix": [
+            "während des ganzen Semesters",
+            "des ganzen Semesters"
+          ]
+        },
+        {
+          "wrong": "deshalb ich würde",
+          "fix": [
+            "deshalb würde ich",
+            "würde ich"
+          ]
+        }
+      ],
+      "clean": [
+        "Wer seine Unterlagen benutzen darf, muss nicht alles auswendig lernen",
+        "Die Studierenden müssten",
+        "mehr als beim Auswendiglernen"
+      ]
+    },
+    {
+      "id": "tdd1-2",
+      "set": "set-3",
+      "note": "wenn-cümlesinden sonra ana cümlede fiil başta, von + Dativ, an + Dativ çoğul (an guten Ergebnissen); doğru Konjunktiv II ile aktarma (hätten, könnten), mastar grubuyla başlayan cümle",
+      "text": "Die Frage, ob Unternehmen Professuren finanzieren sollten, ist umstritten. Befürworter argumentieren, die Hochschulen hätten zu wenig Geld und könnten nur so neue Fachgebiete aufbauen. Tatsächlich profitieren die Studierenden von der Nähe zur Praxis, denn sie bekommen leichter Praktikumsplätze.\n\nAllerdings hat ein Unternehmen natürlich ein Interesse an gute Ergebnisse. Es besteht die Gefahr, dass nur Themen gefördert werden, die für die Firma nützlich sind. Kritische Forschung, zum Beispiel über die Umweltfolgen eines Produkts, könnte so in den Hintergrund geraten.\n\nBesonders wichtig ist die Unabhängigkeit der Forschung. Wenn ein Professor von einem Unternehmen bezahlt wird, er wird vielleicht keine negativen Ergebnisse veröffentlichen. Die Verträge sollten deshalb öffentlich sein.\n\nIch sehe Stiftungsprofessuren kritisch, obwohl sie einige Vorteile bieten. Eine Hochschule sollte nicht von die Wirtschaft abhängig sein. Den Hochschulen mehr Geld zu geben, wäre die bessere Lösung.",
+      "errors": [
+        {
+          "wrong": "an gute Ergebnisse",
+          "fix": [
+            "an guten Ergebnissen",
+            "guten Ergebnissen"
+          ]
+        },
+        {
+          "wrong": "er wird vielleicht",
+          "fix": [
+            "wird er vielleicht",
+            "wird er"
+          ]
+        },
+        {
+          "wrong": "von die Wirtschaft",
+          "fix": [
+            "von der Wirtschaft",
+            "der Wirtschaft"
+          ]
+        }
+      ],
+      "clean": [
+        "die Hochschulen hätten zu wenig Geld und könnten nur so neue Fachgebiete aufbauen",
+        "Den Hochschulen mehr Geld zu geben, wäre die bessere Lösung",
+        "könnte so in den Hintergrund geraten"
+      ]
+    },
+    {
+      "id": "tdd1-3",
+      "set": "set-5",
+      "note": "hatasız: Passiv, Konjunktiv II (könnten, hätten, würde sich verlängern, ließe sich lösen), indem, sofern, wer-cümlesi; hiçbir şey işaretlenmemeli",
+      "text": "Ob im Bachelorstudium ein fachübergreifendes Pflichtsemester eingeführt werden sollte, ist eine spannende Frage. Für ein solches Semester spricht, dass viele Probleme nur gemeinsam von mehreren Fächern gelöst werden können. Wer Medizin studiert, sollte zum Beispiel auch etwas über Ethik und Recht wissen. Außerdem könnten unsichere Studierende neue Interessen entdecken.\n\nDagegen spricht, dass das Studium ohnehin anstrengend ist. Viele Studierende müssen neben dem Studium arbeiten und hätten kaum Zeit für zusätzliche Kurse. Die Studiendauer würde sich um ein Semester verlängern, wenn man keine anderen Inhalte streicht. Dieses Problem ließe sich jedoch lösen, indem man einzelne Module kürzt.\n\nAlles in allem halte ich ein solches Semester für sinnvoll, sofern die Kurse gut organisiert sind und das Studium dadurch nicht länger dauert.",
+      "errors": [],
+      "clean": [
+        "eingeführt werden sollte",
+        "Wer Medizin studiert, sollte",
+        "hätten kaum Zeit",
+        "Dieses Problem ließe sich jedoch lösen, indem man einzelne Module kürzt"
+      ]
+    }
+  ]
+}

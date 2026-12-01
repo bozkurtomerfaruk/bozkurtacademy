@@ -21,7 +21,7 @@
 - **Testler:** yeni `tests/deploy.test.mjs` (`npm run test:deploy`, sahte Cloudflare/Firebase yanıtları), mevcut CI'a `test:deploy` ve `wrangler deploy --dry-run` eklendi.
 - **Senin yapacakların:** `docs/otomatik-yayin.md` Adım 1–6. `worker/wrangler.jsonc`'taki uyumluluk tarihi ve log örnekleme oranı tahminî; ilk elle `kontrol` çalıştırması paneldeki değerleri yazıp yayın yapmadan durur, değerleri ben koyarım. İlk gerçek yayın (elle, `yayinla`) canlıya henüz yapıştırılmamış telc C1 Worker güncellemesini de getirir.
 
-## 2026-11-24 · telc C1 Hochschule Schreiben: Seminararbeit, en az 350 kelime (dal `claude/friendly-dijkstra-1t57w2`, PR açık, birleştirilmedi)
+## 2026-11-24 · telc C1 Hochschule Schreiben: Seminararbeit, en az 350 kelime (dal `claude/friendly-dijkstra-1t57w2`, birleştirildi (#138))
 
 Eksik Schreiben sınavları sırası: telc A2 ✓ → telc B2 ✓ → Goethe C1 ✓ → **telc C1** → TestDaF (dijital, kâğıt).
 

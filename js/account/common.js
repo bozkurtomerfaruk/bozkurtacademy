@@ -178,7 +178,7 @@ export async function topicErrorsText(levelId, value, lang = 'tr'){
 // Schreiben (sınav hazırlığı): yazma görevleri js/examsData.js'teki "schreiben" bölümlerinden okunur.
 // Ödevde konu "schreiben", alıştırma "goethe-b1-1-set-1" (sınav-seviye-teil-set); metinler users/{uid}/writings'te.
 export const WRITING = 'schreiben';
-const EXAMS_DATA = 'js/examsData.js?v=28'; // index.html'deki sürümle aynı tutulmalı
+const EXAMS_DATA = 'js/examsData.js?v=29'; // index.html'deki sürümle aynı tutulmalı
 let examsData = null;
 export function loadExamsData(){
   examsData ||= new Promise((resolve, reject) => {
@@ -200,7 +200,8 @@ export async function writingTasks(){
   for(const exam of data?.exams || []) for(const level of exam.levels || []) for(const section of level.sections || []){
     if(section.id !== WRITING) continue;
     section.teile.forEach((teil, index) => teil.kind === 'form' ? null : (teil.exercises || []).filter((e) => e?.set).forEach((e) => {
-      const code = data.levels?.[level.id]?.code || level.id.toUpperCase();
+      // TestDaF: seviye yerine format (level.code: Dijital / Kâğıt), sınav setlerindeki (examSets) adla aynı.
+      const code = level.code || data.levels?.[level.id]?.code || level.id.toUpperCase();
       list.push({
         id: `${exam.id}-${level.id}-${index + 1}-${e.set}`, exam: exam.id, level: level.id, teil: index + 1, set: e.set,
         title: `${exam.shortName || exam.name.replace(/-Zertifikat$/, '')} ${localize(code)} · Teil ${index + 1} · ${localize(e.title)}`,

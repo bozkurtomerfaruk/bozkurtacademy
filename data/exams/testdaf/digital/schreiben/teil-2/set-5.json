@@ -1,0 +1,185 @@
+{
+  "format": 1,
+  "exam": "testdaf",
+  "level": "digital",
+  "section": "schreiben",
+  "teil": 2,
+  "set": "set-5",
+  "title": "Theater und ihr Publikum",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "neutral",
+  "textType": "summary",
+  "situation": "Sie bereiten sich auf das Seminar „Kulturmanagement“ vor. Dazu haben Sie einen Text gelesen und eine Grafik gefunden.",
+  "task": "Fassen Sie die Informationen aus dem Text und der Grafik zu folgender Frage zusammen: Wie hat sich das Publikum öffentlicher Theater entwickelt, und welche Gründe gibt es dafür?",
+  "points": [],
+  "instructions": "Benutzen Sie eigene Formulierungen. Das Abschreiben von Textpassagen ist nicht erlaubt. Schreiben Sie ca. 100–150 Wörter.",
+  "reading": {
+    "title": "Wer geht noch ins Theater?",
+    "paragraphs": [
+      "Öffentliche Theater und Orchester werden zum größten Teil aus Steuern finanziert; die Eintrittskarten decken meist weniger als ein Fünftel der Kosten. Umso genauer wird beobachtet, wer die Vorstellungen besucht.",
+      "Studien zeigen, dass das Publikum älter wird. Ein Grund ist die demografische Entwicklung: Der Anteil älterer Menschen an der Bevölkerung wächst, und gerade Menschen im Ruhestand haben Zeit für Kultur am Abend. Jüngere verbringen ihre Freizeit dagegen häufiger mit Streamingdiensten, die jederzeit verfügbar und vergleichsweise günstig sind.",
+      "Hinzu kommt, dass viele junge Menschen das Theater als steif und wenig einladend empfinden. Wer als Kind nie mit der Schule oder den Eltern eine Vorstellung besucht hat, findet später seltener den Weg dorthin. Einige Häuser reagieren mit günstigen Tickets für Studierende, kürzeren Stücken und Veranstaltungen im Foyer, die bewusst locker gestaltet sind."
+    ]
+  },
+  "chart": {
+    "type": "bar",
+    "title": "Publikum öffentlicher Theater nach Alter",
+    "unit": "Anteil am Publikum in Prozent",
+    "categoryLabel": "Altersgruppe",
+    "categories": [
+      "unter 30 Jahre",
+      "30–49 Jahre",
+      "50–64 Jahre",
+      "ab 65 Jahren"
+    ],
+    "series": [
+      {
+        "name": "2010",
+        "values": [
+          18,
+          31,
+          29,
+          22
+        ]
+      },
+      {
+        "name": "2024",
+        "values": [
+          12,
+          24,
+          31,
+          33
+        ]
+      }
+    ],
+    "source": "Quelle: fiktive Daten"
+  },
+  "words": {
+    "target": 125,
+    "min": 100,
+    "max": 150
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Soru: Sadece gelişmeyi ve nedenlerini yazdım; tiyatroların vergiyle finansmanını ayrıntılı anlatmadım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Grafik: En önemli verileri sayılarıyla aktardım (65 yaş üstü 22 → 33, 30 yaş altı 18 → 12) ve iki yılı karşılaştırdım; bütün yaş gruplarını saymadım. Veriler uydurmadır (fiktive Daten); sadece alıştırma için."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Metin: Metindeki nedenleri (nüfusun yaşlanması ve emeklilerin zamanı, gençlerde dijital yayın, tiyatronun soğuk görünmesi, çocuklukta tanışmamış olmak) ve tiyatroların tepkisini yazdım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Görüş yok: Özet yazdım; tiyatroların desteklenmesi gerekip gerekmediğine dair kendi görüşümü eklemedim."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Giriş ve bağlantı: İlk cümle grafiğin ana mesajını veriyor; nedenleri bağladım (Zum einen … Zum anderen … Außerdem …)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Kendi sözlerinle: Metinden cümle kopyalamadım; başka kelimelerle yazdım (Menschen im Ruhestand → nach dem Ende ihres Berufslebens; jederzeit verfügbar und günstig → billiger und zu jeder Zeit nutzbar)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Grafik dili: der Anteil wuchs von … auf …, ging von … auf … zurück; während ile iki grubu karşılaştırma."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Einleitung",
+      "items": [
+        {
+          "de": "Der Text und die Grafik beschäftigen sich mit der Frage, …",
+          "tr": "Metin ve grafik … sorusunu ele alıyor"
+        },
+        {
+          "de": "Die Grafik zeigt … / Aus der Grafik geht hervor, dass …",
+          "tr": "Grafik …'i gösteriyor / Grafikten … anlaşılıyor"
+        }
+      ]
+    },
+    {
+      "group": "Zahlen aus der Grafik wiedergeben",
+      "items": [
+        {
+          "de": "… stieg von … auf … / … ging von … auf … zurück.",
+          "tr": "… …'den …'e yükseldi / … …'den …'e düştü"
+        },
+        {
+          "de": "Am höchsten ist der Anteil bei …",
+          "tr": "Oran en yüksek …'de"
+        },
+        {
+          "de": "…, während …",
+          "tr": "…, oysa …"
+        }
+      ]
+    },
+    {
+      "group": "Informationen aus dem Text wiedergeben",
+      "items": [
+        {
+          "de": "Der Text nennt als Gründe …",
+          "tr": "Metin neden olarak …'i sayıyor"
+        },
+        {
+          "de": "Laut Text … / Wie der Text erklärt, …",
+          "tr": "Metne göre … / Metnin açıkladığı gibi …"
+        },
+        {
+          "de": "Der Text führt dies auf … zurück.",
+          "tr": "Metin bunu …'e bağlıyor"
+        }
+      ]
+    },
+    {
+      "group": "Entwicklungen und Gründe",
+      "items": [
+        {
+          "de": "Für diese Entwicklung gibt es mehrere Gründe.",
+          "tr": "Bu gelişmenin birkaç nedeni var"
+        },
+        {
+          "de": "Ein Grund dafür ist, dass …",
+          "tr": "Bunun bir nedeni şu: …"
+        },
+        {
+          "de": "… hat dazu beigetragen, dass …",
+          "tr": "… …'e katkıda bulundu"
+        }
+      ]
+    },
+    {
+      "group": "Kohärenz: Text und Grafik verbinden",
+      "items": [
+        {
+          "de": "Dies passt zur Grafik, denn …",
+          "tr": "Bu grafikle uyuşuyor, çünkü …"
+        },
+        {
+          "de": "Zum einen … zum anderen …",
+          "tr": "Bir yandan … öte yandan …"
+        },
+        {
+          "de": "Außerdem … / Schließlich …",
+          "tr": "Ayrıca … / Son olarak …"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Aus der Grafik geht hervor, dass das Theaterpublikum zwischen 2010 und 2024 deutlich älter geworden ist. Der Anteil der Zuschauer ab 65 Jahren wuchs von 22 auf 33 Prozent, während der Anteil der unter 30-Jährigen von 18 auf 12 Prozent zurückging.\nFür diese Entwicklung nennt der Text mehrere Gründe. Zum einen leben in der Gesellschaft immer mehr ältere Menschen, die nach dem Ende ihres Berufslebens abends Zeit für Kultur haben. Zum anderen nutzen Jüngere lieber Streaming-Angebote, weil diese billiger sind und zu jeder Zeit abgerufen werden können. Außerdem wirkt das Theater auf manche junge Leute förmlich und abweisend, besonders wenn sie es in ihrer Kindheit nicht kennengelernt haben. Mit preiswerten Karten und lockereren Formaten versuchen einige Bühnen, gegenzusteuern.",
+    "notes": [
+      "Örnek cevap iki yılı karşılaştırıyor ve en anlamlı iki yaş grubunu veriyor (en yaşlılar ve en gençler).",
+      "Nedenler Zum einen … Zum anderen … Außerdem … ile bağlanıyor; son cümle tiyatroların tepkisini aktarıyor.",
+      "Kendi sözleriyle: \"steif und wenig einladend\" → \"förmlich und abweisend\", \"günstige Tickets\" → \"preiswerte Karten\".",
+      "Kendi görüş yok; tiyatroların finansmanı sadece okuma metninde, özete girmiyor (soruyla ilgili değil)."
+    ]
+  }
+}

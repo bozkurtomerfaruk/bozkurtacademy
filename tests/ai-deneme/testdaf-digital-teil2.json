@@ -1,0 +1,92 @@
+{
+  "about": "Yapay zekâ denemesi (TestDaF dijital Aufgabe 2: okuma metni ve grafikten bir soruya göre özet, yaklaşık 100–150 kelime). errors: bulunması gereken hatalı yer (wrong) ve düzeltmede geçmesi gereken parça (fix; liste ise biri yeter); clean: doğru olan, işaretlenmemesi gereken yerler. Sayılar, ondalık virgül ve yüzdeler doğru; yapay zekâ grafik verilerini, metinden kopyalamayı ve uzunluğu değerlendirmemeli. tdd2-2 bilerek kısa, tdd2-3 hatasız; hiçbir şey işaretlenmemeli. Çalıştırma: scripts/ai-deneme.mjs.",
+  "exam": "testdaf",
+  "level": "digital",
+  "teil": 2,
+  "texts": [
+    {
+      "id": "tdd2-1",
+      "set": "set-2",
+      "note": "über + Dativ (konumda), enthalten'in çekimi (enthält), weil-cümlesinden sonra ana cümlede fiil başta, erwachsen (sıfat, çekimsiz); doğru sayılar ve birimler",
+      "text": "Die Grafik zeigt, dass Jugendliche zwischen 14 und 17 Jahren am meisten Zucker essen: Sie konsumieren 84 Gramm pro Tag. Auch Kinder von 10 bis 13 Jahren liegen mit 71 Gramm deutlich über die Empfehlung von 50 Gramm. Menschen ab 50 Jahren essen dagegen nur 41 Gramm.\n\nDer Text nennt mehrere Ursachen. Die wichtigste Ursache sind süße Getränke, weil schon eine Flasche Limonade mehr als 50 Gramm Zucker enthaltet. Außerdem essen Jugendliche oft Snacks unterwegs und sehen viel Werbung in sozialen Medien. Weil sie selbst einkaufen, sie entscheiden allein, was sie essen.\n\nDie Folgen sind Karies und Übergewicht. Langfristig steigt auch das Risiko für Diabetes. Viele Jugendliche behalten ihre Gewohnheiten, wenn sie erwachsenen sind.",
+      "errors": [
+        {
+          "wrong": "über die Empfehlung",
+          "fix": [
+            "über der Empfehlung",
+            "der Empfehlung"
+          ]
+        },
+        {
+          "wrong": "enthaltet",
+          "fix": [
+            "enthält"
+          ]
+        },
+        {
+          "wrong": "sie entscheiden allein",
+          "fix": [
+            "entscheiden sie allein",
+            "entscheiden sie"
+          ]
+        },
+        {
+          "wrong": "erwachsenen sind",
+          "fix": [
+            "erwachsen sind"
+          ]
+        }
+      ],
+      "clean": [
+        "Sie konsumieren 84 Gramm pro Tag",
+        "Menschen ab 50 Jahren essen dagegen nur 41 Gramm",
+        "Die wichtigste Ursache sind süße Getränke"
+      ]
+    },
+    {
+      "id": "tdd2-2",
+      "set": "set-4",
+      "note": "bilerek çok kısa (yaklaşık 85 kelime): uzunluk işaretlenmemeli; özne-fiil uyumu (sie … haben), in + Dativ (konumda), deshalb'tan sonra fiil",
+      "text": "Laut der Tabelle brechen in Mathematik und Naturwissenschaften 41 Prozent der Studierenden das Studium ab, in Medizin nur 6 Prozent. Die meisten haben Probleme mit der Leistung. Andere hatten falsche Erwartungen an das Fach, weil sie sich vorher nicht informiert hat. Viele müssen auch arbeiten und haben deshalb weniger Zeit zum Lernen. Ein Abbruch ist zuerst eine Enttäuschung, aber später finden die meisten einen neuen Weg, zum Beispiel in einer Ausbildung oder in einen anderen Studiengang. Die Medizinstudierenden sind sehr motiviert, deshalb sie brechen selten ab.",
+      "errors": [
+        {
+          "wrong": "weil sie sich vorher nicht informiert hat",
+          "fix": [
+            "informiert haben"
+          ]
+        },
+        {
+          "wrong": "in einen anderen Studiengang",
+          "fix": [
+            "in einem anderen Studiengang",
+            "einem anderen Studiengang"
+          ]
+        },
+        {
+          "wrong": "deshalb sie brechen selten ab",
+          "fix": [
+            "deshalb brechen sie selten ab",
+            "brechen sie"
+          ]
+        }
+      ],
+      "clean": [
+        "41 Prozent der Studierenden",
+        "in Medizin nur 6 Prozent",
+        "haben deshalb weniger Zeit zum Lernen"
+      ]
+    },
+    {
+      "id": "tdd2-3",
+      "set": "set-1",
+      "note": "hatasız: ondalık sayılar (19,5; 25,8), von … auf …, zurückgehen, Konjunktiv I ile aktarma (Wichtig sei auch …); hiçbir şey işaretlenmemeli",
+      "text": "Die Grafik zeigt, dass Länder mit Widerspruchslösung mehr Organspender haben als Länder mit Zustimmungslösung. In der ersten Gruppe stieg die Zahl zwischen 2012 und 2024 von 19,5 auf 25,8 Spender pro Million Einwohner. In der zweiten Gruppe blieb sie bei etwa 12. Im Jahr 2020 gingen die Zahlen in beiden Gruppen zurück, weil die Krankenhäuser in der Pandemie überlastet waren.\n\nLaut Text liegt der Unterschied nicht nur am Gesetz. Wichtig sei auch, wie gut die Kliniken die Spende organisieren. Außerdem stimmen Angehörige häufiger zu, wenn sie den Willen der verstorbenen Person kennen.",
+      "errors": [],
+      "clean": [
+        "von 19,5 auf 25,8 Spender",
+        "Wichtig sei auch",
+        "gingen die Zahlen in beiden Gruppen zurück"
+      ]
+    }
+  ]
+}

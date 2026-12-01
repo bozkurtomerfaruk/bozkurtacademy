@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "exam": "testdaf",
+  "level": "digital",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-3",
+  "title": "Stiftungsprofessuren",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "neutral",
+  "textType": "seminar",
+  "situation": "Sie nehmen an dem Seminar „Hochschulpolitik“ teil. Auf der Lernplattform des Seminars diskutieren die Teilnehmenden die Frage: „Sollten Unternehmen Professuren an staatlichen Hochschulen finanzieren dürfen?“ Schreiben Sie einen Beitrag zu dieser Diskussion.",
+  "task": "Erläutern und begründen Sie, welche positiven und negativen Aspekte die Finanzierung von Professuren durch Unternehmen hat. Gehen Sie dabei auch auf die Unabhängigkeit von Forschung und Lehre ein.",
+  "points": [],
+  "instructions": "Schreiben Sie mindestens 200 Wörter.",
+  "words": {
+    "target": 230,
+    "min": 200,
+    "max": 280,
+    "atLeast": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Olumlu ve olumsuz yönler: Hem olumlu (ek para, yeni alanlar, uygulamaya yakınlık, staj ve ortak projeler) hem olumsuz yönleri (şirketin kendi işine yarayan konuları seçmesi, temel araştırmanın geri planda kalması, desteğin birkaç yılla sınırlı olması) yazdım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Gerekçe ve örnek: Her yönü bir örnekle destekledim (ör. batarya teknolojisinde yeni bir kürsü; bir teknolojinin çevreye etkileri gibi eleştirel sorular)."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Ek koşul: Görevdeki ek noktayı, „die Unabhängigkeit von Forschung und Lehre“ ayrı bir paragrafta işledim: sözleşmede etki olmasa da araştırmacılar rahatsız edici sonuçları saklayabilir; bunu ne önleyebilir?"
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Giriş ve sonuç: Girişte soruyu ve planımı verdim (Ich möchte im Folgenden … darstellen und anschließend …); sonuçta görüşümü açıkça yazdım (sehe ich … eher kritisch)."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Kohärenz: Auf den ersten Blick … / Die negativen Aspekte wiegen jedoch schwerer / Hinzu kommt, dass … / Da diese Bedingungen … selten erfüllt sind, …"
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Üslup: Seminere uygun nesnel bir dil kullandım; şirketleri suçlamadım, olası riskleri Konjunktiv II ile anlattım (könnten … in den Hintergrund geraten; könnten … zurückhalten)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Dil: Edat ve hâl: durch die Unterstützung eines Unternehmens (Akkusativ + Genitiv), aus Rücksicht auf ihren Geldgeber (auf + Akkusativ), von Forschung und Lehre."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Einleitung",
+      "items": [
+        {
+          "de": "Die Frage, ob …, wird in unserem Seminar kontrovers diskutiert.",
+          "tr": "… sorusu seminerimizde tartışmalı"
+        },
+        {
+          "de": "Ich möchte im Folgenden die Vor- und Nachteile darstellen und anschließend meine Position begründen.",
+          "tr": "Aşağıda artı ve eksileri aktaracak, sonra görüşümü gerekçelendireceğim"
+        }
+      ]
+    },
+    {
+      "group": "Positive Aspekte",
+      "items": [
+        {
+          "de": "Auf den ersten Blick bringt … vor allem Vorteile.",
+          "tr": "İlk bakışta … özellikle avantaj getirir"
+        },
+        {
+          "de": "… profitieren außerdem von …",
+          "tr": "… ayrıca …'den yararlanır"
+        }
+      ]
+    },
+    {
+      "group": "Negative Aspekte",
+      "items": [
+        {
+          "de": "Die negativen Aspekte wiegen jedoch schwerer.",
+          "tr": "Ama olumsuz yönler daha ağır basıyor"
+        },
+        {
+          "de": "Hinzu kommt, dass …",
+          "tr": "Buna … da eklenir"
+        }
+      ]
+    },
+    {
+      "group": "Abwägen und eigene Position",
+      "items": [
+        {
+          "de": "Entscheidend ist für mich …",
+          "tr": "Benim için belirleyici olan …"
+        },
+        {
+          "de": "Da …, sehe ich … eher kritisch.",
+          "tr": "… olduğu için …'e daha çok eleştirel bakıyorum"
+        }
+      ]
+    },
+    {
+      "group": "Kohärenz: Text gliedern und verknüpfen",
+      "items": [
+        {
+          "de": "Zunächst … / Darüber hinaus … / Schließlich …",
+          "tr": "Önce … / Bunun ötesinde … / Son olarak …"
+        },
+        {
+          "de": "Dem stehen jedoch … gegenüber.",
+          "tr": "Buna karşılık … var"
+        },
+        {
+          "de": "Was … betrifft, so …",
+          "tr": "… konusuna gelince, …"
+        },
+        {
+          "de": "Aus diesen Gründen … / Daraus folgt, dass …",
+          "tr": "Bu nedenlerle … / Bundan şu çıkar: …"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Die Frage, ob Unternehmen Professuren an staatlichen Hochschulen finanzieren sollten, wird in unserem Seminar kontrovers diskutiert. Ich möchte im Folgenden die Vor- und Nachteile darstellen und anschließend meine Position begründen.\nAuf den ersten Blick bringt eine solche Finanzierung vor allem Vorteile. Viele Hochschulen haben zu wenig Geld, und durch die Unterstützung eines Unternehmens kann ein neues Fachgebiet aufgebaut werden, etwa im Bereich der Batterietechnik. Studierende profitieren außerdem von der Nähe zur Praxis, zum Beispiel durch Praktika oder gemeinsame Projekte, die ihnen den Einstieg in den Beruf erleichtern.\nDie negativen Aspekte wiegen jedoch schwerer. Ein Unternehmen finanziert in der Regel nur Themen, die für seine Produkte nützlich sind. Grundlagenforschung oder kritische Fragen, beispielsweise zu den Umweltfolgen einer Technologie, könnten dadurch in den Hintergrund geraten. Hinzu kommt, dass die Finanzierung oft nur für einige Jahre gesichert ist; danach muss die Hochschule die Kosten selbst tragen.\nEntscheidend ist für mich die Unabhängigkeit von Forschung und Lehre. Selbst wenn ein Vertrag dem Unternehmen offiziell keinen Einfluss gibt, könnten Forschende aus Rücksicht auf ihren Geldgeber unbequeme Ergebnisse zurückhalten. Verhindern ließe sich das nur, wenn die Verträge öffentlich sind und eine unabhängige Kommission über die Besetzung der Stelle entscheidet.\nDa diese Bedingungen in der Praxis selten erfüllt sind, sehe ich die Finanzierung von Professuren durch Unternehmen eher kritisch. Hochschulen sollten vor allem vom Staat ausreichend finanziert werden.",
+    "stance": "dagegen",
+    "notes": [
+      "Sonuç: aleyhte (dagegen). Olumlu yönler küçümsenmiyor (Auf den ersten Blick …), ama olumsuzların neden daha ağır bastığı gerekçeleniyor.",
+      "Yapı: giriş (soru + plan), olumlu yönler, olumsuz yönler, ek nokta (bağımsızlık), sonuç.",
+      "Ek nokta görevdeki ifadeyle açılıyor (Entscheidend ist für mich die Unabhängigkeit von Forschung und Lehre) ve bir çözüm koşulu tartışılıyor (Verhindern ließe sich das nur, wenn …).",
+      "Riskler Konjunktiv II ile anlatılıyor; bu, iddiayı kesin bir suçlama gibi değil olasılık olarak sunar."
+    ]
+  }
+}

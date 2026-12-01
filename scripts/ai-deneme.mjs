@@ -44,7 +44,7 @@ console.log(`Kota: bugün (UTC ${day}) kayıtlı ${Math.round(check.today.neuron
 usageLog[day] = { ...check.today };
 if (fullRound) usageLog[day].fullRounds += 1;
 const record = (neurons) => { usageLog[day].neurons += neurons; usageLog[day].calls += 1; saveUsage(usageLog); };
-const EXAMS = { goethe: 'Goethe', telc: 'telc', dtz: 'DTZ' };
+const EXAMS = { goethe: 'Goethe', telc: 'telc', dtz: 'DTZ', testdaf: 'TestDaF' };
 
 async function ask(task, text) {
   // Geçici hatalarda (401, 429, 5xx) birkaç saniye bekleyip en fazla 3 kez daha denenir.

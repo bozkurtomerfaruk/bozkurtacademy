@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "exam": "testdaf",
+  "level": "digital",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-2",
+  "title": "Tierversuche in der Forschung",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "neutral",
+  "textType": "seminar",
+  "situation": "Sie nehmen an dem Seminar „Wissenschaftsethik“ teil. Auf der Lernplattform des Seminars diskutieren die Teilnehmenden die Frage: „Sind Tierversuche in der Forschung heute noch zu rechtfertigen?“ Schreiben Sie einen Beitrag zu dieser Diskussion.",
+  "task": "Erläutern und begründen Sie, welche positiven und negativen Aspekte Tierversuche in der Forschung haben. Gehen Sie dabei auch auf die Rolle alternativer Methoden ein.",
+  "points": [],
+  "instructions": "Schreiben Sie mindestens 200 Wörter.",
+  "words": {
+    "target": 230,
+    "min": 200,
+    "max": 280,
+    "atLeast": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Olumlu ve olumsuz yönler: Hem olumlu (ilaç ve aşı güvenliği, canlı organizmada organlar arası etkileşim) hem olumsuz yönleri (hayvanların acı çekmesi, sonuçların insana her zaman aktarılamaması) yazdım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Gerekçe ve örnek: Her yönü bir gerekçe ya da örnekle destekledim (ör. farelerde işe yarayan bir ilaç hastalarda etkisiz kalabilir)."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Ek koşul: Görevdeki ek noktayı, „die Rolle alternativer Methoden“ işledim: hücre kültürleri, organoidler, bilgisayar modelleri neyi yapabiliyor, neyi henüz yapamıyor."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Giriş ve sonuç: Girişte soruyu verdim ve konuya nesnel yaklaşacağımı söyledim; sonuçta görüşümü koşullarıyla yazdım (nur unter klaren Bedingungen: wenn …, wenn …)."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Kohärenz: Karşıtlığı açıkça gösterdim: Dem stehen jedoch gewichtige Nachteile gegenüber; Zum einen … Zum anderen …; Gerade deshalb …"
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Üslup: Duygusal bir konuda da nesnel kaldım: \"grausam\", \"Wahnsinn\" gibi abartılı kelimeler yok; görüşümü \"Meiner Ansicht nach …\" ile ve gerekçeyle verdim."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Dil: Passiv ve lassen sich ile nesnel ifade (muss geprüft werden; Ergebnisse lassen sich nicht immer übertragen); wenn ile koşul cümlelerinde fiil sonda."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Einleitung",
+      "items": [
+        {
+          "de": "In unserer Diskussion geht es um die Frage, ob …",
+          "tr": "Tartışmamız … sorusu üzerine"
+        },
+        {
+          "de": "Da das Thema sehr emotional diskutiert wird, möchte ich zunächst beide Seiten sachlich darstellen.",
+          "tr": "Konu çok duygusal tartışıldığı için önce iki tarafı nesnel biçimde aktarmak istiyorum"
+        }
+      ]
+    },
+    {
+      "group": "Positive Aspekte",
+      "items": [
+        {
+          "de": "Ein wichtiger positiver Aspekt ist, dass …",
+          "tr": "Önemli bir olumlu yön şu: …"
+        },
+        {
+          "de": "… hat zur Entwicklung von … beigetragen.",
+          "tr": "… …'in geliştirilmesine katkıda bulundu"
+        }
+      ]
+    },
+    {
+      "group": "Negative Aspekte",
+      "items": [
+        {
+          "de": "Dem stehen jedoch gewichtige Nachteile gegenüber.",
+          "tr": "Buna karşılık ağır dezavantajlar var"
+        },
+        {
+          "de": "Zum einen … Zum anderen …",
+          "tr": "Bir yandan … öte yandan …"
+        }
+      ]
+    },
+    {
+      "group": "Abwägen und eigene Position",
+      "items": [
+        {
+          "de": "Meiner Ansicht nach ist … nur unter klaren Bedingungen vertretbar: wenn …",
+          "tr": "Bence … ancak açık koşullarla savunulabilir: eğer …"
+        },
+        {
+          "de": "Langfristig sollte das Ziel sein, …",
+          "tr": "Uzun vadede amaç … olmalı"
+        }
+      ]
+    },
+    {
+      "group": "Kohärenz: Text gliedern und verknüpfen",
+      "items": [
+        {
+          "de": "Zunächst … / Darüber hinaus … / Schließlich …",
+          "tr": "Önce … / Bunun ötesinde … / Son olarak …"
+        },
+        {
+          "de": "Dem stehen jedoch … gegenüber.",
+          "tr": "Buna karşılık … var"
+        },
+        {
+          "de": "Was … betrifft, so …",
+          "tr": "… konusuna gelince, …"
+        },
+        {
+          "de": "Aus diesen Gründen … / Daraus folgt, dass …",
+          "tr": "Bu nedenlerle … / Bundan şu çıkar: …"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "In unserer Diskussion geht es um die Frage, ob Tierversuche in der Forschung heute noch zu rechtfertigen sind. Da das Thema sehr emotional diskutiert wird, möchte ich zunächst beide Seiten sachlich darstellen.\nEin wichtiger positiver Aspekt ist, dass Tierversuche zur Entwicklung vieler Medikamente und Impfstoffe beigetragen haben. Bevor ein neuer Wirkstoff an Menschen getestet wird, muss geprüft werden, ob er gefährliche Nebenwirkungen hat. In einem lebenden Organismus lassen sich zudem Wechselwirkungen zwischen Organen beobachten, die in einer einzelnen Zelle nicht sichtbar sind.\nDem stehen jedoch gewichtige Nachteile gegenüber. Zum einen leiden die Tiere, auch wenn strenge Vorschriften das Leid begrenzen sollen. Zum anderen lassen sich die Ergebnisse nicht immer auf den Menschen übertragen: Ein Mittel, das bei Mäusen wirkt, kann bei Patientinnen und Patienten wirkungslos bleiben.\nGerade deshalb spielen alternative Methoden eine immer größere Rolle. Mit Zellkulturen, sogenannten Organoiden oder Computermodellen kann man heute viele Fragen beantworten, für die früher Tiere nötig waren. Allerdings können diese Verfahren einen ganzen Organismus noch nicht vollständig ersetzen.\nMeiner Ansicht nach sind Tierversuche daher nur unter klaren Bedingungen vertretbar: wenn es keine gleichwertige Alternative gibt, wenn die Zahl der Tiere so gering wie möglich bleibt und wenn gleichzeitig mehr Geld in die Entwicklung tierfreier Methoden fließt. Langfristig sollte das Ziel sein, ganz auf Tierversuche verzichten zu können.",
+    "stance": "bedingt",
+    "notes": [
+      "Sonuç: koşullu (bedingt). Görüş üç koşula bağlanıyor (wenn …, wenn …, wenn …) ve uzun vadeli bir hedefle bitiyor.",
+      "Yapı: giriş, olumlu yön, olumsuz yönler (Zum einen … Zum anderen …), ek nokta (alternatif yöntemler), sonuç.",
+      "Ek nokta önceki paragrafa bağlanıyor: Gerade deshalb spielen alternative Methoden eine immer größere Rolle; sınırları da söyleniyor (Allerdings …).",
+      "Nesnel dil: Passiv (muss geprüft werden) ve lassen sich (lassen sich … beobachten / übertragen)."
+    ]
+  }
+}

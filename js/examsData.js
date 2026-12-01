@@ -1165,8 +1165,26 @@ window.BA_EXAMS = {
               { title: null, exercises: [] }, // Aufgabe 7
             ] },
             { id: 'schreiben', teile: [
-              { title: null, exercises: [] }, // Aufgabe 1
-              { title: null, exercises: [] }, // Aufgabe 2
+              {
+                title: { tr: 'Seminer tartışmasına katkı · olumlu ve olumsuz yönler · en az 200 kelime', de: 'Beitrag zur Seminardiskussion · positive und negative Aspekte · mindestens 200 Wörter', en: 'Seminar discussion post · pros and cons · at least 200 words' },
+                exercises: [
+                  { set: 'set-1', title: 'Open-Book-Klausuren' },
+                  { set: 'set-2', title: 'Tierversuche in der Forschung' },
+                  { set: 'set-3', title: 'Stiftungsprofessuren' },
+                  { set: 'set-4', title: 'Hochschulrankings' },
+                  { set: 'set-5', title: 'Studium generale als Pflicht' },
+                ]
+              }, // Aufgabe 1
+              {
+                title: { tr: 'Metin ve grafikten özet · yaklaşık 100–150 kelime', de: 'Informationen aus Text und Grafik zusammenfassen · ca. 100–150 Wörter', en: 'Summary of a text and a chart · about 100–150 words' },
+                exercises: [
+                  { set: 'set-1', title: 'Organspende in Europa' },
+                  { set: 'set-2', title: 'Zucker im Alltag Jugendlicher' },
+                  { set: 'set-3', title: 'Gaming und E-Sport' },
+                  { set: 'set-4', title: 'Studienabbruch' },
+                  { set: 'set-5', title: 'Theater und ihr Publikum' },
+                ]
+              }, // Aufgabe 2
             ] },
             { id: 'sprechen', teile: [
               { title: null, exercises: [] }, // Aufgabe 1

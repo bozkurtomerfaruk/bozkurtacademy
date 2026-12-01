@@ -1,0 +1,180 @@
+{
+  "format": 1,
+  "exam": "testdaf",
+  "level": "digital",
+  "section": "schreiben",
+  "teil": 2,
+  "set": "set-2",
+  "title": "Zucker im Alltag Jugendlicher",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "neutral",
+  "textType": "summary",
+  "situation": "Sie bereiten sich auf das Seminar „Ernährungswissenschaft“ vor. Dazu haben Sie einen Text gelesen und eine Grafik gefunden.",
+  "task": "Fassen Sie die Informationen aus dem Text und der Grafik zu folgender Frage zusammen: Welche Ursachen hat der hohe Zuckerkonsum von Jugendlichen, und welche Folgen kann er haben?",
+  "points": [],
+  "instructions": "Benutzen Sie eigene Formulierungen. Das Abschreiben von Textpassagen ist nicht erlaubt. Schreiben Sie ca. 100–150 Wörter.",
+  "reading": {
+    "title": "Süßer Alltag",
+    "paragraphs": [
+      "Ernährungsfachleute empfehlen, höchstens zehn Prozent der täglichen Energie über freien Zucker aufzunehmen. Für Jugendliche entspricht das etwa 50 Gramm am Tag. Gemeint ist nicht der Zucker, der natürlicherweise in Obst steckt, sondern Zucker, der Lebensmitteln zugesetzt wird, sowie Zucker aus Säften und Honig.",
+      "Vor allem Teenager überschreiten diesen Wert deutlich. Die wichtigste Quelle sind gesüßte Getränke wie Limonaden, Eistee und Energydrinks: Ein halber Liter enthält oft schon mehr als 50 Gramm. Hinzu kommen Snacks, die unterwegs gegessen werden, und Werbung in sozialen Netzwerken, die sich gezielt an junge Menschen richtet. Weil Jugendliche häufiger ohne ihre Eltern einkaufen, entscheiden sie zudem selbst, was sie essen und trinken.",
+      "Die Folgen zeigen sich nicht sofort. Ein dauerhaft hoher Konsum begünstigt Übergewicht und Karies und erhöht langfristig das Risiko für Typ-2-Diabetes. Mediziner beobachten außerdem, dass Gewohnheiten aus der Jugend oft bis ins Erwachsenenalter bestehen bleiben."
+    ]
+  },
+  "chart": {
+    "type": "bar",
+    "title": "Täglicher Konsum von freiem Zucker",
+    "unit": "in Gramm pro Person und Tag, nach Altersgruppe",
+    "categoryLabel": "Altersgruppe",
+    "categories": [
+      "6–9 Jahre",
+      "10–13 Jahre",
+      "14–17 Jahre",
+      "18–29 Jahre",
+      "30–49 Jahre",
+      "ab 50 Jahren"
+    ],
+    "series": [
+      {
+        "name": "Gramm pro Tag",
+        "values": [
+          58,
+          71,
+          84,
+          69,
+          52,
+          41
+        ]
+      }
+    ],
+    "source": "Quelle: fiktive Daten"
+  },
+  "words": {
+    "target": 125,
+    "min": 100,
+    "max": 150
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Soru: Sadece nedenleri ve sonuçları yazdım; \"freier Zucker\" tanımını ve meyvedeki şekeri uzun uzun anlatmadım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Grafik: En önemli verileri sayılarıyla aktardım (14–17 yaş 84 g ile en yüksek, 10–13 yaş 71 g, 50 yaş üstü 41 g) ve metindeki 50 g önerisiyle karşılaştırdım. Veriler uydurmadır (fiktive Daten); sadece alıştırma için."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Metin: Metindeki nedenleri (şekerli içecekler, atıştırmalıklar, sosyal medyada reklam, gençlerin kendi alışverişi) ve sonuçları (Karies, Übergewicht, Diabetes riski, alışkanlıkların sürmesi) yazdım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Görüş yok: Özet yazdım; \"Zuckersteuer\" gibi kendi önerimi eklemedim."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Giriş ve bağlantı: İlk cümle grafiğin ana bilgisini veriyor; nedenler ve sonuçlar ayrı paragraflarda (Als Hauptursache nennt der Text …; Zu den Folgen zählen …)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Kendi sözlerinle: Metinden cümle kopyalamadım; başka kelimelerle yazdım (Ein halber Liter enthält … → schon eine Flasche Limonade kann … überschreiten; begünstigt Übergewicht → zu den Folgen zählen …)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Dil: Gramm ve Prozent ile sayılar (mit 84 Gramm pro Tag), karşılaştırma (weit über der Empfehlung), sonuç ifadeleri (zu den Folgen zählen, die Gefahr steigt)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Einleitung",
+      "items": [
+        {
+          "de": "Der Text und die Grafik beschäftigen sich mit der Frage, …",
+          "tr": "Metin ve grafik … sorusunu ele alıyor"
+        },
+        {
+          "de": "Die Grafik zeigt … / Aus der Grafik geht hervor, dass …",
+          "tr": "Grafik …'i gösteriyor / Grafikten … anlaşılıyor"
+        }
+      ]
+    },
+    {
+      "group": "Zahlen aus der Grafik wiedergeben",
+      "items": [
+        {
+          "de": "… stieg von … auf … / … ging von … auf … zurück.",
+          "tr": "… …'den …'e yükseldi / … …'den …'e düştü"
+        },
+        {
+          "de": "Am höchsten ist der Anteil bei …",
+          "tr": "Oran en yüksek …'de"
+        },
+        {
+          "de": "…, während …",
+          "tr": "…, oysa …"
+        }
+      ]
+    },
+    {
+      "group": "Informationen aus dem Text wiedergeben",
+      "items": [
+        {
+          "de": "Der Text nennt als Gründe …",
+          "tr": "Metin neden olarak …'i sayıyor"
+        },
+        {
+          "de": "Laut Text … / Wie der Text erklärt, …",
+          "tr": "Metne göre … / Metnin açıkladığı gibi …"
+        },
+        {
+          "de": "Der Text führt dies auf … zurück.",
+          "tr": "Metin bunu …'e bağlıyor"
+        }
+      ]
+    },
+    {
+      "group": "Ursachen und Folgen",
+      "items": [
+        {
+          "de": "… ist die Hauptursache für …",
+          "tr": "… …'in ana nedeni"
+        },
+        {
+          "de": "Zu den Folgen zählen …",
+          "tr": "Sonuçlar arasında … var"
+        },
+        {
+          "de": "… kann zu … führen.",
+          "tr": "… …'e yol açabilir"
+        }
+      ]
+    },
+    {
+      "group": "Kohärenz: Text und Grafik verbinden",
+      "items": [
+        {
+          "de": "Dies passt zur Grafik, denn …",
+          "tr": "Bu grafikle uyuşuyor, çünkü …"
+        },
+        {
+          "de": "Zum einen … zum anderen …",
+          "tr": "Bir yandan … öte yandan …"
+        },
+        {
+          "de": "Außerdem … / Schließlich …",
+          "tr": "Ayrıca … / Son olarak …"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Laut Grafik nehmen Jugendliche zwischen 14 und 17 Jahren mit 84 Gramm pro Tag am meisten freien Zucker zu sich. Auch die 10- bis 13-Jährigen liegen mit 71 Gramm weit über der Empfehlung von höchstens 50 Gramm, während Menschen ab 50 nur 41 Gramm konsumieren.\nAls Hauptursache nennt der Text süße Getränke, denn schon eine Flasche Limonade kann die empfohlene Tagesmenge überschreiten. Dazu kommen Snacks für unterwegs, Werbung, die junge Leute über soziale Medien anspricht, und die Tatsache, dass Teenager ihre Lebensmittel zunehmend selbst auswählen.\nZu den Folgen zählen Karies und Übergewicht; auf lange Sicht steigt auch die Gefahr, an Diabetes zu erkranken. Problematisch ist zudem, dass sich solche Essgewohnheiten häufig im Erwachsenenalter fortsetzen.",
+    "notes": [
+      "Örnek cevap grafikteki en önemli üç değeri (84, 71, 41 g) metindeki 50 g önerisiyle birleştiriyor; bütün yaş gruplarını saymıyor.",
+      "Nedenler ve sonuçlar ayrı paragraflarda; soru da bu iki kısımdan oluşuyor.",
+      "Kendi sözleriyle: \"Ein halber Liter enthält oft schon mehr als 50 Gramm\" yerine \"schon eine Flasche Limonade kann die empfohlene Tagesmenge überschreiten\".",
+      "Kendi görüş ya da öneri yok; son cümle de metindeki gözlemi aktarıyor."
+    ]
+  }
+}

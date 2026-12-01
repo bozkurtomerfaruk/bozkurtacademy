@@ -1,0 +1,186 @@
+{
+  "format": 1,
+  "exam": "testdaf",
+  "level": "digital",
+  "section": "schreiben",
+  "teil": 2,
+  "set": "set-4",
+  "title": "Studienabbruch",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "neutral",
+  "textType": "summary",
+  "situation": "Sie bereiten sich auf das Seminar „Hochschulforschung“ vor. Dazu haben Sie einen Text gelesen und eine Tabelle gefunden.",
+  "task": "Fassen Sie die Informationen aus dem Text und der Tabelle zu folgender Frage zusammen: Welche Ursachen hat der Studienabbruch, und welche Folgen hat er für die Betroffenen?",
+  "points": [],
+  "instructions": "Benutzen Sie eigene Formulierungen. Das Abschreiben von Textpassagen ist nicht erlaubt. Schreiben Sie ca. 100–150 Wörter.",
+  "reading": {
+    "title": "Abbruch ist nicht gleich Scheitern",
+    "paragraphs": [
+      "Fast jeder dritte Bachelorstudierende verlässt die Hochschule ohne Abschluss. Die Gründe sind vielfältig. Am häufigsten nennen Betroffene Schwierigkeiten mit den Leistungsanforderungen, besonders in den ersten Semestern, wenn viel Mathematik verlangt wird. Andere stellen fest, dass das Fach nicht ihren Vorstellungen entspricht, weil sie sich vor dem Studium kaum informiert haben.",
+      "Eine wichtige Rolle spielen auch Geld und Zeit. Wer neben dem Studium viele Stunden arbeiten muss, gerät mit dem Lernstoff schneller in Rückstand. In Fächern mit strenger Zulassung, etwa Medizin, brechen dagegen nur wenige ab: Wer dort einen Platz bekommt, ist meist besonders motiviert.",
+      "Für die Betroffenen ist ein Abbruch zunächst oft eine Enttäuschung, manchmal auch eine finanzielle Belastung, wenn Kredite zurückgezahlt werden müssen. Langfristig finden die meisten aber ihren Weg: Viele beginnen eine Berufsausbildung oder wechseln in einen anderen Studiengang und sind dort erfolgreich."
+    ]
+  },
+  "chart": {
+    "type": "table",
+    "title": "Studienabbruch im Bachelorstudium nach Fächergruppe",
+    "unit": "Anteil der Studierenden, die ihr Studium ohne Abschluss beenden",
+    "columns": [
+      "Fächergruppe",
+      "Abbruchquote",
+      "Häufigster Grund"
+    ],
+    "rows": [
+      [
+        "Mathematik und Naturwissenschaften",
+        "41 %",
+        "Leistungsprobleme"
+      ],
+      [
+        "Ingenieurwissenschaften",
+        "35 %",
+        "Leistungsprobleme"
+      ],
+      [
+        "Sprach- und Kulturwissenschaften",
+        "32 %",
+        "falsche Erwartungen an das Fach"
+      ],
+      [
+        "Wirtschaftswissenschaften",
+        "26 %",
+        "finanzielle Gründe"
+      ],
+      [
+        "Medizin",
+        "6 %",
+        "persönliche Gründe"
+      ]
+    ],
+    "source": "Quelle: fiktive Daten"
+  },
+  "words": {
+    "target": 125,
+    "min": 100,
+    "max": 150
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Soru: Sadece nedenleri ve öğrenciler için sonuçları yazdım; bütün bölümleri tek tek saymadım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Grafik: Tablodaki en önemli verileri sayılarıyla aktardım (en yüksek oran Mathematik und Naturwissenschaften %41, en düşük Medizin %6) ve tablodaki \"Häufigster Grund\" sütununu metinle bağladım. Veriler uydurmadır (fiktive Daten); sadece alıştırma için."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Metin: Metindeki nedenleri (başarı sorunları, yanlış beklentiler, para ve zaman) ve sonuçları (hayal kırıklığı, borç, ama çoğu için yeni bir başlangıç) yazdım; Medizin'deki düşük oranın nedenini de metinden aldım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Görüş yok: Özet yazdım; \"üniversiteler daha çok danışmanlık vermeli\" gibi kendi önerimi eklemedim."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Giriş ve bağlantı: İlk cümlede tablonun ana mesajını verdim; tablo ve metin bilgisini bağladım (Dies passt zur Tabelle, denn …; Die niedrige Quote … erklärt der Text mit …)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Kendi sözlerinle: Metinden cümle kopyalamadım; başka kelimelerle yazdım (Schwierigkeiten mit den Leistungsanforderungen → den fachlichen Anforderungen nicht gewachsen sein; eine Enttäuschung → frustrierend)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Dil: Prozent ile oran (41 Prozent der Bachelorstudierenden), dagegen ile karşılaştırma, Genitiv ve Dativ (zu Studienbeginn, den Anforderungen nicht gewachsen)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Einleitung",
+      "items": [
+        {
+          "de": "Die Tabelle zeigt große Unterschiede zwischen …",
+          "tr": "Tablo … arasında büyük farklar gösteriyor"
+        },
+        {
+          "de": "Der Text und die Tabelle beschäftigen sich mit …",
+          "tr": "Metin ve tablo …'i ele alıyor"
+        }
+      ]
+    },
+    {
+      "group": "Zahlen aus der Tabelle wiedergeben",
+      "items": [
+        {
+          "de": "In … verlassen … Prozent die Hochschule ohne Abschluss, in … dagegen nur …",
+          "tr": "…'de yüzde … okulu diplomasız bırakıyor, …'de ise sadece …"
+        },
+        {
+          "de": "An erster Stelle stehen …",
+          "tr": "İlk sırada … var"
+        }
+      ]
+    },
+    {
+      "group": "Informationen aus dem Text wiedergeben",
+      "items": [
+        {
+          "de": "Der Text nennt als Gründe …",
+          "tr": "Metin neden olarak …'i sayıyor"
+        },
+        {
+          "de": "Laut Text … / Wie der Text erklärt, …",
+          "tr": "Metne göre … / Metnin açıkladığı gibi …"
+        },
+        {
+          "de": "Der Text führt dies auf … zurück.",
+          "tr": "Metin bunu …'e bağlıyor"
+        }
+      ]
+    },
+    {
+      "group": "Ursachen und Folgen",
+      "items": [
+        {
+          "de": "… ist die Hauptursache für …",
+          "tr": "… …'in ana nedeni"
+        },
+        {
+          "de": "Zu den Folgen zählen …",
+          "tr": "Sonuçlar arasında … var"
+        },
+        {
+          "de": "… kann zu … führen.",
+          "tr": "… …'e yol açabilir"
+        }
+      ]
+    },
+    {
+      "group": "Kohärenz: Text und Tabelle verbinden",
+      "items": [
+        {
+          "de": "Dies passt zur Tabelle, denn …",
+          "tr": "Bu tabloyla uyuşuyor, çünkü …"
+        },
+        {
+          "de": "… erklärt der Text mit …",
+          "tr": "Metin …'i … ile açıklıyor"
+        },
+        {
+          "de": "Später … jedoch …",
+          "tr": "Daha sonra ise …"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Die Tabelle zeigt große Unterschiede zwischen den Fächern: In Mathematik und Naturwissenschaften verlassen 41 Prozent der Bachelorstudierenden die Hochschule ohne Abschluss, in der Medizin dagegen nur 6 Prozent.\nNach dem Text ist die wichtigste Ursache, dass viele den fachlichen Anforderungen nicht gewachsen sind, vor allem zu Studienbeginn. Dies passt zur Tabelle, denn in den naturwissenschaftlichen und technischen Fächern stehen Leistungsprobleme an erster Stelle. Weitere Gründe sind unrealistische Erwartungen an ein Fach und Geldsorgen, die Studierende zu Nebenjobs zwingen. Die niedrige Quote in der Medizin erklärt der Text mit der hohen Motivation derjenigen, die einen Platz erhalten.\nEin Abbruch ist für die Betroffenen zunächst frustrierend und kann Schulden hinterlassen. Später gelingt den meisten jedoch ein Neuanfang in einer Ausbildung oder einem anderen Studium.",
+    "notes": [
+      "Örnek cevap tablonun iki uç değerini veriyor (%41 ve %6); beş bölümün hepsini saymıyor.",
+      "Tablo ile metin bağlanıyor: metindeki ana neden (başarı sorunları) tablodaki \"Häufigster Grund\" sütunuyla doğrulanıyor (Dies passt zur Tabelle, denn …).",
+      "Sonuçlar ayrı paragrafta: önce olumsuz (frustrierend, Schulden), sonra olumlu (Neuanfang).",
+      "Kendi sözleriyle: \"in Rückstand geraten\" yerine \"Geldsorgen, die Studierende zu Nebenjobs zwingen\"; \"besonders motiviert\" yerine \"hohe Motivation\"."
+    ]
+  }
+}

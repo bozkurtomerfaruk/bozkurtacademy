@@ -1,0 +1,194 @@
+{
+  "format": 1,
+  "exam": "testdaf",
+  "level": "digital",
+  "section": "schreiben",
+  "teil": 2,
+  "set": "set-1",
+  "title": "Organspende in Europa",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "neutral",
+  "textType": "summary",
+  "situation": "Sie bereiten sich auf das Seminar „Gesundheitspolitik“ vor. Dazu haben Sie einen Text gelesen und eine Grafik gefunden.",
+  "task": "Fassen Sie die Informationen aus dem Text und der Grafik zu folgender Frage zusammen: Wie haben sich die Spenderzahlen in den beiden Ländergruppen entwickelt, und welche Gründe gibt es für die Unterschiede?",
+  "points": [],
+  "instructions": "Benutzen Sie eigene Formulierungen. Das Abschreiben von Textpassagen ist nicht erlaubt. Schreiben Sie ca. 100–150 Wörter.",
+  "reading": {
+    "title": "Wer entscheidet über die Organspende?",
+    "paragraphs": [
+      "In Europa gibt es zwei Grundmodelle der Organspende. Bei der Zustimmungslösung dürfen Organe nach dem Tod nur entnommen werden, wenn die verstorbene Person zu Lebzeiten ausdrücklich zugestimmt hat oder die Angehörigen einverstanden sind. Bei der Widerspruchslösung gilt dagegen jeder Mensch als Spender, der nicht ausdrücklich widersprochen hat.",
+      "Länder mit Widerspruchslösung melden im Durchschnitt deutlich mehr Spender. Fachleute warnen jedoch davor, diesen Unterschied allein auf das Gesetz zurückzuführen. Mindestens ebenso wichtig sei die Organisation in den Kliniken: Wo speziell geschulte Ärztinnen und Ärzte mögliche Spender erkennen und die Abläufe koordinieren, gehen weniger Spenden verloren.",
+      "Auch die Gespräche mit den Angehörigen spielen eine große Rolle. Wenn die Familie den Willen der verstorbenen Person nicht kennt, lehnt sie eine Spende häufig ab. Kampagnen, die Menschen dazu bringen, ihre Entscheidung zu dokumentieren, können hier helfen. Einen vorübergehenden Rückgang gab es 2020 in fast allen Ländern, weil die Krankenhäuser während der Pandemie überlastet waren."
+    ]
+  },
+  "chart": {
+    "type": "line",
+    "title": "Organspender pro eine Million Einwohner",
+    "unit": "Durchschnitt zweier Ländergruppen, 2012–2024",
+    "categoryLabel": "Jahr",
+    "categories": [
+      "2012",
+      "2014",
+      "2016",
+      "2018",
+      "2020",
+      "2022",
+      "2024"
+    ],
+    "series": [
+      {
+        "name": "Länder mit Widerspruchslösung",
+        "values": [
+          19.5,
+          20.8,
+          22.4,
+          23.9,
+          21.2,
+          24.6,
+          25.8
+        ]
+      },
+      {
+        "name": "Länder mit Zustimmungslösung",
+        "values": [
+          12.1,
+          12.4,
+          11.8,
+          12.9,
+          10.7,
+          12.2,
+          12.6
+        ]
+      }
+    ],
+    "source": "Quelle: fiktive Daten"
+  },
+  "words": {
+    "target": 125,
+    "min": 100,
+    "max": 150
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Soru: Sadece sorunun iki kısmına cevap verdim: sayılar nasıl gelişti ve farkın nedenleri ne. İki modelin hukuki ayrıntılarını uzun uzun anlatmadım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Grafik: En önemli verileri sayılarıyla aktardım (ilk grupta 19,5'ten 25,8'e artış, ikinci grupta yaklaşık 12'de sabit, 2020'deki düşüş); bütün yılları tek tek saymadım. Veriler uydurmadır (fiktive Daten); sadece alıştırma için."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Metin: Metindeki nedenleri yazdım: sadece yasa değil, hastanelerdeki organizasyon ve ailelerle konuşmalar; 2020'deki düşüşün nedenini de metinden aldım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Görüş yok: Özet yazdım; kendi görüşümü ya da \"Widerspruchslösung'u getirmeliyiz\" gibi bir öneriyi eklemedim."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Giriş ve bağlantı: İlk cümlede grafiğin ana mesajını verdim; grafik ve metin bilgisini bağladım (was der Text … erklärt; Als Gründe … nennt der Text …; Außerdem …)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Kendi sözlerinle: Metinden cümle kopyalamadım; aynı bilgiyi başka kelimelerle yazdım (geschulte Ärztinnen und Ärzte → geschultes Personal; den Willen kennen → wissen, was die Person wollte)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Grafik dili: steigen von … auf …, sinken, fast unverändert bei etwa …, während … ve ondalık sayılar virgülle (19,5)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Einleitung",
+      "items": [
+        {
+          "de": "Der Text und die Grafik beschäftigen sich mit der Frage, …",
+          "tr": "Metin ve grafik … sorusunu ele alıyor"
+        },
+        {
+          "de": "Die Grafik zeigt … / Aus der Grafik geht hervor, dass …",
+          "tr": "Grafik …'i gösteriyor / Grafikten … anlaşılıyor"
+        }
+      ]
+    },
+    {
+      "group": "Zahlen aus der Grafik wiedergeben",
+      "items": [
+        {
+          "de": "… stieg von … auf … / … ging von … auf … zurück.",
+          "tr": "… …'den …'e yükseldi / … …'den …'e düştü"
+        },
+        {
+          "de": "Am höchsten ist der Anteil bei …",
+          "tr": "Oran en yüksek …'de"
+        },
+        {
+          "de": "…, während …",
+          "tr": "…, oysa …"
+        }
+      ]
+    },
+    {
+      "group": "Informationen aus dem Text wiedergeben",
+      "items": [
+        {
+          "de": "Der Text nennt als Gründe …",
+          "tr": "Metin neden olarak …'i sayıyor"
+        },
+        {
+          "de": "Laut Text … / Wie der Text erklärt, …",
+          "tr": "Metne göre … / Metnin açıkladığı gibi …"
+        },
+        {
+          "de": "Der Text führt dies auf … zurück.",
+          "tr": "Metin bunu …'e bağlıyor"
+        }
+      ]
+    },
+    {
+      "group": "Entwicklungen und Gründe",
+      "items": [
+        {
+          "de": "Für diese Entwicklung gibt es mehrere Gründe.",
+          "tr": "Bu gelişmenin birkaç nedeni var"
+        },
+        {
+          "de": "Ein Grund dafür ist, dass …",
+          "tr": "Bunun bir nedeni şu: …"
+        },
+        {
+          "de": "… hat dazu beigetragen, dass …",
+          "tr": "… …'e katkıda bulundu"
+        }
+      ]
+    },
+    {
+      "group": "Kohärenz: Text und Grafik verbinden",
+      "items": [
+        {
+          "de": "Dies passt zur Grafik, denn …",
+          "tr": "Bu grafikle uyuşuyor, çünkü …"
+        },
+        {
+          "de": "Zum einen … zum anderen …",
+          "tr": "Bir yandan … öte yandan …"
+        },
+        {
+          "de": "Außerdem … / Schließlich …",
+          "tr": "Ayrıca … / Son olarak …"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Die Grafik zeigt, dass Länder mit Widerspruchslösung durchgehend mehr Organspender haben als Länder mit Zustimmungslösung. In der ersten Gruppe stieg die Zahl von 19,5 Spendern pro eine Million Einwohner im Jahr 2012 auf 25,8 im Jahr 2024, während sie in der zweiten Gruppe fast unverändert bei etwa 12 lag. 2020 sanken die Werte in beiden Gruppen, was der Text mit der Belastung der Kliniken in der Pandemie erklärt.\nAls Gründe für die Unterschiede nennt der Text nicht nur die gesetzliche Regelung. Ebenso bedeutsam ist, wie gut Krankenhäuser die Spende organisieren, etwa mithilfe von geschultem Personal. Außerdem stimmen Familien einer Entnahme öfter zu, wenn sie wissen, was der oder die Verstorbene wollte. Deshalb können Kampagnen helfen, die zur Dokumentation der eigenen Entscheidung auffordern.",
+    "notes": [
+      "Örnek cevap önce grafiğin ana mesajını veriyor, sonra sadece en önemli sayıları (19,5 → 25,8; yaklaşık 12; 2020'deki düşüş) aktarıyor.",
+      "Metindeki bilgiler kendi sözleriyle: \"die Abläufe koordinieren\" yerine \"wie gut Krankenhäuser die Spende organisieren\", \"den Willen … nicht kennt\" yerine \"wenn sie wissen, was … wollte\".",
+      "Grafikle metin bağlanıyor: 2020'deki düşüş grafikte, nedeni metinde (was der Text … erklärt).",
+      "Kendi görüş yok: son cümle de metindeki bilgiyi aktarıyor (Kampagnen können helfen)."
+    ]
+  }
+}

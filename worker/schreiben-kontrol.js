@@ -90,7 +90,10 @@ export const TEXT_TYPES = {
   'email-formal': 'Resmî yazı (Sie), tanımadığın birine ya da bir kuruma',
   forum: 'Forum yazısı (görüş)',
   // telc C1 Hochschule: kuralları genel talimatta değil, LEVEL_NOTES['telc C1 ·'] içinde (öbür sınavlar etkilenmesin).
-  essay: 'Seminer yazısı (akademik görüş yazısı)'
+  essay: 'Seminer yazısı (akademik görüş yazısı)',
+  // TestDaF dijital Aufgabe 1 ve 2: kuralları LEVEL_NOTES['TestDaF DIGITAL ·'] içinde.
+  seminar: 'Seminer tartışmasına katkı (öğrenme platformu, olumlu ve olumsuz yönler)',
+  summary: 'Özet (okuma metni ve grafikten bilgi aktarma)'
 };
 
 // ---------- Firestore REST değerleri ----------
@@ -299,7 +302,10 @@ export const LEVEL_NOTES = {
   // C1 metinlerindeki doğru ileri yapılar (Konjunktiv I, Partizipialattribut …) yanlış alarm riski taşıyor: not bunları korur.
   'Goethe C1 ·': 'Seviye notu (C1): Metin ileri düzeydedir. Doğru olan ileri yapılara dokunma: Nominalstil (die Einführung eines …), dolaylı aktarmada Konjunktiv I (Kritiker meinen, es sei/habe/bringe …), Konjunktiv II, uzun Partizipialattribut (die seit Jahren steigenden Mieten), Funktionsverbgefüge (zur Folge haben, in Kauf nehmen, einen Beitrag leisten), nesneyle başlayan cümle ve uzun yan cümleler. Sadece gerçek hataları işaretle: çekim, hâl, edat, özne-fiil uyumu, fiil yeri, yazım. Teil 2\'de amire ya da kuruma baştan sona Sie; hitaptan sonraki satırın küçük harfle başlaması doğrudur. Uzunluğu ve hangi maddelerin yazıldığını değerlendirme.',
   // telc Deutsch C1 Hochschule: tek görev, bir Seminararbeit için en az 350 kelimelik görüş yazısı (Einleitung, Hauptteil, Schluss).
-  'telc C1 ·': 'Seviye notu (C1): Metin bir seminer yazısıdır: hitap, imza ve selam gerekmez, yoksa hata sayma. Genel ve akademik dil (man, wir, ich, Passiv) doğrudur. Doğru olan ileri yapılara dokunma: Nominalstil (die Absenkung des Wahlalters), dolaylı aktarmada Konjunktiv I ve onun yerine Konjunktiv II (Kritiker geben zu bedenken, es sei/habe/befänden …), uzun Partizipialattribut, Funktionsverbgefüge (Verantwortung übernehmen, ins Feld führen, zur Verfügung stellen), nesneyle başlayan cümle ve uzun yan cümleler. Sadece gerçek hataları işaretle: çekim, hâl, edat, özne-fiil uyumu, fiil yeri, yazım. Uzunluğu, içeriği ve hangi görüşün savunulduğunu değerlendirme.'
+  'telc C1 ·': 'Seviye notu (C1): Metin bir seminer yazısıdır: hitap, imza ve selam gerekmez, yoksa hata sayma. Genel ve akademik dil (man, wir, ich, Passiv) doğrudur. Doğru olan ileri yapılara dokunma: Nominalstil (die Absenkung des Wahlalters), dolaylı aktarmada Konjunktiv I ve onun yerine Konjunktiv II (Kritiker geben zu bedenken, es sei/habe/befänden …), uzun Partizipialattribut, Funktionsverbgefüge (Verantwortung übernehmen, ins Feld führen, zur Verfügung stellen), nesneyle başlayan cümle ve uzun yan cümleler. Sadece gerçek hataları işaretle: çekim, hâl, edat, özne-fiil uyumu, fiil yeri, yazım. Uzunluğu, içeriği ve hangi görüşün savunulduğunu değerlendirme.',
+  // TestDaF dijital: Aufgabe 1 seminer tartışmasına katkı (en az 200 kelime), Aufgabe 2 okuma metni + grafikten özet (100–150 kelime).
+  // Görev adı "TestDaF DIGITAL · Teil 1 · …" (taskInfo). Özetteki sayılar ve kopyalama yasağı modele değerlendirtilmez.
+  'TestDaF DIGITAL ·': 'Seviye notu (B2–C1): Metin bir seminer tartışmasına katkı (Teil 1) ya da bir okuma metni ile grafikten özettir (Teil 2): hitap, imza ve selam gerekmez, yoksa hata sayma. Genel ve akademik dil (man, Passiv, lassen sich) doğrudur. Doğru olan ileri yapılara dokunma: Nominalstil, Konjunktiv II ile varsayım (würde sich … verändern, ließe sich … lösen), dolaylı aktarmada Konjunktiv I (Fachleute meinen, wichtig sei …), Funktionsverbgefüge (eine Rolle spielen, zur Folge haben), nesneyle başlayan cümle. Özetteki sayılar, ondalık virgül ve yüzdeler (19,5; 84 Gramm; 41 Prozent) doğrudur. Sadece gerçek hataları işaretle: çekim, hâl, edat, özne-fiil uyumu, fiil yeri, yazım. Uzunluğu, içeriği, sayıların grafikle uyuşup uyuşmadığını ve hangi görüşün savunulduğunu değerlendirme.'
 };
 // Sınava özel yapay zekâ ayarı (settings/ai.exams, öğretmen sayfasında): { 'goethe-c1': 'draft' | 'off' }. Anahtar yoksa
 // sınav genel modu izler ("Açık"). Ayar sadece daha sıkı olabilir: genel mod kapalıysa her sınavda kapalı, taslaksa taslak.

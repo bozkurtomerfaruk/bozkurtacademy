@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "exam": "testdaf",
+  "level": "digital",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-5",
+  "title": "Studium generale als Pflicht",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "neutral",
+  "textType": "seminar",
+  "situation": "Sie nehmen an dem Seminar „Studienreform“ teil. Auf der Lernplattform des Seminars diskutieren die Teilnehmenden die Frage: „Sollte im Bachelorstudium ein fachübergreifendes Pflichtsemester eingeführt werden?“ Schreiben Sie einen Beitrag zu dieser Diskussion.",
+  "task": "Erläutern und begründen Sie, welche positiven und negativen Aspekte ein fachübergreifendes Pflichtsemester im Bachelorstudium hat. Gehen Sie dabei auch auf die Auswirkungen auf die Studiendauer ein.",
+  "points": [],
+  "instructions": "Schreiben Sie mindestens 200 Wörter.",
+  "words": {
+    "target": 230,
+    "min": 200,
+    "max": 280,
+    "atLeast": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Olumlu ve olumsuz yönler: Hem olumlu (toplumsal sorunlar birden çok alanla çözülür, kendi alanının dışını görmek, yeni ilgi alanları keşfetmek) hem olumsuz yönleri (zaten yoğun program, yanında çalışan öğrenciler, derslerin sadece zorunluluk olarak görülmesi) yazdım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Gerekçe ve örnek: Her yönü bir örnekle destekledim (ör. bilgisayar bilimi öğrencisinin yapay zekânın etik ve hukuki sorularını da anlaması)."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Ek koşul: Görevdeki ek noktayı, „die Auswirkungen auf die Studiendauer“ işledim: öğrenim bir dönem uzar, maliyet artar, işe başlama gecikir; bunun nasıl önlenebileceğini de yazdım."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Giriş ve sonuç: Girişte soruyu verdim ve planımı söyledim (indem ich zunächst …); sonuçta görüşümü gerekçe ve koşulla yazdım (Entscheidend ist allerdings, dass …)."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Kohärenz: Ein wichtiges Argument dafür ist … / Gegen … spricht vor allem … / Was die Studiendauer betrifft, so … / Alles in allem …"
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Üslup: Seminere uygun nesnel bir dil kullandım: kişisel hikâye ya da konuşma dili yok; öğrencilerin durumunu genel olarak anlattım (viele Studierende, manche)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Dil: indem ile yol (…, indem die Hochschulen einzelne Fachmodule straffen); Konjunktiv II ile varsayım (würde sich … verlängern; ließe sich … lösen)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Einleitung",
+      "items": [
+        {
+          "de": "Zu dieser Frage möchte ich im Folgenden Stellung nehmen, indem ich zunächst …",
+          "tr": "Bu soruya aşağıda, önce …yaparak görüş bildireceğim"
+        },
+        {
+          "de": "Sollte …? Diese Frage …",
+          "tr": "… mı? Bu soru …"
+        }
+      ]
+    },
+    {
+      "group": "Positive Aspekte",
+      "items": [
+        {
+          "de": "Ein wichtiges Argument dafür ist, dass …",
+          "tr": "Lehte önemli bir argüman şu: …"
+        },
+        {
+          "de": "Zudem könnten …",
+          "tr": "Ayrıca … -abilirdi"
+        }
+      ]
+    },
+    {
+      "group": "Negative Aspekte",
+      "items": [
+        {
+          "de": "Gegen … spricht vor allem …",
+          "tr": "… aleyhine özellikle … konuşur"
+        },
+        {
+          "de": "… ist ohnehin sehr dicht.",
+          "tr": "… zaten çok yoğun"
+        }
+      ]
+    },
+    {
+      "group": "Abwägen und eigene Position",
+      "items": [
+        {
+          "de": "Dieses Problem ließe sich jedoch lösen, indem …",
+          "tr": "Ama bu sorun … yoluyla çözülebilir"
+        },
+        {
+          "de": "Alles in allem halte ich … für sinnvoll, weil …",
+          "tr": "Sonuç olarak …'i anlamlı buluyorum, çünkü …"
+        }
+      ]
+    },
+    {
+      "group": "Kohärenz: Text gliedern und verknüpfen",
+      "items": [
+        {
+          "de": "Zunächst … / Darüber hinaus … / Schließlich …",
+          "tr": "Önce … / Bunun ötesinde … / Son olarak …"
+        },
+        {
+          "de": "Dem stehen jedoch … gegenüber.",
+          "tr": "Buna karşılık … var"
+        },
+        {
+          "de": "Was … betrifft, so …",
+          "tr": "… konusuna gelince, …"
+        },
+        {
+          "de": "Aus diesen Gründen … / Daraus folgt, dass …",
+          "tr": "Bu nedenlerle … / Bundan şu çıkar: …"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Sollte im Bachelorstudium ein fachübergreifendes Pflichtsemester eingeführt werden? Zu dieser Frage möchte ich im Folgenden Stellung nehmen, indem ich zunächst die Vor- und Nachteile erläutere.\nEin wichtiges Argument dafür ist, dass viele gesellschaftliche Probleme nur von mehreren Disziplinen gemeinsam gelöst werden können. Wer etwa Informatik studiert, sollte auch verstehen, welche ethischen und rechtlichen Fragen künstliche Intelligenz aufwirft. Ein solches Semester würde also den Blick über das eigene Fach hinaus erweitern. Zudem könnten Studierende, die sich bei ihrer Studienwahl unsicher sind, neue Interessen entdecken.\nGegen ein Pflichtsemester spricht vor allem der zusätzliche Aufwand. Das Bachelorstudium ist ohnehin sehr dicht, und viele Studierende arbeiten neben dem Studium, um ihren Lebensunterhalt zu finanzieren. Manche würden die fachfremden Kurse vermutlich nur als lästige Pflicht ansehen und wenig daraus mitnehmen.\nWas die Studiendauer betrifft, so würde sich das Studium um ein Semester verlängern, wenn man die übrigen Inhalte nicht kürzt. Das bedeutet höhere Kosten und einen späteren Berufseinstieg. Dieses Problem ließe sich jedoch lösen, indem die Hochschulen einzelne Fachmodule straffen und das Semester in die Regelstudienzeit einrechnen.\nAlles in allem halte ich ein fachübergreifendes Pflichtsemester für sinnvoll, weil es Fähigkeiten fördert, die in einer komplexen Arbeitswelt immer wichtiger werden. Entscheidend ist allerdings, dass die Kurse gut gestaltet sind und die Studiendauer nicht unnötig verlängert wird.",
+    "stance": "dafür",
+    "notes": [
+      "Sonuç: lehte (dafür); en güçlü itiraz (öğrenim süresi) ayrı paragrafta ele alınıyor ve bir çözüm öneriliyor.",
+      "Yapı: soru ile açılan giriş, olumlu yönler, olumsuz yönler, ek nokta (öğrenim süresi), sonuç.",
+      "Ek nokta görevdeki ifadeye uygun bir kalıpla açılıyor: Was die Studiendauer betrifft, so …",
+      "indem ile yol bildirme iki kez: Stellung nehmen, indem ich …; lösen, indem die Hochschulen …"
+    ]
+  }
+}

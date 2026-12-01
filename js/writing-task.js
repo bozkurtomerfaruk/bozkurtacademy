@@ -15,7 +15,7 @@
   const fill = (key, values) => t(key).replace(/\{(\w+)\}/g, (_, name) => values[name] ?? '');
   const lang = () => window.BA?.lang || 'tr';
   const esc = value => window.baHtml.escapeHtml(value);
-  // html-safe-names: status navActions() points pick groups notes head postHtml(set.post) mailHtml(set.mail) adHtml(set.ad) quotesHtml(set.quotes) context
+  // html-safe-names: status navActions() points pick groups notes head postHtml(set.post) mailHtml(set.mail) adHtml(set.ad) quotesHtml(set.quotes) context head legend source rows bars grid xLabels lines marks ends
   const MAX_CHARS = 4000; // firestore.rules ile aynı sınır
 
   // Harf ve rakam dizileri; "-" ya da "'" ile birleşenler tek kelime (B1-Prüfung). scripts/check-exams.mjs aynı kuralı kullanır.
@@ -98,6 +98,84 @@
     return `<figure class="wt-post wt-quotes">${quotes.map(quote => `<blockquote><p>${esc(quote)}</p></blockquote>`).join('')}</figure>`;
   }
 
+  // Okuma metni (TestDaF dijital Aufgabe 2): başlık ve paragraflar; öğrenci metin ve grafikten bir soruya göre özet yazar.
+  function readingHtml(reading) {
+    if (!reading) return '';
+    return `<figure class="wt-post wt-reading">
+      <p class="wt-ad-title">${esc(reading.title)}</p>
+      ${reading.paragraphs.map(paragraph => `<p>${esc(paragraph)}</p>`).join('')}
+    </figure>`;
+  }
+
+  // Grafik (TestDaF dijital Aufgabe 2): veriler set dosyasında (chart), çizim burada. Çubuk (bar) ve çizgi (line) SVG olarak,
+  // tablo (table) gerçek <table> olarak çizilir. Renkler css/writing-task.css'teki --ba-* sınıflarından gelir (koyu tema
+  // kendiliğinden); her değer sayıyla da yazılır, ikinci seri kesikli çizgi ve kare işaretle ayrılır (sadece renge dayanmaz).
+  // Çubuk ve çizgide verilerin tamamı "Tabloyu göster" altında tablo olarak da var (ekran okuyucu ve telefon için).
+  const num = value => Number(value).toLocaleString('de-DE', { maximumFractionDigits: 2 });
+  function niceMax(max) {
+    const raw = max / 4;
+    const power = 10 ** Math.floor(Math.log10(raw || 1));
+    const step = [1, 2, 2.5, 5, 10].map(f => f * power).find(s => s >= raw) || raw;
+    return { step, top: step * Math.ceil(max / step) };
+  }
+  function barChartHtml(chart) {
+    const series = chart.series;
+    const W = 300, labelW = 104, x0 = labelW + 6, room = W - x0 - 34;
+    const barH = 14, inner = 3, gap = 14;
+    const groupH = series.length * barH + (series.length - 1) * inner;
+    const H = chart.categories.length * (groupH + gap) - gap + 8;
+    const max = Math.max(...series.flatMap(s => s.values));
+    const rows = chart.categories.map((label, c) => {
+      const top = 4 + c * (groupH + gap);
+      const bars = series.map((s, k) => {
+        const y = top + k * (barH + inner), w = Math.max(1, s.values[c] / max * room);
+        return `<rect class="wt-c-s${k + 1}" x="${Number(x0)}" y="${Number(y)}" width="${Number(w.toFixed(1))}" height="${Number(barH)}" rx="2"></rect>
+          <text class="wt-c-value" x="${Number((x0 + w + 4).toFixed(1))}" y="${Number((y + barH - 3).toFixed(1))}">${esc(num(s.values[c]))}</text>`;
+      }).join('');
+      return `<text class="wt-c-label" x="${Number(labelW)}" y="${Number((top + groupH / 2 + 4).toFixed(1))}" text-anchor="end">${esc(label)}</text>${bars}`;
+    }).join('');
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(chart.title)}" focusable="false">
+      <line class="wt-c-axis" x1="${Number(x0)}" y1="0" x2="${Number(x0)}" y2="${Number(H)}"></line>${rows}</svg>`;
+  }
+  function lineChartHtml(chart) {
+    const series = chart.series, cats = chart.categories;
+    const W = 320, H = 220, left = 34, right = 14, top = 14, bottom = 28;
+    const { step, top: yMax } = niceMax(Math.max(...series.flatMap(s => s.values)));
+    const x = i => left + (cats.length === 1 ? 0 : i * (W - left - right) / (cats.length - 1));
+    const y = v => top + (1 - v / yMax) * (H - top - bottom);
+    const every = cats.length > 8 ? 2 : 1;
+    const grid = Array.from({ length: Math.round(yMax / step) + 1 }, (_, i) => i * step).map(v => `<line class="wt-c-grid" x1="${Number(left)}" y1="${Number(y(v).toFixed(1))}" x2="${Number(W - right)}" y2="${Number(y(v).toFixed(1))}"></line>
+      <text class="wt-c-tick" x="${Number(left - 6)}" y="${Number((y(v) + 4).toFixed(1))}" text-anchor="end">${esc(num(v))}</text>`).join('');
+    const xLabels = cats.map((label, i) => i % every && i !== cats.length - 1 ? '' : `<text class="wt-c-tick" x="${Number(x(i).toFixed(1))}" y="${Number(H - 10)}" text-anchor="middle">${esc(label)}</text>`).join('');
+    const lines = series.map((s, k) => {
+      const points = s.values.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
+      const marks = s.values.map((v, i) => k ? `<rect class="wt-c-s${k + 1}" x="${Number((x(i) - 3.5).toFixed(1))}" y="${Number((y(v) - 3.5).toFixed(1))}" width="7" height="7"></rect>`
+        : `<circle class="wt-c-s${k + 1}" cx="${Number(x(i).toFixed(1))}" cy="${Number(y(v).toFixed(1))}" r="3.8"></circle>`).join('');
+      // İlk ve son değer sayıyla yazılır; ikinci seri çizginin altına, birinci üstüne.
+      const ends = [0, s.values.length - 1].map(i => `<text class="wt-c-value" x="${Number(x(i).toFixed(1))}" y="${Number((y(s.values[i]) + (k ? 16 : -8)).toFixed(1))}" text-anchor="${i ? 'end' : 'start'}">${esc(num(s.values[i]))}</text>`).join('');
+      return `<polyline class="wt-c-line wt-c-l${k + 1}" points="${points}"></polyline>${marks}${ends}`;
+    }).join('');
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(chart.title)}" focusable="false">${grid}${xLabels}${lines}</svg>`;
+  }
+  function tableHtml(columns, rows) {
+    return `<div class="wt-table-wrap"><table class="wt-table">
+      <thead><tr>${columns.map(column => `<th scope="col">${esc(column)}</th>`).join('')}</tr></thead>
+      <tbody>${rows.map(row => `<tr>${row.map((cell, i) => i ? `<td>${esc(cell)}</td>` : `<th scope="row">${esc(cell)}</th>`).join('')}</tr>`).join('')}</tbody>
+    </table></div>`;
+  }
+  function chartHtml(chart) {
+    if (!chart) return '';
+    const head = `<p class="wt-ad-title">${esc(chart.title)}</p>${chart.unit ? `<p class="wt-post-site">${esc(chart.unit)}</p>` : ''}`;
+    const source = `<figcaption>${esc(chart.source)}</figcaption>`;
+    if (chart.type === 'table') return `<figure class="wt-post wt-chart">${head}${tableHtml(chart.columns, chart.rows)}${source}</figure>`;
+    const legend = chart.series.length > 1 ? `<ul class="wt-legend">${chart.series.map((s, k) => `<li><span class="wt-key wt-key-${k + 1}" aria-hidden="true"></span>${esc(s.name)}</li>`).join('')}</ul>` : '';
+    const rows = chart.categories.map((label, c) => [label, ...chart.series.map(s => num(s.values[c]))]);
+    return `<figure class="wt-post wt-chart">${head}${legend}
+      <div class="wt-chart-plot">${chart.type === 'line' ? lineChartHtml(chart) : barChartHtml(chart)}</div>
+      <details class="wt-chart-data" lang="${esc(lang())}"><summary>${esc(t('wtChartTable'))}</summary><div lang="de">${tableHtml([chart.categoryLabel, ...chart.series.map(s => s.name)], rows)}</div></details>
+      ${source}</figure>`;
+  }
+
   function taskHtml(set) {
     // choosePoints (telc A2 Teil 2): maddeler anahtar kelime kutularıdır, öğrenci bunlardan birkaçını seçer.
     // ownAspect (telc B2): maddeler cümledir; "3 madde ya da 2 madde + kendi konun" notu çıkar.
@@ -110,6 +188,7 @@
       ${context}<p><strong>${esc(set.task)}</strong></p>
       ${points}${quotesHtml(set.quotes)}
       ${set.instructions ? `<p class="wt-instructions">${esc(set.instructions)}</p>` : ''}
+      ${set.reading || set.chart ? `<div class="wt-material">${readingHtml(set.reading)}${chartHtml(set.chart)}</div>` : ''}
     </div>${pick}${set.examChoice ? `<p class="wt-muted wt-choice" data-wt-choice>${esc(t(set.examChoice === 'thema' ? 'wtExamChoiceThema' : 'wtExamChoice'))}</p>` : ''}${set.sharedMinutes ? `<p class="wt-muted wt-choice" data-wt-shared>${esc(fill(set.sharedWith === 'lesen' ? 'wtSharedLesen' : 'wtSharedMinutes', { n: set.sharedMinutes }))}${set.anyOrder ? ` ${esc(t('wtAnyOrder'))}` : ''}</p>` : ''}`;
   }
 
@@ -117,7 +196,8 @@
   const PLACEHOLDERS = {
     'email-informal': 'Liebe …, / Lieber …,', sms: 'Hallo …,',
     'email-semiformal': 'Liebe Frau …, / Sehr geehrter Herr …,', 'email-formal': 'Sehr geehrte Damen und Herren,',
-    forum: 'Ich finde, …', essay: 'Einleitung … / Hauptteil … / Schluss …'
+    forum: 'Ich finde, …', essay: 'Einleitung … / Hauptteil … / Schluss …',
+    seminar: 'Zu der Frage, ob …', summary: 'Der Text und die Grafik zeigen, …'
   };
 
   function checklistHtml(set, state) {

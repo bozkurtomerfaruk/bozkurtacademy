@@ -422,6 +422,7 @@ await setLimit('ogrenci1', 1);
   ok(['goethe-a1', 'goethe-a2', 'goethe-b1', 'goethe-b2', 'goethe-c1', 'telc-a1', 'telc-b2', 'dtz-a2-b1'].every((k) => keys.includes(k)) && new Set(keys).size === keys.length
     && await teacher.locator('#aiExam-goethe-c1 option').count() === 3 && await teacher.inputValue('#aiExam-goethe-c1') === 'on', 'öğretmen: Schreiben sınavları listede, her biri Açık / Taslak / Kapalı, varsayılan Açık');
   ok((await teacher.textContent('label[for="aiExam-goethe-c1"]')).trim() === 'Goethe C1' && await teacher.inputValue('#aiModeSelect') === 'instant', 'sınav adı okunur; genel mod değişmedi');
+  ok(keys.includes('testdaf-digital') && (await teacher.textContent('label[for="aiExam-testdaf-digital"]')).trim() === 'TestDaF Dijital' && await teacher.inputValue('#aiExam-testdaf-digital') === 'on', 'TestDaF dijital listede ("TestDaF Dijital"), varsayılan Açık');
   await teacher.click('[data-ai-exams] summary');
   await teacher.selectOption('#aiExam-goethe-b1', 'off'); await teacher.waitForTimeout(1000);
   let s = plain(await getDocRest('settings/ai'));

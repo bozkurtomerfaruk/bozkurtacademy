@@ -286,8 +286,17 @@ describe('Schreiben Worker', () => {
     const c1 = userMessage({ name: 'Goethe C1 · Teil 1 · Tempolimit auf Autobahnen?', type: TEXT_TYPES.forum }, 'Kaum ein Thema …');
     assert.match(c1, /^Görev: Goethe C1 · Teil 1 · Tempolimit auf Autobahnen\?\nMetin türü: .+\nSeviye notu \(C1\): .+Konjunktiv I.+Partizipialattribut.+Funktionsverbgefüge.+Uzunluğu .+değerlendirme\.\nMetin:\nKaum ein Thema …$/);
     for (const name of ['Goethe B2 · Teil 1 · X', 'telc B2 · Teil 1 · X']) assert.doesNotMatch(userMessage({ name, type: null }, 'x'), /Seviye notu \(C1\)/, name);
-    // TestDaF'a kendi notu eklenene kadar C1 notu gitmez.
-    assert.doesNotMatch(userMessage({ name: 'TestDaF DIGITAL · Teil 1 · X', type: null }, 'x'), /Seviye notu/);
+    // TestDaF kendi notunu alır; C1 notu gitmez.
+    assert.doesNotMatch(userMessage({ name: 'TestDaF DIGITAL · Teil 1 · X', type: null }, 'x'), /Seviye notu \(C1\)/);
+  });
+
+  test('TestDaF dijital notu sadece TestDaF dijital görevlerinde: seminer katkısı ve özet, sayılar doğru; genel talimat değişmez', () => {
+    const t1 = userMessage({ name: 'TestDaF DIGITAL · Teil 1 · Open-Book-Klausuren', type: TEXT_TYPES.seminar }, 'Ob Klausuren …');
+    assert.match(t1, /^Görev: TestDaF DIGITAL · Teil 1 · Open-Book-Klausuren\nMetin türü: Seminer tartışmasına katkı .+\nSeviye notu \(B2–C1\): .+hitap, imza ve selam gerekmez.+Konjunktiv II.+19,5.+sayıların grafikle uyuşup uyuşmadığını .+değerlendirme\.\nMetin:\nOb Klausuren …$/);
+    const t2 = userMessage({ name: 'TestDaF DIGITAL · Teil 2 · Studienabbruch', type: TEXT_TYPES.summary }, 'Die Tabelle zeigt …');
+    assert.match(t2, /\nMetin türü: Özet \(okuma metni ve grafikten bilgi aktarma\)\nSeviye notu \(B2–C1\)/);
+    for (const name of ['TestDaF PAPIER · Teil 1 · X', 'telc C1 · Teil 1 · X', 'Goethe C1 · Teil 1 · X']) assert.doesNotMatch(userMessage({ name, type: null }, 'x'), /Seviye notu \(B2–C1\)/, name);
+    assert.doesNotMatch(PROMPT, /TestDaF|Seminar|Grafik/);
   });
 
   test('telc C1 notu sadece telc C1 görevlerinde: seminer yazısı, hitap gerekmez; Goethe C1 notu ve genel talimat değişmez', () => {

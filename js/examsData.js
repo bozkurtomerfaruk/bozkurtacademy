@@ -1315,7 +1315,11 @@ window.BA_EXAMS = {
               {
                 title: { tr: 'Gazete makalesi · A/B/C', de: 'Zeitungsartikel · A/B/C', en: 'Newspaper article · A/B/C' },
                 exercises: [
-                  { set: 'set-1', title: 'Würfeln statt Wischen' }
+                  { set: 'set-1', title: 'Würfeln statt Wischen' },
+                  { set: 'set-2', title: 'Stau am Gipfel' },
+                  { set: 'set-3', title: 'Honig vom Dach' },
+                  { set: 'set-4', title: 'Singen ohne Vorsingen' },
+                  { set: 'set-5', title: 'Mit Pfote im Unterricht' }
                 ]
               }, // Aufgabe 1
               {

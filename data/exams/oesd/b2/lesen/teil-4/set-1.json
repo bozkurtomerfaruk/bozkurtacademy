@@ -52,13 +52,13 @@
           "number": 3,
           "type": "luecke",
           "answer": "durch",
-          "explanation": "„die alten Lampen … moderne LED-Leuchten ersetzt“: Fiil kalıbı „etwas durch etwas ersetzen“ (bir şeyi başka bir şeyle değiştirmek). „durch“ Akkusativ ister: durch moderne LED-Leuchten."
+          "explanation": "„die alten Lampen … moderne LED-Leuchten ersetzt“: Fiil kalıbı „etwas durch etwas ersetzen“ (bir şeyi başka bir şeyle değiştirmek). „durch“ Akkusativ ister: durch moderne LED-Leuchten. „gegen“ bu fiille kullanılmaz (o „etwas gegen etwas austauschen“ kalıbıdır)."
         },
         {
           "number": 4,
           "type": "luecke",
           "answer": "den",
-          "explanation": "„bis spätestens Freitag, … 1. Mai“: Tarih, gün adının açıklaması olarak eklenir: „bis Freitag, den 1. Mai“. „bis“ Akkusativ ister, bu yüzden artikel „den“."
+          "explanation": "„bis spätestens Freitag, … 1. Mai“: Tarih, gün adının açıklaması olarak eklenir ve önündeki edatın hâlini alır. „bis“ Akkusativ ister → „bis Freitag, den 1. Mai“. Mektubun başındaki „ab Montag, dem 4. Mai“ ise doğru, çünkü „ab“ Dativ ister."
         },
         {
           "number": 5,
@@ -66,9 +66,11 @@
           "answer": "nur",
           "accept": [
             "leider",
-            "zeitweise"
+            "zeitweise",
+            "stark",
+            "teilweise"
           ],
-          "explanation": "„kann … eingeschränkt benützt werden“: Asansör çalışma sırasında kısıtlı kullanılabilir. „nur eingeschränkt“ (sadece kısıtlı olarak) sabit kalıp. „leider“ (maalesef) ve „zeitweise“ (zaman zaman) da anlamca ve dilbilgisi olarak doğru."
+          "explanation": "„kann … eingeschränkt benützt werden“: Asansör çalışma sırasında kısıtlı kullanılabilir. „nur eingeschränkt“ (sadece kısıtlı olarak) sabit kalıp. Kısıtlamanın derecesini ya da zamanını söyleyen „stark“ (çok), „teilweise“ (kısmen), „zeitweise“ (zaman zaman) ve „leider“ (maalesef) da anlamca ve dilbilgisi olarak doğru."
         },
         {
           "number": 6,
@@ -91,10 +93,9 @@
           "type": "luecke",
           "answer": "Verständnis",
           "accept": [
-            "Geduld",
-            "Nachsicht"
+            "Entgegenkommen"
           ],
-          "explanation": "„bitten wir Sie … um Ihr …“: Kalıp „jemanden um Verständnis bitten“ (anlayış rica etmek). „Ihr“ nötr bir isim gösteriyor: das Verständnis. „Geduld“ (sabır) ve „Nachsicht“ (hoşgörü) anlamca uygun; büyük-küçük harf farkı zaten sayılmaz."
+          "explanation": "„bitten wir Sie … um Ihr …“: Kalıp „jemanden um Verständnis bitten“ (anlayış rica etmek). „Ihr“ (-e eki yok) nötr bir isim gösteriyor: das Verständnis. „das Entgegenkommen“ (anlayış, hoşgörü) da nötr ve doğru. „Geduld“ ve „Nachsicht“ dişil olduğu için burada olmaz; onlarla „um Ihre Geduld“ denirdi."
         },
         {
           "number": 9,

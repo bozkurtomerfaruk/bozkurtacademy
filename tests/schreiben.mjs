@@ -610,10 +610,46 @@ for (const [l, title, submit, count] of [['de', 'Dein Text', 'Abschicken und Mus
   }
 }
 
+// 6m. Kâğıt TestDaF: tek görev, 60 dk (+5); iki grafik (ya da grafik + tablo); iki görüşlü (Modelltest 02) ve tek görüşlü
+// (Modellsatz 03) biçim, resmî yönerge ve zaman cümleleri; sayaç sadece öneri (250–350).
+{
+  const { ctx, page } = await newPage();
+  await page.goto(B + '#exams/testdaf/papier/schreiben'); await page.waitForTimeout(1000);
+  const list = await page.textContent('#examView');
+  ok(['Feste Lesezeiten an Schulen?', 'Frauen in MINT-Studiengängen', 'Rente mit 70?', 'Billige Mode teurer machen?', 'Landarztquote im Medizinstudium?', 'İki grafiği açıklama'].every((x) => list.includes(x)), 'kâğıt TestDaF: 5 set ve Aufgabe adı listede');
+  await page.goto(B + '#exams/testdaf/papier/schreiben/1/set-1'); await page.waitForTimeout(1000);
+  const task = await page.textContent('.wt-task');
+  ok(task.includes('Schreiben Sie einen Text zum folgenden Thema.') && task.includes('„Feste Lesezeiten an Schulen?“') && (await page.textContent('.wt-task strong')) === 'Beschreiben Sie,' && await page.locator('.wt-points li').count() === 2 && await page.locator('.wt-quotes blockquote').count() === 2, 'kâğıt iki görüş: resmî giriş, "Beschreiben Sie," + iki madde, iki görüş');
+  const instr = await page.textContent('.wt-instructions');
+  ok(instr.startsWith('Geben Sie beide Aussagen mit eigenen Worten wieder.\nNehmen Sie Stellung zu beiden Aussagen') && instr.endsWith('Gehen Sie auch auf die Situation in Ihrem Heimatland ein.') && await page.locator('.wt-instructions').evaluate((el) => getComputedStyle(el).whiteSpace) === 'pre-line', 'kâğıt iki görüş: üç resmî yönerge cümlesi ayrı satırlarda');
+  const timing = await page.locator('.wt-timing li').allTextContents();
+  ok(timing.length === 4 && timing[0] === 'Zeit: 60 Minuten' && timing[1] === 'Zusätzlich 5 Minuten für die Anleitung' && timing[2].includes('maximal 20 Minuten') && timing[3].includes('nicht mehr als 40 Minuten'), 'kâğıt: dört resmî zaman notu');
+  ok(await page.locator('.wt-chart').count() === 2 && await page.locator('.wt-chart svg').count() === 2 && await page.locator('.wt-chart-data').count() === 2 && (await page.textContent('.task-meta')).includes('60') && (await page.textContent('.task-meta')).includes('resmî sınır yok'), 'kâğıt: iki grafik (çizgi + çubuk), iki tablo düğmesi, 60 dk, önerilen uzunluk');
+  const checks = await page.textContent('.wt-checklist');
+  ok(['Grafikler: ', 'fiktive Daten', 'Görüşler: ', 'Kendi görüşüm: ', 'puanlanmaz', 'Heimatland: ', 'Gesamteindruck: ', 'Sprachliche Realisierung: '].every((x) => checks.includes(x)), 'kâğıt: kontrol listesinde resmî üç ölçüt, görüşler, kendi görüş (puanlanmaz), Heimatland');
+  for (const [n, cls] of [[100, 'is-short'], [250, 'is-ok'], [350, 'is-ok'], [351, 'is-long']]) {
+    await page.fill('#wtText', words(n));
+    const c = await page.getAttribute('[data-wt-state]', 'class');
+    ok(c.includes(cls) && !c.includes('is-very-short'), `kâğıt: ${n} kelime → ${cls} (kırmızı uyarı yok)`);
+  }
+  await page.click('[data-wt-submit]'); await page.waitForTimeout(400);
+  ok((await page.textContent('.wt-cols')).includes('In meinem Heimatland, der Türkei') && await page.locator('a.task-next[href="#exams/testdaf/papier/schreiben/1/set-2"]').count() === 1, 'kâğıt: örnek cevap (Türkiye karşılaştırması) ve sonraki set');
+  await page.goto(B + '#exams/testdaf/papier/schreiben/1/set-2'); await page.waitForTimeout(1000);
+  ok(await page.locator('.wt-chart svg').count() === 1 && await page.locator('.wt-chart table').count() === 2, 'kâğıt set-2: çubuk grafik + tablo');
+  await page.goto(B + '#exams/testdaf/papier/schreiben/1/set-3'); await page.waitForTimeout(1000);
+  const t3 = await page.textContent('.wt-task');
+  ok((await page.textContent('.wt-task strong')) === 'Beschreiben und vergleichen Sie,' && t3.includes('Hierzu wird folgende Meinung vertreten:') && await page.locator('.wt-quotes blockquote').count() === 1 && (await page.textContent('.wt-instructions')).includes('Wägen Sie dabei die Vorteile und die Nachteile einer Rente mit 70 ab.'), 'kâğıt tek görüş: "Beschreiben und vergleichen Sie", "Hierzu wird folgende Meinung vertreten:", tek görüş, Vor- und Nachteile');
+  ok((await page.textContent('.wt-chart-plot')).includes('21,8'), 'kâğıt set-3: ondalık değerler virgülle');
+  await ctx.close();
+  const sets = [1, 2, 3, 4, 5].map((i) => JSON.parse(fs.readFileSync(`data/exams/testdaf/papier/schreiben/teil-1/set-${i}.json`, 'utf8')));
+  const stance = (x) => sets.filter((s) => s.model.stance === x).length;
+  ok(stance('dafür') >= 2 && stance('dagegen') >= 2 && stance('bedingt') >= 1 && sets.filter((s) => s.quotes.length === 2).length === 3, 'kâğıt: 3 iki görüşlü + 2 tek görüşlü, sonuçlar 2/2/1');
+}
+
 // 7. 390 / 1440, açık / koyu.
 for (const width of [390, 1440]) {
   for (const theme of ['light', 'dark']) {
-    for (const teil of ['b1/schreiben/2/set-1', 'b1/schreiben/3/set-1', 'a1/schreiben/1/set-3', 'a1/schreiben/2/set-1', 'telc-b1', 'dtz', 'a2/schreiben/1/set-4', 'a2/schreiben/2/set-5', '#exams/telc/a1/schreiben/1/set-4', '#exams/telc/a1/schreiben/2/set-4', '#exams/telc/a2/schreiben/1/set-2', '#exams/telc/a2/schreiben/2/set-3', 'b2/schreiben/1/set-5', 'b2/schreiben/2/set-4', '#exams/telc/b2/schreiben/1/set-1', '#exams/telc/b2/schreiben/1/set-4', 'c1/schreiben/1/set-3', 'c1/schreiben/2/set-5', '#exams/telc/c1/schreiben/1/set-1', '#exams/telc/c1/schreiben/1/set-5', '#exams/testdaf/digital/schreiben/1/set-4', '#exams/testdaf/digital/schreiben/2/set-1', '#exams/testdaf/digital/schreiben/2/set-3', '#exams/testdaf/digital/schreiben/2/set-4']) {
+    for (const teil of ['b1/schreiben/2/set-1', 'b1/schreiben/3/set-1', 'a1/schreiben/1/set-3', 'a1/schreiben/2/set-1', 'telc-b1', 'dtz', 'a2/schreiben/1/set-4', 'a2/schreiben/2/set-5', '#exams/telc/a1/schreiben/1/set-4', '#exams/telc/a1/schreiben/2/set-4', '#exams/telc/a2/schreiben/1/set-2', '#exams/telc/a2/schreiben/2/set-3', 'b2/schreiben/1/set-5', 'b2/schreiben/2/set-4', '#exams/telc/b2/schreiben/1/set-1', '#exams/telc/b2/schreiben/1/set-4', 'c1/schreiben/1/set-3', 'c1/schreiben/2/set-5', '#exams/telc/c1/schreiben/1/set-1', '#exams/telc/c1/schreiben/1/set-5', '#exams/testdaf/digital/schreiben/1/set-4', '#exams/testdaf/digital/schreiben/2/set-1', '#exams/testdaf/digital/schreiben/2/set-3', '#exams/testdaf/digital/schreiben/2/set-4', '#exams/testdaf/papier/schreiben/1/set-2', '#exams/testdaf/papier/schreiben/1/set-5']) {
       const { ctx, page } = await newPage({ width, theme });
       await page.goto(B + (teil.startsWith('#') ? teil : teil === 'telc-b1' ? '#exams/telc/b1/schreiben/1/set-2' : teil === 'dtz' ? '#exams/dtz/schreiben/1/set-6' : `#exams/goethe/${teil}`)); await page.waitForTimeout(1200);
       const name = teil.replace(/^#exams\/(\w+)\//, '$1-').replace(/\/schreiben\/(\d)\/set-\d/, '-teil$1');

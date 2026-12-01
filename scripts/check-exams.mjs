@@ -31,6 +31,8 @@ let sets = 0, questions = 0, writings = 0;
 const telcC1Stances = [];
 // TestDaF digital Aufgabe 1 model answers too (teacher's decision): at least two for, two against, one conditional.
 const testdafStances = [];
+// Paper TestDaF (teacher's decision): 3 tasks with two statements, 2 with one opinion; conclusions 2 for, 2 against, 1 conditional.
+const testdafPaperStances = [], testdafPaperFormats = [];
 
 // Same word count as the counter in js/writing-task.js: letters/digits, joined by - or ' (B1-Prüfung is one word).
 const countWords = value => (String(value).match(/[\p{L}\p{N}]+(?:[-'’][\p{L}\p{N}]+)*/gu) || []).length;
@@ -43,7 +45,8 @@ function checkWriting(set, fail) {
   // essay (telc C1 Hochschule): argumentative text for a seminar paper, no greeting or signature.
   // seminar / summary (TestDaF digital Aufgabe 1 / 2): a post in a seminar discussion on the learning platform; a summary of a
   // reading text and a chart.
-  const REGISTER = { 'email-informal': 'du', sms: 'du', 'email-semiformal': 'Sie', 'email-formal': 'Sie', forum: 'neutral', essay: 'neutral', seminar: 'neutral', summary: 'neutral' };
+  const REGISTER = { 'email-informal': 'du', sms: 'du', 'email-semiformal': 'Sie', 'email-formal': 'Sie', forum: 'neutral', essay: 'neutral', seminar: 'neutral', summary: 'neutral', grafik: 'neutral' };
+  // grafik (paper TestDaF): describe two charts, then argue (two statements or one opinion) and compare with the home country.
   if (!(set.textType in REGISTER)) fail(`"textType" must be one of ${Object.keys(REGISTER).join(', ')}`);
   else if (set.register !== REGISTER[set.textType]) fail(`"register" must be "${REGISTER[set.textType]}" for textType ${set.textType}`);
   // Content points (Goethe B1 Teil 1, A1/A2) or none (Goethe B1 Teil 2 and 3: the task says what to write).
@@ -63,7 +66,12 @@ function checkWriting(set, fail) {
   // "thema" (telc C1 Hochschule): one of two topics (Thema 1 oder Thema 2); the note also says the quotations are optional.
   if (set.examChoice !== undefined && set.examChoice !== true && set.examChoice !== 'thema') fail('"examChoice" must be true or "thema" when present');
   // quotes (telc C1 Hochschule): two quotations for orientation, shown under the task.
-  if (set.quotes !== undefined && !(Array.isArray(set.quotes) && set.quotes.length >= 2 && set.quotes.every(q => text(q) && /^„[^„“]+“$/.test(q)))) fail('"quotes" must list at least two quotations in „…“');
+  // Paper TestDaF: one opinion (Modellsatz 03) or two statements (Modelltest 02); telc C1 checks for exactly two.
+  if (set.quotes !== undefined && !(Array.isArray(set.quotes) && set.quotes.length >= 1 && set.quotes.every(q => text(q) && /^„[^„“]+“$/.test(q)))) fail('"quotes" must list quotations in „…“');
+  // quotesLead: the sentence before the quotation ("… Hierzu wird folgende Meinung vertreten:"); timing: official time notes.
+  if (set.quotesLead !== undefined && !(text(set.quotesLead) && set.quotes?.length)) fail('"quotesLead" must be text and needs "quotes"');
+  if (set.timing !== undefined && !(Array.isArray(set.timing) && set.timing.length && set.timing.every(text))) fail('"timing" must be a list of lines');
+  if (set.charts !== undefined) { if (!(Array.isArray(set.charts) && set.charts.length) || set.chart !== undefined) fail('"charts" must be a non-empty list (and not together with "chart")'); else set.charts.forEach(chart => checkChart(chart, fail)); }
   // reading (TestDaF digital Aufgabe 2): { title, paragraphs: [text, …] }, shown beside the chart.
   if (set.reading !== undefined && !(set.textType === 'summary' && text(set.reading?.title) && Array.isArray(set.reading.paragraphs) && set.reading.paragraphs.length >= 2 && set.reading.paragraphs.every(text))) fail('"reading" needs title and at least two paragraphs (only for textType summary)');
   if (set.chart !== undefined) checkChart(set.chart, fail);
@@ -260,6 +268,57 @@ function checkWriting(set, fail) {
       if (set.chart?.type !== 'table' && !list.some(item => String(item?.tr || '').startsWith('Grafik: ') && /fiktive Daten|uydurma/.test(item.tr))) fail('TestDaF digital Aufgabe 2: the "Grafik: …" item must say the data are invented (fiktive Daten)');
     }
   }
+  // Paper TestDaF (Modelltest 02 SA Heft and Modellsatz 03 SA): Schriftlicher Ausdruck one task, 60 minutes plus 5 for the
+  // instructions; two charts (or a chart and a table) to describe (max. 20 minutes), then the argument (max. 40 minutes): either
+  // two statements to restate in one's own words and take a position on (Modelltest 02), or one opinion whose advantages and
+  // disadvantages are weighed (Modellsatz 03); always the situation in one's home country. No word limit (site: suggested 250–350).
+  // Criteria Gesamteindruck, Behandlung der Aufgabe, Sprachliche Realisierung; the opinion itself is not scored.
+  if (set.exam === 'testdaf' && set.level === 'papier') {
+    if (set.teil !== 1 || set.minutes !== 60) fail('paper TestDaF Schreiben has one task of 60 minutes');
+    if (set.textType !== 'grafik') fail('paper TestDaF needs textType "grafik"');
+    if (!(Array.isArray(set.charts) && set.charts.length === 2)) fail('paper TestDaF tasks have two charts (or a chart and a table), like both official model tests');
+    if (set.situation !== 'Schreiben Sie einen Text zum folgenden Thema.') fail('paper TestDaF situation: "Schreiben Sie einen Text zum folgenden Thema."');
+    if (set.context !== `„${set.title}“`) fail('paper TestDaF context: the topic „<title>“');
+    const TIMING = ['Zeit: 60 Minuten', 'Zusätzlich 5 Minuten für die Anleitung', 'Beschreibung der Grafiken: Nehmen Sie sich maximal 20 Minuten.', 'Argumentation: Nehmen Sie sich nicht mehr als 40 Minuten.'];
+    if (JSON.stringify(set.timing) !== JSON.stringify(TIMING)) fail('paper TestDaF timing: the four official time notes');
+    if (set.words?.min !== 250 || set.words?.target !== 300 || set.words?.max !== 350 || set.words?.recommended !== true || set.words?.atLeast !== undefined || set.words?.zeroBelow !== undefined) fail('paper TestDaF needs words 250–350 (target 300) as "recommended" only');
+    const p = set.points || [];
+    const two = set.quotes?.length === 2;
+    const lines = String(set.instructions || '').split('\n');
+    if (two) {
+      testdafPaperFormats.push('zwei');
+      if (set.task !== 'Beschreiben Sie,' || p.length !== 2 || !/^wie sich .+ entwickelt hat und$/.test(p[0]) || !/^wie sich .+ entwickelt hat\.$/.test(p[1])) fail('paper TestDaF (two statements): "Beschreiben Sie," with "wie sich … entwickelt hat und" / "wie sich … entwickelt hat."');
+      if (set.quotesLead !== undefined) fail('paper TestDaF (two statements) has no lead sentence before the statements');
+      if (set.instructions !== 'Geben Sie beide Aussagen mit eigenen Worten wieder.\nNehmen Sie Stellung zu beiden Aussagen und begründen Sie Ihre Meinung.\nGehen Sie auch auf die Situation in Ihrem Heimatland ein.') fail('paper TestDaF (two statements): the three official instruction sentences');
+    } else if (set.quotes?.length === 1) {
+      testdafPaperFormats.push('eine');
+      if (set.task !== 'Beschreiben und vergleichen Sie,' || p.length !== 2 || !/^wie sich .+ entwickelt hat und$/.test(p[0]) || !/^wie sich .+ unterscheide[nt]\.$/.test(p[1])) fail('paper TestDaF (one opinion): "Beschreiben und vergleichen Sie," with "wie sich … entwickelt hat und" / "wie sich … unterscheiden."');
+      if (!/ Hierzu wird folgende Meinung vertreten:$/.test(set.quotesLead || '')) fail('paper TestDaF (one opinion): lead "… Hierzu wird folgende Meinung vertreten:"');
+      if (lines.length !== 3 || lines[0] !== 'Nehmen Sie Stellung zu dieser Aussage und begründen Sie Ihre Stellungnahme.' || !/^Wägen Sie dabei die Vorteile und die Nachteile .+ ab\.$/.test(lines[1]) || lines[2] !== 'Gehen Sie auch auf die Situation in Ihrem Heimatland ein.') fail('paper TestDaF (one opinion): the three official instruction sentences (… Wägen Sie dabei die Vorteile und die Nachteile … ab. …)');
+    } else fail('paper TestDaF needs two statements or one opinion in "quotes"');
+    const model = String(set.model?.text || ''), n = countWords(model);
+    if (n < 255 || n > 340) fail(`paper TestDaF model answer should have 255–340 words (has ${n})`);
+    if (model.split('\n').filter(Boolean).length < 5) fail('paper TestDaF model answer needs paragraphs (charts, statements, position, home country, conclusion)');
+    if (!/Heimatland|Türkei/.test(model)) fail('paper TestDaF model answer must compare with the home country (Türkei)');
+    if (!['dafür', 'dagegen', 'bedingt'].includes(set.model?.stance)) fail('paper TestDaF "model.stance" must be dafür, dagegen or bedingt');
+    else testdafPaperStances.push(set.model.stance);
+    // Figures from both charts, written as in the charts; the statements are not copied (no five words in a row).
+    const figuresOf = chart => chart?.type === 'table' ? (chart.rows || []).flat().join(' ').match(/\d+(?:,\d+)?/g) || []
+      : (chart?.series || []).flatMap(s => s.values || []).map(v => Number(v).toLocaleString('de-DE', { maximumFractionDigits: 2 }));
+    (set.charts || []).forEach((chart, i) => {
+      if (!figuresOf(chart).some(f => new RegExp(`(^|[^\\d,])${f.replace(',', '\\,')}(?![\\d]|,\\d)`).test(model))) fail(`paper TestDaF model answer names no figure from chart ${i + 1}`);
+    });
+    const seq = value => (String(value).toLowerCase().match(/[\p{L}\p{N}]+(?:[-'’][\p{L}\p{N}]+)*/gu) || []);
+    const grams = new Set((set.quotes || []).flatMap(q => { const w = seq(q); return w.map((_, i) => w.slice(i, i + 5)).filter(g => g.length === 5).map(g => g.join(' ')); }));
+    const mine = seq(model), copied = mine.map((_, i) => mine.slice(i, i + 5)).filter(g => g.length === 5).map(g => g.join(' ')).filter(g => grams.has(g));
+    if (copied.length) fail(`paper TestDaF model answer copies the statement: "${copied[0]}"`);
+    const list = Array.isArray(set.checklist) ? set.checklist : [];
+    for (const [criterion, start] of [['aufgabe', 'Grafikler: '], ['aufgabe', 'Görüşler: '], ['aufgabe', 'Kendi görüşüm: '], ['aufgabe', 'Heimatland: '], ['aufbau', 'Gesamteindruck: '], ['sprache', 'Sprachliche Realisierung: ']]) {
+      if (!list.some(item => item?.criterion === criterion && String(item.tr || '').startsWith(start))) fail(`paper TestDaF checklist needs a ${criterion} item "${start}…"`);
+    }
+    if (!list.some(item => String(item?.tr || '').startsWith('Grafikler: ') && /fiktive Daten/.test(item.tr))) fail('paper TestDaF: the "Grafikler: …" item must say the data are invented (fiktive Daten)');
+    if (!list.some(item => String(item?.tr || '').startsWith('Kendi görüşüm: ') && /puanlanmaz/.test(item.tr))) fail('paper TestDaF: the "Kendi görüşüm: …" item must say that the opinion itself is not scored (puanlanmaz)');
+  }
   // DTZ (g.a.s.t. practice sets): one semi-formal or formal message, four content points, no subject line, no word limit.
   if (set.exam === 'dtz') {
     if (!['email-semiformal', 'email-formal'].includes(set.textType)) fail('DTZ writing tasks are semi-formal or formal (email-semiformal, email-formal)');
@@ -452,6 +511,12 @@ if (telcC1Stances.length) {
 if (testdafStances.length) {
   const count = stance => testdafStances.filter(s => s === stance).length;
   if (count('dafür') < 2 || count('dagegen') < 2 || count('bedingt') < 1) errors.push(`TestDaF digital Aufgabe 1 model answers: need at least 2 dafür, 2 dagegen and 1 bedingt (found ${testdafStances.join(', ')})`);
+}
+
+if (testdafPaperStances.length) {
+  const count = (list, x) => list.filter(s => s === x).length;
+  if (count(testdafPaperStances, 'dafür') < 2 || count(testdafPaperStances, 'dagegen') < 2 || count(testdafPaperStances, 'bedingt') < 1) errors.push(`paper TestDaF model answers: need at least 2 dafür, 2 dagegen and 1 bedingt (found ${testdafPaperStances.join(', ')})`);
+  if (count(testdafPaperFormats, 'zwei') < 3 || count(testdafPaperFormats, 'eine') < 2) errors.push(`paper TestDaF: need 3 tasks with two statements and 2 with one opinion (found ${testdafPaperFormats.join(', ')})`);
 }
 
 if (errors.length) {

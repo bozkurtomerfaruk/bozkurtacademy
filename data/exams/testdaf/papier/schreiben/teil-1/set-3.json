@@ -1,0 +1,254 @@
+{
+  "format": 1,
+  "exam": "testdaf",
+  "level": "papier",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-3",
+  "title": "Rente mit 70?",
+  "minutes": 60,
+  "kind": "writing",
+  "register": "neutral",
+  "textType": "grafik",
+  "situation": "Schreiben Sie einen Text zum folgenden Thema.",
+  "context": "„Rente mit 70?“",
+  "task": "Beschreiben und vergleichen Sie,",
+  "points": [
+    "wie sich die Lebenserwartung von 65-Jährigen seit 1990 entwickelt hat und",
+    "wie sich das Renteneintrittsalter in verschiedenen Berufsgruppen unterscheidet."
+  ],
+  "quotesLead": "Weil die Menschen immer länger leben, wird darüber diskutiert, wie die Renten in Zukunft finanziert werden können. Hierzu wird folgende Meinung vertreten:",
+  "quotes": [
+    "„Das Rentenalter sollte für alle auf 70 Jahre steigen, denn wer länger lebt, kann auch länger arbeiten.“"
+  ],
+  "instructions": "Nehmen Sie Stellung zu dieser Aussage und begründen Sie Ihre Stellungnahme.\nWägen Sie dabei die Vorteile und die Nachteile einer Rente mit 70 ab.\nGehen Sie auch auf die Situation in Ihrem Heimatland ein.",
+  "timing": [
+    "Zeit: 60 Minuten",
+    "Zusätzlich 5 Minuten für die Anleitung",
+    "Beschreibung der Grafiken: Nehmen Sie sich maximal 20 Minuten.",
+    "Argumentation: Nehmen Sie sich nicht mehr als 40 Minuten."
+  ],
+  "charts": [
+    {
+      "type": "line",
+      "title": "Lebenserwartung mit 65 Jahren",
+      "unit": "durchschnittlich verbleibende Lebensjahre",
+      "categoryLabel": "Jahr",
+      "categories": [
+        "1990",
+        "1995",
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "Frauen",
+          "values": [
+            18.0,
+            18.6,
+            19.3,
+            20.0,
+            20.8,
+            21.1,
+            21.4,
+            21.8
+          ]
+        },
+        {
+          "name": "Männer",
+          "values": [
+            14.3,
+            15.0,
+            15.8,
+            16.6,
+            17.6,
+            17.9,
+            18.2,
+            18.6
+          ]
+        }
+      ],
+      "source": "Quelle: fiktive Daten"
+    },
+    {
+      "type": "bar",
+      "title": "Durchschnittliches Alter beim Renteneintritt",
+      "unit": "in Jahren, nach Berufsgruppe, 2025",
+      "categoryLabel": "Berufsgruppe",
+      "categories": [
+        "Verwaltung",
+        "Lehrberufe",
+        "Handwerk",
+        "Pflege",
+        "Bau"
+      ],
+      "series": [
+        {
+          "name": "Alter beim Renteneintritt",
+          "values": [
+            64.6,
+            64.2,
+            62.9,
+            61.8,
+            61.1
+          ]
+        }
+      ],
+      "source": "Quelle: fiktive Daten"
+    }
+  ],
+  "words": {
+    "target": 300,
+    "min": 250,
+    "max": 350,
+    "recommended": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Grafikler: İki grafiği de açıkladım ve karşılaştırdım: 65 yaşındakilerin kalan ömrü 1990'dan beri arttı (kadınlar 18,0 → 21,8, erkekler 14,3 → 18,6); emekliliğe geçiş yaşı mesleğe göre farklı (Verwaltung 64,6, Bau 61,1). Veriler uydurmadır (fiktive Daten); sadece alıştırma için."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Görüşler: Görüşü kendi sözlerimle aktardım ve görevin istediği gibi artılarını VE eksilerini tarttım (Vorteile und Nachteile abwägen): emeklilik kasası, deneyimli çalışanlar / ağır işler, fiilî emekli maaşı kesintisi."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Kendi görüşüm: Dengeli bir sonuç yazdım: karşı tarafın amacını kabul ettim (die Renten langfristig zu sichern) ve gerekçeli bir öneriyle bitirdim (esnek model, ağır işlere istisna). Görüşün kendisi puanlanmaz; önemli olan gerekçe."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Heimatland: Türkiye'deki durumla karşılaştırdım; genel ve doğru bilgiler verdim, sayı uydurmadım."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Gesamteindruck: Giriş grafiklerle başlıyor, görüşe geçiş var (Angesichts dieser Entwicklung …), artılar ve eksiler ayrı ayrı, sonuç paragrafı var. Sürede: grafikler en fazla 20, tartışma en fazla 40 dakika."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Sprachliche Realisierung: Ondalık sayılar virgülle (21,8 Jahre; 64,6 Jahren), karşılaştırma (Während …, hören … bereits mit … auf) ve Konjunktiv II ile sonuç (würde … bedeuten, müssten, wäre)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Kendi sözlerinle: görüşü \"wer länger lebt, kann auch länger arbeiten\" diye kopyalamadım; \"weil sie ja auch länger leben\" gibi başka biçimde yazdım."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Grafiken beschreiben",
+      "items": [
+        {
+          "de": "Die erste Grafik zeigt, … / Aus der zweiten Grafik geht hervor, dass …",
+          "tr": "İlk grafik …'i gösteriyor / İkinci grafikten … anlaşılıyor"
+        },
+        {
+          "de": "… ist von … auf … gestiegen / gesunken.",
+          "tr": "… …'den …'e yükseldi / düştü"
+        },
+        {
+          "de": "… hat sich etwa verdoppelt / halbiert.",
+          "tr": "… yaklaşık iki katına çıktı / yarıya indi"
+        },
+        {
+          "de": "Am stärksten fällt der Rückgang bei … aus.",
+          "tr": "Düşüş en çok …'de"
+        }
+      ]
+    },
+    {
+      "group": "Vergleichen",
+      "items": [
+        {
+          "de": "Während …, …",
+          "tr": "… iken, …"
+        },
+        {
+          "de": "… liegt mit … Prozent deutlich über / unter …",
+          "tr": "… yüzde … ile …'in çok üstünde / altında"
+        },
+        {
+          "de": "Im Vergleich zu … / im Gegensatz zu …",
+          "tr": "…'e göre / …'in aksine"
+        }
+      ]
+    },
+    {
+      "group": "Überleitung zur Argumentation",
+      "items": [
+        {
+          "de": "Vor diesem Hintergrund wird diskutiert, ob …",
+          "tr": "Bu arka plan karşısında … tartışılıyor"
+        },
+        {
+          "de": "Angesichts dieser Entwicklung …",
+          "tr": "Bu gelişme karşısında …"
+        }
+      ]
+    },
+    {
+      "group": "Vorteile und Nachteile abwägen",
+      "items": [
+        {
+          "de": "Diese Forderung hat durchaus Vorteile.",
+          "tr": "Bu talebin elbette avantajları var"
+        },
+        {
+          "de": "Allerdings überwiegen für mich die Nachteile.",
+          "tr": "Ama bence dezavantajlar ağır basıyor"
+        },
+        {
+          "de": "Gerechter / Sinnvoller wäre …",
+          "tr": "Daha adil / anlamlı olan … olurdu"
+        }
+      ]
+    },
+    {
+      "group": "Heimatland",
+      "items": [
+        {
+          "de": "In meinem Heimatland, der Türkei, …",
+          "tr": "Memleketim Türkiye'de …"
+        },
+        {
+          "de": "Anders als in … / Ähnlich wie in …",
+          "tr": "…'den farklı olarak / … gibi"
+        },
+        {
+          "de": "Nach meiner Erfahrung …",
+          "tr": "Benim deneyimime göre …"
+        }
+      ]
+    },
+    {
+      "group": "Kohärenz: Text gliedern",
+      "items": [
+        {
+          "de": "Zu diesen Zahlen gibt es unterschiedliche Positionen.",
+          "tr": "Bu sayılarla ilgili farklı görüşler var"
+        },
+        {
+          "de": "Dem stehen jedoch … gegenüber.",
+          "tr": "Buna karşılık … var"
+        },
+        {
+          "de": "Zusammenfassend / Insgesamt …",
+          "tr": "Özetle / Genel olarak …"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Die erste Grafik zeigt, dass die Lebenserwartung von 65-Jährigen seit 1990 kontinuierlich gestiegen ist. Frauen, die heute 65 sind, leben im Durchschnitt noch 21,8 Jahre, Männer 18,6 Jahre; 1990 waren es nur 18,0 beziehungsweise 14,3 Jahre. Die zweite Grafik vergleicht das tatsächliche Renteneintrittsalter in verschiedenen Berufsgruppen. Während Beschäftigte in der Verwaltung im Durchschnitt mit 64,6 Jahren in Rente gehen, hören Bauarbeiter bereits mit 61,1 Jahren auf, also mehr als drei Jahre früher. Auch in der Pflege liegt das Eintrittsalter mit 61,8 Jahren deutlich niedriger.\nAngesichts dieser Entwicklung wird die Meinung vertreten, alle Menschen sollten bis 70 arbeiten, weil sie ja auch länger leben.\nDiese Forderung hat durchaus Vorteile. Wenn Menschen länger arbeiten, zahlen sie länger in die Rentenkasse ein und beziehen kürzer eine Rente. Außerdem verfügen ältere Beschäftigte über viel Erfahrung, die Unternehmen angesichts des Fachkräftemangels dringend brauchen. Dem stehen jedoch gewichtige Nachteile gegenüber. Die zweite Grafik macht deutlich, dass viele Menschen in körperlich anstrengenden Berufen schon heute nicht bis 65 durchhalten. Für sie würde eine Rente mit 70 vor allem eine Kürzung bedeuten, weil sie früher aufhören müssten und dafür Abschläge hinnehmen würden.\nIch lehne eine einheitliche Rente mit 70 deshalb ab, verstehe aber das Anliegen, die Renten langfristig zu sichern. Gerechter wäre ein flexibles Modell, bei dem Menschen in Büroberufen freiwillig länger arbeiten können, während für schwere Berufe Ausnahmen gelten.\nIn meinem Heimatland, der Türkei, ist das Thema ebenfalls umstritten. Viele Menschen gehen dort vergleichsweise früh in Rente; gleichzeitig wird das gesetzliche Rentenalter schrittweise angehoben, was nicht überall auf Zustimmung stößt.\nInsgesamt sollte das Rentenalter meiner Ansicht nach nicht für alle gleich, sondern je nach Belastung unterschiedlich geregelt werden.",
+    "stance": "dagegen",
+    "notes": [
+      "Biçim: tek görüş (Modellsatz 03): \"Beschreiben und vergleichen Sie\" ve \"Wägen Sie dabei die Vorteile und die Nachteile … ab\". Sonuç: aleyhte (dagegen), dengeli: artılar ayrı bir bölümde ciddi biçimde sayılıyor, karşı tarafın amacı kabul ediliyor.",
+      "İkinci grafik tartışmada kullanılıyor: Die zweite Grafik macht deutlich, dass … Bu, grafik açıklamasını tartışmaya bağlar.",
+      "Ondalık sayılar virgülle: 21,8; 64,6; 61,1.",
+      "Türkiye paragrafı genel ve doğru bilgi veriyor; sayı uydurulmuyor."
+    ]
+  }
+}

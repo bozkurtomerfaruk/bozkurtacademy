@@ -1,0 +1,48 @@
+{
+  "about": "Yapay zekâ denemesi (ÖSD Zertifikat B2 Aufgabe 2: üç görüş ya da manşet üzerine görüş yazısı, dört madde, yaklaşık 120 kelime). Hitap ve selam yok. oesdb2-2b hatasız; hiçbir şey işaretlenmemeli. Çalıştırma: scripts/ai-deneme.mjs.",
+  "exam": "oesd",
+  "level": "b2",
+  "teil": 2,
+  "texts": [
+    {
+      "id": "oesdb2-2a",
+      "set": "set-1",
+      "note": "deshalb + fiil, dass + fiil sonda, sich interessieren für",
+      "text": "Die drei Meinungen sind sehr interessant. Ich finde, dass eine Fitness-App kann sehr motivieren. Deshalb ich benutze selbst seit zwei Jahren eine App, die meine Schritte zählt.\n\nAber ich stimme auch der zweiten Person zu. Manchmal fühle ich mich gestresst, wenn ich mein Ziel nicht erreiche. Die Idee mit den Krankenkassen gefällt mir nicht, weil ich meine Daten nicht teilen möchte.\n\nMein Bruder interessiert sich nicht an Fitness-Apps. Er spielt lieber mit Freunden Fußball und meint, dass Sport vor allem Spaß machen soll.\n\nIn meinem Land benutzen viele junge Leute solche Apps, aber ältere Menschen gehen lieber gemeinsam spazieren. Meiner Meinung nach ist eine App nur eine Hilfe, aber nicht das Wichtigste.",
+      "errors": [
+        {
+          "wrong": "dass eine Fitness-App kann sehr motivieren",
+          "fix": [
+            "sehr motivieren kann",
+            "motivieren kann"
+          ]
+        },
+        {
+          "wrong": "Deshalb ich benutze",
+          "fix": "Deshalb benutze ich"
+        },
+        {
+          "wrong": "interessiert sich nicht an Fitness-Apps",
+          "fix": [
+            "für Fitness-Apps"
+          ]
+        }
+      ],
+      "clean": [
+        "Die Idee mit den Krankenkassen gefällt mir nicht, weil ich meine Daten nicht teilen möchte",
+        "Meiner Meinung nach ist eine App nur eine Hilfe"
+      ]
+    },
+    {
+      "id": "oesdb2-2b",
+      "set": "set-1",
+      "note": "Hatasız görüş yazısı; einerseits … andererseits, Konjunktiv II",
+      "text": "Fitness-Apps werden immer beliebter, doch die drei Äußerungen zeigen, dass sie nicht nur Vorteile haben. Einerseits kann eine App helfen, regelmäßig Sport zu treiben. Andererseits besteht die Gefahr, dass man nur noch auf Zahlen achtet.\n\nIch selbst habe eine Zeit lang meine Schritte gezählt. Am Anfang war ich motiviert, später hat mich das ständige Messen eher gestört. Deshalb verzichte ich heute darauf.\n\nDass Krankenkassen gesunde Menschen belohnen sollten, halte ich für problematisch. Gesundheitsdaten sind sehr persönlich und sollten nicht weitergegeben werden.\n\nIn meinem Heimatland sind solche Apps vor allem bei Studierenden verbreitet. Ich würde mir wünschen, dass mehr Menschen Sport einfach aus Freude treiben.",
+      "errors": [],
+      "clean": [
+        "Dass Krankenkassen gesunde Menschen belohnen sollten, halte ich für problematisch",
+        "Ich würde mir wünschen, dass mehr Menschen Sport einfach aus Freude treiben"
+      ]
+    }
+  ]
+}

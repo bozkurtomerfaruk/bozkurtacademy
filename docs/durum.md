@@ -2,7 +2,17 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
-## 2026-12-01 · ÖSD B2 Lesen: yeni serbest yazım türü + 20 set (dal `claude/oesd-b2-lesen`, PR #161 açık, birleştirilmedi)
+## 2026-12-01 · ÖSD B2 Schreiben: pilot (dal `claude/oesd-b2-schreiben`, PR açık, birleştirilmedi)
+
+**Pilot:** her Aufgabe için 1 set; örnek cevaplar ve ilan notları öğretmen onayında, sonra Aufgabe başına 4 set daha.
+
+- **Format (onaylı):** Folder ZB2 06-2025 „ein formelles Beschwerde-E-Mail mit Vorgaben und eine schriftliche Meinungsäußerung zu einem ausgewählten Thema“; 90 dk (sitede 45 + 45, ortak süre notu); Aufgabe 1 ilan + adayın notları → kuruma şikâyet e-postası, ~120 kelime; Aufgabe 2 üç görüş (A) ya da üç manşet (B), biri seçilir, dört resmî madde, ~120 kelime, yarısından kısa = n. b.; sitede 100–150 kelime. Ölçütler (Vers. 3.0): Aufgabe 0/−1/−2/−3/n. b., Angemessenheit 3 (A1) / 2 (A2), Textaufbau 2 / 3, Lexik 5, Formale Richtigkeit 5 = 15; kontrol listesi bu beş ölçütle.
+- **Yeni alanlar (`docs/sinav-setleri.md`):** `ad.notes` („Ihre Notizen:“ kutusu), `emailHead` (An / Betreff), `quotesFirst`, `sharedWith: "aufgaben"`, metin türü `meinung`.
+- **Yapay zekâ:** Worker'da sınav adı `osd` → `oesd` (sitedeki kimlik; önce ÖSD yazıları „Sınav B2“ adıyla giderdi), `TEXT_TYPES.meinung`, `LEVEL_NOTES['ÖSD B2 ·']` (Aufgabe 1 baştan sona Sie, „das E-Mail“ ve hitaptan sonra küçük harf doğru; Aufgabe 2 hitap/selam gerekmez; Avusturya kelimeleri doğru; uzunluk/içerik değerlendirilmez). `scripts/ai-deneme.mjs`'e `oesd`; örnek metinler `tests/ai-deneme/oesd-b2-teil1.json` ve `-teil2.json` (2'şer; biri hatasız). Gerçek model denemesi yapılmadı (öğretmen onayı bekliyor).
+- **Konular:** „Rente mit 70?“ kâğıt TestDaF'ta var → yerine öneri „Zeitumstellung abschaffen?“ (sitede yok). Karşılaştırmada ayrıca çakışma: „Probemonat im Fitnessstudio“ ↔ telc B1 Sprachbausteine „Kündigung im Fitnessstudio“, „Ferienwohnung am See“ ↔ Goethe B1 Lesen „Hinweise für die Ferienwohnung“, „Nebenjob“ ↔ telc A2 Lesen „Arbeit und Nebenjobs“ (öğretmene soruldu). Pilotlar: A1 „Sprachreise nach Wien“, A2 „Fitness-Apps: gesund oder gestresst?“ (Variante A).
+- **Test:** `tests/exams/oesd-b2-schreiben.mjs` (notlar, An/Betreff, görüşler görevden önce, dört madde, ortak süre ve seçim notu, 60 kelime uyarısı, metin türü ipucu, 1280/390 açık/koyu taşma); `npm run test:worker` (ÖSD notu testi). Sürümler: app.js v63, writing-task.js v14, writing-task.css v12, examsData.js v33.
+
+## 2026-12-01 · ÖSD B2 Lesen: yeni serbest yazım türü + 20 set (dal `claude/oesd-b2-lesen`, birleştirildi (#161))
 
 **Durum:** Aufgabe başına 5 set (20 set, 200 madde). Pilot set-1'lerin kabul listeleri onaylandı (Aufgabe 3 olduğu gibi; Aufgabe 4: 8'den Geduld/Nachsicht çıktı (dişil, „um Ihr …“ nötr ister), Entgegenkommen eklendi; 3 „gegen“ ve 4 „dem“ kabul edilmiyor, açıklamada bis + Akk. / ab + Dat.; 5'e stark ve teilweise eklendi). Set 2–5'in Aufgabe 3 ve 4 kabul listeleri öğretmen onayında.
 - **Set 2–5 konuları:** A1 Stau am Gipfel (Alpen), Honig vom Dach (Stadtimkerei), Singen ohne Vorsingen (offene Chöre), Mit Pfote im Unterricht (Schulhunde); A2 Neues aus Stadt und Land, Kurz berichtet, Meldungen der Woche, Aus Kultur und Alltag (je 5 Meldungen); A3 Zu Fuß ins Büro, Mit den Händen sprechen (Gebärdensprache), Wie riecht Geschichte? (Duftmuseum), Abends ins Freibad; A4 Tag der offenen Tür (Sprachschule), Neuer Kursbeginn (VHS), Antwort auf eine Beschwerde (Hotel), Neu in der Bibliothek.

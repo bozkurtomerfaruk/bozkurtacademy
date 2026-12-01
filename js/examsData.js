@@ -1354,8 +1354,18 @@ window.BA_EXAMS = {
               }, // Aufgabe 4
             ] },
             { id: 'schreiben', teile: [
-              { title: null, exercises: [] }, // Aufgabe 1
-              { title: null, exercises: [] }, // Aufgabe 2
+              {
+                title: { tr: 'Resmî şikâyet e-postası · ilan ve notlar', de: 'Formelles Beschwerde-E-Mail · Anzeige und Notizen', en: 'Formal complaint e-mail · advert and notes' },
+                exercises: [
+                  { set: 'set-1', title: 'Sprachreise nach Wien' }
+                ]
+              }, // Aufgabe 1
+              {
+                title: { tr: 'Görüş yazısı · görüşler ya da manşetler', de: 'Meinungsäußerung · Äußerungen oder Schlagzeilen', en: 'Opinion text · statements or headlines' },
+                exercises: [
+                  { set: 'set-1', title: 'Fitness-Apps: gesund oder gestresst?' }
+                ]
+              }, // Aufgabe 2
             ] },
             { id: 'sprechen', teile: [
               { title: null, exercises: [] }, // Aufgabe 1

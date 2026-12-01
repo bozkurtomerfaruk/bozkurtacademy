@@ -54,7 +54,7 @@ function checkWriting(set, fail) {
   // essay (telc C1 Hochschule): argumentative text for a seminar paper, no greeting or signature.
   // seminar / summary (TestDaF digital Aufgabe 1 / 2): a post in a seminar discussion on the learning platform; a summary of a
   // reading text and a chart.
-  const REGISTER = { 'email-informal': 'du', sms: 'du', 'email-semiformal': 'Sie', 'email-formal': 'Sie', forum: 'neutral', essay: 'neutral', seminar: 'neutral', summary: 'neutral', grafik: 'neutral' };
+  const REGISTER = { 'email-informal': 'du', sms: 'du', 'email-semiformal': 'Sie', 'email-formal': 'Sie', forum: 'neutral', essay: 'neutral', seminar: 'neutral', summary: 'neutral', grafik: 'neutral', meinung: 'neutral' };
   // grafik (paper TestDaF): describe two charts, then argue (two statements or one opinion) and compare with the home country.
   if (!(set.textType in REGISTER)) fail(`"textType" must be one of ${Object.keys(REGISTER).join(', ')}`);
   else if (set.register !== REGISTER[set.textType]) fail(`"register" must be "${REGISTER[set.textType]}" for textType ${set.textType}`);
@@ -119,8 +119,15 @@ function checkWriting(set, fail) {
   if (set.context !== undefined && !text(set.context)) fail('"context" must be text when present');
   // words.atLeast: "Schreiben Sie mindestens {min} Wörter" is the official minimum; the counter warns below it.
   if (set.words?.atLeast !== undefined && set.words.atLeast !== true) fail('"words.atLeast" must be true when present');
-  // sharedWith "lesen": the shared time covers Lesen and Schreiben together (telc A2: 50 minutes).
-  if (set.sharedWith !== undefined && !(set.sharedWith === 'lesen' && set.sharedMinutes)) fail('"sharedWith" must be "lesen" and needs "sharedMinutes"');
+  // sharedWith "lesen": the shared time covers Lesen and Schreiben together (telc A2: 50 minutes);
+  // "aufgaben" (ÖSD): the shared time covers the exam's Aufgaben ("Aufgabe" instead of "Teil" in the note).
+  if (set.sharedWith !== undefined && !(['lesen', 'aufgaben'].includes(set.sharedWith) && set.sharedMinutes)) fail('"sharedWith" must be "lesen" or "aufgaben" and needs "sharedMinutes"');
+  // ad.notes (ÖSD B2 Aufgabe 1): the candidate's handwritten notes on the advert; the e-mail must answer all of them.
+  if (set.ad?.notes !== undefined && !(Array.isArray(set.ad.notes) && set.ad.notes.length >= 3 && set.ad.notes.every(text))) fail('"ad.notes" must list at least three notes');
+  // emailHead (ÖSD B2 Aufgabe 1): recipient and subject already given on the answer sheet { to, subject }.
+  if (set.emailHead !== undefined && !(text(set.emailHead?.to) && text(set.emailHead?.subject))) fail('"emailHead" needs to and subject');
+  // quotesFirst: the statements or headlines come before the task and its points (ÖSD B2 Aufgabe 2).
+  if (set.quotesFirst !== undefined && !(set.quotesFirst === true && set.quotes?.length)) fail('"quotesFirst" must be true and needs "quotes"');
   // telc A2 / Start Deutsch 2 (Übungstest 1, 2024): Teil 2 a letter to an acquaintance, four keywords of which three are covered
   // (one or two sentences each), greeting and closing, about 40 words; Lesen and Schreiben 50 minutes together.
   if (set.exam === 'telc' && set.level === 'a2') {
@@ -155,6 +162,32 @@ function checkWriting(set, fail) {
     if (!list.some(item => item?.criterion === 'aufbau' && String(item.tr).startsWith('Maddeleri ayrı ayrı sıralama; bağlaçlarla birbirine bağla'))) fail('telc B2 checklist needs "Maddeleri ayrı ayrı sıralama; bağlaçlarla birbirine bağla …"');
     if (!list.some(item => item?.criterion === 'aufgabe' && /2 madde \+ duruma uygun kendi/.test(item.tr || ''))) fail('telc B2 checklist needs the item about the two ways (3 madde ya da 2 madde + kendi konu)');
     if (!list.some(item => item?.criterion === 'aufbau' && /Kohärenz/.test(item.tr || '')) || !(set.redemittel || []).some(g => /Kohärenz/.test(g?.group || ''))) fail('telc B2 needs a Kohärenz checklist item and Redemittel group');
+  }
+  // ÖSD Zertifikat B2 (Modellsatz 2026/08, Folder 06-2025, Auswertungsbogen Vers. 3.0): Schreiben 90 minutes for both Aufgaben
+  // (site: 45 + 45 with the shared-time note). Aufgabe 1: formal complaint e-mail reacting to an advert with the candidate's notes,
+  // ~120 words. Aufgabe 2: opinion on three statements (A) or three headlines (B), one of the two chosen, four points, ~120 words,
+  // under half the word count = n. b. Criteria: Aufgabe (A), Angemessenheit (K), Textaufbau (T), Lexik (L), Formale Richtigkeit (F).
+  if (set.exam === 'oesd' && set.level === 'b2') {
+    const O = { 1: { textType: 'email-formal' }, 2: { textType: 'meinung' } }[set.teil];
+    if (!O) fail('ÖSD B2 Schreiben has Aufgabe 1 and 2 only');
+    else {
+      if (set.textType !== O.textType) fail(`ÖSD B2 Aufgabe ${set.teil} needs textType "${O.textType}"`);
+      if (set.minutes !== 45 || set.sharedMinutes !== 90 || set.sharedWith !== 'aufgaben') fail('ÖSD B2 needs minutes 45, sharedMinutes 90 and sharedWith "aufgaben"');
+      if (set.words?.target !== 120 || set.words?.min !== 100 || set.words?.max !== 150) fail('ÖSD B2 needs words 100–150 (target 120)');
+      if (!/circa 120 Wörter/.test(set.instructions || '')) fail('ÖSD B2 instructions need "circa 120 Wörter"');
+      if (set.teil === 1) {
+        if (!(set.ad?.notes?.length >= 3) || !set.emailHead) fail('ÖSD B2 Aufgabe 1 needs an advert with notes ("ad.notes") and "emailHead"');
+        if (!/auf alle Ihre Notizen/.test(set.task || '')) fail('ÖSD B2 Aufgabe 1 task must ask to answer all notes ("auf alle Ihre Notizen")');
+        if (!/nicht wortwörtlich/.test(set.instructions || '')) fail('ÖSD B2 Aufgabe 1 instructions need "nicht wortwörtlich"');
+      } else {
+        if (set.points?.length !== 4 || set.quotes?.length !== 3 || set.quotesFirst !== true || set.examChoice !== true) fail('ÖSD B2 Aufgabe 2 needs four points, three quotes ("quotesFirst") and "examChoice"');
+        if (set.words?.zeroBelow !== 60) fail('ÖSD B2 Aufgabe 2 needs "zeroBelow": 60 (under half the word count = n. b.)');
+      }
+      const list = Array.isArray(set.checklist) ? set.checklist : [];
+      for (const [criterion, start] of [['aufgabe', 'Aufgabe (A): '], ['aufbau', 'Angemessenheit (K): '], ['aufbau', 'Textaufbau (T): '], ['sprache', 'Lexik (L): '], ['sprache', 'Formale Richtigkeit (F): ']]) {
+        if (!list.some(item => item?.criterion === criterion && String(item.tr || '').startsWith(start))) fail(`ÖSD B2 checklist needs a ${criterion} item "${start}…"`);
+      }
+    }
   }
   // anyOrder: in the exam the candidate may start with either task (Goethe B2); the page says so.
   if (set.anyOrder !== undefined && set.anyOrder !== true) fail('"anyOrder" must be true when present');

@@ -15,7 +15,7 @@
   const fill = (key, values) => t(key).replace(/\{(\w+)\}/g, (_, name) => values[name] ?? '');
   const lang = () => window.BA?.lang || 'tr';
   const esc = value => window.baHtml.escapeHtml(value);
-  // html-safe-names: status navActions() points pick groups notes head postHtml(set.post) mailHtml(set.mail) adHtml(set.ad) quotesHtml(set.quotes) context head legend source rows bars grid xLabels lines marks ends
+  // html-safe-names: status navActions() points pick groups notes head postHtml(set.post) mailHtml(set.mail) adHtml(set.ad) emailHeadHtml(set.emailHead) quotesHtml(set.quotes) context head legend source rows bars grid xLabels lines marks ends
   const MAX_CHARS = 4000; // firestore.rules ile aynı sınır
 
   // Harf ve rakam dizileri; "-" ya da "'" ile birleşenler tek kelime (B1-Prüfung). scripts/check-exams.mjs aynı kuralı kullanır.
@@ -83,13 +83,23 @@
   }
 
   // İlan (telc B2): başlık, metin, iletişim; öğrenci ilana göre bilgi ister ya da şikâyet eder.
+  // notes (ÖSD B2 Aufgabe 1): the candidate's handwritten notes on the advert; the e-mail answers all of them.
+  // The label stays German, as on the exam paper.
   function adHtml(ad) {
     if (!ad) return '';
+    const notes = ad.notes?.length ? `<div class="wt-ad-notes"><p class="wt-ad-notes-title">Ihre Notizen:</p><ul>${ad.notes.map(note => `<li>${esc(note)}</li>`).join('')}</ul></div>` : '';
     return `<figure class="wt-post wt-ad">
       <p class="wt-ad-title">${esc(ad.title)}</p>
       <blockquote><p>${esc(ad.text)}</p></blockquote>
       ${ad.contact ? `<figcaption>${esc(ad.contact)}</figcaption>` : ''}
+      ${notes}
     </figure>`;
+  }
+
+  // emailHead (ÖSD B2 Aufgabe 1): recipient and subject as printed on the answer sheet.
+  function emailHeadHtml(head) {
+    if (!head) return '';
+    return `<p class="wt-email-head"><span>An: ${esc(head.to)}</span><span>Betreff: ${esc(head.subject)}</span></p>`;
   }
 
   // Alıntılar (telc C1 Hochschule): görüşe yön veren iki Zitat; kullanmak zorunlu değil, başka yönler de yazılabilir.
@@ -192,13 +202,13 @@
     const charts = set.charts || (set.chart ? [set.chart] : []);
     return `<div class="wt-task" lang="de">
       <p>${esc(set.situation)}</p>
-      ${postHtml(set.post)}${mailHtml(set.mail)}${adHtml(set.ad)}
+      ${postHtml(set.post)}${mailHtml(set.mail)}${adHtml(set.ad)}${set.quotesFirst ? quotesHtml(set.quotes) : ''}
       ${context}<p><strong>${esc(set.task)}</strong></p>
-      ${points}${set.quotesLead ? `<p>${esc(set.quotesLead)}</p>` : ''}${quotesHtml(set.quotes)}
+      ${points}${set.quotesFirst ? '' : `${set.quotesLead ? `<p>${esc(set.quotesLead)}</p>` : ''}${quotesHtml(set.quotes)}`}${emailHeadHtml(set.emailHead)}
       ${set.instructions ? `<p class="wt-instructions">${esc(set.instructions)}</p>` : ''}
       ${timingHtml(set.timing)}
       ${set.reading || charts.length ? `<div class="wt-material">${readingHtml(set.reading)}${charts.map(chartHtml).join('')}</div>` : ''}
-    </div>${pick}${set.examChoice ? `<p class="wt-muted wt-choice" data-wt-choice>${esc(t(set.examChoice === 'thema' ? 'wtExamChoiceThema' : 'wtExamChoice'))}</p>` : ''}${set.sharedMinutes ? `<p class="wt-muted wt-choice" data-wt-shared>${esc(fill(set.sharedWith === 'lesen' ? 'wtSharedLesen' : 'wtSharedMinutes', { n: set.sharedMinutes }))}${set.anyOrder ? ` ${esc(t('wtAnyOrder'))}` : ''}</p>` : ''}`;
+    </div>${pick}${set.examChoice ? `<p class="wt-muted wt-choice" data-wt-choice>${esc(t(set.examChoice === 'thema' ? 'wtExamChoiceThema' : 'wtExamChoice'))}</p>` : ''}${set.sharedMinutes ? `<p class="wt-muted wt-choice" data-wt-shared>${esc(fill(set.sharedWith === 'lesen' ? 'wtSharedLesen' : set.sharedWith === 'aufgaben' ? 'wtSharedAufgaben' : 'wtSharedMinutes', { n: set.sharedMinutes }))}${set.anyOrder ? ` ${esc(t('wtAnyOrder'))}` : ''}</p>` : ''}`;
   }
 
   // Metin alanındaki ipucu, metin türüne göre (data: textType).
@@ -206,7 +216,8 @@
     'email-informal': 'Liebe …, / Lieber …,', sms: 'Hallo …,',
     'email-semiformal': 'Liebe Frau …, / Sehr geehrter Herr …,', 'email-formal': 'Sehr geehrte Damen und Herren,',
     forum: 'Ich finde, …', essay: 'Einleitung … / Hauptteil … / Schluss …',
-    seminar: 'Zu der Frage, ob …', summary: 'Der Text und die Grafik zeigen, …', grafik: 'Die erste Grafik zeigt, …'
+    seminar: 'Zu der Frage, ob …', summary: 'Der Text und die Grafik zeigen, …', grafik: 'Die erste Grafik zeigt, …',
+    meinung: 'Ich halte … für …'
   };
 
   function checklistHtml(set, state) {

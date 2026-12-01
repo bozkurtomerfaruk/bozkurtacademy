@@ -1,0 +1,50 @@
+{
+  "about": "Yapay zekâ denemesi (ÖSD Zertifikat B2 Aufgabe 1: ilan ve notlara göre kuruma resmî şikâyet e-postası, yaklaşık 120 kelime). errors: bulunması gereken hatalı yer (wrong) ve düzeltmede geçmesi gereken parça (fix; liste ise biri yeter); clean: doğru olan, işaretlenmemesi gereken yerler. oesdb2-1b hatasız; hiçbir şey işaretlenmemeli. Çalıştırma: scripts/ai-deneme.mjs.",
+  "exam": "oesd",
+  "level": "b2",
+  "teil": 1,
+  "texts": [
+    {
+      "id": "oesdb2-1a",
+      "set": "set-1",
+      "note": "weil + fiil sonda, mit + Dativ, entsprechen + Dativ; hitaptan sonra küçük harf doğru",
+      "text": "Sehr geehrte Damen und Herren,\n\nim August habe ich an Ihrer Sprachreise nach Wien teilgenommen. Leider bin ich sehr enttäuscht, weil vieles war anders als in Ihrer Anzeige.\n\nSie versprechen kleine Gruppen mit höchstens acht Personen, aber in meinem Kurs saßen 15 Teilnehmende. Außerdem hatten wir drei verschiedene Lehrer, deshalb konnten wir kaum etwas lernen.\n\nMeine Gastfamilie wohnte sehr weit weg. Ich musste jeden Tag eine Stunde mit dem Bus und die U-Bahn fahren. Auch das Freizeitprogramm entsprach nicht meine Erwartungen, denn es gab nur drei Ausflüge und das Museum musste ich selbst bezahlen.\n\nIch bitte Sie deshalb, mir einen Teil des Preises zurückzuerstatten.\n\nMit freundlichen Grüßen\nAyşe Demir",
+      "errors": [
+        {
+          "wrong": "weil vieles war anders als in Ihrer Anzeige",
+          "fix": [
+            "anders war",
+            "weil vieles anders als in Ihrer Anzeige war"
+          ]
+        },
+        {
+          "wrong": "mit dem Bus und die U-Bahn",
+          "fix": [
+            "der U-Bahn"
+          ]
+        },
+        {
+          "wrong": "entsprach nicht meine Erwartungen",
+          "fix": [
+            "meinen Erwartungen"
+          ]
+        }
+      ],
+      "clean": [
+        "im August habe ich an Ihrer Sprachreise nach Wien teilgenommen",
+        "deshalb konnten wir kaum etwas lernen"
+      ]
+    },
+    {
+      "id": "oesdb2-1b",
+      "set": "set-1",
+      "note": "Hatasız; Konjunktiv II rica, sodass, Hinzu kommt, dass",
+      "text": "Sehr geehrte Damen und Herren,\n\nvom 4. bis 18. August habe ich an Ihrer Sprachreise nach Wien teilgenommen. Leider muss ich mich über mehrere Punkte beschweren.\n\nObwohl Sie in Ihrer Anzeige Gruppen mit höchstens acht Personen versprechen, waren in meiner Gruppe 15 Leute. Außerdem wechselte die Lehrkraft dreimal, sodass wir kaum Fortschritte machten.\n\nHinzu kommt, dass meine Gastfamilie eine Stunde von der Schule entfernt wohnte. Auch das Freizeitprogramm war enttäuschend, weil es statt täglicher Aktivitäten nur drei Ausflüge gab. Den Eintritt ins Museum musste ich sogar selbst bezahlen.\n\nIch würde Sie daher bitten, mir einen Teil der Kosten zu erstatten.\n\nMit freundlichen Grüßen\nMarko Petrović",
+      "errors": [],
+      "clean": [
+        "Obwohl Sie in Ihrer Anzeige Gruppen mit höchstens acht Personen versprechen",
+        "Ich würde Sie daher bitten, mir einen Teil der Kosten zu erstatten"
+      ]
+    }
+  ]
+}

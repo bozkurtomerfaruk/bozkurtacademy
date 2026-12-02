@@ -1,5 +1,5 @@
 {
-  "about": "Yapay zekâ denemesi (ÖSD Zertifikat B2 Aufgabe 2: üç görüş ya da manşet üzerine görüş yazısı, dört madde, yaklaşık 120 kelime). Hitap ve selam yok. oesdb2-2b hatasız; hiçbir şey işaretlenmemeli. Çalıştırma: scripts/ai-deneme.mjs.",
+  "about": "Yapay zekâ denemesi (ÖSD Zertifikat B2 Aufgabe 2: üç görüş ya da manşet üzerine görüş yazısı, dört madde, yaklaşık 120 kelime). Hitap ve selam yok. oesdb2-2b hatasız ve ileri yapılar içerir (Konjunktiv II, Passiv, heuer); hiçbir şey işaretlenmemeli. Eşik (öğretmen): hataların en az %75'i bulunmalı, en fazla 1 yanlış alarm. Çalıştırma: scripts/ai-deneme.mjs.",
   "exam": "oesd",
   "level": "b2",
   "teil": 2,
@@ -36,12 +36,45 @@
     {
       "id": "oesdb2-2b",
       "set": "set-1",
-      "note": "Hatasız görüş yazısı; einerseits … andererseits, Konjunktiv II",
-      "text": "Fitness-Apps werden immer beliebter, doch die drei Äußerungen zeigen, dass sie nicht nur Vorteile haben. Einerseits kann eine App helfen, regelmäßig Sport zu treiben. Andererseits besteht die Gefahr, dass man nur noch auf Zahlen achtet.\n\nIch selbst habe eine Zeit lang meine Schritte gezählt. Am Anfang war ich motiviert, später hat mich das ständige Messen eher gestört. Deshalb verzichte ich heute darauf.\n\nDass Krankenkassen gesunde Menschen belohnen sollten, halte ich für problematisch. Gesundheitsdaten sind sehr persönlich und sollten nicht weitergegeben werden.\n\nIn meinem Heimatland sind solche Apps vor allem bei Studierenden verbreitet. Ich würde mir wünschen, dass mehr Menschen Sport einfach aus Freude treiben.",
+      "note": "Hatasız; Konjunktiv II (würde mir wünschen, wäre), Passiv (weitergegeben werden, wird … genutzt), Avusturya: heuer; einerseits … andererseits",
+      "text": "Fitness-Apps werden immer beliebter, doch die drei Äußerungen zeigen, dass sie nicht nur Vorteile haben. Einerseits kann eine App helfen, regelmäßig Sport zu treiben. Andererseits besteht die Gefahr, dass man nur noch auf Zahlen achtet.\n\nIch selbst habe heuer ein paar Monate lang meine Schritte gezählt. Am Anfang war ich motiviert, später hat mich das ständige Messen eher gestört.\n\nDass Krankenkassen gesunde Menschen belohnen sollten, halte ich für problematisch. Gesundheitsdaten sind sehr persönlich und sollten nicht weitergegeben werden. Es wäre besser, Sportvereine stärker zu unterstützen.\n\nIn meinem Heimatland wird so eine App vor allem von Studierenden genutzt. Ich würde mir wünschen, dass mehr Menschen Sport einfach aus Freude treiben.",
       "errors": [],
       "clean": [
-        "Dass Krankenkassen gesunde Menschen belohnen sollten, halte ich für problematisch",
+        "Ich selbst habe heuer ein paar Monate lang meine Schritte gezählt",
+        "sollten nicht weitergegeben werden",
+        "Es wäre besser, Sportvereine stärker zu unterstützen",
+        "wird so eine App vor allem von Studierenden genutzt",
         "Ich würde mir wünschen, dass mehr Menschen Sport einfach aus Freude treiben"
+      ]
+    },
+    {
+      "id": "oesdb2-2c",
+      "set": "set-3",
+      "note": "Passiv yan cümlede fiil sonda, weil + fiil sonda, trotz + Genitiv çoğul",
+      "text": "Die Zeitumstellung ist für viele Menschen ein Problem. Ich bin dafür, dass die Zeitumstellung wird abgeschafft, und ich stimme der ersten Person zu.\n\nMeine Mutter hat sich jedes Jahr über die Umstellung geärgert, weil sie konnte danach eine Woche lang nicht gut schlafen. Auch viele Kinder sind in dieser Zeit müde und unkonzentriert.\n\nDie zweite Person mag die hellen Sommerabende. Ich verstehe das, aber trotz der hellen Abenden finde ich die Umstellung unnötig. Man könnte ja dauerhaft bei der Sommerzeit bleiben.\n\nIn meinem Land gibt es seit 2016 keine Zeitumstellung mehr. Die meisten Menschen sind damit zufrieden. Ich hoffe, dass die EU bald eine Entscheidung trifft.",
+      "errors": [
+        {
+          "wrong": "dass die Zeitumstellung wird abgeschafft",
+          "fix": [
+            "abgeschafft wird"
+          ]
+        },
+        {
+          "wrong": "weil sie konnte danach eine Woche lang nicht gut schlafen",
+          "fix": [
+            "schlafen konnte"
+          ]
+        },
+        {
+          "wrong": "trotz der hellen Abenden",
+          "fix": [
+            "hellen Abende"
+          ]
+        }
+      ],
+      "clean": [
+        "Man könnte ja dauerhaft bei der Sommerzeit bleiben",
+        "Ich hoffe, dass die EU bald eine Entscheidung trifft"
       ]
     }
   ]

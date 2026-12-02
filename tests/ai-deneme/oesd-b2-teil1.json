@@ -1,5 +1,5 @@
 {
-  "about": "Yapay zekâ denemesi (ÖSD Zertifikat B2 Aufgabe 1: ilan ve notlara göre kuruma resmî şikâyet e-postası, yaklaşık 120 kelime). errors: bulunması gereken hatalı yer (wrong) ve düzeltmede geçmesi gereken parça (fix; liste ise biri yeter); clean: doğru olan, işaretlenmemesi gereken yerler. oesdb2-1b hatasız; hiçbir şey işaretlenmemeli. Çalıştırma: scripts/ai-deneme.mjs.",
+  "about": "Yapay zekâ denemesi (ÖSD Zertifikat B2 Aufgabe 1: ilan ve notlara göre kuruma resmî şikâyet e-postası, yaklaşık 120 kelime). errors: bulunması gereken hatalı yer (wrong) ve düzeltmede geçmesi gereken parça (fix; liste ise biri yeter); clean: doğru olan, işaretlenmemesi gereken yerler. oesdb2-1b hatasız ve ileri yapılar içerir (Konjunktiv II, Passiv, Avusturya: das E-Mail, Jänner, heuer); hiçbir şey işaretlenmemeli. Eşik (öğretmen): hataların en az %75'i bulunmalı, en fazla 1 yanlış alarm. Çalıştırma: scripts/ai-deneme.mjs.",
   "exam": "oesd",
   "level": "b2",
   "teil": 1,
@@ -38,12 +38,46 @@
     {
       "id": "oesdb2-1b",
       "set": "set-1",
-      "note": "Hatasız; Konjunktiv II rica, sodass, Hinzu kommt, dass",
-      "text": "Sehr geehrte Damen und Herren,\n\nvom 4. bis 18. August habe ich an Ihrer Sprachreise nach Wien teilgenommen. Leider muss ich mich über mehrere Punkte beschweren.\n\nObwohl Sie in Ihrer Anzeige Gruppen mit höchstens acht Personen versprechen, waren in meiner Gruppe 15 Leute. Außerdem wechselte die Lehrkraft dreimal, sodass wir kaum Fortschritte machten.\n\nHinzu kommt, dass meine Gastfamilie eine Stunde von der Schule entfernt wohnte. Auch das Freizeitprogramm war enttäuschend, weil es statt täglicher Aktivitäten nur drei Ausflüge gab. Den Eintritt ins Museum musste ich sogar selbst bezahlen.\n\nIch würde Sie daher bitten, mir einen Teil der Kosten zu erstatten.\n\nMit freundlichen Grüßen\nMarko Petrović",
+      "note": "Hatasız; Konjunktiv II (hätte … erwartet, würde … bitten), Passiv (wurde versprochen, wurden … ersetzt), Avusturya: das E-Mail, Jänner, heuer; hitaptan sonra küçük harf",
+      "text": "Sehr geehrte Damen und Herren,\n\nmit diesem E-Mail möchte ich mich über Ihre Sprachreise nach Wien beschweren, an der ich heuer im August teilgenommen habe.\n\nIn Ihrer Anzeige wurden Gruppen mit höchstens acht Personen versprochen, in meiner Gruppe waren jedoch 15 Leute. Außerdem wurde unsere Lehrerin zweimal ersetzt, sodass wir kaum Fortschritte machten. Von einer Sprachschule mit Ihrem Ruf hätte ich mehr Professionalität erwartet.\n\nHinzu kommt, dass meine Gastfamilie eine Stunde von der Schule entfernt wohnte. Den Eintritt ins Museum musste ich sogar selbst bezahlen, obwohl das Programm laut Anzeige inklusive war.\n\nIch würde Sie daher bitten, mir bis Ende Jänner einen Teil der Kosten zu erstatten.\n\nMit freundlichen Grüßen\nMarko Petrović",
       "errors": [],
       "clean": [
-        "Obwohl Sie in Ihrer Anzeige Gruppen mit höchstens acht Personen versprechen",
-        "Ich würde Sie daher bitten, mir einen Teil der Kosten zu erstatten"
+        "mit diesem E-Mail möchte ich mich über Ihre Sprachreise nach Wien beschweren",
+        "an der ich heuer im August teilgenommen habe",
+        "In Ihrer Anzeige wurden Gruppen mit höchstens acht Personen versprochen",
+        "hätte ich mehr Professionalität erwartet",
+        "Ich würde Sie daher bitten, mir bis Ende Jänner einen Teil der Kosten zu erstatten"
+      ]
+    },
+    {
+      "id": "oesdb2-1c",
+      "set": "set-3",
+      "note": "mit + Dativ (Ihrem Service), obwohl + fiil sonda, Akkusativ (meinen Vertrag); Avusturya kelimesi Jänner doğru",
+      "text": "Sehr geehrte Damen und Herren,\n\nseit Jänner bin ich Kundin von NetzPlus, aber ich bin mit Ihren Service überhaupt nicht zufrieden.\n\nIn Ihrer Anzeige versprechen Sie 150 Mbit/s, ich habe aber meistens nur 20 Mbit/s. Da ich im Homeoffice arbeite, ist das ein großes Problem für mich. Außerdem kam der Techniker erst nach drei Wochen, obwohl Sie eine Installation innerhalb von fünf Tagen versprechen.\n\nIhr Kundenservice ist auch nicht rund um die Uhr erreichbar. Ich habe niemanden erreicht, obwohl ich habe mehrmals angerufen. Als ich kündigen wollte, sagte man mir, dass es eine Mindestlaufzeit von zwölf Monaten gibt.\n\nDeshalb bitte ich Sie, mein Vertrag zum Monatsende ohne Kosten zu kündigen.\n\nMit freundlichen Grüßen\nSara Hoxha",
+      "errors": [
+        {
+          "wrong": "mit Ihren Service",
+          "fix": [
+            "Ihrem Service"
+          ]
+        },
+        {
+          "wrong": "obwohl ich habe mehrmals angerufen",
+          "fix": [
+            "mehrmals angerufen habe",
+            "obwohl ich mehrmals angerufen habe"
+          ]
+        },
+        {
+          "wrong": "mein Vertrag zum Monatsende",
+          "fix": [
+            "meinen Vertrag"
+          ]
+        }
+      ],
+      "clean": [
+        "seit Jänner bin ich Kundin von NetzPlus",
+        "Da ich im Homeoffice arbeite, ist das ein großes Problem für mich"
       ]
     }
   ]

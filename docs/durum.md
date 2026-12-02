@@ -2,9 +2,11 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
-## 2026-12-01 · ÖSD B2 Schreiben: pilot (dal `claude/oesd-b2-schreiben`, PR açık, birleştirilmedi)
+## 2026-12-01 · ÖSD B2 Schreiben: 10 set (dal `claude/oesd-b2-schreiben`, PR #163 açık, birleştirilmedi)
 
-**Pilot:** her Aufgabe için 1 set; örnek cevaplar ve ilan notları öğretmen onayında, sonra Aufgabe başına 4 set daha.
+**Durum:** Aufgabe başına 5 set (10 set). Pilotlar onaylı; Fitness-Apps örnek cevabında iki öğretmen düzeltmesi („dass Krankenkassen Menschen für ihre App-Daten belohnen“, „Inzwischen geht sie wieder ohne Handy spazieren.“). Konu değişiklikleri onaylı: Zeitumstellung abschaffen? (Rente mit 70 yerine), Wochenend-Kochkurs, Sommercamp für Kinder, Selbstbedienungskassen im Supermarkt.
+- **Set 2–5:** Aufgabe 1 Umzug mit Hindernissen (Graz), Schnelles Internet?, Kochen wie in der Toskana (Salzburg), Sommercamp am See (Wörthersee); örnek cevaplarda talepler farklı: kısmi iade, montaj iadesi + hasar, masrafsız fesih, ücretsiz yeni tarih, açıklama + kısmi iade. Aufgabe 2 Liebe per App (B), Zeitumstellung abschaffen? (A), Kultur gratis im Netz? (B), Kassieren ohne Kassierer (A); sonuçlar dağıtıldı: kısmen (Fitness), lehte (Dating, Zeitumstellung), aleyhte (Kultur gratis, SB-Kassen). Örnek cevaplar 115–134 kelime.
+- **Yapay zekâ denemesi:** henüz yapılmadı; öğretmene sorulacak.
 
 - **Format (onaylı):** Folder ZB2 06-2025 „ein formelles Beschwerde-E-Mail mit Vorgaben und eine schriftliche Meinungsäußerung zu einem ausgewählten Thema“; 90 dk (sitede 45 + 45, ortak süre notu); Aufgabe 1 ilan + adayın notları → kuruma şikâyet e-postası, ~120 kelime; Aufgabe 2 üç görüş (A) ya da üç manşet (B), biri seçilir, dört resmî madde, ~120 kelime, yarısından kısa = n. b.; sitede 100–150 kelime. Ölçütler (Vers. 3.0): Aufgabe 0/−1/−2/−3/n. b., Angemessenheit 3 (A1) / 2 (A2), Textaufbau 2 / 3, Lexik 5, Formale Richtigkeit 5 = 15; kontrol listesi bu beş ölçütle.
 - **Yeni alanlar (`docs/sinav-setleri.md`):** `ad.notes` („Ihre Notizen:“ kutusu), `emailHead` (An / Betreff), `quotesFirst`, `sharedWith: "aufgaben"`, metin türü `meinung`.

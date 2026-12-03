@@ -1,0 +1,153 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 3,
+  "set": "set-4",
+  "title": "Warum ist der Himmel blau?",
+  "minutes": 20,
+  "instructions": "Lesen Sie den folgenden Text und fügen Sie die Abschnitte A – G an der richtigen Stelle (1 – 5) in den Text ein. Achtung: Zwei Abschnitte passen nicht in den Text!",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Warum ist der Himmel blau?",
+          "byline": "Was Kinderfragen über das Lernen verraten · [aus einem Schweizer Familienmagazin]",
+          "paragraphs": [
+            "Eltern kleiner Kinder kennen das: Kaum ist eine Frage beantwortet, folgt schon die nächste. Was manchen Erwachsenen irgendwann auf die Nerven geht, ist aus Sicht der Entwicklungspsychologie ein faszinierendes Phänomen.",
+            "{{1}}",
+            "Lange nahm man an, dass Kinder solche Fragen vor allem stellen, um Aufmerksamkeit zu bekommen. Neuere Untersuchungen widersprechen dieser Annahme jedoch deutlich.",
+            "{{2}}",
+            "Kinder sind also echte kleine Forscher. Allerdings verändert sich die Art ihrer Fragen mit dem Alter.",
+            "{{3}}",
+            "Für Eltern bedeutet das nicht, dass sie auf jede Frage eine perfekte Antwort parat haben müssen.",
+            "{{4}}",
+            "Bedenklich wird es nach Ansicht von Fachleuten eher, wenn das Fragen im Laufe der Schulzeit nachlässt.",
+            "{{5}}",
+            "Vielleicht sollten Erwachsene von Kindern also vor allem eines lernen: dass eine gute Frage oft mehr wert ist als eine schnelle Antwort."
+          ]
+        },
+        {
+          "id": "abschnitt-a",
+          "label": "A",
+          "paragraphs": [
+            "Tatsächlich stellen Kinder im Unterricht deutlich weniger Fragen als zu Hause. Kritiker sehen einen Grund darin, dass Schulen vor allem richtige Antworten belohnen und weniger gute Fragen. Wer etwas nachfragt, riskiert zudem, vor der Klasse als ahnungslos dazustehen."
+          ]
+        },
+        {
+          "id": "abschnitt-b",
+          "label": "B",
+          "paragraphs": [
+            "Kinderärzte empfehlen, Kleinkinder möglichst wenig Zeit vor Bildschirmen verbringen zu lassen, da Tablets und Fernsehen das Gespräch mit Erwachsenen nicht ersetzen können. Sie raten stattdessen zu gemeinsamen Bilderbüchern, Spielen und Gesprächen im Alltag, etwa beim Kochen oder Einkaufen."
+          ]
+        },
+        {
+          "id": "abschnitt-c",
+          "label": "C",
+          "paragraphs": [
+            "Erhalten Kinder eine echte Erklärung, geben sie sich meist zufrieden oder stellen eine weiterführende Frage. Bekommen sie dagegen eine ausweichende Antwort, wiederholen sie ihre Frage oder formulieren sie um – ein deutliches Zeichen dafür, dass es ihnen um die Information geht."
+          ]
+        },
+        {
+          "id": "abschnitt-d",
+          "label": "D",
+          "paragraphs": [
+            "Als Forschende Gespräche von Kindern zwischen zwei und fünf Jahren mit ihren Eltern aufzeichneten, zählten sie im Durchschnitt mehr als siebzig Fragen pro Stunde. Nicht wenige Kinder kamen sogar auf deutlich höhere Werte."
+          ]
+        },
+        {
+          "id": "abschnitt-e",
+          "label": "E",
+          "paragraphs": [
+            "Ähnliches gilt für den Spracherwerb: Je früher Kinder mit einer zweiten Sprache in Berührung kommen, desto leichter fällt ihnen in der Regel die Aussprache. Kinder, die schon im Kindergarten regelmäßig zwei Sprachen hören, sprechen später oft beide ohne erkennbaren Akzent."
+          ]
+        },
+        {
+          "id": "abschnitt-f",
+          "label": "F",
+          "paragraphs": [
+            "Zunächst überwiegen Fragen nach Namen und Orten: „Was ist das?“ oder „Wo ist der Ball?“. Etwa ab dem dritten Lebensjahr kommen immer häufiger Fragen nach Gründen und Zusammenhängen hinzu – das berühmte „Warum?“, das manche Eltern an den Rand der Verzweiflung bringt."
+          ]
+        },
+        {
+          "id": "abschnitt-g",
+          "label": "G",
+          "paragraphs": [
+            "Im Gegenteil: Ein ehrliches „Das weiß ich nicht – lass es uns gemeinsam herausfinden“ kann sogar besonders wertvoll sein. Kinder lernen dabei, dass auch Erwachsene nicht alles wissen und dass man Wissen aktiv suchen kann."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Lücke 1",
+          "answer": "D",
+          "evidence": [
+            {
+              "text": "abschnitt-d",
+              "quote": "zählten sie im Durchschnitt mehr als siebzig Fragen pro Stunde"
+            }
+          ],
+          "explanation": "Önceki cümle soru sormayı „ein faszinierendes Phänomen“ olarak tanıtıyor; D bunu sayılarla gösteriyor (saatte yetmişten fazla soru). Fazla olan B (ekran süresi tavsiyesi metnin akışına bağlanmıyor) ve E (ikinci dil edinimi; „Ähnliches gilt“ hiçbir benzer duruma dönmüyor)."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Lücke 2",
+          "answer": "C",
+          "evidence": [
+            {
+              "text": "abschnitt-c",
+              "quote": "Bekommen sie dagegen eine ausweichende Antwort, wiederholen sie ihre Frage"
+            }
+          ],
+          "explanation": "Önceki cümle yeni araştırmaların „dikkat çekmek için soruyorlar“ varsayımını çürüttüğünü söylüyor; C kanıtı veriyor: Kaçamak cevapta çocuklar soruyu tekrarlıyor, yani bilgi istiyorlar. Fazla olan B (ekran süresi tavsiyesi metnin akışına bağlanmıyor) ve E (ikinci dil edinimi; „Ähnliches gilt“ hiçbir benzer duruma dönmüyor)."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Lücke 3",
+          "answer": "F",
+          "evidence": [
+            {
+              "text": "abschnitt-f",
+              "quote": "Etwa ab dem dritten Lebensjahr kommen immer häufiger Fragen nach Gründen"
+            }
+          ],
+          "explanation": "„Allerdings verändert sich die Art ihrer Fragen mit dem Alter.“ cümlesinden sonra F soruların yaşla nasıl değiştiğini anlatıyor (önce „Was/Wo“, sonra „Warum“). Fazla olan B (ekran süresi tavsiyesi metnin akışına bağlanmıyor) ve E (ikinci dil edinimi; „Ähnliches gilt“ hiçbir benzer duruma dönmüyor)."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Lücke 4",
+          "answer": "G",
+          "evidence": [
+            {
+              "text": "abschnitt-g",
+              "quote": "Im Gegenteil: Ein ehrliches „Das weiß ich nicht"
+            }
+          ],
+          "explanation": "Önceki cümle ebeveynlerin her soruya mükemmel bir cevap vermek zorunda olmadığını söylüyor; G „Im Gegenteil“ ile devam ediyor: „Bilmiyorum, birlikte öğrenelim“ demek bile değerli. Fazla olan B (ekran süresi tavsiyesi metnin akışına bağlanmıyor) ve E (ikinci dil edinimi; „Ähnliches gilt“ hiçbir benzer duruma dönmüyor)."
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Lücke 5",
+          "answer": "A",
+          "evidence": [
+            {
+              "text": "abschnitt-a",
+              "quote": "Tatsächlich stellen Kinder im Unterricht deutlich weniger Fragen"
+            }
+          ],
+          "explanation": "Önceki cümle okul yıllarında soru sormanın azalmasını endişe verici buluyor; A bunun nedenini açıklıyor: Okullar iyi soruları değil doğru cevapları ödüllendiriyor. Fazla olan B (ekran süresi tavsiyesi metnin akışına bağlanmıyor) ve E (ikinci dil edinimi; „Ähnliches gilt“ hiçbir benzer duruma dönmüyor)."
+        }
+      ]
+    }
+  ]
+}

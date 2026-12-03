@@ -1,0 +1,153 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 3,
+  "set": "set-2",
+  "title": "Der Mythos vom Lügendetektor im Kopf",
+  "minutes": 20,
+  "instructions": "Lesen Sie den folgenden Text und fügen Sie die Abschnitte A – G an der richtigen Stelle (1 – 5) in den Text ein. Achtung: Zwei Abschnitte passen nicht in den Text!",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Der Mythos vom Lügendetektor im Kopf",
+          "byline": "Warum wir Lügen so schlecht erkennen · [aus einem deutschen Wissenschaftsmagazin]",
+          "paragraphs": [
+            "Kaum eine Fähigkeit würden sich viele Menschen so sehnlich wünschen wie die, Lügen zuverlässig zu erkennen. Ratgeber versprechen seit Jahrzehnten, dass sich Unehrlichkeit an bestimmten Signalen ablesen lasse. Die Forschung zeichnet allerdings ein ernüchterndes Bild.",
+            "{{1}}",
+            "Selbst Polizistinnen, Richter und Zollbeamte schneiden dabei kaum besser ab als Laien – obwohl sie oft fest davon überzeugt sind, Lügner zu durchschauen.",
+            "{{2}}",
+            "Woran liegt es also, dass wir uns so oft täuschen lassen? Ein Grund ist, dass wir im Alltag grundsätzlich davon ausgehen, dass unser Gegenüber die Wahrheit sagt.",
+            "{{3}}",
+            "Inzwischen verfolgt die Forschung deshalb einen anderen Ansatz. Statt auf die Körpersprache zu achten, konzentriert sie sich auf den Inhalt dessen, was gesagt wird.",
+            "{{4}}",
+            "Doch auch diese Methoden haben ihre Grenzen.",
+            "{{5}}",
+            "Wer also glaubt, Lügner auf den ersten Blick zu entlarven, sollte vor allem eines lernen: Bescheidenheit."
+          ]
+        },
+        {
+          "id": "abschnitt-a",
+          "label": "A",
+          "paragraphs": [
+            "Wer die Wahrheit sagt, erzählt in der Regel detaillierter und nennt mehr Angaben, die sich überprüfen lassen. Lügen erfordert dagegen viel geistige Anstrengung. Befragende stellen deshalb unerwartete Fragen oder bitten darum, die Geschichte rückwärts zu erzählen – Aufgaben, die Lügnern deutlich schwerer fallen."
+          ]
+        },
+        {
+          "id": "abschnitt-b",
+          "label": "B",
+          "paragraphs": [
+            "Schon Kinder im Alter von zwei bis drei Jahren beginnen zu flunkern. Entwicklungspsychologen sehen darin einen wichtigen Schritt: Wer lügt, hat verstanden, dass andere Menschen nicht automatisch wissen, was man selbst denkt. Erst später lernen Kinder, dass eine Notlüge auch aus Rücksicht erzählt werden kann, etwa wenn man ein missglücktes Geschenk lobt."
+          ]
+        },
+        {
+          "id": "abschnitt-c",
+          "label": "C",
+          "paragraphs": [
+            "Wertet man Hunderte von Experimenten aus, so liegt die Trefferquote beim Erkennen von Lügen nur knapp über dem Zufallsniveau. Mit anderen Worten: Wer eine Münze wirft, schneidet beinahe ebenso gut ab wie jemand, der sein Gegenüber aufmerksam beobachtet."
+          ]
+        },
+        {
+          "id": "abschnitt-d",
+          "label": "D",
+          "paragraphs": [
+            "Diese sogenannte Wahrheitsvermutung ist keineswegs ein Zeichen von Naivität. Ohne ein grundlegendes Vertrauen wäre ein Zusammenleben kaum möglich – wir müssten jede Auskunft, jede Wegbeschreibung und jedes Versprechen mühsam überprüfen."
+          ]
+        },
+        {
+          "id": "abschnitt-e",
+          "label": "E",
+          "paragraphs": [
+            "Lügendetektoren, die Puls, Atmung und Hautwiderstand messen, werden in einigen Ländern bei Ermittlungen eingesetzt. Ihre Befürworter betonen, dass sich körperliche Reaktionen schwerer kontrollieren lassen als Worte, und halten die Geräte deshalb für ein verlässliches Hilfsmittel bei der Wahrheitsfindung."
+          ]
+        },
+        {
+          "id": "abschnitt-f",
+          "label": "F",
+          "paragraphs": [
+            "Gut vorbereitete Lügner können auch inhaltliche Prüfungen bestehen, während ehrliche, aber nervöse Menschen manchmal verdächtig wirken. Fachleute warnen deshalb davor, sich vor Gericht oder bei Bewerbungsgesprächen auf vermeintlich sichere Methoden zu verlassen."
+          ]
+        },
+        {
+          "id": "abschnitt-g",
+          "label": "G",
+          "paragraphs": [
+            "Ein Grund für diese Selbstüberschätzung sind hartnäckige Mythen. So gilt ein ausweichender Blick vielen als sicheres Zeichen einer Lüge. Studien finden dafür jedoch keinen Beleg – manche Lügner suchen sogar besonders bewusst den Blickkontakt, um glaubwürdig zu wirken."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Lücke 1",
+          "answer": "C",
+          "evidence": [
+            {
+              "text": "abschnitt-c",
+              "quote": "nur knapp über dem Zufallsniveau"
+            }
+          ],
+          "explanation": "Önceki cümle araştırmanın „ernüchterndes Bild“ çizdiğini söylüyor, sonraki cümle „Selbst Polizistinnen … schneiden dabei kaum besser ab“ diyor: Arada isabet oranının tesadüfe yakın olduğunu söyleyen C olmalı. Fazla olan B (çocukların yalan söylemeye başlaması konunun dışında kalıyor) ve E (yalan makinesi beden tepkilerini ölçüyor; ne 4. boşluktaki „içerik“ yaklaşımına ne de 5. boşluktaki „sınırlar“a uyuyor)."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Lücke 2",
+          "answer": "G",
+          "evidence": [
+            {
+              "text": "abschnitt-g",
+              "quote": "Ein Grund für diese Selbstüberschätzung sind hartnäckige Mythen"
+            }
+          ],
+          "explanation": "Önceki cümle uzmanların yalancıları tanıdıklarından emin olduklarını söylüyor; G „diese Selbstüberschätzung“ ile bu aşırı özgüvene dönüyor ve göz teması efsanesini çürütüyor. Fazla olan B (çocukların yalan söylemeye başlaması konunun dışında kalıyor) ve E (yalan makinesi beden tepkilerini ölçüyor; ne 4. boşluktaki „içerik“ yaklaşımına ne de 5. boşluktaki „sınırlar“a uyuyor)."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Lücke 3",
+          "answer": "D",
+          "evidence": [
+            {
+              "text": "abschnitt-d",
+              "quote": "Diese sogenannte Wahrheitsvermutung"
+            }
+          ],
+          "explanation": "Önceki cümle günlük hayatta karşımızdakinin doğruyu söylediğini varsaydığımızı anlatıyor; D bu varsayıma „Diese sogenannte Wahrheitsvermutung“ diye ad veriyor ve neden yararlı olduğunu açıklıyor. Fazla olan B (çocukların yalan söylemeye başlaması konunun dışında kalıyor) ve E (yalan makinesi beden tepkilerini ölçüyor; ne 4. boşluktaki „içerik“ yaklaşımına ne de 5. boşluktaki „sınırlar“a uyuyor)."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Lücke 4",
+          "answer": "A",
+          "evidence": [
+            {
+              "text": "abschnitt-a",
+              "quote": "Wer die Wahrheit sagt, erzählt in der Regel detaillierter"
+            }
+          ],
+          "explanation": "Önceki cümle araştırmanın beden dili yerine söylenenin içeriğine odaklandığını söylüyor; A bu içerik yöntemini anlatıyor: ayrıntı, doğrulanabilir bilgi, beklenmedik sorular. Fazla olan B (çocukların yalan söylemeye başlaması konunun dışında kalıyor) ve E (yalan makinesi beden tepkilerini ölçüyor; ne 4. boşluktaki „içerik“ yaklaşımına ne de 5. boşluktaki „sınırlar“a uyuyor)."
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Lücke 5",
+          "answer": "F",
+          "evidence": [
+            {
+              "text": "abschnitt-f",
+              "quote": "Gut vorbereitete Lügner können auch inhaltliche Prüfungen bestehen"
+            }
+          ],
+          "explanation": "„Doch auch diese Methoden haben ihre Grenzen.“ cümlesinden sonra F bu sınırları sayıyor: hazırlıklı yalancılar ve şüpheli görünen dürüst ama gergin insanlar. Fazla olan B (çocukların yalan söylemeye başlaması konunun dışında kalıyor) ve E (yalan makinesi beden tepkilerini ölçüyor; ne 4. boşluktaki „içerik“ yaklaşımına ne de 5. boşluktaki „sınırlar“a uyuyor)."
+        }
+      ]
+    }
+  ]
+}

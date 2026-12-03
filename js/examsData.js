@@ -1416,7 +1416,11 @@ window.BA_EXAMS = {
               {
                 title: { tr: 'Paragraf yerleştirme · 7 paragraftan 5', de: 'Abschnitte einfügen · 5 aus 7', en: 'Inserting paragraphs · 5 of 7' },
                 exercises: [
-                  { set: 'set-1', title: 'Das Auge isst mit' }
+                  { set: 'set-1', title: 'Das Auge isst mit' },
+                  { set: 'set-2', title: 'Der Mythos vom Lügendetektor im Kopf' },
+                  { set: 'set-3', title: 'Bitte, danke – und was noch?' },
+                  { set: 'set-4', title: 'Warum ist der Himmel blau?' },
+                  { set: 'set-5', title: 'Wenn die Ferne schmerzt' }
                 ]
               }, // Aufgabe 3
               {

@@ -1435,8 +1435,18 @@ window.BA_EXAMS = {
               }, // Aufgabe 4
             ] },
             { id: 'schreiben', teile: [
-              { title: null, exercises: [] }, // Aufgabe 1
-              { title: null, exercises: [] }, // Aufgabe 2
+              {
+                title: { tr: 'Resmî cevap e-postası · gelen e-posta ve notlar', de: 'Formelles Antwortschreiben · E-Mail und Notizen', en: 'Formal reply · e-mail and notes' },
+                exercises: [
+                  { set: 'set-1', title: 'Die Wohnung in der Kaiserstraße' }
+                ]
+              }, // Aufgabe 1
+              {
+                title: { tr: 'Seminer yazısı · üç temadan biri', de: 'Text für ein Seminar · eines von drei Themen', en: 'Seminar text · one of three topics' },
+                exercises: [
+                  { set: 'set-1', title: 'Woher wir unsere Nachrichten beziehen' }
+                ]
+              }, // Aufgabe 2
             ] },
             { id: 'sprechen', teile: [
               { title: null, exercises: [] }, // Aufgabe 1

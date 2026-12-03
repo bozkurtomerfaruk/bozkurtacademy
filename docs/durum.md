@@ -2,7 +2,19 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
-## 2026-12-03 · ÖSD C1 Lesen: 20 set (dal `claude/oesd-c1-lesen`, PR #167)
+## 2026-12-03 · ÖSD C1 Schreiben: pilot (dal `claude/oesd-c1-schreiben`, PR açık, birleştirilmedi)
+
+**Pilot:** Aufgabe 1 set 1 ve Aufgabe 2 set 1 (Thema A); örnek cevaplar ve notlar öğretmen onayında.
+
+- **Format (onaylı):** ZC1 Modellsatz 2026/08, Auswertungsbogen Vers. 3.0, Mustertexte 2024 (geçme sınırı PDF'ten doğrulandı: „Schreiben 1: mindestens 7 Punkte · Schreiben 2: mindestens 7 Punkte · Schreiben insgesamt: mindestens 15 Punkte“). 90 dk (sitede 45 + 45). Aufgabe 1: gelen resmî e-postaya cevap, adayın 6 notu („➩ …“), resmî kelime sınırı yok (sitede önerilen 150–200, `words.recommended`). Aufgabe 2: üç temadan biri (A istatistik + sunumun yazılı hâli, B makaleye Stellungnahme, C Lesen Aufgabe 1 makalesine Kommentar), en az 250 kelime (−1 … −4 puan basamakları, 170 altı n. b.; sitede 250–350, `zeroBelow` 170). Ölçütler: A, K 3/2, T 2/3, L 5, F 5.
+- **Yeni alanlar:** `mail.notes` (gelen e-postanın altında „Ihre Notizen:“, ➩), `examChoice: "thema3"` (üç tema notu, TR/DE/EN). Mevcut: `emailHead`, `chart` (tablo), `textType` `grafik` (Thema A), `essay` (Thema B/C), `words.recommended`, `atLeast`, `zeroBelow`.
+- **Thema C (öğretmen isteği):** yorumlanan Lesen makalesi görev sayfasında tam metin olarak okunacak (resmî modelde de „Sie finden ihn noch einmal auf den folgenden Seiten“); Thema C setleriyle eklenecek.
+- **Aufgabe 2 set sayısı (öğretmen kararı):** 6 set, her temadan 2; sonuçlar setlere dağıtılacak.
+- **Yapay zekâ:** `LEVEL_NOTES['ÖSD C1 ·']` (Konjunktiv I/II, Passiv, Nominalstil, das E-Mail, Frau Mag. …, istatistik sayıları doğru; uzunluk ve içerik değerlendirilmez), Worker testi. Örnek metinler (en az 6) setlerle eklenecek; deneme öğretmen onayıyla.
+- **Pilotlar:** A1 „Die Wohnung in der Kaiserstraße“ (Hausverwaltung, belgeler eksik); A2 Thema A „Woher wir unsere Nachrichten beziehen“ (yaş gruplarına göre haber kaynakları, fiktive Daten). Örnek cevaplar 169 ve 286 kelime.
+- **Test:** `tests/exams/oesd-c1-schreiben.mjs`, `npm run test:worker`. Sürümler: app.js v64, writing-task.js v15, writing-task.css v13, examsData.js v35.
+
+## 2026-12-03 · ÖSD C1 Lesen: 20 set (dal `claude/oesd-c1-lesen`, birleştirildi (#167))
 
 **Durum:** Aufgabe başına 5 set (20 set, 150 madde). Pilot kabul listesi onaylı (ekleme yok: ausbreiten, besichtigen, bewirten kabul edilmiyor). Set 2–5'in Aufgabe 4 kabul listeleri onaylı, dört öğretmen eklemesiyle: S3/7 weiterhin, S4/2 bei (bei dem), S4/14 bauen, S5/1 entkommen; sınır kararlar (S2/10 Pflicht kabul, S5/11 Preise ve S5/12 unter ret) onaylı.
 - **Set 2–5:** A1 Räume, die guttun; Die Kunst des Schenkens; Goldener Boden (Handwerk); Wenn nichts mehr geht (Burnout) – 456–499 kelime. A2 Sprache und Gehirn; Wohnen in der Stadt; Pilze – das unterschätzte Reich; Archäologie heute – metinler 79–96 kelime, doğru harfler setten sete karışık. A3 Der Mythos vom Lügendetektor im Kopf; Bitte, danke – und was noch?; Warum ist der Himmel blau?; Wenn die Ferne schmerzt – fazla paragraflar doğru paragraflar kadar uzun (pilotta G de uzatıldı). A4 Glas mit Geschichte (Waldviertel); Theater unter Sternen; Räder nach Maß; Auszeit im Bregenzerwald – deyim boşluklarında tek cevap (der Funke springt über, auf dem Programm stehen, für das leibliche Wohl ist gesorgt, sich etwas nicht entgehen lassen, Wert legen auf, freie Wahl haben, willkommen sein).

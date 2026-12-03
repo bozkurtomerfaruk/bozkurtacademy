@@ -74,11 +74,14 @@
   }
 
   // Gelen e-posta (telc B1 vb.): gönderen, konu ve metin; öğrenci buna cevap yazar.
+  // notes (ÖSD C1 Aufgabe 1): the candidate's quick notes on the e-mail (➩ …); the answer takes up all of them.
   function mailHtml(mail) {
     if (!mail) return '';
+    const notes = mail.notes?.length ? `<div class="wt-ad-notes"><p class="wt-ad-notes-title">Ihre Notizen:</p><ul class="wt-mail-notes">${mail.notes.map(note => `<li>${esc(note)}</li>`).join('')}</ul></div>` : '';
     return `<figure class="wt-post wt-mail">
       <p class="wt-post-site">${esc(t('wtMailFrom'))}: ${esc(mail.from)}${mail.subject ? ` · ${esc(t('wtMailSubject'))}: ${esc(mail.subject)}` : ''}</p>
       <blockquote><p>${esc(mail.text)}</p></blockquote>
+      ${notes}
     </figure>`;
   }
 
@@ -208,7 +211,7 @@
       ${set.instructions ? `<p class="wt-instructions">${esc(set.instructions)}</p>` : ''}
       ${timingHtml(set.timing)}
       ${set.reading || charts.length ? `<div class="wt-material">${readingHtml(set.reading)}${charts.map(chartHtml).join('')}</div>` : ''}
-    </div>${pick}${set.examChoice ? `<p class="wt-muted wt-choice" data-wt-choice>${esc(t(set.examChoice === 'thema' ? 'wtExamChoiceThema' : 'wtExamChoice'))}</p>` : ''}${set.sharedMinutes ? `<p class="wt-muted wt-choice" data-wt-shared>${esc(fill(set.sharedWith === 'lesen' ? 'wtSharedLesen' : set.sharedWith === 'aufgaben' ? 'wtSharedAufgaben' : 'wtSharedMinutes', { n: set.sharedMinutes }))}${set.anyOrder ? ` ${esc(t('wtAnyOrder'))}` : ''}</p>` : ''}`;
+    </div>${pick}${set.examChoice ? `<p class="wt-muted wt-choice" data-wt-choice>${esc(t(set.examChoice === 'thema' ? 'wtExamChoiceThema' : set.examChoice === 'thema3' ? 'wtExamChoiceThema3' : 'wtExamChoice'))}</p>` : ''}${set.sharedMinutes ? `<p class="wt-muted wt-choice" data-wt-shared>${esc(fill(set.sharedWith === 'lesen' ? 'wtSharedLesen' : set.sharedWith === 'aufgaben' ? 'wtSharedAufgaben' : 'wtSharedMinutes', { n: set.sharedMinutes }))}${set.anyOrder ? ` ${esc(t('wtAnyOrder'))}` : ''}</p>` : ''}`;
   }
 
   // Metin alanındaki ipucu, metin türüne göre (data: textType).

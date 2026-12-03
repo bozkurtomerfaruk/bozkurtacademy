@@ -290,6 +290,15 @@ describe('Schreiben Worker', () => {
     assert.doesNotMatch(PROMPT, /ÖSD|Avusturya/);
   });
 
+  test('ÖSD C1 notu sadece ÖSD C1 görevlerinde; ileri yapılar ve Avusturya kullanımı korunur', () => {
+    const a1 = userMessage({ name: 'ÖSD C1 · Teil 1 · Die Wohnung in der Kaiserstraße', type: TEXT_TYPES['email-formal'] }, 'Sehr geehrte Frau Mag. Wieser, …');
+    assert.match(a1, /^Görev: ÖSD C1 · Teil 1 · Die Wohnung in der Kaiserstraße\nMetin türü: Resmî yazı .+\nSeviye notu \(C1\): .+Konjunktiv I.+„das E-Mail“.+Frau Mag\..+Uzunluğu, içeriği .+değerlendirme\.\nMetin:\n/);
+    assert.match(userMessage({ name: 'ÖSD C1 · Teil 2 · X', type: TEXT_TYPES.grafik }, 'x'), /Seviye notu \(C1\): .+seminer yazısıdır/);
+    assert.doesNotMatch(userMessage({ name: 'ÖSD B2 · Teil 1 · X', type: null }, 'x'), /Seviye notu \(C1\)/);
+    assert.doesNotMatch(userMessage({ name: 'ÖSD C1 · Teil 1 · X', type: null }, 'x'), /Seviye notu \(B2\)/);
+    assert.doesNotMatch(PROMPT, /ÖSD|Avusturya/);
+  });
+
   test('C1 notu genel talimatta değil, sadece Goethe C1 görevlerinin kullanıcı mesajında; doğru ileri yapıları korur', () => {
     assert.doesNotMatch(PROMPT, /C1/);
     const c1 = userMessage({ name: 'Goethe C1 · Teil 1 · Tempolimit auf Autobahnen?', type: TEXT_TYPES.forum }, 'Kaum ein Thema …');

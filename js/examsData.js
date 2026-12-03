@@ -1382,7 +1382,53 @@ window.BA_EXAMS = {
             ] },
           ]
         },
-        { id: 'c1', officialName: 'ÖSD Zertifikat C1', comingSoon: true, sections: [] }
+        {
+          // ÖSD Zertifikat C1 (Modellsatz 2026/08, Durchführungsbestimmungen 10/2023): Lesen 90 min, 4 Aufgaben,
+          // 30 items converted to 5 points each (20 points, pass 10); Schreiben 90 min, 2 Aufgaben.
+          id: 'c1',
+          officialName: 'ÖSD Zertifikat C1',
+          sections: [
+            { id: 'hoeren', teile: [
+              { title: null, exercises: [] }, // Aufgabe 1
+              { title: null, exercises: [] }, // Aufgabe 2
+            ] },
+            { id: 'lesen', teile: [
+              {
+                title: { tr: 'Uzun makale · A/B/C', de: 'Langer Artikel · A/B/C', en: 'Long article · A/B/C' },
+                exercises: [
+                  { set: 'set-1', title: 'Flüsterpost im Netz' }
+                ]
+              }, // Aufgabe 1
+              {
+                title: { tr: 'Uzman metinleri · başlık eşleştirme', de: 'Fachtexte · Überschriften zuordnen', en: 'Specialist texts · matching headings' },
+                exercises: [
+                  { set: 'set-1', title: 'Gesundheitsvorsorge' }
+                ]
+              }, // Aufgabe 2
+              {
+                title: { tr: 'Paragraf yerleştirme · 7 paragraftan 5', de: 'Abschnitte einfügen · 5 aus 7', en: 'Inserting paragraphs · 5 of 7' },
+                exercises: [
+                  { set: 'set-1', title: 'Das Auge isst mit' }
+                ]
+              }, // Aufgabe 3
+              {
+                title: { tr: 'Reklam metninde boşluk · tek kelime yazma', de: 'Werbetext mit Lücken · ein Wort ergänzen', en: 'Advertising text with gaps · one word per gap' },
+                exercises: [
+                  { set: 'set-1', title: 'Kaffee mit Charakter' }
+                ]
+              }, // Aufgabe 4
+            ] },
+            { id: 'schreiben', teile: [
+              { title: null, exercises: [] }, // Aufgabe 1
+              { title: null, exercises: [] }, // Aufgabe 2
+            ] },
+            { id: 'sprechen', teile: [
+              { title: null, exercises: [] }, // Aufgabe 1
+              { title: null, exercises: [] }, // Aufgabe 2
+              { title: null, exercises: [] }, // Aufgabe 3
+            ] },
+          ]
+        }
       ]
     }
   ]

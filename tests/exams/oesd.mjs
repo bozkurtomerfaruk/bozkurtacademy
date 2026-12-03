@@ -19,7 +19,7 @@ page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
 await page.goto(B + '#exams'); await page.waitForTimeout(900);
 const card = page.locator('a.exam-card[href="#exams/oesd"]');
 ok(await card.count() === 1, 'ÖSD card is a link');
-ok((await card.locator('.exam-chip').allTextContents()).join(',') === 'B1,B2', 'ÖSD card shows only the open levels (B1, B2)');
+ok((await card.locator('.exam-chip').allTextContents()).join(',') === 'B1,B2,C1', 'ÖSD card shows only the open levels (B1, B2, C1)');
 ok(await page.locator('.exam-card.is-soon').count() === 0, 'no exam card is "Yakında" any more');
 
 // Step 2: five level cards, four of them "Yakında", B1 links to Goethe B1.
@@ -27,7 +27,7 @@ await card.click(); await page.waitForTimeout(700);
 ok(hash(page) === 'exams/oesd', 'level step of ÖSD');
 ok(await page.locator('.exam-level-card').count() === 5, 'five ÖSD levels');
 const soon = page.locator('.exam-level-card.is-soon');
-ok(await soon.count() === 3, 'A1, A2, C1 are "Yakında"');
+ok(await soon.count() === 2, 'A1 and A2 are "Yakında"');
 ok(await soon.locator('a').count() === 0 && (await soon.first().getAttribute('aria-disabled')) === 'true', 'soon cards are not links');
 ok((await soon.first().textContent()).includes('Yakında'), 'soon card shows "Yakında"');
 const b1 = page.locator('a.exam-level-card[href="#exams/goethe/b1"]');
@@ -44,7 +44,7 @@ for (const [from, to] of [
   ['oesd/b1/lesen', 'exams/goethe/b1/lesen'],
   ['oesd/b1/lesen/1/set-2', 'exams/goethe/b1/lesen/1/set-2'],
   ['oesd/a2', 'exams/oesd'],
-  ['oesd/c1/lesen', 'exams/oesd']
+  ['oesd/a1/lesen', 'exams/oesd']
 ]) {
   await page.goto(B + '#exams/' + from); await page.waitForTimeout(900);
   ok(hash(page) === to, `#exams/${from} → #${to}`);

@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 4,
+  "set": "set-1",
+  "title": "Kaffee mit Charakter",
+  "minutes": 20,
+  "context": "Situation: Im folgenden Werbetext fehlen einige Wörter.",
+  "instructions": "Lesen Sie den Text und ergänzen Sie die fehlenden Wörter (1 – 15). Achtung: Die Lösungen müssen sinngemäß passen und grammatikalisch korrekt sein. Es gibt für jede Lücke eine Lösung mit einem Wort. Keine Lücke darf leer bleiben.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "werbetext",
+          "title": "Kaffee mit Charakter",
+          "paragraphs": [
+            "Seit über dreißig Jahren hat sich die Grazer Rösterei Bohnenwerk ganz dem guten Kaffee {{0=verschrieben}}. Was 1994 in einer kleinen Garage begann, ist heute ein Familienbetrieb, {{1}} Kaffeeliebhaberinnen und -liebhaber in ganz Österreich beliefert.",
+            "Unser Grundsatz ist einfach: Wir rösten nur, was wir selbst gerne trinken würden. {{2}} beziehen wir unsere Bohnen direkt von kleinen Kooperativen in Äthiopien, Kolumbien und Guatemala, die wir regelmäßig besuchen. Faire Preise sind für uns dabei keine Frage des Marketings, {{3}} eine Selbstverständlichkeit.",
+            "Jede Sorte wird in kleinen Mengen und mit viel Geduld geröstet. Nur so können sich die feinen Aromen voll {{4}}. Unser Röstmeister nimmt jeden neuen Kaffee genau unter die {{5}}: Er probiert so lange, bis er das ideale Röstprofil gefunden hat.",
+            "Bei uns soll jeder Geschmack auf seine {{6}} kommen. Deshalb bieten wir rund vierzig Sorten {{7}} – vom milden Frühstückskaffee bis zum kräftigen Espresso. Wer sich nicht entscheiden kann, {{8}} sich am besten von unserem Team beraten.",
+            "Auch beim Thema Nachhaltigkeit gehen wir neue {{9}}: Unsere Verpackungen sind vollständig kompostierbar, und den Kaffeesatz aus unserem Café geben wir an eine Gärtnerei {{10}}, die daraus Dünger herstellt.",
+            "Neugierig geworden? Dann {{11}} Sie uns doch in unserer Rösterei in der Annenstraße. Jeden Samstag können Sie dort {{12}} einer Röstvorführung zusehen und anschließend so viele Sorten probieren, {{13}} Sie möchten.",
+            "Für Unternehmen bieten wir außerdem Kaffeeseminare an, in {{14}} Ihr Team alles über Herkunft, Röstung und Zubereitung erfährt. Wir freuen uns darauf, Sie bald in Graz {{15}} zu dürfen!",
+            "Ihr Team der Kaffeerösterei Bohnenwerk"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "der",
+          "accept": [
+            "welcher"
+          ],
+          "explanation": "„ein Familienbetrieb, … Kaffeeliebhaberinnen … beliefert“: Fiil „beliefert“ sonda, bu bir ilgi cümlesi. Öncül „der Familienbetrieb“ eril tekil ve ilgi cümlesinin öznesi (Nominativ): „der“. „welcher“ da aynı işlevde doğru."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "Deshalb",
+          "accept": [
+            "Daher",
+            "Darum",
+            "Deswegen"
+          ],
+          "explanation": "„… beziehen wir unsere Bohnen direkt …“: Fiil „beziehen“ birinci sırada değil, ikinci sırada; boşluk tek başına ilk öğe. Önceki cümle bir ilke, bu cümle onun sonucu: „Deshalb“ (bu yüzden). „Daher“, „Darum“, „Deswegen“ da aynı anlamda."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "sondern",
+          "explanation": "„keine Frage des Marketings, … eine Selbstverständlichkeit“: Önce „kein“ ile olumsuzlanan bir şey, ardından onun yerine geçen doğru bilgi: „nicht/kein …, sondern …“ kalıbı. „aber“ burada olmaz, çünkü ilk kısım düzeltiliyor."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "entfalten",
+          "accept": [
+            "entwickeln"
+          ],
+          "explanation": "„Nur so können sich die feinen Aromen voll …“: Modal fiil „können“ ve dönüşlü „sich“ bir mastar istiyor; aromalar için kalıp „sich entfalten“ (açılmak, ortaya çıkmak). „sich entwickeln“ da anlamca uygun."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "Lupe",
+          "explanation": "„nimmt jeden neuen Kaffee genau unter die …“: Deyim „etwas unter die Lupe nehmen“ (bir şeyi mercek altına almak, dikkatle incelemek). Deyim sabit olduğu için başka kelime kabul edilmez."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "Kosten",
+          "explanation": "„Bei uns soll jeder Geschmack auf seine … kommen“: Deyim „auf seine Kosten kommen“ (beklediğini bulmak, memnun kalmak). Sabit deyim; başka kelime anlamı bozar."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "an",
+          "explanation": "„Deshalb bieten wir rund vierzig Sorten …“: Ayrılabilir fiil „anbieten“ (sunmak); ana cümlede önek „an“ cümlenin sonuna gider. Tire ve açıklama ondan sonra geliyor."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "lässt",
+          "explanation": "„Wer sich nicht entscheiden kann, … sich … beraten“: „sich beraten lassen“ (kendine danışmanlık yaptırmak); özne „wer“ (tekil): „lässt“. Ana cümle „wer“-cümlesinden sonra fiille başlar."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "Wege",
+          "explanation": "„Auch beim Thema Nachhaltigkeit gehen wir neue …“: Deyim „neue Wege gehen“ (yeni yollar denemek). „gehen“ ve çoğul „neue“ yalnızca „Wege“ ile uyuşur."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "weiter",
+          "explanation": "„den Kaffeesatz … geben wir an eine Gärtnerei …“: Ayrılabilir fiil „weitergeben“ (devretmek, vermek); önek cümlenin sonuna gider, ardından ilgi cümlesi geliyor."
+        },
+        {
+          "number": 11,
+          "type": "luecke",
+          "answer": "besuchen",
+          "explanation": "„Dann … Sie uns doch in unserer Rösterei“: Emir kipi Sie-biçimi, fiil başta: „besuchen Sie uns“. Nesne bir kişi („uns“) olduğu için „besichtigen“ olmaz."
+        },
+        {
+          "number": 12,
+          "type": "luecke",
+          "answer": "bei",
+          "explanation": "„können Sie dort … einer Röstvorführung zusehen“: „zusehen“ bir şeyi izlemek için „bei + Dativ“ ister: „bei einer Röstvorführung zusehen“."
+        },
+        {
+          "number": 13,
+          "type": "luecke",
+          "answer": "wie",
+          "explanation": "„so viele Sorten probieren, … Sie möchten“: Karşılaştırma kalıbı „so viele …, wie …“ (… istediğiniz kadar). Fiil „möchten“ sonda."
+        },
+        {
+          "number": 14,
+          "type": "luecke",
+          "answer": "denen",
+          "accept": [
+            "welchen"
+          ],
+          "explanation": "„Kaffeeseminare an, in … Ihr Team alles … erfährt“: İlgi cümlesi; „in“ burada Dativ (nerede?), öncül „Kaffeeseminare“ çoğul → „in denen“. „in welchen“ da doğru."
+        },
+        {
+          "number": 15,
+          "type": "luecke",
+          "answer": "begrüßen",
+          "accept": [
+            "empfangen"
+          ],
+          "explanation": "„Wir freuen uns darauf, Sie bald in Graz … zu dürfen“: zu-mastar + „dürfen“; kalıp „Sie begrüßen zu dürfen“ (sizi ağırlamaktan memnun olacağız). „empfangen“ da anlamca uygun."
+        }
+      ]
+    }
+  ]
+}

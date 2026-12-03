@@ -2,7 +2,27 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
-## 2026-12-01 · ÖSD B2 Schreiben: 10 set, yapay zekâ denemesi 11/12 (dal `claude/oesd-b2-schreiben`, PR #163 açık, birleştirilmedi)
+## 2026-12-03 · ÖSD C1 Lesen: pilot (dal `claude/oesd-c1-lesen`, PR açık, birleştirilmedi)
+
+**Pilot:** her Aufgabe için 1 set; Aufgabe 4'ün kabul listesi öğretmen onayında, sonra Aufgabe başına 4 set daha.
+
+### ÖSD Zertifikat C1 Lesen: format tablosu (onaylı)
+
+Kaynak: ZC1 Modellsatz (2026/08, tam PDF), Durchführungsbestimmungen 10/2023, Folder 06-2025 („Fachtexte, Zeitungsartikel und Werbetexte“). Lesen 90 dk, 4 Aufgabe, 30 madde → 20 puan (her Aufgabe 5), geçme 10; Lesen Schreiben'den önce; sözlük serbest. Sitede süreler tahmini 30/20/20/20.
+
+| Aufgabe | Görev | Madde → puan | Sitede |
+|---|---|---|---|
+| 1 | Uzun makale (~650 kelime), A/B/C + Beispiel 0 | 5 → 5 | `abc` |
+| 2 | 10 başlık (A–K), aynı konuda 5 uzman metni; „Pro Text passt nur eine Überschrift“ | 5 → 5 | `zuordnung`, `gaps` (reuseLabels notu yok) |
+| 3 | 7 paragraftan (A–G) 5'ini metne yerleştirme, 2'si fazla | 5 → 5 | `zuordnung`, `gaps`, `none: false` |
+| 4 | Reklam metni, 15 boşluk + Beispiel 0, tek kelime | 15 → 5 (15 / 14–12 / 11–9 / 8–6 / 5–3) | `luecke` |
+
+- Yeni görev türü yok. Resmî konular kullanılmadı: Die Diktatur der Uhr (zaman), Artenschutz, Kleider machen Erfolg, Zotter Schokolade; resmî deyim boşlukları (auf den Grund gehen, gerecht werden, im Sortiment haben) da kullanılmadı.
+- **Deyim boşlukları (öğretmen kararı):** kabul listesi yalnızca anlamca ve dilbilgisi olarak gerçekten uyanlar; sabit deyimlerde tek cevap (unter die Lupe nehmen, auf seine Kosten kommen, neue Wege gehen).
+- **Konular:** A1 Wie Gerüchte entstehen (pilot „Flüsterpost im Netz“), Architektur und Wohlbefinden, Die Kunst des Schenkens, Die Rückkehr des Handwerks, Erschöpft im Beruf; A2 Gesundheitsvorsorge (pilot), Sprache und Gehirn, Wohnen in der Stadt, Pilze – das unterschätzte Reich, Archäologie heute (öğretmen: „Mobilität der Zukunft“ ve „Arbeit und Digitalisierung“ Carsharing/Homeoffice setlerine yakın, değiştirildi); A3 Farben und Geschmack (pilot „Das Auge isst mit“), Lügen erkennen, Höflichkeit in verschiedenen Kulturen, Warum Kinder Fragen stellen, Heimweh; A4 Kaffeerösterei in Graz (pilot „Kaffee mit Charakter“), Glasbläserei im Waldviertel, Theaterfestival, Fahrradmanufaktur, Wanderhotel in Vorarlberg.
+- **Test:** `tests/exams/oesd-c1.mjs` (her Aufgabe; A3 anahtarı 5/5; A4 çözümler ve alternatifler 15/15; yanlış kelime, umlaut hatası, boş; Enter; notlar; 390 px açık/koyu). examsData.js v34; tanıtım sayfası „ÖSD (B1, B2, C1)“.
+
+## 2026-12-01 · ÖSD B2 Schreiben: 10 set, yapay zekâ denemesi 11/12 (dal `claude/oesd-b2-schreiben`, birleştirildi (#163); Worker otomatik yayınla canlıda)
 
 **Durum:** Aufgabe başına 5 set (10 set). Pilotlar onaylı; Fitness-Apps örnek cevabında iki öğretmen düzeltmesi („dass Krankenkassen Menschen für ihre App-Daten belohnen“, „Inzwischen geht sie wieder ohne Handy spazieren.“). Konu değişiklikleri onaylı: Zeitumstellung abschaffen? (Rente mit 70 yerine), Wochenend-Kochkurs, Sommercamp für Kinder, Selbstbedienungskassen im Supermarkt.
 - **Set 2–5:** Aufgabe 1 Umzug mit Hindernissen (Graz), Schnelles Internet?, Kochen wie in der Toskana (Salzburg), Sommercamp am See (Wörthersee); örnek cevaplarda talepler farklı: kısmi iade, montaj iadesi + hasar, masrafsız fesih, ücretsiz yeni tarih, açıklama + kısmi iade. Aufgabe 2 Liebe per App (B), Zeitumstellung abschaffen? (A), Kultur gratis im Netz? (B), Kassieren ohne Kassierer (A); sonuçlar dağıtıldı: kısmen (Fitness), lehte (Dating, Zeitumstellung), aleyhte (Kultur gratis, SB-Kassen). Örnek cevaplar 115–134 kelime.

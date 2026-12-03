@@ -1406,7 +1406,11 @@ window.BA_EXAMS = {
               {
                 title: { tr: 'Uzman metinleri · başlık eşleştirme', de: 'Fachtexte · Überschriften zuordnen', en: 'Specialist texts · matching headings' },
                 exercises: [
-                  { set: 'set-1', title: 'Gesundheitsvorsorge' }
+                  { set: 'set-1', title: 'Gesundheitsvorsorge' },
+                  { set: 'set-2', title: 'Sprache und Gehirn' },
+                  { set: 'set-3', title: 'Wohnen in der Stadt' },
+                  { set: 'set-4', title: 'Pilze – das unterschätzte Reich' },
+                  { set: 'set-5', title: 'Archäologie heute' }
                 ]
               }, // Aufgabe 2
               {

@@ -1,0 +1,196 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-1",
+  "title": "Gesundheitsvorsorge",
+  "minutes": 20,
+  "instructions": "Lesen Sie die 10 Überschriften und die 5 Texte. Ordnen Sie dann den Texten (1 – 5) die passende Überschrift (A – K) zu. Pro Text passt nur eine Überschrift.",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "text-1",
+          "title": "Text 1",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Seit ein Pilotbezirk alle Personen zwischen 50 und 75 Jahren persönlich per Brief zur Darmkrebsvorsorge einlädt, hat sich die Zahl der Untersuchungen dort innerhalb von zwei Jahren nahezu verdoppelt. In den Vergleichsbezirken, in denen lediglich Plakate und Inserate auf das Angebot hinwiesen, stieg die Teilnahme kaum. Die Gesundheitsbehörde will das Einladungssystem deshalb nun schrittweise auf das ganze Bundesland ausweiten. Eine Verpflichtung zur Untersuchung sei jedoch nicht geplant, betont die zuständige Landesrätin. Die Briefe enthalten neben einem konkreten Terminvorschlag auch eine leicht verständliche Erklärung, wie die Untersuchung abläuft und warum sie sinnvoll ist. Wer den Termin nicht wahrnimmt, erhält nach drei Monaten eine freundliche Erinnerung."
+          ]
+        },
+        {
+          "id": "text-2",
+          "title": "Text 2",
+          "byline": "[aus einem deutschen Fachmagazin]",
+          "paragraphs": [
+            "Unternehmen, die ihren Beschäftigten mehrmals täglich kurze, angeleitete Bewegungspausen ermöglichen, verzeichnen deutlich weniger Krankenstände. Zu diesem Ergebnis kommt eine Untersuchung in 40 Betrieben. Besonders bei Rückenbeschwerden, dem häufigsten Grund für Arbeitsausfälle, sank die Zahl der Fehltage um fast ein Viertel. Entscheidend war dabei nicht die Länge der Pausen, sondern ihre Regelmäßigkeit: Schon fünf Minuten genügten, sofern sie fest in den Arbeitsalltag eingeplant waren. Die Übungen wurden von Physiotherapeutinnen entwickelt und lassen sich ohne Umziehen am Arbeitsplatz durchführen. Auffällig war zudem, dass die Beschäftigten in den teilnehmenden Betrieben ihre Arbeitszufriedenheit deutlich höher einschätzten als zuvor."
+          ]
+        },
+        {
+          "id": "text-3",
+          "title": "Text 3",
+          "byline": "[aus einer Schweizer Zeitung]",
+          "paragraphs": [
+            "Viele Eltern unterschätzen die UV-Strahlung an bewölkten Sommertagen. Bei einer Befragung von 1200 Müttern und Vätern gab mehr als die Hälfte an, ihre Kinder nur bei strahlendem Sonnenschein einzucremen. Dabei dringen auch durch eine leichte Wolkendecke bis zu 80 Prozent der Strahlung. Dermatologinnen und Dermatologen weisen darauf hin, dass Sonnenbrände im Kindesalter das Risiko für Hautkrebs im späteren Leben erheblich erhöhen. Hinzu kommt, dass viele Eltern die Creme zu sparsam auftragen oder nach dem Baden vergessen, sie zu erneuern. Fachleute raten daher, Kinder an bedeckten Tagen genauso sorgfältig zu schützen wie bei wolkenlosem Himmel und in der Mittagszeit den Schatten aufzusuchen."
+          ]
+        },
+        {
+          "id": "text-4",
+          "title": "Text 4",
+          "byline": "[aus einer österreichischen Zeitschrift]",
+          "paragraphs": [
+            "Obwohl Zahnärztinnen und Zahnärzte eine professionelle Zahnreinigung ein- bis zweimal im Jahr empfehlen, nimmt nur etwa jeder dritte Erwachsene dieses Angebot regelmäßig in Anspruch. Als Hauptgrund nannten die Befragten die Kosten, die von den meisten Krankenkassen nicht oder nur teilweise übernommen werden. Gesundheitsökonomen halten das für kurzsichtig: Die Behandlung von Parodontitis und Zahnverlust verursache später ein Vielfaches an Kosten. Auffällig ist zudem ein deutliches Gefälle zwischen den Einkommensgruppen: Wer wenig verdient, verzichtet besonders häufig auf die Reinigung. Einige Kassen haben deshalb begonnen, zumindest einen Teil der Kosten zu erstatten, wenn Versicherte regelmäßig zur Kontrolle kommen."
+          ]
+        },
+        {
+          "id": "text-5",
+          "title": "Text 5",
+          "byline": "[aus einem deutschen Gesundheitsratgeber]",
+          "paragraphs": [
+            "Der Grüne Star, eine Erkrankung des Sehnervs, verursacht im Anfangsstadium keinerlei Beschwerden. Betroffene bemerken den schleichenden Verlust ihres Gesichtsfelds oft erst, wenn der Schaden bereits nicht mehr rückgängig zu machen ist. Augenärztliche Fachgesellschaften empfehlen daher, ab dem 40. Lebensjahr regelmäßig den Augeninnendruck und den Sehnerv kontrollieren zu lassen – auch dann, wenn man gut sieht und keine Brille trägt. Die Untersuchung ist schmerzfrei und dauert nur wenige Minuten. Ein erhöhtes Risiko haben insbesondere Personen, in deren Familie die Krankheit bereits aufgetreten ist, sowie stark kurzsichtige Menschen; ihnen wird geraten, schon früher mit den Kontrollen zu beginnen."
+          ]
+        },
+        {
+          "id": "h-a",
+          "label": "A",
+          "paragraphs": [
+            "Vorsorgeuntersuchung wird zur Pflicht"
+          ]
+        },
+        {
+          "id": "h-b",
+          "label": "B",
+          "paragraphs": [
+            "Fünf Minuten Bewegung, weniger Krankenstände"
+          ]
+        },
+        {
+          "id": "h-c",
+          "label": "C",
+          "paragraphs": [
+            "Neue Sonnencreme schützt den ganzen Tag"
+          ]
+        },
+        {
+          "id": "h-d",
+          "label": "D",
+          "paragraphs": [
+            "Brillen werden für Versicherte teurer"
+          ]
+        },
+        {
+          "id": "h-e",
+          "label": "E",
+          "paragraphs": [
+            "Persönliche Einladung verdoppelt Teilnahme an Vorsorge"
+          ]
+        },
+        {
+          "id": "h-f",
+          "label": "F",
+          "paragraphs": [
+            "Immer mehr Beschäftigte treiben in der Mittagspause Sport"
+          ]
+        },
+        {
+          "id": "h-g",
+          "label": "G",
+          "paragraphs": [
+            "Kinder putzen sich zu selten die Zähne"
+          ]
+        },
+        {
+          "id": "h-h",
+          "label": "H",
+          "paragraphs": [
+            "Trügerische Wolken: Eltern unterschätzen die Sonne"
+          ]
+        },
+        {
+          "id": "h-i",
+          "label": "I",
+          "paragraphs": [
+            "Zahnreinigung: Viele scheuen die Kosten"
+          ]
+        },
+        {
+          "id": "h-k",
+          "label": "K",
+          "paragraphs": [
+            "Augenleiden ohne Warnsignale: Kontrolle ab 40 empfohlen"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Text 1",
+          "answer": "E",
+          "evidence": [
+            {
+              "text": "text-1",
+              "quote": "hat sich die Zahl der Untersuchungen dort innerhalb von zwei Jahren nahezu verdoppelt"
+            }
+          ],
+          "explanation": "Kişisel davet mektubundan sonra tarama sayısı iki yılda neredeyse iki katına çıkmış: E. A tuzak: Metin sonunda zorunlu tarama planlanmadığını açıkça söylüyor („Eine Verpflichtung … sei jedoch nicht geplant“)."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Text 2",
+          "answer": "B",
+          "evidence": [
+            {
+              "text": "text-2",
+              "quote": "verzeichnen deutlich weniger Krankenstände"
+            }
+          ],
+          "explanation": "Düzenli kısa hareket molaları hastalık izinlerini azaltıyor: B. F tuzak: Metin çalışanların öğle arasında spor yaptığını değil, iş sırasında planlı kısa molaları anlatıyor."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Text 3",
+          "answer": "H",
+          "evidence": [
+            {
+              "text": "text-3",
+              "quote": "Viele Eltern unterschätzen die UV-Strahlung an bewölkten Sommertagen"
+            }
+          ],
+          "explanation": "Ebeveynlerin yarıdan fazlası çocuklarını sadece güneşli havada kremliyor; bulut ise ışınların çoğunu geçiriyor: H. C tuzak: Yeni bir güneş kremi tanıtılmıyor; konu ebeveynlerin yanlış güven duygusu."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Text 4",
+          "answer": "I",
+          "evidence": [
+            {
+              "text": "text-4",
+              "quote": "Als Hauptgrund nannten die Befragten die Kosten"
+            }
+          ],
+          "explanation": "Profesyonel diş temizliğini yetişkinlerin ancak üçte biri düzenli yaptırıyor; ana neden masraf: I. G tuzak: Çocukların diş fırçalaması metinde hiç geçmiyor; konu yetişkinler ve maliyet."
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Text 5",
+          "answer": "K",
+          "evidence": [
+            {
+              "text": "text-5",
+              "quote": "verursacht im Anfangsstadium keinerlei Beschwerden"
+            }
+          ],
+          "explanation": "Glokom başlangıçta hiçbir şikâyete yol açmıyor; bu yüzden 40 yaşından itibaren kontrol öneriliyor: K. D tuzak: Gözlük fiyatlarından söz edilmiyor; „keine Brille trägt“ sadece iyi görenlerin de kontrole gitmesi gerektiğini vurguluyor."
+        }
+      ]
+    }
+  ]
+}

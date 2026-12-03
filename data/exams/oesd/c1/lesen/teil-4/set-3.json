@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 4,
+  "set": "set-3",
+  "title": "Theater unter Sternen",
+  "minutes": 20,
+  "context": "Situation: Im folgenden Werbetext fehlen einige Wörter.",
+  "instructions": "Lesen Sie den Text und ergänzen Sie die fehlenden Wörter (1 – 15). Achtung: Die Lösungen müssen sinngemäß passen und grammatikalisch korrekt sein. Es gibt für jede Lücke eine Lösung mit einem Wort. Keine Lücke darf leer bleiben.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "werbetext",
+          "title": "Theater unter Sternen",
+          "paragraphs": [
+            "Bereits zum zwanzigsten Mal {{0=verwandelt}} sich der Schlosspark von Felsenburg im Juli in eine große Freilichtbühne. Vier Wochen lang erwarten Sie Klassiker, Komödien und Uraufführungen, {{1}} unter freiem Himmel eine ganz besondere Wirkung entfalten.",
+            "Den Auftakt {{2}} am 3. Juli Shakespeares „Sommernachtstraum“ in einer Inszenierung, die bereits im vergangenen Jahr in Graz {{3}} Begeisterung sorgte.",
+            "Ein besonderes Augenmerk legen wir {{4}} das junge Publikum: Schulklassen erhalten Karten zum halben Preis, und an den Sonntagnachmittagen stehen eigene Stücke für Kinder {{5}} dem Programm.",
+            "Sollte es regnen, {{6}} die Vorstellung in der benachbarten Reithalle statt. Ihre Karten behalten {{7}} ihre Gültigkeit. Bitte {{8}} Sie trotzdem warme Kleidung mit, da es im Park nach Sonnenuntergang empfindlich kühl werden kann.",
+            "Auch für das leibliche Wohl ist {{9}}: Ab 18 Uhr öffnen unsere Gastronomiestände, an {{10}} Sie regionale Spezialitäten und Weine aus der Umgebung genießen können.",
+            "Karten erhalten Sie online oder an der Abendkasse, {{11}} der Vorrat reicht. Wir empfehlen jedoch, rechtzeitig zu reservieren, {{12}} viele Vorstellungen erfahrungsgemäß schnell ausverkauft sind.",
+            "Lassen Sie sich diesen Theatersommer nicht {{13}}! Wir freuen uns darauf, mit Ihnen {{14}} unvergessliche Abende zu erleben – bei schönem Wetter {{15}} einem Himmel voller Sterne.",
+            "Ihr Festivalteam von Felsenburg"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "die",
+          "accept": [
+            "welche"
+          ],
+          "explanation": "„Klassiker, Komödien und Uraufführungen, … unter freiem Himmel … entfalten“: İlgi cümlesi, fiil sonda; öncül çoğul, Nominativ: „die“. „welche“ da doğru."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "macht",
+          "accept": [
+            "bildet"
+          ],
+          "explanation": "„Den Auftakt … am 3. Juli Shakespeares „Sommernachtstraum““: Kalıp „den Auftakt machen“ ya da „den Auftakt bilden“ (açılışı yapmak). Özne „Shakespeares Sommernachtstraum“ tekil: „macht“ / „bildet“."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "für",
+          "explanation": "„die … in Graz … Begeisterung sorgte“: Kalıp „für etwas sorgen“ (bir şeye yol açmak): „für Begeisterung sorgen“."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "auf",
+          "explanation": "„Ein besonderes Augenmerk legen wir … das junge Publikum“: Kalıp „ein Augenmerk auf etwas legen“ (bir şeye özellikle dikkat etmek), „auf“ + Akkusativ."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "auf",
+          "explanation": "„stehen eigene Stücke für Kinder … dem Programm“: Deyim „auf dem Programm stehen“ (programda yer almak). Sabit edat „auf“ + Dativ."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "findet",
+          "explanation": "„Sollte es regnen, … die Vorstellung in der … Reithalle statt“: Ayrılabilir fiil „stattfinden“ (gerçekleşmek); koşul cümlesinden sonra ana cümle fiille başlar: „findet … statt“."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "selbstverständlich",
+          "accept": [
+            "natürlich",
+            "weiterhin"
+          ],
+          "explanation": "„Ihre Karten behalten … ihre Gültigkeit“: Kendiliğinden anlaşılır olduğunu vurgulayan zarf: „selbstverständlich“. „natürlich“ da aynı anlamda. „weiterhin“ (eskisi gibi, hâlâ) da anlamca uygun."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "bringen",
+          "accept": [
+            "nehmen"
+          ],
+          "explanation": "„Bitte … Sie trotzdem warme Kleidung mit“: Ayrılabilir fiil, emir kipi Sie-biçimi: „mitbringen“ → „bringen Sie … mit“. „mitnehmen“ → „nehmen Sie … mit“ de doğru."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "gesorgt",
+          "explanation": "„Auch für das leibliche Wohl ist …“: Deyim „für das leibliche Wohl ist gesorgt“ (yiyecek içecek düşünülmüş). Durum pasifi: sein + Partizip II „gesorgt“. Sabit kalıp."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "denen",
+          "accept": [
+            "welchen"
+          ],
+          "explanation": "„Gastronomiestände, an … Sie regionale Spezialitäten … genießen können“: İlgi cümlesi; „an“ burada Dativ (nerede?), öncül çoğul: „an denen“. „an welchen“ da doğru."
+        },
+        {
+          "number": 11,
+          "type": "luecke",
+          "answer": "solange",
+          "explanation": "„Karten erhalten Sie …, … der Vorrat reicht“: Kalıp „solange der Vorrat reicht“ (stoklar tükenene kadar). Zaman sınırı bildiren bağlaç „solange“."
+        },
+        {
+          "number": 12,
+          "type": "luecke",
+          "answer": "da",
+          "accept": [
+            "weil"
+          ],
+          "explanation": "„rechtzeitig zu reservieren, … viele Vorstellungen … ausverkauft sind“: Fiil sonda, yan cümle; anlam gerekçe: „da“ ya da „weil“."
+        },
+        {
+          "number": 13,
+          "type": "luecke",
+          "answer": "entgehen",
+          "explanation": "„Lassen Sie sich diesen Theatersommer nicht …!“: Deyim „sich etwas nicht entgehen lassen“ (bir şeyi kaçırmamak). Sabit kalıp; „lassen“ ile mastar „entgehen“."
+        },
+        {
+          "number": 14,
+          "type": "luecke",
+          "answer": "gemeinsam",
+          "accept": [
+            "zusammen"
+          ],
+          "explanation": "„mit Ihnen … unvergessliche Abende zu erleben“: Birlikteliği vurgulayan zarf: „gemeinsam“. „zusammen“ da aynı anlamda."
+        },
+        {
+          "number": 15,
+          "type": "luecke",
+          "answer": "unter",
+          "explanation": "„bei schönem Wetter … einem Himmel voller Sterne“: „Unter freiem Himmel“ ile uyumlu yer edatı: „unter einem Himmel“ (gökyüzünün altında), „unter“ + Dativ."
+        }
+      ]
+    }
+  ]
+}

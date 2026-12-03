@@ -1,0 +1,145 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 4,
+  "set": "set-2",
+  "title": "Glas mit Geschichte",
+  "minutes": 20,
+  "context": "Situation: Im folgenden Werbetext fehlen einige Wörter.",
+  "instructions": "Lesen Sie den Text und ergänzen Sie die fehlenden Wörter (1 – 15). Achtung: Die Lösungen müssen sinngemäß passen und grammatikalisch korrekt sein. Es gibt für jede Lücke eine Lösung mit einem Wort. Keine Lücke darf leer bleiben.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "werbetext",
+          "title": "Glas mit Geschichte",
+          "paragraphs": [
+            "In unserer Glasbläserei im Waldviertel wird das alte Handwerk seit vier Generationen {{0=gepflegt}}. Jedes Stück entsteht vor Ihren Augen, {{1}} wir verzichten bewusst auf Maschinen und industrielle Fertigung.",
+            "Unsere Glasbläserinnen und Glasbläser formen die glühende Masse mit Atem, Geschick und viel Erfahrung. {{2}} Glas gleicht dem anderen – genau das macht den Reiz unserer Vasen, Schalen und Karaffen {{3}}.",
+            "Bei einer Führung durch die Werkstatt erfahren Sie, wie aus Quarzsand, Soda und Kalk {{4}} zerbrechliches Kunstwerk wird. Wer möchte, kann unter Anleitung {{5}} eine Glaskugel blasen und sie als Andenken mit nach Hause nehmen.",
+            "Die Werkstatt ist von Mai bis Oktober täglich geöffnet, {{6}} Winter nur nach Voranmeldung. Für Gruppen ab zehn Personen gewähren wir eine Ermäßigung {{7}} 15 Prozent.",
+            "In unserem Shop finden Sie Einzelstücke, die Sie {{8}} sonst bekommen. Gerne verpacken wir Ihre Einkäufe bruchsicher oder schicken sie Ihnen nach Hause, {{9}} Sie unbeschwert weiterreisen können.",
+            "Wir haben es uns zur {{10}} gemacht, dieses Handwerk für kommende Generationen zu bewahren. Deshalb bilden wir jedes Jahr junge Menschen aus, {{11}} sich für den Beruf begeistern. Und vielleicht {{12}} der Funke ja auch bei Ihnen über!",
+            "Wir freuen uns {{13}} Ihren Besuch. Sie finden uns {{14}} neben der Kirche in Gmünd – wir {{15}} uns nur wenige Gehminuten vom Bahnhof entfernt.",
+            "Ihre Glasbläserei Hofmann"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "denn",
+          "explanation": "„Jedes Stück entsteht vor Ihren Augen, … wir verzichten …“: Virgülden sonra fiil („verzichten“) ikinci sırada, yani ana cümle sırası; gerekçe bildiren bağlaç „denn“ (çünkü). „weil“ ya da „da“ olsaydı fiil sona giderdi."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "Kein",
+          "explanation": "„… Glas gleicht dem anderen“: Anlam: hiçbir cam bir diğerine benzemiyor, bu yüzden her parça özel. das Glas nötr, Nominativ, olumsuz: „Kein Glas“."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "aus",
+          "explanation": "„genau das macht den Reiz unserer Vasen … aus“: Ayrılabilir fiil „ausmachen“ (oluşturmak, bir şeyin özünü teşkil etmek); önek „aus“ cümlenin sonuna gider."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "ein",
+          "explanation": "„wie aus Quarzsand, Soda und Kalk … zerbrechliches Kunstwerk wird“: „werden“ fiilinin yüklemi; das Kunstwerk nötr tekil, ilk kez anılıyor: belirsiz artikel „ein“ (sıfat „zerbrechliches“ -es eki alıyor)."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "selbst",
+          "accept": [
+            "sogar",
+            "auch"
+          ],
+          "explanation": "„kann unter Anleitung … eine Glaskugel blasen“: Ziyaretçinin kendi elleriyle yapabileceğini vurgulayan zarf: „selbst“. „sogar“ (hatta) ve „auch“ (de) da anlamca ve dilbilgisi olarak uygun."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "im",
+          "explanation": "„täglich geöffnet, … Winter nur nach Voranmeldung“: Mevsim bildiren „in + dem“ = „im Winter“ (kışın). Sezonlar için sabit kullanım."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "von",
+          "explanation": "„eine Ermäßigung … 15 Prozent“: Bir miktarı belirtmek için „von“: „eine Ermäßigung von 15 Prozent“ (yüzde 15'lik indirim)."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "nirgendwo",
+          "accept": [
+            "nirgends"
+          ],
+          "explanation": "„Einzelstücke, die Sie … sonst bekommen“: „nirgendwo sonst“ (başka hiçbir yerde). „nirgends“ aynı anlamda ve doğru."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "damit",
+          "accept": [
+            "sodass"
+          ],
+          "explanation": "„schicken sie Ihnen nach Hause, … Sie unbeschwert weiterreisen können“: Fiil „können“ sonda, yan cümle; anlam amaç: „damit“ (… -sın diye). „sodass“ (böylece) da doğru."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "Aufgabe",
+          "accept": [
+            "Pflicht"
+          ],
+          "explanation": "„Wir haben es uns zur … gemacht, dieses Handwerk … zu bewahren“: Kalıp „es sich zur Aufgabe machen, etwas zu tun“ (bir şeyi görev edinmek). „zur Pflicht machen“ da anlamca ve dilbilgisi olarak uyuyor."
+        },
+        {
+          "number": 11,
+          "type": "luecke",
+          "answer": "die",
+          "accept": [
+            "welche"
+          ],
+          "explanation": "„junge Menschen aus, … sich für den Beruf begeistern“: İlgi cümlesi, fiil „begeistern“ sonda; öncül „junge Menschen“ çoğul, Nominativ: „die“. „welche“ da doğru."
+        },
+        {
+          "number": 12,
+          "type": "luecke",
+          "answer": "springt",
+          "explanation": "„Und vielleicht … der Funke ja auch bei Ihnen über!“: Deyim „der Funke springt über“ (heves bulaşır). Ayrılabilir fiil „überspringen“; çekimli kısım „springt“ ikinci sırada, „über“ sonda. Sabit deyim."
+        },
+        {
+          "number": 13,
+          "type": "luecke",
+          "answer": "auf",
+          "explanation": "„Wir freuen uns … Ihren Besuch“: Gelecekteki bir şeye sevinmek: „sich auf etwas freuen“ + Akkusativ. („über“ zaten olmuş şeyler içindir.)"
+        },
+        {
+          "number": 14,
+          "type": "luecke",
+          "answer": "direkt",
+          "accept": [
+            "gleich",
+            "unmittelbar"
+          ],
+          "explanation": "„Sie finden uns … neben der Kirche“: Yakınlığı vurgulayan zarf: „direkt neben“ (hemen yanında). „gleich“ ve „unmittelbar“ da aynı anlamda."
+        },
+        {
+          "number": 15,
+          "type": "luecke",
+          "answer": "befinden",
+          "explanation": "„wir … uns nur wenige Gehminuten vom Bahnhof entfernt“: Dönüşlü „sich befinden“ (bulunmak); özne „wir“ → „befinden uns“."
+        }
+      ]
+    }
+  ]
+}

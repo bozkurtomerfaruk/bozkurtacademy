@@ -1,0 +1,153 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-1",
+  "title": "Flüsterpost im Netz",
+  "minutes": 30,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A, B oder C) ankreuzen (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Flüsterpost im Netz",
+          "byline": "Warum sich Gerüchte schneller verbreiten als Fakten · [aus einer österreichischen Wochenzeitung]",
+          "paragraphs": [
+            "Kaum ein Phänomen ist so alt wie das Gerücht – und kaum eines hat durch die Digitalisierung eine derartige Beschleunigung erfahren. Was früher am Gartenzaun oder im Wirtshaus weitergetragen wurde und sich über Tage, mitunter Wochen ausbreitete, erreicht heute binnen Stunden ein Millionenpublikum. Am Grundmechanismus habe sich dabei wenig verändert, betonen Sozialpsychologen: Gerüchte füllen eine Lücke, die entsteht, wenn Menschen dringend Informationen benötigen, diese aber nicht oder nur unvollständig erhalten.",
+            {
+              "heading": "Unsicherheit als Nährboden"
+            },
+            "Bereits in den 1940er-Jahren formulierten die amerikanischen Psychologen Gordon Allport und Leo Postman eine Faustregel, die bis heute zitiert wird: Die Verbreitung eines Gerüchts hängt davon ab, wie bedeutsam ein Thema für die Betroffenen ist und wie mehrdeutig die verfügbaren Informationen sind. Fehlt einer der beiden Faktoren, verläuft das Gerücht im Sand. Wer wissen möchte, wo Gerüchte gedeihen, sollte daher nach Situationen suchen, in denen viel auf dem Spiel steht und wenig gesichert ist – etwa bei Betriebsschließungen, Krankheitswellen oder Naturkatastrophen.",
+            "„Ein Gerücht ist zunächst einmal ein Erklärungsversuch“, sagt die Grazer Kommunikationswissenschaftlerin Verena Lechner. „Menschen halten Ungewissheit schlecht aus. Eine Erklärung, selbst wenn sie falsch ist, beruhigt oft mehr als gar keine.“ Hinzu komme ein sozialer Aspekt: Wer eine brisante Neuigkeit weitergibt, rückt für einen Moment in den Mittelpunkt und signalisiert, gut informiert zu sein. Das Weitererzählen stärke zudem das Gefühl, zu einer Gruppe zu gehören, die etwas weiß, was andere nicht wissen.",
+            "Wie rasch sich ein Gerücht verselbständigen kann, zeigte sich vor einigen Jahren in einer oberösterreichischen Kleinstadt. Nachdem der größte Arbeitgeber der Region eine Betriebsversammlung angekündigt hatte, ohne deren Anlass zu nennen, machte binnen eines Vormittags die Nachricht die Runde, das Werk werde geschlossen. Eltern meldeten ihre Kinder vorsorglich von kostenpflichtigen Kursen ab, Geschäfte berichteten von auffallend leeren Kassen. Tatsächlich ging es bei der Versammlung um eine Erweiterung des Standorts. „Das Unternehmen hat nichts Falsches gesagt – es hat schlicht zu lange gar nichts gesagt“, resümiert Lechner.",
+            {
+              "heading": "Von Station zu Station verändert"
+            },
+            "Auf ihrem Weg bleiben Gerüchte selten unverändert. Experimente zeigen, dass Details, die nicht ins Bild passen, rasch wegfallen, während einzelne auffällige Elemente zugespitzt werden. Am Ende ist die Geschichte kürzer, eindeutiger und meist dramatischer als zu Beginn. In sozialen Netzwerken verstärkt sich dieser Effekt, weil Beiträge, die Empörung oder Angst auslösen, häufiger geteilt werden – und Algorithmen genau solche Inhalte bevorzugt anzeigen.",
+            "Dass Richtigstellungen dagegen oft wirkungslos bleiben, hat mehrere Gründe. Zum einen erreichen sie selten dieselben Menschen wie das ursprüngliche Gerücht. Zum anderen kann das bloße Wiederholen einer Falschmeldung – selbst mit dem Zusatz, sie sei unwahr – diese im Gedächtnis sogar verankern. Fachleute raten deshalb, eine Korrektur nicht mit dem Gerücht zu beginnen, sondern mit der zutreffenden Information.",
+            "Plattformbetreiber setzen inzwischen verstärkt auf Faktenprüfungen und Warnhinweise. Deren Wirkung ist allerdings umstritten: Untersuchungen deuten darauf hin, dass gekennzeichnete Beiträge zwar seltener geteilt werden, Nutzerinnen und Nutzer ungekennzeichneten Falschmeldungen dafür aber umso eher Glauben schenken – nach dem Motto, was nicht markiert sei, werde schon stimmen.",
+            {
+              "heading": "Vertrauen als Gegenmittel"
+            },
+            "Ganz verhindern lassen sich Gerüchte nach Ansicht Lechners nicht, wohl aber eindämmen. Entscheidend sei, dass Behörden, Unternehmen oder Schulen frühzeitig und offen kommunizieren, auch dann, wenn sie selbst noch nicht alle Antworten kennen. „Wer zugibt, etwas noch nicht zu wissen, aber verspricht, sich wieder zu melden, verliert kein Vertrauen – im Gegenteil.“ Schweigen hingegen werde fast immer als Bestätigung des Schlimmsten gedeutet."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "Gerüchte",
+          "options": {
+            "a": "verbreiten sich heute schneller als früher.",
+            "b": "entstehen heute vor allem im Internet.",
+            "c": "werden heute seltener geglaubt als früher."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "erreicht heute binnen Stunden ein Millionenpublikum"
+            }
+          ],
+          "explanation": "Örnek: Eskiden günler, haftalar süren yayılma bugün „binnen Stunden“ milyonlara ulaşıyor: a. b fazla ileri gidiyor: Metin söylentilerin internette doğduğunu değil, orada hızlandığını söylüyor. c'ye dair bir bilgi yok."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Laut Allport und Postman verbreitet sich ein Gerücht vor allem, wenn",
+          "options": {
+            "a": "viele Menschen gleichzeitig davon erfahren.",
+            "b": "ein Thema wichtig und die Informationslage unklar ist.",
+            "c": "es eine Naturkatastrophe betrifft."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "wie bedeutsam ein Thema für die Betroffenen ist und wie mehrdeutig die verfügbaren Informationen sind"
+            }
+          ],
+          "explanation": "Allport ve Postman'ın kuralı iki koşul koyuyor: konu önemli („bedeutsam“) ve bilgi belirsiz („mehrdeutig“) olmalı; biri eksikse söylenti söner: b. c'deki doğal afet yalnızca bir örnek („etwa“), kuralın kendisi değil. a metinde geçmiyor."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Verena Lechner meint, dass Menschen Gerüchte unter anderem weitergeben, weil",
+          "options": {
+            "a": "sie andere absichtlich täuschen wollen.",
+            "b": "sie falsche Erklärungen bewusst bevorzugen.",
+            "c": "sie sich dadurch einer Gruppe zugehörig fühlen."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "stärke zudem das Gefühl, zu einer Gruppe zu gehören"
+            }
+          ],
+          "explanation": "Lechner sosyal bir neden sayıyor: Anlatmak, bir şey bilen bir gruba ait olma hissini güçlendiriyor: c. a'daki kasıtlı aldatma metinde yok. b tuzak: Yanlış açıklamalar insanları rahatlatıyor, ama bu bilinçli bir tercih olarak anlatılmıyor."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "Auf dem Weg von Person zu Person",
+          "options": {
+            "a": "werden Gerüchte meist kürzer und zugespitzter.",
+            "b": "kommen immer mehr Details hinzu.",
+            "c": "verlieren Gerüchte an Dramatik."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Am Ende ist die Geschichte kürzer, eindeutiger und meist dramatischer als zu Beginn"
+            }
+          ],
+          "explanation": "Deneylere göre uymayan ayrıntılar düşüyor, dikkat çekici unsurlar keskinleşiyor; sonunda hikâye daha kısa ve daha dramatik: a. b ve c bunun tersini söylüyor (ayrıntı eklenmiyor, dram azalmıyor)."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "Richtigstellungen",
+          "options": {
+            "a": "sollten mit dem Gerücht selbst beginnen.",
+            "b": "erreichen meist mehr Menschen als das Gerücht.",
+            "c": "können ein Gerücht ungewollt festigen."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "diese im Gedächtnis sogar verankern"
+            }
+          ],
+          "explanation": "Yanlış bilgiyi „doğru değil“ diyerek bile tekrarlamak onu hafızada sağlamlaştırabilir („verankern“): c. a ters: Uzmanlar düzeltmeye doğru bilgiyle başlamayı öneriyor. b ters: Düzeltmeler genellikle aynı kişilere ulaşmıyor."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Nach Ansicht von Verena Lechner sollten Institutionen",
+          "options": {
+            "a": "auch dann informieren, wenn sie noch nicht alles wissen.",
+            "b": "erst kommunizieren, wenn alle Fakten geprüft sind.",
+            "c": "zu Gerüchten grundsätzlich schweigen."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "auch dann, wenn sie selbst noch nicht alle Antworten kennen"
+            }
+          ],
+          "explanation": "Lechner'e göre kurumlar, bütün cevapları bilmeseler de erken ve açık iletişim kurmalı: a. b bunun tersi. c de yanlış: Susmak neredeyse her zaman en kötünün doğrulanması olarak yorumlanıyor."
+        }
+      ]
+    }
+  ]
+}

@@ -1382,7 +1382,69 @@ window.BA_EXAMS = {
             ] },
           ]
         },
-        { id: 'c1', officialName: 'ÖSD Zertifikat C1', comingSoon: true, sections: [] }
+        {
+          // ÖSD Zertifikat C1 (Modellsatz 2026/08, Durchführungsbestimmungen 10/2023): Lesen 90 min, 4 Aufgaben,
+          // 30 items converted to 5 points each (20 points, pass 10); Schreiben 90 min, 2 Aufgaben.
+          id: 'c1',
+          officialName: 'ÖSD Zertifikat C1',
+          sections: [
+            { id: 'hoeren', teile: [
+              { title: null, exercises: [] }, // Aufgabe 1
+              { title: null, exercises: [] }, // Aufgabe 2
+            ] },
+            { id: 'lesen', teile: [
+              {
+                title: { tr: 'Uzun makale · A/B/C', de: 'Langer Artikel · A/B/C', en: 'Long article · A/B/C' },
+                exercises: [
+                  { set: 'set-1', title: 'Flüsterpost im Netz' },
+                  { set: 'set-2', title: 'Räume, die guttun' },
+                  { set: 'set-3', title: 'Die Kunst des Schenkens' },
+                  { set: 'set-4', title: 'Goldener Boden' },
+                  { set: 'set-5', title: 'Wenn nichts mehr geht' }
+                ]
+              }, // Aufgabe 1
+              {
+                title: { tr: 'Uzman metinleri · başlık eşleştirme', de: 'Fachtexte · Überschriften zuordnen', en: 'Specialist texts · matching headings' },
+                exercises: [
+                  { set: 'set-1', title: 'Gesundheitsvorsorge' },
+                  { set: 'set-2', title: 'Sprache und Gehirn' },
+                  { set: 'set-3', title: 'Wohnen in der Stadt' },
+                  { set: 'set-4', title: 'Pilze – das unterschätzte Reich' },
+                  { set: 'set-5', title: 'Archäologie heute' }
+                ]
+              }, // Aufgabe 2
+              {
+                title: { tr: 'Paragraf yerleştirme · 7 paragraftan 5', de: 'Abschnitte einfügen · 5 aus 7', en: 'Inserting paragraphs · 5 of 7' },
+                exercises: [
+                  { set: 'set-1', title: 'Das Auge isst mit' },
+                  { set: 'set-2', title: 'Der Mythos vom Lügendetektor im Kopf' },
+                  { set: 'set-3', title: 'Bitte, danke – und was noch?' },
+                  { set: 'set-4', title: 'Warum ist der Himmel blau?' },
+                  { set: 'set-5', title: 'Wenn die Ferne schmerzt' }
+                ]
+              }, // Aufgabe 3
+              {
+                title: { tr: 'Reklam metninde boşluk · tek kelime yazma', de: 'Werbetext mit Lücken · ein Wort ergänzen', en: 'Advertising text with gaps · one word per gap' },
+                exercises: [
+                  { set: 'set-1', title: 'Kaffee mit Charakter' },
+                  { set: 'set-2', title: 'Glas mit Geschichte' },
+                  { set: 'set-3', title: 'Theater unter Sternen' },
+                  { set: 'set-4', title: 'Räder nach Maß' },
+                  { set: 'set-5', title: 'Auszeit im Bregenzerwald' }
+                ]
+              }, // Aufgabe 4
+            ] },
+            { id: 'schreiben', teile: [
+              { title: null, exercises: [] }, // Aufgabe 1
+              { title: null, exercises: [] }, // Aufgabe 2
+            ] },
+            { id: 'sprechen', teile: [
+              { title: null, exercises: [] }, // Aufgabe 1
+              { title: null, exercises: [] }, // Aufgabe 2
+              { title: null, exercises: [] }, // Aufgabe 3
+            ] },
+          ]
+        }
       ]
     }
   ]

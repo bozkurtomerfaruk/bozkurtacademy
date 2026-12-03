@@ -1,0 +1,153 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 3,
+  "set": "set-3",
+  "title": "Bitte, danke – und was noch?",
+  "minutes": 20,
+  "instructions": "Lesen Sie den folgenden Text und fügen Sie die Abschnitte A – G an der richtigen Stelle (1 – 5) in den Text ein. Achtung: Zwei Abschnitte passen nicht in den Text!",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Bitte, danke – und was noch?",
+          "byline": "Höflichkeit ist überall anders · [aus einer österreichischen Wochenzeitung]",
+          "paragraphs": [
+            "Höflichkeit scheint eine universelle Tugend zu sein. Doch wer schon einmal im Ausland gelebt hat, weiß: Was in einem Land als zuvorkommend gilt, kann anderswo befremdlich oder sogar unhöflich wirken.",
+            "{{1}}",
+            "Solche Unterschiede führen im Berufsleben immer wieder zu Missverständnissen. Gerade in internationalen Teams wird eine knappe Absage schnell als Desinteresse oder Arroganz gedeutet.",
+            "{{2}}",
+            "Auch die Anrede ist ein heikles Feld – und hier ist ausgerechnet Österreich ein besonderer Fall.",
+            "{{3}}",
+            "Ebenso unterschiedlich wird der Umgang mit der Zeit bewertet.",
+            "{{4}}",
+            "Sprachwissenschaftlerinnen betonen, dass es bei alledem nicht um bessere oder schlechtere Kulturen geht.",
+            "{{5}}",
+            "Wer in einem fremden Land Fettnäpfchen vermeiden will, ist daher gut beraten, zunächst genau zu beobachten – und im Zweifel einfach nachzufragen."
+          ]
+        },
+        {
+          "id": "abschnitt-a",
+          "label": "A",
+          "paragraphs": [
+            "Während man in manchen Ländern eine Verspätung von einer Viertelstunde bei einer Einladung als selbstverständlich betrachtet, gilt in anderen schon ein Eintreffen fünf Minuten nach der vereinbarten Zeit als respektlos – besonders bei beruflichen Terminen."
+          ]
+        },
+        {
+          "id": "abschnitt-b",
+          "label": "B",
+          "paragraphs": [
+            "So gilt in den Niederlanden oder in Deutschland ein klares „Nein“ häufig als Zeichen von Ehrlichkeit und Respekt vor der Zeit des anderen. In vielen asiatischen und arabischen Ländern wird eine Absage dagegen eher indirekt formuliert, um das Gegenüber nicht vor den Kopf zu stoßen."
+          ]
+        },
+        {
+          "id": "abschnitt-c",
+          "label": "C",
+          "paragraphs": [
+            "Als einer der ersten deutschsprachigen Ratgeber zu diesem Thema gilt das Werk des Freiherrn Adolph Knigge aus dem 18. Jahrhundert, dessen Name bis heute für Benimmregeln steht. Sein Buch „Über den Umgang mit Menschen“ war allerdings weniger eine Sammlung von Tischregeln als eine Anleitung zu einem respektvollen Miteinander."
+          ]
+        },
+        {
+          "id": "abschnitt-d",
+          "label": "D",
+          "paragraphs": [
+            "Akademische Titel spielen hier eine weit größere Rolle als in den meisten Nachbarländern. Wer einen Magister oder Doktor erworben hat, wird nicht selten auch im Alltag damit angesprochen – vom Arzt ebenso wie von der Nachbarin. Zugereiste empfinden das oft als steif, für viele Einheimische ist es dagegen ein Zeichen von Wertschätzung."
+          ]
+        },
+        {
+          "id": "abschnitt-e",
+          "label": "E",
+          "paragraphs": [
+            "Ähnlich verhält es sich mit dem Wort „danke“. Was im deutschsprachigen Raum selbst unter engen Freunden selbstverständlich ist, kann in manchen Kulturen distanziert wirken: Wer sich bei Familienmitgliedern ausdrücklich bedankt, signalisiert dort mitunter, dass die Beziehung weniger eng ist als angenommen."
+          ]
+        },
+        {
+          "id": "abschnitt-f",
+          "label": "F",
+          "paragraphs": [
+            "Allen gemeinsam ist das Bestreben, das Ansehen des Gegenübers zu wahren und niemanden bloßzustellen. Unterschiedlich sind lediglich die Mittel, mit denen dieses Ziel erreicht wird – ob durch Direktheit, Zurückhaltung oder ausgefeilte Formeln."
+          ]
+        },
+        {
+          "id": "abschnitt-g",
+          "label": "G",
+          "paragraphs": [
+            "In Skandinavien hat sich das Duzen dagegen weitgehend durchgesetzt: Selbst in Behörden und großen Unternehmen sprechen sich die meisten Menschen mit dem Vornamen an. Wer dort konsequent auf der förmlichen Anrede besteht, wirkt schnell distanziert oder sogar altmodisch."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Lücke 1",
+          "answer": "B",
+          "evidence": [
+            {
+              "text": "abschnitt-b",
+              "quote": "So gilt in den Niederlanden oder in Deutschland ein klares „Nein“"
+            }
+          ],
+          "explanation": "Önceki cümle bir yerde nazik sayılanın başka yerde kaba görünebileceğini söylüyor; B „So …“ ile örnek veriyor (açık „Nein“ ile dolaylı ret). Sonraki cümledeki „eine knappe Absage“ da B'ye dönüyor. Fazla olan C (Knigge hakkında tarihî bilgi hiçbir cümleye bağlanmıyor) ve G (İskandinavya'da „du“ kullanımı; 3. boşluğa uymaz, çünkü önceki cümle Avusturya'yı duyuruyor)."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Lücke 2",
+          "answer": "E",
+          "evidence": [
+            {
+              "text": "abschnitt-e",
+              "quote": "Ähnlich verhält es sich mit dem Wort „danke“"
+            }
+          ],
+          "explanation": "Önceki paragraf ret biçimlerinden doğan yanlış anlamaları anlatıyor; E „Ähnlich verhält es sich …“ ile ikinci bir örnek ekliyor: teşekkür etmenin farklı anlamları. Fazla olan C (Knigge hakkında tarihî bilgi hiçbir cümleye bağlanmıyor) ve G (İskandinavya'da „du“ kullanımı; 3. boşluğa uymaz, çünkü önceki cümle Avusturya'yı duyuruyor)."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Lücke 3",
+          "answer": "D",
+          "evidence": [
+            {
+              "text": "abschnitt-d",
+              "quote": "Akademische Titel spielen hier eine weit größere Rolle"
+            }
+          ],
+          "explanation": "„… hier ist ausgerechnet Österreich ein besonderer Fall“ cümlesinden sonra Avusturya'yı anlatan bir paragraf gelmeli; D „hier“ ile Avusturya'daki akademik unvanları anlatıyor. Fazla olan C (Knigge hakkında tarihî bilgi hiçbir cümleye bağlanmıyor) ve G (İskandinavya'da „du“ kullanımı; 3. boşluğa uymaz, çünkü önceki cümle Avusturya'yı duyuruyor)."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Lücke 4",
+          "answer": "A",
+          "evidence": [
+            {
+              "text": "abschnitt-a",
+              "quote": "gilt in anderen schon ein Eintreffen fünf Minuten nach der vereinbarten Zeit als respektlos"
+            }
+          ],
+          "explanation": "„Ebenso unterschiedlich wird der Umgang mit der Zeit bewertet.“ cümlesinden sonra A dakikliğe dair farklı beklentileri anlatıyor. Fazla olan C (Knigge hakkında tarihî bilgi hiçbir cümleye bağlanmıyor) ve G (İskandinavya'da „du“ kullanımı; 3. boşluğa uymaz, çünkü önceki cümle Avusturya'yı duyuruyor)."
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Lücke 5",
+          "answer": "F",
+          "evidence": [
+            {
+              "text": "abschnitt-f",
+              "quote": "Allen gemeinsam ist das Bestreben, das Ansehen des Gegenübers zu wahren"
+            }
+          ],
+          "explanation": "Önceki cümle iyi ya da kötü kültür olmadığını söylüyor; F bunu açıklıyor: Hepsinin amacı karşıdakinin itibarını korumak, sadece araçlar farklı. Fazla olan C (Knigge hakkında tarihî bilgi hiçbir cümleye bağlanmıyor) ve G (İskandinavya'da „du“ kullanımı; 3. boşluğa uymaz, çünkü önceki cümle Avusturya'yı duyuruyor)."
+        }
+      ]
+    }
+  ]
+}

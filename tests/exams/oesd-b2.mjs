@@ -20,7 +20,7 @@ page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
 // Level and section steps.
 await page.goto(B + '#exams/oesd'); await page.waitForTimeout(800);
 ok(await page.locator('a.exam-level-card[href="#exams/oesd/b2"]').count() === 1, 'B2 is open on the ÖSD level step');
-ok(await page.locator('.exam-level-card.is-soon').count() === 3, 'A1, A2, C1 stay "Yakında"');
+ok(await page.locator('.exam-level-card.is-soon').count() === 2, 'A1 and A2 stay "Yakında"');
 await page.goto(B + '#exams/oesd/b2/lesen'); await page.waitForTimeout(800);
 ok((await page.locator('#examFlow').textContent()).includes('Aufgabe 4'), 'Lesen lists Aufgabe 1–4');
 

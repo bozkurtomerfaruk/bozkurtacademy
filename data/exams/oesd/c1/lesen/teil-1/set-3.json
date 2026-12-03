@@ -1,0 +1,153 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-3",
+  "title": "Die Kunst des Schenkens",
+  "minutes": 30,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A, B oder C) ankreuzen (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Die Kunst des Schenkens",
+          "byline": "Warum gut gemeinte Geschenke oft danebengehen · [aus einer Schweizer Sonntagszeitung]",
+          "paragraphs": [
+            "Jedes Jahr im Dezember wiederholt sich dasselbe Ritual: Millionen Menschen verbringen Stunden in Geschäften und Onlineshops, um das passende Geschenk für Familie, Freunde und Kollegen zu finden. Und jedes Jahr landet ein beträchtlicher Teil dieser Geschenke wenig später im Schrank, auf Tauschbörsen oder im Umtausch. Verhaltensökonominnen und Psychologen interessieren sich zunehmend dafür, warum das Schenken so oft misslingt – und was es über menschliche Beziehungen verrät.",
+            {
+              "heading": "Unterschiedliche Perspektiven"
+            },
+            "Ein Kernproblem besteht offenbar darin, dass Schenkende und Beschenkte ein Geschenk aus völlig verschiedenen Blickwinkeln betrachten. Wer schenkt, denkt vor allem an den Moment der Übergabe und wünscht sich eine überraschte, möglichst begeisterte Reaktion. Wer beschenkt wird, denkt dagegen eher daran, wie nützlich der Gegenstand im Alltag sein wird. Das erklärt, warum Schenkende häufig zu ausgefallenen oder spektakulären Dingen greifen, während sich die Empfänger eigentlich etwas Praktisches gewünscht hätten.",
+            "Besonders deutlich zeigt sich das bei Wunschlisten. In mehreren Experimenten hielten Schenkende Geschenke, die von einer Liste stammten, für unpersönlich und wichen daher lieber auf eigene Ideen aus. Die Beschenkten dagegen schätzten genau die gewünschten Dinge am meisten und empfanden sie keineswegs als einfallslos. „Wer sich etwas ausdrücklich wünscht, freut sich in aller Regel auch darüber“, fasst die Zürcher Psychologin Andrea Furrer zusammen.",
+            {
+              "heading": "Der Wert der Mühe"
+            },
+            "Ganz so einfach ist es allerdings nicht. Denn Geschenke haben nicht nur einen materiellen, sondern auch einen symbolischen Wert. Sie zeigen, dass jemand an uns gedacht und sich Mühe gegeben hat. Studien deuten darauf hin, dass dieser Aspekt vor allem in engen Beziehungen bedeutsam ist: Unter Partnern oder guten Freunden kann ein selbst gestaltetes Fotoalbum mehr bewirken als ein teurer, aber beliebiger Gegenstand.",
+            "Interessanterweise überschätzen Schenkende regelmäßig, wie wichtig der Preis eines Geschenks ist. In Befragungen gaben Beschenkte an, ein teures Präsent kaum mehr zu schätzen als ein günstiges, sofern es zu ihnen passte. Wer also glaubt, mit einem besonders kostspieligen Geschenk besonders viel Zuneigung ausdrücken zu können, liegt nach Ansicht Furrers meist falsch.",
+            "Wie stark das Schenken kulturell geprägt ist, zeigt ein Blick über die Grenzen. In manchen Ländern gilt es als unhöflich, ein Geschenk in Anwesenheit des Schenkenden auszupacken, anderswo wäre gerade das Gegenteil eine Kränkung. Auch die Frage, ob man Geld schenken darf, wird sehr unterschiedlich beantwortet: Was in einer Familie als praktisch gilt, empfindet eine andere als lieblos.",
+            {
+              "heading": "Erlebnisse statt Dinge"
+            },
+            "Seit einigen Jahren beobachten Händler einen Trend zu sogenannten Erlebnisgeschenken: Konzertkarten, Kochkurse oder gemeinsame Ausflüge. Forschungsergebnisse stützen diese Entwicklung. Erlebnisse, so zeigen Studien, stiften länger anhaltende Freude als Gegenstände, weil sie mit Erinnerungen und oft mit gemeinsamer Zeit verbunden sind. Zudem verursachen sie weniger Abfall, was für viele Menschen inzwischen ebenfalls eine Rolle spielt.",
+            "Völlig vermeiden lassen sich Fehlgriffe dennoch nicht. Furrer rät zu mehr Gelassenheit: „Ein Geschenk ist eine Geste, keine Prüfung. Wer zuhört, was sich andere im Laufe des Jahres wünschen, und sich nicht scheut, auch einmal direkt nachzufragen, liegt selten völlig daneben.“"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "Viele Geschenke",
+          "options": {
+            "a": "werden nach kurzer Zeit nicht mehr benutzt oder weitergegeben.",
+            "b": "kaufen die Menschen heute fast nur noch online.",
+            "c": "sind im Dezember günstiger als sonst."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "landet ein beträchtlicher Teil dieser Geschenke wenig später im Schrank, auf Tauschbörsen oder im Umtausch"
+            }
+          ],
+          "explanation": "Örnek: Hediyelerin önemli bir kısmı kısa süre sonra dolaba, takas sitelerine ya da iadeye gidiyor: a. b'deki internet alışverişi mağazalarla birlikte anılıyor, „fast nur noch“ yok. c metinde yok."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Schenkende wählen oft ausgefallene Geschenke, weil sie",
+          "options": {
+            "a": "vor allem an die Reaktion bei der Übergabe denken.",
+            "b": "die Wünsche der Beschenkten genau kennen.",
+            "c": "praktische Dinge für zu teuer halten."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "denkt vor allem an den Moment der Übergabe"
+            }
+          ],
+          "explanation": "Hediye veren, en çok verme anını ve şaşkın, coşkulu tepkiyi düşünüyor; bu yüzden sıra dışı şeyler seçiyor: a. b ters: Alıcıların pratik bir şey istediğini bilmiyorlar. c'deki fiyat burada geçmiyor."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Geschenke von einer Wunschliste",
+          "options": {
+            "a": "werden von den Beschenkten als einfallslos empfunden.",
+            "b": "gefallen den Beschenkten besonders gut.",
+            "c": "sind bei Schenkenden besonders beliebt."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "schätzten genau die gewünschten Dinge am meisten"
+            }
+          ],
+          "explanation": "Alıcılar tam istedikleri şeyleri en çok takdir ediyor: b. a tuzak: Listeden hediyeyi kişisel bulmayanlar verenler; alıcılar bunu „keineswegs als einfallslos“ görüyor. c ters: Verenler listeden kaçınıyor."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "Der symbolische Wert eines Geschenks",
+          "options": {
+            "a": "ist bei teuren Geschenken am höchsten.",
+            "b": "wird von den meisten Menschen unterschätzt.",
+            "c": "spielt vor allem in engen Beziehungen eine Rolle."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "dieser Aspekt vor allem in engen Beziehungen bedeutsam ist"
+            }
+          ],
+          "explanation": "Simgesel değer (birinin bizi düşünüp emek vermesi) özellikle yakın ilişkilerde önemli: c. a ters: Kendi yaptığı albüm pahalı ama sıradan bir eşyadan daha etkili olabiliyor. b metinde yok."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "Nach Ansicht von Andrea Furrer",
+          "options": {
+            "a": "sagt der Preis eines Geschenks wenig über seine Wirkung aus.",
+            "b": "sollte man zu besonderen Anlässen teure Geschenke machen.",
+            "c": "schätzen Beschenkte teure Präsente am meisten."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "liegt nach Ansicht Furrers meist falsch"
+            }
+          ],
+          "explanation": "Pahalı bir hediyeyle çok sevgi gösterilebileceğini düşünen, Furrer'e göre çoğunlukla yanılıyor; alıcılar pahalı hediyeyi ucuz ama uygun hediyeden pek fazla takdir etmiyor: a. b ve c bunun tersini söylüyor."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Erlebnisgeschenke",
+          "options": {
+            "a": "sind teurer als herkömmliche Geschenke.",
+            "b": "bereiten oft länger Freude als Gegenstände.",
+            "c": "werden von Händlern kritisch gesehen."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "stiften länger anhaltende Freude als Gegenstände"
+            }
+          ],
+          "explanation": "Araştırmalara göre deneyimler, eşyalardan daha uzun süren bir sevinç veriyor: b. Fiyat karşılaştırması (a) yapılmıyor. c ters: Satıcılar bu eğilimi gözlemliyor, eleştirmiyor."
+        }
+      ]
+    }
+  ]
+}

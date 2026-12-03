@@ -1,0 +1,153 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 3,
+  "set": "set-1",
+  "title": "Das Auge isst mit",
+  "minutes": 20,
+  "instructions": "Lesen Sie den folgenden Text und fügen Sie die Abschnitte A – G an der richtigen Stelle (1 – 5) in den Text ein. Achtung: Zwei Abschnitte passen nicht in den Text!",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Das Auge isst mit",
+          "byline": "Wie Farben unseren Geschmack beeinflussen · [aus einem österreichischen Wissenschaftsmagazin]",
+          "paragraphs": [
+            "Dass wir mit allen Sinnen essen, ist eine Binsenweisheit. Wie stark jedoch gerade das Sehen bestimmt, was wir schmecken, wird erst seit einigen Jahrzehnten systematisch untersucht. Die Ergebnisse sind so eindeutig, dass sie selbst erfahrene Genießer verunsichern dürften.",
+            "{{1}}",
+            "Die angehenden Fachleute hatten sich also nicht von ihrer Zunge, sondern von ihren Augen leiten lassen. Sinnesforscher erklären das mit einer Art Abkürzung im Gehirn: Bevor wir etwas in den Mund nehmen, hat unser Gehirn anhand der Farbe bereits eine Erwartung gebildet – und diese Erwartung prägt das spätere Geschmackserlebnis.",
+            "{{2}}",
+            "Solche Erwartungen sind keineswegs angeboren, sondern erlernt. Wer in einer Kultur aufwächst, in der bestimmte Farben mit bestimmten Speisen verknüpft sind, wird entsprechend reagieren. Doch nicht nur die Farbe der Speisen selbst spielt eine Rolle.",
+            "{{3}}",
+            "Kein Wunder also, dass sich auch die Lebensmittelindustrie intensiv mit Farben beschäftigt.",
+            "{{4}}",
+            "Bei aller Begeisterung für die Wirkung der Farben mahnen Forschende allerdings zur Vorsicht.",
+            "{{5}}",
+            "Für den Alltag lässt sich daraus dennoch eine einfache Lehre ziehen: Wer bewusster genießen möchte, sollte beim Essen hin und wieder die Augen schließen."
+          ]
+        },
+        {
+          "id": "abschnitt-a",
+          "label": "A",
+          "paragraphs": [
+            "So schmeckt ein rot gefärbtes Getränk vielen Testpersonen süßer als dasselbe Getränk in Grün, obwohl beide exakt gleich viel Zucker enthalten. Rot verbinden wir offenbar mit reifen Früchten, Grün dagegen mit Unreife und Säure. Diese Zuordnung läuft so schnell und unbewusst ab, dass kaum jemand sie bemerkt."
+          ]
+        },
+        {
+          "id": "abschnitt-b",
+          "label": "B",
+          "paragraphs": [
+            "Noch wichtiger als das Sehen ist allerdings der Geruchssinn: Wer sich beim Essen die Nase zuhält, kann einen Apfel kaum noch von einer rohen Kartoffel unterscheiden. Ein Großteil dessen, was wir als Geschmack bezeichnen, ist in Wahrheit Geruch."
+          ]
+        },
+        {
+          "id": "abschnitt-c",
+          "label": "C",
+          "paragraphs": [
+            "In einer Studie aus der Schweiz griffen Versuchspersonen deutlich seltener zu Knabbereien, wenn diese auf roten Tellern serviert wurden, als bei weißen oder blauen Tellern. Die Forschenden vermuten, dass Rot unbewusst als Warnsignal wirkt und zur Zurückhaltung mahnt."
+          ]
+        },
+        {
+          "id": "abschnitt-d",
+          "label": "D",
+          "paragraphs": [
+            "In einer viel zitierten Studie aus Bordeaux erhielten Studierende der Weinkunde einen Weißwein, der mit einem geschmacksneutralen Farbstoff rot gefärbt worden war. Beim Beschreiben griffen sie fast ausschließlich zu Begriffen, die sonst Rotweinen vorbehalten sind, und erwähnten etwa Aromen von dunklen Beeren."
+          ]
+        },
+        {
+          "id": "abschnitt-e",
+          "label": "E",
+          "paragraphs": [
+            "Hersteller färben Erdbeerjoghurt kräftig rosa, obwohl echte Erdbeeren ihn eher gräulich aussehen ließen, und wählen für ihre Verpackungen Farben, die bestimmte Geschmacksrichtungen versprechen. Als ein Getränkehersteller die Farbe seiner Dosen leicht veränderte, beschwerten sich Kundinnen und Kunden, das Getränk schmecke plötzlich anders – obwohl das Rezept unverändert geblieben war."
+          ]
+        },
+        {
+          "id": "abschnitt-f",
+          "label": "F",
+          "paragraphs": [
+            "Viele Studien arbeiten mit kleinen Gruppen von Studierenden, und die Effekte fallen von Person zu Person sehr unterschiedlich aus. Zudem lassen sich Laborergebnisse nicht ohne Weiteres auf den Alltag übertragen, wo Hunger, Gesellschaft und Gewohnheiten das Essverhalten mindestens ebenso stark beeinflussen."
+          ]
+        },
+        {
+          "id": "abschnitt-g",
+          "label": "G",
+          "paragraphs": [
+            "Ernährungsberaterinnen empfehlen deshalb, täglich Obst und Gemüse in möglichst vielen verschiedenen Farben zu essen, weil unterschiedliche Pflanzenfarbstoffe auf unterschiedliche Vitamine und Mineralstoffe hinweisen. Ein bunter Teller gilt vielen daher als einfache Faustregel für eine ausgewogene Ernährung."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Lücke 1",
+          "answer": "D",
+          "evidence": [
+            {
+              "text": "abschnitt-d",
+              "quote": "Studierende der Weinkunde"
+            }
+          ],
+          "explanation": "1. boşluktan sonraki paragraf „Die angehenden Fachleute“ ve „nicht von ihrer Zunge, sondern von ihren Augen“ diyor: önce şarap bilimi öğrencilerinin kırmızıya boyanmış beyaz şarabı kırmızı şarap gibi tarif ettiği deney (D) anlatılmış olmalı. Fazla olan B (koku duyusu „noch wichtiger als das Sehen“ diyerek metnin konusundan ayrılıyor) ve G (renkli beslenme önerisi, „deshalb“ ile hiçbir cümleye bağlanmıyor)."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Lücke 2",
+          "answer": "A",
+          "evidence": [
+            {
+              "text": "abschnitt-a",
+              "quote": "So schmeckt ein rot gefärbtes Getränk vielen Testpersonen süßer"
+            }
+          ],
+          "explanation": "2. boşluktan önce „diese Erwartung prägt das spätere Geschmackserlebnis“ deniyor; A „So …“ ile bu beklentiye bir örnek veriyor (kırmızı içecek daha tatlı geliyor). Sonraki „Solche Erwartungen“ da A'daki renk-tat eşleşmesine dönüyor. Fazla olan B (koku duyusu „noch wichtiger als das Sehen“ diyerek metnin konusundan ayrılıyor) ve G (renkli beslenme önerisi, „deshalb“ ile hiçbir cümleye bağlanmıyor)."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Lücke 3",
+          "answer": "C",
+          "evidence": [
+            {
+              "text": "abschnitt-c",
+              "quote": "wenn diese auf roten Tellern serviert wurden"
+            }
+          ],
+          "explanation": "3. boşluktan önce „Doch nicht nur die Farbe der Speisen selbst spielt eine Rolle.“ deniyor; C yemeğin değil tabağın renginin etkisini anlatıyor (kırmızı tabaktan daha az atıştırma). Fazla olan B (koku duyusu „noch wichtiger als das Sehen“ diyerek metnin konusundan ayrılıyor) ve G (renkli beslenme önerisi, „deshalb“ ile hiçbir cümleye bağlanmıyor)."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Lücke 4",
+          "answer": "E",
+          "evidence": [
+            {
+              "text": "abschnitt-e",
+              "quote": "Hersteller färben Erdbeerjoghurt kräftig rosa"
+            }
+          ],
+          "explanation": "4. boşluktan önce gıda sanayisinin renklerle yoğun ilgilendiği söyleniyor; E bunun örneklerini veriyor: pembe boyanan çilekli yoğurt ve rengi değişen kutular. Fazla olan B (koku duyusu „noch wichtiger als das Sehen“ diyerek metnin konusundan ayrılıyor) ve G (renkli beslenme önerisi, „deshalb“ ile hiçbir cümleye bağlanmıyor)."
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Lücke 5",
+          "answer": "F",
+          "evidence": [
+            {
+              "text": "abschnitt-f",
+              "quote": "Viele Studien arbeiten mit kleinen Gruppen von Studierenden"
+            }
+          ],
+          "explanation": "5. boşluktan önce araştırmacıların dikkatli olmaya çağırdığı („mahnen … zur Vorsicht“) söyleniyor; F nedenlerini veriyor: küçük gruplar ve laboratuvar sonuçlarının günlük hayata aktarılamaması. Fazla olan B (koku duyusu „noch wichtiger als das Sehen“ diyerek metnin konusundan ayrılıyor) ve G (renkli beslenme önerisi, „deshalb“ ile hiçbir cümleye bağlanmıyor)."
+        }
+      ]
+    }
+  ]
+}

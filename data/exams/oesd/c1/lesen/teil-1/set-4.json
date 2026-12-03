@@ -1,0 +1,153 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-4",
+  "title": "Goldener Boden",
+  "minutes": 30,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A, B oder C) ankreuzen (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Goldener Boden",
+          "byline": "Warum das Handwerk wieder an Ansehen gewinnt · [aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "„Handwerk hat goldenen Boden“ – lange Zeit klang dieses alte Sprichwort für viele junge Menschen eher nach einer Durchhalteparole als nach einer Verheißung. Wer die Matura in der Tasche hatte, studierte; eine Lehre galt als Notlösung für jene, die es an der Schule schwer hatten. Doch dieses Bild beginnt sich zu wandeln. Immer mehr Betriebe berichten von Bewerberinnen und Bewerbern, die nach einem abgebrochenen Studium oder einigen Jahren im Büro bewusst einen handwerklichen Beruf ergreifen.",
+            {
+              "heading": "Etwas mit den Händen schaffen"
+            },
+            "Die Gründe für diesen Wandel sind vielfältig. Viele Quereinsteiger nennen den Wunsch, am Ende eines Arbeitstags ein sichtbares Ergebnis vor sich zu haben. „Im Büro habe ich Präsentationen erstellt, die nach zwei Wochen niemand mehr angeschaut hat“, erzählt die 31-jährige Lena Huber, die nach einem Wirtschaftsstudium eine Tischlerlehre in Salzburg begonnen hat. „Jetzt baue ich einen Tisch, an dem eine Familie vielleicht dreißig Jahre lang isst.“",
+            "Hinzu kommen handfeste wirtschaftliche Argumente. Weil in vielen Gewerken seit Jahren Fachkräfte fehlen, sind die Auftragsbücher voll und die Verdienstmöglichkeiten gestiegen. Meisterinnen und Meister, die sich selbstständig machen, können heute oft mehr verdienen als Akademiker in vergleichbarem Alter. Zudem lassen sich viele handwerkliche Tätigkeiten weder ins Ausland verlagern noch durch Software ersetzen – ein Umstand, der in Zeiten rascher technologischer Veränderungen an Gewicht gewinnt.",
+            {
+              "heading": "Alte Vorurteile, neue Herausforderungen"
+            },
+            "Dennoch kämpft das Handwerk weiterhin mit Imageproblemen. Eltern raten ihren Kindern nach wie vor häufig zu einer akademischen Laufbahn, und auch in vielen Schulen wird die Lehre eher als zweite Wahl dargestellt. „Wir müssen viel früher ansetzen“, fordert der Innungsmeister Franz Leitner. „Wenn Jugendliche schon in der Unterstufe einmal einen Tag in einer Werkstatt verbringen, sehen sie, wie anspruchsvoll und abwechslungsreich unsere Berufe sind.“",
+            "Gleichzeitig verändert sich das Handwerk selbst. Digitale Werkzeuge halten Einzug: Tischlereien arbeiten mit computergesteuerten Fräsen, Installateure planen Heizsysteme am Tablet, und Malerbetriebe präsentieren ihren Kunden Farbentwürfe in virtueller Realität. Wer heute eine Lehre beginnt, braucht daher nicht nur handwerkliches Geschick, sondern auch technisches Verständnis. Das macht die Ausbildung anspruchsvoller – aber gerade für technikaffine junge Menschen auch attraktiver.",
+            {
+              "heading": "Fehlende Nachfolger"
+            },
+            "Ein besonderes Problem stellt die Betriebsnachfolge dar. In den kommenden zehn Jahren erreichen zahlreiche Inhaberinnen und Inhaber das Pensionsalter, ohne dass jemand bereitsteht, ihren Betrieb zu übernehmen. Manche Gemeinden fürchten bereits, dass bald kein Elektriker oder Bäcker mehr im Ort zu finden sein wird.",
+            "Um gegenzusteuern, haben mehrere Bundesländer Programme ins Leben gerufen, die Übergeberinnen und Übernehmer zusammenbringen. Junge Meisterinnen und Meister erhalten dort Beratung zu Finanzierung und Rechtsfragen, ältere Inhaber Unterstützung bei der Bewertung ihres Betriebs. Erste Erfahrungen sind ermutigend, doch der Bedarf übersteigt das Angebot bei Weitem.",
+            "Lena Huber hat ihre Entscheidung jedenfalls nicht bereut. Auf die Frage, ob sie ihr Studium heute als verlorene Zeit betrachte, schüttelt sie den Kopf: „Ohne das Studium hätte ich nie gewusst, was mir wirklich fehlt. Und wenn ich irgendwann eine eigene Werkstatt führe, kommt mir das betriebswirtschaftliche Wissen sicher zugute.“"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "Früher galt eine Lehre bei vielen als",
+          "options": {
+            "a": "beste Vorbereitung auf ein Studium.",
+            "b": "Lösung für Jugendliche mit schulischen Schwierigkeiten.",
+            "c": "Voraussetzung für einen gut bezahlten Beruf."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "eine Lehre galt als Notlösung für jene, die es an der Schule schwer hatten"
+            }
+          ],
+          "explanation": "Örnek: Çıraklık eskiden okulda zorlananlar için bir çare („Notlösung“) olarak görülüyordu: b. a ve c bu eski algının tam tersi."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Lena Huber hat sich für das Handwerk entschieden, weil sie",
+          "options": {
+            "a": "im Büro zu wenig verdient hat.",
+            "b": "ein dauerhaftes, sichtbares Ergebnis ihrer Arbeit sehen möchte.",
+            "c": "ihr Studium nicht abschließen konnte."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Jetzt baue ich einen Tisch, an dem eine Familie vielleicht dreißig Jahre lang isst"
+            }
+          ],
+          "explanation": "Huber, iki hafta sonra kimsenin bakmadığı sunumlar yerine yıllarca kullanılacak bir masa yapmak istiyor: b. a'daki maaş onun gerekçesi değil. c ters: İşletme okumuş, yani bitirmiş."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Für das Handwerk spricht laut Text unter anderem, dass",
+          "options": {
+            "a": "viele Tätigkeiten nicht durch Software ersetzt werden können.",
+            "b": "die Ausbildung kürzer ist als ein Studium.",
+            "c": "Meister grundsätzlich mehr verdienen als Akademiker."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "weder ins Ausland verlagern noch durch Software ersetzen"
+            }
+          ],
+          "explanation": "Birçok el işi yurt dışına taşınamıyor ve yazılımla yerine konamıyor: a. b metinde yok. c fazla genel: Metin „oft“ ve „können“ diyor, „grundsätzlich“ değil."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "Franz Leitner fordert, dass",
+          "options": {
+            "a": "Eltern ihren Kindern zu einem Studium raten.",
+            "b": "Jugendliche schon früh Einblick in Werkstätten bekommen.",
+            "c": "Schulen die Lehre als zweite Wahl darstellen."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "schon in der Unterstufe einmal einen Tag in einer Werkstatt verbringen"
+            }
+          ],
+          "explanation": "Leitner, gençlerin erken yaşta (Unterstufe) bir gün bir atölyede geçirmesini istiyor: b. a ve c eleştirdiği mevcut durum, talebi değil."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "Durch die Digitalisierung",
+          "options": {
+            "a": "verliert das Handwerk an Attraktivität.",
+            "b": "werden handwerkliche Fähigkeiten überflüssig.",
+            "c": "verlangt die Ausbildung zusätzlich technisches Verständnis."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "nicht nur handwerkliches Geschick, sondern auch technisches Verständnis"
+            }
+          ],
+          "explanation": "Dijital araçlar yüzünden çıraklar artık el becerisinin yanında teknik anlayışa da ihtiyaç duyuyor: c. a ters: Teknolojiye ilgili gençler için daha çekici. b ters: El becerisi hâlâ gerekli („nicht nur …“)."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Rückblickend betrachtet Lena Huber ihr Studium als",
+          "options": {
+            "a": "Umweg, der ihr trotzdem genützt hat.",
+            "b": "Fehler, den sie bereut.",
+            "c": "Grund, das Handwerk wieder zu verlassen."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "kommt mir das betriebswirtschaftliche Wissen sicher zugute"
+            }
+          ],
+          "explanation": "Huber çalışmalarını kayıp zaman saymıyor: Ona neyin eksik olduğunu göstermiş, ileride kendi atölyesinde işletme bilgisi işine yarayacak: a. b ve c onun sözlerinin tersi."
+        }
+      ]
+    }
+  ]
+}

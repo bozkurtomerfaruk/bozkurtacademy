@@ -1,0 +1,152 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-5",
+  "title": "Wenn nichts mehr geht",
+  "minutes": 30,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A, B oder C) ankreuzen (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Wenn nichts mehr geht",
+          "byline": "Erschöpfung im Beruf – und was dagegen hilft · [aus einem deutschen Wirtschaftsmagazin]",
+          "paragraphs": [
+            "Der Begriff „Burnout“ ist in aller Munde. Kaum eine Woche vergeht, in der nicht eine prominente Person öffentlich von ihrer Erschöpfung berichtet, und in Krankenstandsstatistiken nehmen psychische Belastungen seit Jahren einen wachsenden Anteil ein. Doch was genau verbirgt sich hinter dem Begriff? Und handelt es sich um ein neues Phänomen oder lediglich um ein neues Wort für etwas, das es schon immer gab?",
+            {
+              "heading": "Kein eigenes Krankheitsbild"
+            },
+            "Medizinisch gesehen ist Burnout bis heute keine eigenständige Diagnose. Die Weltgesundheitsorganisation beschreibt es vielmehr als Phänomen im Zusammenhang mit der Arbeit, das durch chronischen Stress am Arbeitsplatz entsteht, der nicht erfolgreich bewältigt wurde. Typisch sind ein Gefühl tiefer Erschöpfung, eine zunehmende innere Distanz zur eigenen Tätigkeit und das Empfinden, nichts mehr leisten zu können. Weil sich diese Merkmale mit einer Depression überschneiden, ist eine sorgfältige ärztliche Abklärung wichtig.",
+            "Lange Zeit galt Burnout als Leiden besonders engagierter Menschen, die sich für ihre Arbeit aufopfern. Dieses Bild hält der Arbeitspsychologe Jonas Brandt für irreführend. „Es geht weniger um persönliche Schwäche oder übertriebenen Ehrgeiz als um ein Missverhältnis zwischen den Anforderungen und den Möglichkeiten, ihnen gerecht zu werden“, sagt er. Wer viel leisten soll, aber kaum Einfluss auf Abläufe, Ziele und Arbeitszeiten hat, sei besonders gefährdet.",
+            "Auffällig ist, dass Burnout keineswegs nur Menschen in Führungspositionen betrifft. Besonders häufig berichten Beschäftigte in Pflege, Bildung und Sozialarbeit von Erschöpfung – also in Berufen, in denen die Arbeit mit Menschen hohe emotionale Anforderungen stellt und zugleich wenig Zeit für Pausen bleibt. Ähnliche Symptome zeigen auch viele pflegende Angehörige, die neben dem Beruf oder anstelle eines Berufs Familienmitglieder versorgen.",
+            {
+              "heading": "Ständige Erreichbarkeit"
+            },
+            "Als einen wichtigen Faktor nennen Fachleute die Auflösung der Grenze zwischen Arbeit und Freizeit. Dienstliche E-Mails auf dem privaten Smartphone, Nachrichten am Wochenende und die Erwartung, jederzeit reagieren zu können, verhindern, dass sich Körper und Psyche erholen. Einige Unternehmen haben deshalb Regeln eingeführt, nach denen nach Dienstschluss keine E-Mails mehr zugestellt werden. Erste Auswertungen zeigen, dass die Beschäftigten solche Regelungen überwiegend begrüßen.",
+            "Gleichzeitig warnt Brandt davor, die Verantwortung allein bei den Arbeitgebern zu suchen. Auch jeder Einzelne könne Warnsignale ernst nehmen, etwa anhaltende Schlafprobleme, häufige Infekte oder den Verlust der Freude an Dingen, die früher Spaß gemacht haben. „Viele warten viel zu lange, bevor sie sich Hilfe holen“, sagt er. „Je früher man gegensteuert, desto besser sind die Aussichten auf eine vollständige Erholung.“",
+            {
+              "heading": "Prävention statt Reparatur"
+            },
+            "Für Unternehmen lohnt sich Vorbeugung nicht nur aus menschlichen, sondern auch aus wirtschaftlichen Gründen. Erschöpfungsbedingte Ausfälle dauern oft Monate und verursachen hohe Kosten. Wirksam sind nach bisherigen Erkenntnissen vor allem Maßnahmen, die an den Arbeitsbedingungen ansetzen: realistische Ziele, klare Zuständigkeiten, Mitsprache bei der Arbeitsorganisation und Führungskräfte, die Überlastung erkennen. Kurse zur Stressbewältigung allein, so Brandt, griffen dagegen zu kurz, wenn sich an den Ursachen nichts ändere."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "Der Text fragt unter anderem, ob Burnout",
+          "options": {
+            "a": "nur bei prominenten Personen vorkommt.",
+            "b": "eine neue Erscheinung ist.",
+            "c": "in Statistiken überhaupt erfasst wird."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "handelt es sich um ein neues Phänomen oder lediglich um ein neues Wort"
+            }
+          ],
+          "explanation": "Örnek: Metin, tükenmişliğin yeni bir olgu mu, yoksa eski bir şeyin yeni adı mı olduğunu soruyor: b. Ünlüler (a) yalnızca bir örnek; istatistiklerde (c) zaten giderek büyüyen bir pay var."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Laut Weltgesundheitsorganisation ist Burnout",
+          "options": {
+            "a": "eine eigenständige Krankheit.",
+            "b": "eine Form der Depression.",
+            "c": "eine Folge von nicht bewältigtem Stress am Arbeitsplatz."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "durch chronischen Stress am Arbeitsplatz entsteht, der nicht erfolgreich bewältigt wurde"
+            }
+          ],
+          "explanation": "DSÖ'ye göre tükenmişlik, iş yerinde başa çıkılamayan kronik stresten doğan bir olgu: c. a ters: Bağımsız bir tanı değil. b tuzak: Belirtileri depresyonla örtüşüyor, ama aynı şey değil; bu yüzden ayrım için muayene gerekiyor."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Jonas Brandt sieht die Ursache für Burnout vor allem in",
+          "options": {
+            "a": "übertriebenem Ehrgeiz.",
+            "b": "einem Ungleichgewicht zwischen Anforderungen und Handlungsspielraum.",
+            "c": "persönlicher Schwäche der Betroffenen."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "ein Missverhältnis zwischen den Anforderungen und den Möglichkeiten, ihnen gerecht zu werden"
+            }
+          ],
+          "explanation": "Brandt'a göre asıl neden, talepler ile onları karşılama imkânları arasındaki dengesizlik: b. a ve c'yi açıkça yanıltıcı buluyor („weniger um persönliche Schwäche oder übertriebenen Ehrgeiz“)."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "Regeln gegen E-Mails nach Dienstschluss",
+          "options": {
+            "a": "werden von den meisten Beschäftigten positiv aufgenommen.",
+            "b": "haben sich in der Praxis nicht bewährt.",
+            "c": "sind inzwischen gesetzlich vorgeschrieben."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "dass die Beschäftigten solche Regelungen überwiegend begrüßen"
+            }
+          ],
+          "explanation": "İlk değerlendirmelere göre çalışanlar bu kuralları çoğunlukla memnuniyetle karşılıyor: a. b metinde yok; c de yanlış: Kuralları bazı şirketler kendisi koymuş."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "Brandt rät Betroffenen,",
+          "options": {
+            "a": "Warnsignale früh ernst zu nehmen und Hilfe zu suchen.",
+            "b": "die Verantwortung beim Arbeitgeber zu suchen.",
+            "c": "zunächst abzuwarten, ob die Beschwerden vergehen."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Je früher man gegensteuert, desto besser sind die Aussichten"
+            }
+          ],
+          "explanation": "Brandt, uyarı işaretlerini erken ciddiye almayı ve yardım istemeyi öneriyor; ne kadar erken müdahale edilirse iyileşme şansı o kadar iyi: a. b'ye karşı uyarıyor; c ise tam tersi („Viele warten viel zu lange“)."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Wirksame Vorbeugung in Unternehmen",
+          "options": {
+            "a": "besteht vor allem aus Kursen zur Stressbewältigung.",
+            "b": "setzt bei den Arbeitsbedingungen an.",
+            "c": "lohnt sich wirtschaftlich nicht."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Maßnahmen, die an den Arbeitsbedingungen ansetzen"
+            }
+          ],
+          "explanation": "Etkili olan, çalışma koşullarına yönelik önlemler: gerçekçi hedefler, net sorumluluklar, söz hakkı: b. a tuzak: Brandt'a göre yalnızca stres kursları yetersiz kalıyor. c ters: Önleme ekonomik olarak da değerli."
+        }
+      ]
+    }
+  ]
+}

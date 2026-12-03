@@ -1396,7 +1396,11 @@ window.BA_EXAMS = {
               {
                 title: { tr: 'Uzun makale · A/B/C', de: 'Langer Artikel · A/B/C', en: 'Long article · A/B/C' },
                 exercises: [
-                  { set: 'set-1', title: 'Flüsterpost im Netz' }
+                  { set: 'set-1', title: 'Flüsterpost im Netz' },
+                  { set: 'set-2', title: 'Räume, die guttun' },
+                  { set: 'set-3', title: 'Die Kunst des Schenkens' },
+                  { set: 'set-4', title: 'Goldener Boden' },
+                  { set: 'set-5', title: 'Wenn nichts mehr geht' }
                 ]
               }, // Aufgabe 1
               {

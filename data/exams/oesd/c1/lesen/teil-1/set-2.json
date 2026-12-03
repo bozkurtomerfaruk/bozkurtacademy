@@ -1,0 +1,153 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-2",
+  "title": "Räume, die guttun",
+  "minutes": 30,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A, B oder C) ankreuzen (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Räume, die guttun",
+          "byline": "Wie Architektur unser Befinden beeinflusst · [aus einem österreichischen Wochenmagazin]",
+          "paragraphs": [
+            "Wir verbringen rund neunzig Prozent unseres Lebens in geschlossenen Räumen – in Wohnungen, Büros, Schulen und Verkehrsmitteln. Umso erstaunlicher ist es, wie selten wir darüber nachdenken, was diese Räume mit uns machen. Dabei wächst seit einigen Jahren ein Forschungsfeld, das genau diese Frage stellt: die sogenannte Neuroarchitektur. Psychologinnen, Neurowissenschaftler und Architektinnen untersuchen gemeinsam, wie Licht, Raumhöhe, Materialien und Grundrisse auf Stimmung, Konzentration und Gesundheit wirken.",
+            {
+              "heading": "Licht und Ausblick"
+            },
+            "Zu den am besten belegten Befunden gehört die Bedeutung des Tageslichts. Menschen, die an einem Fensterplatz arbeiten, schlafen nachts im Durchschnitt besser und berichten über weniger Müdigkeit als Kolleginnen und Kollegen in fensterlosen Bereichen. Ebenso wichtig scheint der Blick ins Grüne zu sein. Eine häufig zitierte Untersuchung aus einem amerikanischen Krankenhaus ergab bereits in den 1980er-Jahren, dass Patienten, deren Zimmer auf Bäume blickten, nach einer Operation schneller entlassen werden konnten als jene, die auf eine Ziegelmauer schauten.",
+            "Weniger eindeutig ist die Lage bei der Raumhöhe. Hohe Decken, so legen einige Experimente nahe, fördern abstraktes und kreatives Denken, während niedrige Räume eher die Konzentration auf Details begünstigen. „Das heißt aber nicht, dass wir alle Büros mit vier Meter hohen Decken bauen sollten“, warnt die Wiener Umweltpsychologin Katharina Steindl. „Welche Raumwirkung erwünscht ist, hängt immer davon ab, was dort geschehen soll.“",
+            "Unterschätzt wird häufig auch die Akustik. In Klassenzimmern mit starkem Nachhall verstehen Kinder – besonders jene, die Deutsch als Zweitsprache lernen – deutlich weniger vom Unterricht. Schallschluckende Decken oder Wandverkleidungen lassen sich vergleichsweise günstig nachrüsten und senken nachweislich den Geräuschpegel. Davon profitieren auch die Lehrkräfte, die sonst stundenlang gegen den Lärm anreden müssen.",
+            {
+              "heading": "Das Bedürfnis nach Rückzug"
+            },
+            "Besonders kritisch sehen Fachleute die großen Großraumbüros, die in den vergangenen Jahrzehnten vielerorts entstanden sind. Ursprünglich sollten sie die Kommunikation fördern, tatsächlich zeigen Studien jedoch, dass Beschäftigte dort oft weniger miteinander sprechen und stattdessen Kopfhörer aufsetzen, um sich gegen Lärm und Blicke abzuschirmen. Steindl erklärt das mit einem Grundbedürfnis: Menschen wollen selbst bestimmen können, wann sie mit anderen in Kontakt treten und wann sie sich zurückziehen.",
+            "Auch Materialien spielen eine Rolle, wenngleich ihre Wirkung schwerer zu messen ist. In Klassenzimmern mit sichtbaren Holzoberflächen wurden in einer österreichischen Pilotstudie niedrigere Herzfrequenzen bei Schülerinnen und Schülern gemessen als in vergleichbaren Räumen mit Kunststoffverkleidung. Die Forschenden selbst mahnen allerdings zur Zurückhaltung: Die Gruppe war klein, und viele andere Faktoren, etwa die Lehrperson oder das Raumklima, konnten nicht ausgeschlossen werden.",
+            {
+              "heading": "Vom Labor in die Praxis"
+            },
+            "Ein Problem der jungen Disziplin besteht darin, dass ihre Erkenntnisse nur langsam in die Planungspraxis gelangen. Bauvorschriften regeln zwar Fluchtwege, Brandschutz und Mindestgrößen, sagen aber wenig darüber aus, ob ein Gebäude seinen Nutzern guttut. Hinzu kommt der Kostendruck: Große Fenster, Innenhöfe oder flexible Rückzugszonen verteuern einen Bau, während sich ihr Nutzen erst über Jahre zeigt.",
+            "Steindl plädiert deshalb dafür, die späteren Nutzerinnen und Nutzer früher in die Planung einzubeziehen. „Die Menschen, die täglich in einem Gebäude leben oder arbeiten, wissen oft sehr genau, was ihnen fehlt“, sagt sie. „Man muss sie nur fragen – und zwar, bevor die Pläne fertig sind.“"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "Neuroarchitektur",
+          "options": {
+            "a": "beschäftigt sich vor allem mit dem Bau von Krankenhäusern.",
+            "b": "untersucht, wie Räume auf Menschen wirken.",
+            "c": "ist ein Fachgebiet mit langer Tradition."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "wie Licht, Raumhöhe, Materialien und Grundrisse auf Stimmung, Konzentration und Gesundheit wirken"
+            }
+          ],
+          "explanation": "Örnek: Nöromimarlık ışık, tavan yüksekliği, malzeme ve planın ruh hâli, dikkat ve sağlık üzerindeki etkisini araştırıyor: b. a'daki hastane yalnızca bir örnek; c ters: alan „seit einigen Jahren“ büyüyor, yani yeni."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Die Untersuchung aus dem amerikanischen Krankenhaus zeigte, dass",
+          "options": {
+            "a": "Patienten mit Blick auf Bäume früher nach Hause gehen konnten.",
+            "b": "Fensterplätze den Schlaf von Patienten verbessern.",
+            "c": "Ziegelmauern die Genesung nicht beeinflussen."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "nach einer Operation schneller entlassen werden konnten"
+            }
+          ],
+          "explanation": "Ağaçlara bakan odalardaki hastalar ameliyattan sonra daha erken taburcu edilmiş: a. b'deki uyku bulgusu hastalar için değil, pencere kenarında çalışan insanlar için söyleniyor. c ters: Tuğla duvara bakanlar daha geç çıkmış."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Katharina Steindl meint zur Raumhöhe, dass",
+          "options": {
+            "a": "hohe Decken grundsätzlich vorzuziehen sind.",
+            "b": "niedrige Räume die Kreativität fördern.",
+            "c": "die passende Höhe von der Nutzung des Raumes abhängt."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "hängt immer davon ab, was dort geschehen soll"
+            }
+          ],
+          "explanation": "Steindl'e göre hangi mekân etkisi istendiği, orada ne yapılacağına bağlı: c. a'ya açıkça karşı çıkıyor („Das heißt aber nicht, dass wir alle Büros …“). b ters: Deneylere göre yaratıcılığı yüksek tavanlar destekliyor."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "Großraumbüros",
+          "options": {
+            "a": "haben die Kommunikation zwischen Beschäftigten deutlich verbessert.",
+            "b": "führen oft dazu, dass sich Beschäftigte abschotten.",
+            "c": "werden heute kaum noch gebaut."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "um sich gegen Lärm und Blicke abzuschirmen"
+            }
+          ],
+          "explanation": "Açık ofislerde çalışanlar çoğu zaman daha az konuşuyor ve gürültüden, bakışlardan korunmak için kulaklık takıyor: b. a ters: Amaç buydu ama gerçekleşmedi („tatsächlich zeigen Studien jedoch …“). c metinde yok."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "Die österreichische Pilotstudie zu Holzoberflächen",
+          "options": {
+            "a": "beweist, dass Holz Stress reduziert.",
+            "b": "wird von ihren Autoren selbst vorsichtig bewertet.",
+            "c": "wurde mit einer sehr großen Gruppe durchgeführt."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Die Forschenden selbst mahnen allerdings zur Zurückhaltung"
+            }
+          ],
+          "explanation": "Araştırmacıların kendisi dikkatli olunmasını istiyor: grup küçük, başka etkenler dışlanamadı: b. a fazla kesin („beweist“). c ters: „Die Gruppe war klein“."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Katharina Steindl schlägt vor,",
+          "options": {
+            "a": "die Bauvorschriften zu verschärfen.",
+            "b": "bei Neubauten auf große Fenster zu verzichten.",
+            "c": "die späteren Nutzer frühzeitig zu befragen."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "die späteren Nutzerinnen und Nutzer früher in die Planung einzubeziehen"
+            }
+          ],
+          "explanation": "Steindl, binayı kullanacak insanları planlamaya daha erken katmayı öneriyor: c. Yönetmeliklerin sıkılaştırılması (a) önerilmiyor; büyük pencereler (b) maliyet örneği olarak geçiyor, vazgeçilmesi istenmiyor."
+        }
+      ]
+    }
+  ]
+}

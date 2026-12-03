@@ -38,7 +38,7 @@ const NAV = [
   { key: 'lessons', label: 'Almanca Dersleri', i18n: 'navLessons', href: '/online-almanca-dersi/' },
   { key: 'grammar', label: 'Gramer', i18n: 'navGrammar', href: '/almanca-gramer/' },
   { key: 'exercises', label: 'Alıştırmalar', i18n: 'navExercises', href: '/#exercises', spa: '#exercises' },
-  { key: 'exams', label: 'Sınav Hazırlığı', i18n: 'navExams', href: '/almanca-sinav-hazirlik/' },
+  { key: 'exams', label: 'Sınav Hazırlığı', i18n: 'navExams', href: '/#exams', spa: '#exams' },
   { key: 'blog', label: 'Blog', i18n: 'navBlog', href: '/blog/' },
   { key: 'about', label: 'Hakkımda', i18n: 'navAbout', href: '/hakkimda/' },
   { key: 'contact', label: 'İletişim', i18n: 'navContact', href: '/iletisim/' }

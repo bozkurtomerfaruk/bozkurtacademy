@@ -1,5 +1,6 @@
 // Öğrenci kapısı (js/student-gate.js) uçtan uca, Firebase Emulator ile (auth + firestore). Çalıştırma: npm run test:kapi
-// Roller: giriş yok (ziyaretçi), onay bekleyen öğrenci, veli onayı bekleyen 16 yaş altı öğrenci, onaylı öğrenci, öğretmen.
+// Roller: giriş yok (ziyaretçi), onay bekleyen öğrenci, veli onayı bekleyen 16 yaş altı öğrenci, onaylı öğrenci, öğretmen;
+// oturumu açık ama ipucu (baAccount) silinmiş öğretmen, onaylı ve onaysız öğrenci (tanıtım sayfasından en fazla bir geçiş).
 // Derin bağlantılar (paket, soru, sınav seti, Schreiben/form, seviye sonu), eski bağlantı, vitrin kilitleri, arama sonucu,
 // gramer sayfasındaki düğme, ödev bağlantısı, girişten sonra geri dönüş, tanıtım sayfası (TR/DE/EN, 390/1440, açık/koyu).
 // Ziyaretçide hiçbir soru dosyası ve Firebase dosyası istenmemeli. Ekran görüntüleri: $S ya da geçici klasör.
@@ -215,10 +216,13 @@ for (const [lang, want] of [['de', '/de/deutsch-uebungen/'], ['en', '/en/german-
   await page.goto(`${BASE}/almanca-gramer/a1/artikel/`); await settle(page, 800);
   await page.locator('[data-a1-practice]').click(); await settle(page, 3500);
   ok(at(page).path === '/' && await page.locator('#exerciseSetView').isVisible(), 'onaylı: gramer düğmesi alıştırmayı açar');
-  // Tanıtım sayfası: "Hesabın açık".
+  // Tanıtım sayfası devam adresiyle: hesap açık → alıştırmaya geri gönderilir.
+  await page.goto(`${BASE}/almanca-alistirmalari/?devam=${encodeURIComponent('#exercises/A1/artikel')}`); await settle(page, 3000);
+  ok(at(page).path === '/' && at(page).hash === '#exercises/A1/artikel', `onaylı: tanıtım sayfası devam adresine geri gönderdi (${page.url()})`);
+  // Aynı adrese kısa sürede ikinci kez gelinirse döngü olmasın: kalır, "Hesabın açık" ve devam bağlantısı.
   await page.goto(`${BASE}/almanca-alistirmalari/?devam=${encodeURIComponent('#exercises/A1/artikel')}`); await settle(page, 3000);
   const box = page.locator('#gtStatus');
-  ok(/Hesabın açık/.test(await box.innerText().catch(() => '')) && (await box.locator('a').getAttribute('href')) === '/#exercises/A1/artikel', 'onaylı: tanıtım sayfasında "Hesabın açık" ve devam bağlantısı');
+  ok(at(page).path === '/almanca-alistirmalari/' && /Hesabın açık/.test(await box.innerText().catch(() => '')) && (await box.locator('a').getAttribute('href')) === '/#exercises/A1/artikel', 'onaylı: ikinci gelişte geri göndermez, "Hesabın açık" ve devam bağlantısı');
   ok(questionFiles(requests).length > 0, 'onaylı: soru dosyaları indirildi');
   await ctx.close();
 }
@@ -242,6 +246,69 @@ for (const [lang, want] of [['de', '/de/deutsch-uebungen/'], ['en', '/en/german-
   ok(at(page).path === '/' && (await page.locator('#examTask').innerText()).trim().length > 20, 'öğretmen: sınav seti açılıyor');
   await page.goto(`${BASE}/#seviye-sonu/B1`); await settle(page, 3000);
   ok(at(page).path === '/' && await page.locator('[data-le-start]').count() > 0, 'öğretmen: seviye sonu açılıyor');
+  await ctx.close();
+}
+
+// ---- 4b. Oturumu açık ama ipucu (baAccount) silinmiş öğretmen ve onaylı öğrenci ----
+// Kapı Firebase'e sormadan ziyaretçi sayar; tanıtım sayfası oturumu bulur, ipucunu yazar ve en fazla bir kez geri gönderir.
+for (const [role, account, hintValue] of [['öğretmen', ACCOUNTS.teacher, 'teacher'], ['onaylı', ACCOUNTS.active, 'student']]) {
+  const deep = [['#exams/oesd/b2/lesen/1/set-1', 'ÖSD seti'], ['#exercises/A1/artikel/kontext-1/q2', 'soru bağlantısı'], ['#seviye-sonu/A1', 'seviye sonu']];
+  for (const [hash, label] of deep) {
+    const { ctx, page, requests } = await newPage();
+    await signIn(page, account, hintValue);
+    await page.evaluate(() => localStorage.removeItem('baAccount'));
+    const visited = [];
+    page.on('framenavigated', (f) => { if (f === page.mainFrame()) visited.push(new URL(f.url()).pathname); });
+    await page.goto(`${BASE}/${hash}`); await settle(page, 5000);
+    const a = at(page);
+    ok(a.path === '/' && a.hash === hash, `${role}, ipucu yok: ${label} → geri döndü (${page.url()})`);
+    ok(visited.filter((p) => p === '/almanca-alistirmalari/').length <= 1, `${role}, ipucu yok: tanıtım sayfasından en fazla bir kez geçti (${visited.join(' → ')})`);
+    ok(await page.evaluate(() => localStorage.getItem('baAccount')) === hintValue, `${role}, ipucu yok: ipucu yeniden yazıldı`);
+    ok(await page.evaluate(() => document.documentElement.dataset.baAccess) === 'open', `${role}, ipucu yok: erişim açık`);
+    ok(questionFiles(requests).length > 0, `${role}, ipucu yok: soru dosyası indirildi`);
+    await ctx.close();
+  }
+}
+// Tanıtım sayfası devam adresi olmadan: oturum açık öğretmen yönlendirilmez, "Devam et" düğmesi görür; ipucu yazılır.
+{
+  const { ctx, page } = await newPage();
+  await signIn(page, ACCOUNTS.teacher, 'teacher');
+  await page.evaluate(() => localStorage.removeItem('baAccount'));
+  await page.goto(`${BASE}/almanca-alistirmalari/`); await settle(page, 3000);
+  const box = page.locator('#gtStatus');
+  ok(at(page).path === '/almanca-alistirmalari/' && /Hesabın açık/.test(await box.innerText().catch(() => '')) && (await box.locator('a').getAttribute('href')) === '/#exercises', 'öğretmen, ipucu yok, devam yok: tanıtım sayfasında kalır, "Devam" düğmesi');
+  ok(await page.evaluate(() => localStorage.getItem('baAccount')) === 'teacher', 'öğretmen, ipucu yok: tanıtım sayfası ipucunu yazdı');
+  await ctx.close();
+}
+// Giriş sayfası "zaten giriş yaptın" görünümü ipucunu yazar.
+{
+  const { ctx, page } = await newPage();
+  await signIn(page, ACCOUNTS.active, 'student');
+  await page.evaluate(() => localStorage.removeItem('baAccount'));
+  await page.goto(`${BASE}/giris.html`); await settle(page, 2500);
+  ok(await page.evaluate(() => localStorage.getItem('baAccount')) === 'student', 'giriş sayfası: oturum açık öğrencinin ipucu yazıldı');
+  await ctx.close();
+}
+// İpucu "teacher" olan öğretmen: kapı hemen açık, "kontrol ediliyor" notu çıkmaz, tanıtım sayfasına hiç gidilmez.
+{
+  const { ctx, page } = await newPage();
+  await signIn(page, ACCOUNTS.teacher, 'teacher');
+  const visited = [];
+  page.on('framenavigated', (f) => { if (f === page.mainFrame()) visited.push(new URL(f.url()).pathname); });
+  await page.goto(`${BASE}/#exams/oesd/b2/lesen/1/set-1`);
+  ok(await page.evaluate(() => document.documentElement.dataset.baAccess) === 'open', 'öğretmen ipucuyla: kapı ilk anda açık');
+  await settle(page, 3000);
+  ok(!visited.includes('/almanca-alistirmalari/') && (await page.locator('#examTask').innerText()).trim().length > 20, 'öğretmen ipucuyla: ÖSD seti açılıyor, tanıtım sayfasına gidilmedi');
+  await ctx.close();
+}
+// Onay bekleyen öğrencinin ipucu silinmiş: tanıtım sayfası ipucunu yazar ama geri göndermez (döngü yok).
+{
+  const { ctx, page } = await newPage();
+  await signIn(page, ACCOUNTS.pending, 'student');
+  await page.evaluate(() => localStorage.removeItem('baAccount'));
+  await page.goto(`${BASE}/#exercises/A1/artikel`); await settle(page, 5000);
+  ok(at(page).path === '/almanca-alistirmalari/' && /Hesabın öğretmen onayı bekliyor/.test(await page.locator('#gtStatus').innerText().catch(() => '')), 'onaysız, ipucu yok: tanıtım sayfasında kalır, "onay bekliyor"');
+  ok(await page.evaluate(() => localStorage.getItem('baAccount')) === 'student', 'onaysız, ipucu yok: ipucu yazıldı');
   await ctx.close();
 }
 

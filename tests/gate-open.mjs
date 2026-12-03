@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-const MARK = "let status = hint() ? 'unknown' : 'visitor';";
+const MARK = "let status = teacherHint ? 'open' : hint() ? 'unknown' : 'visitor';";
 
 export async function openGate(context) {
   const src = fs.readFileSync(path.join(ROOT, 'js/student-gate.js'), 'utf8');

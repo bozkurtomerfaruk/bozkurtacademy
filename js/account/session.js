@@ -83,7 +83,10 @@ async function connect(){
     writingQueue.splice(0).forEach((d) => writingStatus(d, 'wtVisitorNotSaved', 'error'));
     return;
   }
-  if(user.uid === TEACHER_UID){
+  // İpucu her yüklenişte hesaba göre yenilenir (öğretmen, öğrenci).
+  const role = user.uid === TEACHER_UID ? 'teacher' : 'student';
+  try{ if(localStorage.getItem(HINT) !== role) localStorage.setItem(HINT, role); }catch(_){}
+  if(role === 'teacher'){
     setNav('teacher');
     gate('open');
     return;

@@ -1,7 +1,10 @@
 // Öğrenci kapısının tanıtım sayfası (/almanca-alistirmalari/, /de/deutsch-uebungen/, /en/german-exercises/).
 // ?devam=<adres>: girişten sonra dönülecek alıştırma (js/student-gate.js → safeDevam); giriş bağlantılarına next olarak eklenir.
-// ?durum=onay-bekliyor: kapı onay bekleyen öğrenciyi gönderdi. Daha önce giriş yapılmışsa (baAccount) durum Firebase'den
-// tekrar okunur (js/account/gate-status.js); ziyaretçide Firebase yüklenmez. Durum kutusu öğrenciye "du/sen" der.
+// ?durum=onay-bekliyor: kapı onay bekleyen öğrenciyi gönderdi. Daha önce giriş yapılmışsa (baAccount) ya da tarayıcıda bir
+// Firebase oturumu kayıtlıysa (ipucu silinmiş olabilir) durum Firebase'den okunur (js/account/gate-status.js, ipucunu da yazar);
+// oturum kaydı yalnızca cihazdaki depoya bakılarak aranır, ziyaretçide Firebase yüklenmez. Durum kutusu öğrenciye "du/sen" der.
+// Hesap açıksa (öğretmen ya da onaylı öğrenci) ve devam adresi varsa oraya hemen geri gönderilir; yoksa "Devam" düğmesi çıkar.
+// Aynı adrese kısa sürede ikinci kez geri gönderilmez (sessionStorage baGateBack): döngü olmaz, düğme görünür.
 (function () {
   'use strict';
   const box = document.getElementById('gtStatus');
@@ -57,13 +60,52 @@
     box.hidden = false;
   }
 
-  if (params.get('durum') === 'onay-bekliyor') show('pending');
-  let hint = null;
-  try { hint = localStorage.getItem('baAccount'); } catch (_) {}
-  if (hint === 'student' || hint === 'teacher') {
-    import('/js/account/gate-status.js?v=1')
-      .then(m => m.accountStatus())
-      .then(state => { if (state) show(state === 'visitor' ? null : state); })
-      .catch(error => console.warn(error));
+  // Tarayıcıda kayıtlı Firebase oturumu var mı? Firebase yüklenmeden, yalnızca cihazdaki depoya bakılır
+  // (firebaseLocalStorageDb, yoksa localStorage firebase:authUser:…). Veritabanı yoksa oluşturulmaz.
+  const AUTH_KEY = /^firebase:authUser:/;
+  function storedSession() {
+    try { for (let i = 0; i < localStorage.length; i++) if (AUTH_KEY.test(localStorage.key(i) || '')) return Promise.resolve(true); } catch (_) {}
+    return new Promise(resolve => {
+      let req;
+      try { req = indexedDB.open('firebaseLocalStorageDb'); } catch (_) { resolve(false); return; }
+      req.onupgradeneeded = () => { try { req.transaction.abort(); } catch (_) {} };
+      req.onerror = event => { event.preventDefault?.(); resolve(false); };
+      req.onblocked = () => resolve(false);
+      req.onsuccess = () => {
+        const db = req.result;
+        const done = value => { try { db.close(); } catch (_) {} resolve(value); };
+        try {
+          if (!db.objectStoreNames.contains('firebaseLocalStorage')) { done(false); return; }
+          const keys = db.transaction('firebaseLocalStorage', 'readonly').objectStore('firebaseLocalStorage').getAllKeys();
+          keys.onsuccess = () => done((keys.result || []).some(k => AUTH_KEY.test(String(k))));
+          keys.onerror = () => done(false);
+        } catch (_) { done(false); }
+      };
+    });
   }
+
+  const readHint = () => { try { return localStorage.getItem('baAccount'); } catch (_) { return null; } };
+  const BACK_KEY = 'baGateBack';
+  function goBack() {
+    // İpucu yazılamadıysa (depo kapalı) kapı yine ziyaretçi sayar: döngüye girmemek için geri gönderilmez.
+    if (!devam || !['student', 'teacher'].includes(readHint())) return false;
+    try {
+      const last = JSON.parse(sessionStorage.getItem(BACK_KEY) || 'null');
+      if (last && last.to === devam && Date.now() - last.at < 60000) return false;
+      sessionStorage.setItem(BACK_KEY, JSON.stringify({ to: devam, at: Date.now() }));
+    } catch (_) { return false; }
+    location.replace('/' + devam);
+    return true;
+  }
+
+  if (params.get('durum') === 'onay-bekliyor') show('pending');
+  const hint = readHint();
+  (hint === 'student' || hint === 'teacher' ? Promise.resolve(true) : storedSession())
+    .then(signedIn => signedIn ? import('/js/account/gate-status.js?v=2').then(m => m.accountStatus()) : null)
+    .then(state => {
+      if (!state) return;
+      if (state === 'open' && goBack()) return;
+      show(state === 'visitor' ? null : state);
+    })
+    .catch(error => console.warn(error));
 })();

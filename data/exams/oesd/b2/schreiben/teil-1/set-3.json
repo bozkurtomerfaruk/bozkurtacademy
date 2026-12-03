@@ -1,0 +1,132 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-3",
+  "title": "Schnelles Internet?",
+  "minutes": 45,
+  "kind": "writing",
+  "sharedMinutes": 90,
+  "sharedWith": "aufgaben",
+  "register": "Sie",
+  "textType": "email-formal",
+  "situation": "Vor drei Monaten haben Sie bei der Firma „NetzPlus“ einen Internetvertrag abgeschlossen (siehe Anzeige). Seitdem gibt es immer wieder Probleme. Sie haben sich bereits Notizen gemacht.",
+  "ad": {
+    "title": "NetzPlus Home 150 – Highspeed für Ihr Zuhause",
+    "text": "• bis zu 150 Mbit/s – ideal für Homeoffice und Streaming\n• kostenlose Installation innerhalb von 5 Tagen\n• Kundenservice rund um die Uhr erreichbar\n• monatlich kündbar\nNur 29,90 Euro im Monat",
+    "contact": "NetzPlus · service@netzplus.at",
+    "notes": [
+      "meist nur 20 Mbit/s – Videokonferenzen brechen ab",
+      "Techniker erst nach 3 Wochen",
+      "Hotline: 45 Min. Warteschleife, dann aufgelegt",
+      "Kündigung: plötzlich 12 Monate Mindestlaufzeit?"
+    ]
+  },
+  "task": "Schreiben Sie nun ein Beschwerde-E-Mail an den Internetanbieter, in dem Sie auf alle Ihre Notizen eingehen.",
+  "points": [],
+  "instructions": "Übernehmen Sie die Vorgaben nicht wortwörtlich, sondern verwenden Sie eigene, situationsangemessene Formulierungen. Schreiben Sie circa 120 Wörter und beachten Sie dabei auch die formalen Kriterien dieser Textsorte (Anrede, Grußformel).",
+  "emailHead": {
+    "to": "service@netzplus.at",
+    "subject": "Beschwerde über meinen Internetanschluss (Kundennummer 482915)"
+  },
+  "words": {
+    "target": 120,
+    "min": 100,
+    "max": 150
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört notun hepsine değindim (hız, kurulum süresi, müşteri hizmetleri, fesih) ve her birini ilanda vaat edilenle karşılaştırdım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Notları kelimesi kelimesine kopyalamadım; kendi cümlelerimle yazdım („meist nur 20 Mbit/s“ değil: „Statt der versprochenen 150 Mbit/s erreiche ich meistens nur etwa 20 Mbit/s.“). Sonunda açık bir talep var (sözleşmenin ek masrafsız sona erdirilmesi)."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 120 kelime (sitede 100–150). Daha uzun yazmak ek puan getirmez."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Bir kuruma resmî şikâyet: baştan sona Sie/Ihr, hitap (Sehr geehrte Damen und Herren,) ve selam (Mit freundlichen Grüßen + adım). Kararlıyım ama kaba değilim."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Kısa giriş (ne, ne zaman), sorunlar mantıklı sırayla, talep ve kapanış. Maddeleri bağlaçlarla bağladım: obwohl, außerdem, zudem, hinzu kommt, dass …, schließlich."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Sözleşme ve teknik kelimeler: der Vertrag, kündigen, die Mindestlaufzeit, erreichbar, die Warteschleife, die Verbindung; aynı kelimeyi tekrarlamadım."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Yan cümlede fiil sonda (da ich im Homeoffice arbeite), zu-mastar (… zu beenden), Passiv (unterbrochen wurde), Sie/Ihr büyük harfle."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Einleitung",
+      "items": [
+        {
+          "de": "Seit drei Monaten bin ich Kundin von …",
+          "tr": "Üç aydır …'nin müşterisiyim."
+        },
+        {
+          "de": "Mit Ihrem Angebot bin ich sehr unzufrieden.",
+          "tr": "Teklifinizden hiç memnun değilim."
+        }
+      ]
+    },
+    {
+      "group": "Versprechen und Wirklichkeit",
+      "items": [
+        {
+          "de": "Statt der versprochenen … erreiche ich nur …",
+          "tr": "Vaat edilen … yerine sadece … elde ediyorum."
+        },
+        {
+          "de": "Ihr Kundenservice ist keineswegs rund um die Uhr erreichbar.",
+          "tr": "Müşteri hizmetlerinize hiç de günün her saati ulaşılamıyor."
+        }
+      ]
+    },
+    {
+      "group": "Folgen",
+      "items": [
+        {
+          "de": "Da ich im Homeoffice arbeite, brechen meine Videokonferenzen ständig ab.",
+          "tr": "Evden çalıştığım için görüntülü görüşmelerim sürekli kesiliyor."
+        }
+      ]
+    },
+    {
+      "group": "Forderung",
+      "items": [
+        {
+          "de": "Ich fordere Sie auf, meinen Vertrag ohne zusätzliche Kosten zu beenden.",
+          "tr": "Sözleşmemi ek masraf olmadan sona erdirmenizi talep ediyorum."
+        }
+      ]
+    },
+    {
+      "group": "Kohärenz",
+      "items": [
+        {
+          "de": "Bereits … / Auch … / Als ich daraufhin …",
+          "tr": "Daha … / … de / Bunun üzerine … -dığımda"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Sehr geehrte Damen und Herren,\n\nseit drei Monaten bin ich Kundin von NetzPlus, doch mit Ihrem Angebot „Home 150“ bin ich sehr unzufrieden.\n\nStatt der versprochenen 150 Mbit/s erreiche ich meistens nur etwa 20 Mbit/s. Da ich im Homeoffice arbeite, brechen meine Videokonferenzen ständig ab. Bereits die Installation war enttäuschend: Der Techniker kam nicht innerhalb von fünf Tagen, sondern erst nach drei Wochen.\n\nAuch Ihr Kundenservice ist keineswegs rund um die Uhr erreichbar. Zuletzt wartete ich 45 Minuten, bis die Verbindung unterbrochen wurde. Als ich daraufhin kündigen wollte, hieß es plötzlich, es gebe eine Mindestlaufzeit von zwölf Monaten, obwohl der Vertrag laut Anzeige monatlich kündbar ist.\n\nIch fordere Sie daher auf, meinen Vertrag zum Monatsende ohne zusätzliche Kosten zu beenden.\n\nMit freundlichen Grüßen\nSara Hoxha",
+    "notes": [
+      "Dört not ilandaki dört vaatle tek tek karşılaştırılıyor (150 Mbit/s, 5 Tage, rund um die Uhr, monatlich kündbar).",
+      "Sorunun sonucu da yazıldı: „Da ich im Homeoffice arbeite, brechen meine Videokonferenzen ständig ab.“",
+      "Talep bu sette para iadesi değil: sözleşmenin ay sonunda masrafsız bitirilmesi."
+    ]
+  }
+}

@@ -81,7 +81,7 @@ Seviye A2 (sadece görev adı "Goethe A2 ·" ile başlıyorsa): A1'deki iki kura
 - korrektur'da "..." ya da "…" kullanma; düzeltilmiş ifadeyi tam yaz. Ayrılabilen fiilde original'e fiilden ayrılan ekin geleceği yere kadar olan parçayı al ("Ich ankomme erst am Samstag" → "Ich komme erst am Samstag an").
 - Hata yoksa: {"fehler":[],"korrigierter_text":"<metnin aslı>"}`;
 
-const EXAM_NAMES = { goethe: 'Goethe', telc: 'telc', testdaf: 'TestDaF', dtz: 'DTZ', osd: 'ÖSD' };
+const EXAM_NAMES = { goethe: 'Goethe', telc: 'telc', testdaf: 'TestDaF', dtz: 'DTZ', oesd: 'ÖSD' };
 // Set dosyasındaki textType → yapay zekâya giden "Metin türü" satırı (talimattaki kurallarla aynı adlar).
 export const TEXT_TYPES = {
   'email-informal': 'Gayriresmî e-posta (du), arkadaşa',
@@ -95,7 +95,9 @@ export const TEXT_TYPES = {
   seminar: 'Seminer tartışmasına katkı (öğrenme platformu, olumlu ve olumsuz yönler)',
   summary: 'Özet (okuma metni ve grafikten bilgi aktarma)',
   // Kâğıt TestDaF: kuralları LEVEL_NOTES['TestDaF PAPIER ·'] içinde.
-  grafik: 'Grafik açıklaması ve tartışma yazısı (görüşler, kendi görüş, kendi ülke)'
+  grafik: 'Grafik açıklaması ve tartışma yazısı (görüşler, kendi görüş, kendi ülke)',
+  // ÖSD B2 Aufgabe 2: kuralları LEVEL_NOTES['ÖSD B2 ·'] içinde.
+  meinung: 'Görüş yazısı (verilen görüşler ya da manşetler hakkında kendi görüş, gerekçe, deneyim, kendi ülke)'
 };
 
 // ---------- Firestore REST değerleri ----------
@@ -299,6 +301,7 @@ async function taskInfo(env, w) {
 export const LEVEL_NOTES = {
   'Goethe B2 ·': 'Seviye notu (B2): Konjunktiv II, Passiv, Relativsatz, Nominalisierung ve bağlaç (einerseits … andererseits, darüber hinaus, trotzdem, je … desto) hatalarını da işaretle. Teil 2\'de amire ya da iş arkadaşına baştan sona Sie.',
   // telc Deutsch B2 (tek Teil): ilana göre firmaya bilgi isteme ya da şikâyet e-postası, Betreff satırıyla, en az 150 kelime.
+  'ÖSD B2 ·': 'Seviye notu (B2): Konjunktiv II, Passiv, Relativsatz, Nominalisierung ve bağlaç (außerdem, hinzu kommt, dass, trotzdem, obwohl) hatalarını da işaretle. Aufgabe 1 bir kuruma resmî şikâyet e-postasıdır: baştan sona Sie; hitaptan sonraki satırın küçük harfle başlaması ve „das E-Mail“ (Avusturya) doğrudur. Aufgabe 2 bir görüş yazısıdır: hitap, imza ve selam gerekmez, yoksa hata sayma. Avusturya kelimeleri (Jänner, heuer, Matura) doğrudur. Uzunluğu, içeriği ve hangi görüşün savunulduğunu değerlendirme.',
   'telc B2 ·': 'Seviye notu (B2): Konjunktiv II, Passiv, Relativsatz, Nominalisierung ve bağlaç (einerseits … andererseits, darüber hinaus, trotzdem, obwohl) hatalarını da işaretle. Firmaya baştan sona Sie; "Betreff:" satırı doğrudur. Metin kısa ya da uzun olabilir, uzunluğu ve hangi maddelerin yazıldığını değerlendirme.',
   // Goethe-Zertifikat C1: Teil 1 forum yazısı (~230 kelime), Teil 2 amire ya da bir bölüme (yarı) resmî mesaj (~120 kelime).
   // C1 metinlerindeki doğru ileri yapılar (Konjunktiv I, Partizipialattribut …) yanlış alarm riski taşıyor: not bunları korur.

@@ -1354,8 +1354,26 @@ window.BA_EXAMS = {
               }, // Aufgabe 4
             ] },
             { id: 'schreiben', teile: [
-              { title: null, exercises: [] }, // Aufgabe 1
-              { title: null, exercises: [] }, // Aufgabe 2
+              {
+                title: { tr: 'Resmî şikâyet e-postası · ilan ve notlar', de: 'Formelles Beschwerde-E-Mail · Anzeige und Notizen', en: 'Formal complaint e-mail · advert and notes' },
+                exercises: [
+                  { set: 'set-1', title: 'Sprachreise nach Wien' },
+                  { set: 'set-2', title: 'Umzug mit Hindernissen' },
+                  { set: 'set-3', title: 'Schnelles Internet?' },
+                  { set: 'set-4', title: 'Kochen wie in der Toskana' },
+                  { set: 'set-5', title: 'Sommercamp am See' }
+                ]
+              }, // Aufgabe 1
+              {
+                title: { tr: 'Görüş yazısı · görüşler ya da manşetler', de: 'Meinungsäußerung · Äußerungen oder Schlagzeilen', en: 'Opinion text · statements or headlines' },
+                exercises: [
+                  { set: 'set-1', title: 'Fitness-Apps: gesund oder gestresst?' },
+                  { set: 'set-2', title: 'Liebe per App' },
+                  { set: 'set-3', title: 'Zeitumstellung abschaffen?' },
+                  { set: 'set-4', title: 'Kultur gratis im Netz?' },
+                  { set: 'set-5', title: 'Kassieren ohne Kassierer' }
+                ]
+              }, // Aufgabe 2
             ] },
             { id: 'sprechen', teile: [
               { title: null, exercises: [] }, // Aufgabe 1

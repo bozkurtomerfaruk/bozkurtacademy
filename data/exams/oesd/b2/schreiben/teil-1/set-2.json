@@ -1,0 +1,140 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "b2",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-2",
+  "title": "Umzug mit Hindernissen",
+  "minutes": 45,
+  "kind": "writing",
+  "sharedMinutes": 90,
+  "sharedWith": "aufgaben",
+  "register": "Sie",
+  "textType": "email-formal",
+  "situation": "Sie sind im Oktober innerhalb von Graz umgezogen und haben dafür die Firma „Flink Umzüge“ beauftragt (siehe Anzeige). Der Umzug ist aber ganz anders verlaufen als versprochen. Sie haben sich bereits Notizen gemacht.",
+  "ad": {
+    "title": "Flink Umzüge – Ihr Umzug in besten Händen",
+    "text": "• pünktlicher Beginn – garantiert!\n• erfahrenes Team mit 4 Profis\n• sicherer Transport, alle Möbel versichert\n• Montage von Küche und Schränken inklusive\nFixpreis für eine 3-Zimmer-Wohnung in Graz: 890 Euro",
+    "contact": "Flink Umzüge GmbH · office@flink-umzuege.at",
+    "notes": [
+      "erst um 11 statt um 8 Uhr gekommen!",
+      "nur 2 Männer, einer zum ersten Mal dabei",
+      "Spiegel kaputt – „nicht unser Problem“",
+      "Küche nicht montiert, trotzdem 890 € verlangt"
+    ]
+  },
+  "task": "Schreiben Sie nun ein Beschwerde-E-Mail an die Umzugsfirma, in dem Sie auf alle Ihre Notizen eingehen.",
+  "points": [],
+  "instructions": "Übernehmen Sie die Vorgaben nicht wortwörtlich, sondern verwenden Sie eigene, situationsangemessene Formulierungen. Schreiben Sie circa 120 Wörter und beachten Sie dabei auch die formalen Kriterien dieser Textsorte (Anrede, Grußformel).",
+  "emailHead": {
+    "to": "office@flink-umzuege.at",
+    "subject": "Beschwerde über meinen Umzug am 14. Oktober"
+  },
+  "words": {
+    "target": 120,
+    "min": 100,
+    "max": 150
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört notun hepsine değindim (geç gelme, ekip, kırık ayna, takılmayan mutfak) ve her birini ilanda vaat edilenle karşılaştırdım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Notları kelimesi kelimesine kopyalamadım; kendi cümlelerimle yazdım („erst um 11!“ değil: „Ihr Team kam erst um 11 Uhr statt um 8 Uhr.“). Sonunda açık bir talep var (montaj ücretinin iadesi ve aynanın karşılanması)."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 120 kelime (sitede 100–150). Daha uzun yazmak ek puan getirmez."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Bir kuruma resmî şikâyet: baştan sona Sie/Ihr, hitap (Sehr geehrte Damen und Herren,) ve selam (Mit freundlichen Grüßen + adım). Kararlıyım ama kaba değilim."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Kısa giriş (ne, ne zaman), sorunlar mantıklı sırayla, talep ve kapanış. Maddeleri bağlaçlarla bağladım: obwohl, außerdem, zudem, hinzu kommt, dass …, schließlich."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Şikâyet ve taşınma kelimeleri: garantieren, versichert sein, der Schaden, ersetzen, montieren, zurückerstatten; aynı kelimeyi tekrarlamadım."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Obwohl-yan cümlesinde fiil sonda (obwohl Sie … garantieren), Passiv (wurde nicht montiert), dolaylı aktarma (man sagte mir, das sei …), hâl ekleri (statt vier erfahrener Profis)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Einleitung",
+      "items": [
+        {
+          "de": "Am 14. Oktober hat Ihre Firma meinen Umzug durchgeführt.",
+          "tr": "14 Ekim'de firmanız taşınmamı yaptı."
+        },
+        {
+          "de": "Leider war ich mit Ihrer Leistung überhaupt nicht zufrieden.",
+          "tr": "Maalesef hizmetinizden hiç memnun kalmadım."
+        }
+      ]
+    },
+    {
+      "group": "Versprechen und Wirklichkeit",
+      "items": [
+        {
+          "de": "Obwohl Sie einen pünktlichen Beginn garantieren, …",
+          "tr": "Zamanında başlamayı garanti etmenize rağmen …"
+        },
+        {
+          "de": "Statt vier erfahrener Profis schickten Sie nur …",
+          "tr": "Dört deneyimli profesyonel yerine sadece … gönderdiniz."
+        }
+      ]
+    },
+    {
+      "group": "Schaden",
+      "items": [
+        {
+          "de": "Beim Transport ging mein Spiegel kaputt.",
+          "tr": "Taşıma sırasında aynam kırıldı."
+        },
+        {
+          "de": "Laut Anzeige sind alle Möbel versichert.",
+          "tr": "İlana göre bütün mobilyalar sigortalı."
+        }
+      ]
+    },
+    {
+      "group": "Forderung",
+      "items": [
+        {
+          "de": "Ich erwarte, dass Sie mir die Kosten für … zurückerstatten.",
+          "tr": "… masraflarını bana iade etmenizi bekliyorum."
+        },
+        {
+          "de": "Bitte ersetzen Sie den Schaden am Spiegel.",
+          "tr": "Lütfen aynadaki hasarı karşılayın."
+        }
+      ]
+    },
+    {
+      "group": "Kohärenz",
+      "items": [
+        {
+          "de": "Zudem … / Schließlich …",
+          "tr": "Ayrıca … / Son olarak …"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Sehr geehrte Damen und Herren,\n\nam 14. Oktober hat Ihre Firma meinen Umzug innerhalb von Graz durchgeführt. Leider war ich mit Ihrer Leistung überhaupt nicht zufrieden.\n\nObwohl Sie einen pünktlichen Beginn garantieren, kam Ihr Team erst um 11 Uhr statt um 8 Uhr. Außerdem schickten Sie statt vier erfahrener Profis nur zwei Mitarbeiter, von denen einer zum ersten Mal bei einem Umzug half.\n\nBeim Transport ging zudem mein großer Spiegel kaputt. Man sagte mir nur, das sei nicht Ihr Problem, obwohl laut Anzeige alle Möbel versichert sind. Schließlich wurde meine Küche nicht montiert, und trotzdem musste ich den vollen Preis bezahlen.\n\nIch erwarte daher, dass Sie mir die Kosten für die Montage zurückerstatten und den Schaden am Spiegel ersetzen.\n\nMit freundlichen Grüßen\nDaniel Novak",
+    "notes": [
+      "Dört not ilandaki vaatle karşılaştırılıyor: „pünktlicher Beginn – garantiert“ ↔ „erst um 11 Uhr“, „alle Möbel versichert“ ↔ „nicht Ihr Problem“.",
+      "Notlardaki kısa ifadeler cümleye dönüştü; „nicht unser Problem“ dolaylı aktarımla yazıldı: „Man sagte mir nur, das sei nicht Ihr Problem“.",
+      "Talep bu sette iki parçalı: montaj ücretinin iadesi ve aynanın karşılanması (tüm paranın iadesi değil)."
+    ]
+  }
+}

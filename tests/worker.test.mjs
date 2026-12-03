@@ -281,6 +281,15 @@ describe('Schreiben Worker', () => {
     assert.ok(Object.keys(LEVEL_NOTES).every((k) => k.endsWith(' ·')));
   });
 
+  test('ÖSD B2 notu sadece ÖSD B2 görevlerinde; görüş yazısı türü; sınav adı sitedeki kimlikle (oesd)', () => {
+    const a1 = userMessage({ name: 'ÖSD B2 · Teil 1 · Sprachreise nach Wien', type: TEXT_TYPES['email-formal'] }, 'Sehr geehrte Damen und Herren, …');
+    assert.match(a1, /^Görev: ÖSD B2 · Teil 1 · Sprachreise nach Wien\nMetin türü: Resmî yazı .+\nSeviye notu \(B2\): .+baştan sona Sie.+„das E-Mail“.+Uzunluğu, içeriği .+değerlendirme\.\nMetin:\n/);
+    const a2 = userMessage({ name: 'ÖSD B2 · Teil 2 · Fitness-Apps', type: TEXT_TYPES.meinung }, 'Die drei Äußerungen …');
+    assert.match(a2, /\nMetin türü: Görüş yazısı \(.+\)\nSeviye notu \(B2\): .+görüş yazısıdır: hitap, imza ve selam gerekmez/);
+    for (const name of ['Goethe B2 · Teil 1 · X', 'telc B2 · Teil 1 · X']) assert.doesNotMatch(userMessage({ name, type: null }, 'x'), /Avusturya/, name);
+    assert.doesNotMatch(PROMPT, /ÖSD|Avusturya/);
+  });
+
   test('C1 notu genel talimatta değil, sadece Goethe C1 görevlerinin kullanıcı mesajında; doğru ileri yapıları korur', () => {
     assert.doesNotMatch(PROMPT, /C1/);
     const c1 = userMessage({ name: 'Goethe C1 · Teil 1 · Tempolimit auf Autobahnen?', type: TEXT_TYPES.forum }, 'Kaum ein Thema …');

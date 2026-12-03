@@ -1426,7 +1426,11 @@ window.BA_EXAMS = {
               {
                 title: { tr: 'Reklam metninde boşluk · tek kelime yazma', de: 'Werbetext mit Lücken · ein Wort ergänzen', en: 'Advertising text with gaps · one word per gap' },
                 exercises: [
-                  { set: 'set-1', title: 'Kaffee mit Charakter' }
+                  { set: 'set-1', title: 'Kaffee mit Charakter' },
+                  { set: 'set-2', title: 'Glas mit Geschichte' },
+                  { set: 'set-3', title: 'Theater unter Sternen' },
+                  { set: 'set-4', title: 'Räder nach Maß' },
+                  { set: 'set-5', title: 'Auszeit im Bregenzerwald' }
                 ]
               }, // Aufgabe 4
             ] },

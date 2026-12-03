@@ -2,9 +2,10 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
-## 2026-12-03 · ÖSD C1 Lesen: pilot (dal `claude/oesd-c1-lesen`, PR açık, birleştirilmedi)
+## 2026-12-03 · ÖSD C1 Lesen: 20 set (dal `claude/oesd-c1-lesen`, PR #167 açık, birleştirilmedi)
 
-**Pilot:** her Aufgabe için 1 set; Aufgabe 4'ün kabul listesi öğretmen onayında, sonra Aufgabe başına 4 set daha.
+**Durum:** Aufgabe başına 5 set (20 set, 150 madde). Pilot kabul listesi onaylı (ekleme yok: ausbreiten, besichtigen, bewirten kabul edilmiyor). Set 2–5'in Aufgabe 4 kabul listeleri öğretmen onayında.
+- **Set 2–5:** A1 Räume, die guttun; Die Kunst des Schenkens; Goldener Boden (Handwerk); Wenn nichts mehr geht (Burnout) – 456–499 kelime. A2 Sprache und Gehirn; Wohnen in der Stadt; Pilze – das unterschätzte Reich; Archäologie heute – metinler 79–96 kelime, doğru harfler setten sete karışık. A3 Der Mythos vom Lügendetektor im Kopf; Bitte, danke – und was noch?; Warum ist der Himmel blau?; Wenn die Ferne schmerzt – fazla paragraflar doğru paragraflar kadar uzun (pilotta G de uzatıldı). A4 Glas mit Geschichte (Waldviertel); Theater unter Sternen; Räder nach Maß; Auszeit im Bregenzerwald – deyim boşluklarında tek cevap (der Funke springt über, auf dem Programm stehen, für das leibliche Wohl ist gesorgt, sich etwas nicht entgehen lassen, Wert legen auf, freie Wahl haben, willkommen sein).
 
 ### ÖSD Zertifikat C1 Lesen: format tablosu (onaylı)
 

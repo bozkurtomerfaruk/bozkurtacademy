@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 4,
+  "set": "set-4",
+  "title": "Räder nach Maß",
+  "minutes": 20,
+  "context": "Situation: Im folgenden Werbetext fehlen einige Wörter.",
+  "instructions": "Lesen Sie den Text und ergänzen Sie die fehlenden Wörter (1 – 15). Achtung: Die Lösungen müssen sinngemäß passen und grammatikalisch korrekt sein. Es gibt für jede Lücke eine Lösung mit einem Wort. Keine Lücke darf leer bleiben.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "werbetext",
+          "title": "Räder nach Maß",
+          "paragraphs": [
+            "Ein Fahrrad von der Stange passt selten wirklich zu seinem Besitzer. Genau hier {{0=setzen}} wir an: In unserer Linzer Manufaktur bauen wir jedes Rad individuell – abgestimmt {{1}} Ihre Körpergröße, Ihre Haltung und Ihre Gewohnheiten.",
+            "Am Anfang steht ein ausführliches Gespräch, {{2}} dem wir herausfinden, wofür Sie Ihr Rad vor allem nutzen möchten: für den täglichen Weg ins Büro, für lange Touren oder für den Transport Ihrer Kinder. Anschließend vermessen wir Sie genau, {{3}} schon wenige Zentimeter können über Komfort und Gesundheit entscheiden.",
+            "Unsere Rahmen werden in Handarbeit aus Stahl gefertigt. Dieses Material ist zwar etwas schwerer als Aluminium, {{4}} besonders robust und langlebig. Bei der Ausstattung haben Sie freie {{5}}: Von der Schaltung über die Beleuchtung bis zur Farbe entscheiden Sie, wie Ihr Rad aussehen {{6}}.",
+            "Gute Arbeit braucht {{7}} Zeit. Rechnen Sie deshalb {{8}} einer Fertigungsdauer von etwa sechs Wochen. {{9}} dieser Zeit halten wir Sie über jeden Arbeitsschritt auf dem Laufenden.",
+            "Auch nach dem Kauf lassen wir Sie nicht {{10}}: Im ersten Jahr ist die Inspektion kostenlos, und kleinere Reparaturen erledigen wir meist noch am selben Tag. Ersatzteile halten wir {{11}} viele Jahre vorrätig – denn ein gutes Rad soll Sie ein Leben lang begleiten.",
+            "Wer sich noch nicht sicher ist, kann eines unserer Vorführräder ein Wochenende {{12}} kostenlos testen. Vereinbaren Sie dazu einfach einen Termin {{13}} unsere Website oder telefonisch.",
+            "Wir freuen uns darauf, mit Ihnen Ihr Traumrad zu {{14}} – und darauf, Sie bald auf unseren Straßen {{15}}!",
+            "Ihre Fahrradmanufaktur Steinbauer"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "auf",
+          "explanation": "„abgestimmt … Ihre Körpergröße“: Kalıp „auf etwas abstimmen“ (bir şeye göre ayarlamak), „auf“ + Akkusativ."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "in",
+          "explanation": "„ein ausführliches Gespräch, … dem wir herausfinden“: İlgi cümlesi; „im Gespräch etwas herausfinden“ → edat „in“ + Dativ: „in dem“."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "denn",
+          "explanation": "„vermessen wir Sie genau, … schon wenige Zentimeter können … entscheiden“: Virgülden sonra fiil („können“) ikinci sırada; gerekçe bağlacı „denn“. „weil“ fiili sona gönderirdi."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "dafür",
+          "accept": [
+            "aber",
+            "jedoch"
+          ],
+          "explanation": "„Dieses Material ist zwar etwas schwerer …, … besonders robust“: Kalıp „zwar …, aber …“ ya da „zwar …, dafür …“ (gerçi … ama/buna karşılık). „jedoch“ da „aber“ gibi doğru."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "Wahl",
+          "explanation": "„Bei der Ausstattung haben Sie freie …“: Deyim „freie Wahl haben“ (seçimde özgür olmak). Sabit kalıp."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "soll",
+          "explanation": "„entscheiden Sie, wie Ihr Rad aussehen …“: Dolaylı soru, modal fiil sonda; anlam: nasıl görünmesi gerektiği: „aussehen soll“."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "ihre",
+          "explanation": "„Gute Arbeit braucht … Zeit“: Kalıp „etwas braucht seine/ihre Zeit“ (bir şeyin zamanı gelir, acele edilmez). İyelik, özneye göre: die Arbeit dişil → „ihre Zeit“."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "mit",
+          "explanation": "„Rechnen Sie deshalb … einer Fertigungsdauer von etwa sechs Wochen“: Kalıp „mit etwas rechnen“ (bir şeyi hesaba katmak), „mit“ + Dativ."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "Während",
+          "accept": [
+            "In"
+          ],
+          "explanation": "„… dieser Zeit halten wir Sie … auf dem Laufenden“: Zaman süresince: „während dieser Zeit“ (Genitiv). „in dieser Zeit“ de doğru."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "allein",
+          "explanation": "„Auch nach dem Kauf lassen wir Sie nicht …“: Kalıp „jemanden nicht allein lassen“ (yalnız bırakmamak). „allein“ (ya da „alleine“) tek uygun kelime."
+        },
+        {
+          "number": 11,
+          "type": "luecke",
+          "answer": "über",
+          "accept": [
+            "für"
+          ],
+          "explanation": "„Ersatzteile halten wir … viele Jahre vorrätig“: Süre bildiren „über viele Jahre“ ya da „für viele Jahre“ (uzun yıllar boyunca). İkisi de doğru."
+        },
+        {
+          "number": 12,
+          "type": "luecke",
+          "answer": "lang",
+          "explanation": "„ein Wochenende … kostenlos testen“: Süre bildiren Akkusativ + „lang“: „ein Wochenende lang“ (bir hafta sonu boyunca)."
+        },
+        {
+          "number": 13,
+          "type": "luecke",
+          "answer": "über",
+          "explanation": "„Vereinbaren Sie … einen Termin … unsere Website oder telefonisch“: Araç bildiren „über“ + Akkusativ: „über unsere Website“."
+        },
+        {
+          "number": 14,
+          "type": "luecke",
+          "answer": "entwerfen",
+          "accept": [
+            "gestalten",
+            "planen"
+          ],
+          "explanation": "„mit Ihnen Ihr Traumrad zu …“: zu-mastar, anlam: hayal bisikleti tasarlamak: „entwerfen“. „gestalten“ ve „planen“ da anlamca uygun."
+        },
+        {
+          "number": 15,
+          "type": "luecke",
+          "answer": "wiederzusehen",
+          "accept": [
+            "anzutreffen"
+          ],
+          "explanation": "„… darauf, Sie bald auf unseren Straßen …“: Cümle „Wir freuen uns … darauf, Sie … wiederzusehen“ diye bitiyor; ayrılabilir fiilde „zu“ ortaya girer: „wiederzusehen“. „anzutreffen“ (rastlamak) da doğru."
+        }
+      ]
+    }
+  ]
+}

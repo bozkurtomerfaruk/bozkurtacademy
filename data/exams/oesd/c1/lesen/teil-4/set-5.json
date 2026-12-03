@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "lesen",
+  "teil": 4,
+  "set": "set-5",
+  "title": "Auszeit im Bregenzerwald",
+  "minutes": 20,
+  "context": "Situation: Im folgenden Werbetext fehlen einige Wörter.",
+  "instructions": "Lesen Sie den Text und ergänzen Sie die fehlenden Wörter (1 – 15). Achtung: Die Lösungen müssen sinngemäß passen und grammatikalisch korrekt sein. Es gibt für jede Lücke eine Lösung mit einem Wort. Keine Lücke darf leer bleiben.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "werbetext",
+          "title": "Auszeit im Bregenzerwald",
+          "paragraphs": [
+            "Inmitten der Berge des Bregenzerwalds, auf 1100 Metern Seehöhe, {{0=liegt}} unser familiengeführtes Wanderhotel. Hier können Sie dem Alltag {{1}} und neue Kraft tanken.",
+            "Direkt vor unserer Haustür beginnen mehr als zwanzig markierte Wanderwege, {{2}} gemütlichen Spazierwegen bis zu anspruchsvollen Gipfeltouren. Zweimal pro Woche begleiten Sie unsere ausgebildeten Bergführer und zeigen Ihnen Plätze, die in {{3}} Reiseführer stehen.",
+            "Nach einem erlebnisreichen Tag erwartet Sie unser Wellnessbereich mit Sauna, Dampfbad und einem beheizten Außenpool, {{4}} dem aus Sie einen herrlichen Blick auf das Tal genießen. Bei einer Massage lassen Sie die Anstrengungen des Tages endgültig hinter {{5}}.",
+            "In unserer Küche legen wir großen {{6}} auf regionale Produkte. Käse, Fleisch und Gemüse beziehen wir von Bauern aus der Umgebung, {{7}} wir persönlich kennen. Unsere Halbpension umfasst ein reichhaltiges Frühstücksbuffet {{8}} ein viergängiges Abendmenü.",
+            "Mit der Gästekarte, die Sie bei der Ankunft erhalten, nutzen Sie alle Busse und Bergbahnen der Region kostenlos. So können Sie Ihr Auto {{9}} des gesamten Aufenthalts stehen {{10}}.",
+            "Für Familien halten wir besonders günstige {{11}} bereit: Kinder {{12}} sechs Jahre übernachten im Zimmer der Eltern kostenlos. Auch Ihr Hund ist bei uns herzlich {{13}}.",
+            "Haben wir Ihre Lust auf Berge geweckt? Dann zögern Sie nicht {{14}} und sichern Sie sich Ihren Wunschtermin. Wir freuen uns schon jetzt darauf, Sie bei {{15}} begrüßen zu dürfen.",
+            "Familie Mätzler und das Team vom Alpenhof"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "luecke",
+          "answer": "entfliehen",
+          "explanation": "„Hier können Sie dem Alltag …“: Kalıp „dem Alltag entfliehen“ (gündelik hayattan kaçmak); modal fiil „können“ + mastar. „entfliehen“ Dativ ister: „dem Alltag“."
+        },
+        {
+          "number": 2,
+          "type": "luecke",
+          "answer": "von",
+          "explanation": "„… gemütlichen Spazierwegen bis zu anspruchsvollen Gipfeltouren“: Aralık kalıbı „von … bis zu …“ (…den …e kadar)."
+        },
+        {
+          "number": 3,
+          "type": "luecke",
+          "answer": "keinem",
+          "explanation": "„Plätze, die in … Reiseführer stehen“: Anlam: hiçbir rehberde yer almayan yerler; der Reiseführer eril, „in“ + Dativ: „in keinem Reiseführer“."
+        },
+        {
+          "number": 4,
+          "type": "luecke",
+          "answer": "von",
+          "explanation": "„einem beheizten Außenpool, … dem aus Sie einen herrlichen Blick … genießen“: Kalıp „von … aus“ (…den/…dan); ilgi zamiri öncülü „der Außenpool“ (eril) Dativ: „von dem aus“."
+        },
+        {
+          "number": 5,
+          "type": "luecke",
+          "answer": "sich",
+          "explanation": "„lassen Sie die Anstrengungen des Tages endgültig hinter …“: Kalıp „etwas hinter sich lassen“ (bir şeyi geride bırakmak). Özne „Sie“ (nezaket), dönüşlü zamir küçük harfle: „sich“."
+        },
+        {
+          "number": 6,
+          "type": "luecke",
+          "answer": "Wert",
+          "explanation": "„In unserer Küche legen wir großen … auf regionale Produkte“: Kalıp „Wert auf etwas legen“ (bir şeye önem vermek). Sabit kalıp."
+        },
+        {
+          "number": 7,
+          "type": "luecke",
+          "answer": "die",
+          "accept": [
+            "welche"
+          ],
+          "explanation": "„von Bauern aus der Umgebung, … wir persönlich kennen“: İlgi cümlesi, fiil sonda; öncül „Bauern“ çoğul, ilgi cümlesinde nesne (Akkusativ): „die“. „welche“ da doğru."
+        },
+        {
+          "number": 8,
+          "type": "luecke",
+          "answer": "sowie",
+          "accept": [
+            "und"
+          ],
+          "explanation": "„ein reichhaltiges Frühstücksbuffet … ein viergängiges Abendmenü“: İki unsuru bağlayan bağlaç: „sowie“ (ve ayrıca). „und“ da doğru."
+        },
+        {
+          "number": 9,
+          "type": "luecke",
+          "answer": "während",
+          "explanation": "„Ihr Auto … des gesamten Aufenthalts“: Süre bildiren „während“ + Genitiv: „während des gesamten Aufenthalts“ (bütün kalış boyunca)."
+        },
+        {
+          "number": 10,
+          "type": "luecke",
+          "answer": "lassen",
+          "explanation": "„So können Sie Ihr Auto … stehen …“: Kalıp „etwas stehen lassen“ (bir şeyi bırakmak, kullanmamak); „können“ ile mastar „lassen“ sonda."
+        },
+        {
+          "number": 11,
+          "type": "luecke",
+          "answer": "Angebote",
+          "accept": [
+            "Pauschalen",
+            "Tarife"
+          ],
+          "explanation": "„Für Familien halten wir besonders günstige … bereit“: „etwas bereithalten“ nesnesi; anlam: aileler için uygun teklifler: „Angebote“. „Pauschalen“ (paket fiyatlar) ve „Tarife“ da anlamca uygun."
+        },
+        {
+          "number": 12,
+          "type": "luecke",
+          "answer": "bis",
+          "explanation": "„Kinder … sechs Jahre übernachten … kostenlos“: Yaş sınırı: „bis sechs Jahre“ (altı yaşına kadar). „unter“ burada „unter sechs Jahren“ biçimini isterdi, metindeki „Jahre“ ile uymaz."
+        },
+        {
+          "number": 13,
+          "type": "luecke",
+          "answer": "willkommen",
+          "explanation": "„Auch Ihr Hund ist bei uns herzlich …“: Kalıp „herzlich willkommen sein“ (gönülden hoş karşılanmak). Sabit kalıp."
+        },
+        {
+          "number": 14,
+          "type": "luecke",
+          "answer": "länger",
+          "accept": [
+            "lange"
+          ],
+          "explanation": "„Dann zögern Sie nicht …“: Kalıp „nicht länger zögern“ (daha fazla tereddüt etmemek). „nicht lange zögern“ da doğru."
+        },
+        {
+          "number": 15,
+          "type": "luecke",
+          "answer": "uns",
+          "explanation": "„Sie bei … begrüßen zu dürfen“: Otelin ağzından: „bei uns“ (bizde). „bei“ + Dativ, „wir“ → „uns“."
+        }
+      ]
+    }
+  ]
+}

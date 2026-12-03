@@ -174,6 +174,57 @@ for (const P of PAGES) {
   await ctx.close();
 }
 
+// Menü "Alıştırmalar" ve "Sınav Hazırlığı": HTML'de SEO adresi (tanıtım ve ders sayfası, dil sürümleri). Ziyaretçide
+// orada kalır ve tıklayınca oraya gider; ipucu (baAccount) öğretmen/öğrenci ise js/app.js → gatedNav /#exercises ve /#exams.
+{
+  const raw = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
+  const navHref = (html, key) => (new RegExp(`<a class="nav-link[^"]*" href="([^"]*)"[^>]*data-i18n="${key}"`).exec(html) || [])[1];
+  for (const [file, ex, exam] of [['index.html', '/almanca-alistirmalari/', '/almanca-sinav-hazirlik/'], ['almanca-gramer/a1/artikel/index.html', '/almanca-alistirmalari/', '/almanca-sinav-hazirlik/'],
+    ['panel.html', '/almanca-alistirmalari/', '/almanca-sinav-hazirlik/'], ['de/kontakt/index.html', '/de/deutsch-uebungen/', '/de/pruefungsvorbereitung-deutsch/'], ['en/contact/index.html', '/en/german-exercises/', '/en/german-exam-preparation/']]) {
+    const html = raw(file);
+    ok(navHref(html, 'navExercises') === ex && navHref(html, 'navExams') === exam, `HTML ${file}: menü Alıştırmalar → ${ex}, Sınav Hazırlığı → ${exam}`);
+  }
+  const { ctx, page } = await newPage(1280);
+  const href = (key) => page.getAttribute(`.nav-link[data-i18n="${key}"]`, 'href');
+  // Ziyaretçi
+  await page.goto(`${BASE}/almanca-gramer/a1/artikel/`); await page.waitForTimeout(400);
+  ok(await href('navExercises') === '/almanca-alistirmalari/' && await href('navExams') === '/almanca-sinav-hazirlik/', 'ziyaretçi: gramer dersinde menü bağlantıları tanıtım/ders sayfasında kalır');
+  await page.click('.nav-link[data-i18n="navExams"]'); await page.waitForURL(/almanca-sinav-hazirlik/, { timeout: 5000 }).catch(() => {});
+  ok(new URL(page.url()).pathname === '/almanca-sinav-hazirlik/', `ziyaretçi: menü "Sınav Hazırlığı" → /almanca-sinav-hazirlik/ (${page.url().replace(BASE, '')})`);
+  await page.click('.nav-link[data-i18n="navExercises"]'); await page.waitForURL(/almanca-alistirmalari/, { timeout: 5000 }).catch(() => {});
+  ok(new URL(page.url()).pathname === '/almanca-alistirmalari/', `ziyaretçi: menü "Alıştırmalar" → /almanca-alistirmalari/ (${page.url().replace(BASE, '')})`);
+  await page.goto(`${BASE}/de/kontakt/`); await page.waitForTimeout(400);
+  ok(await href('navExercises') === '/de/deutsch-uebungen/' && await href('navExams') === '/de/pruefungsvorbereitung-deutsch/', 'ziyaretçi: /de/kontakt/ menüsü DE sürümlerine');
+  // Ana sayfada yönlendirici ziyaretçinin menü tıklamasını tutmaz; DE seçilince bağlantı DE sürüme döner.
+  await page.goto(`${BASE}/`); await page.waitForTimeout(800);
+  await page.click('.lang button[data-lang="tr"]');
+  ok(await href('navExams') === '/almanca-sinav-hazirlik/', 'ziyaretçi: ana sayfa menüsü "Sınav Hazırlığı" → ders sayfası');
+  await page.click('.nav-link[data-i18n="navExams"]'); await page.waitForURL(/almanca-sinav-hazirlik/, { timeout: 5000 }).catch(() => {});
+  ok(new URL(page.url()).pathname === '/almanca-sinav-hazirlik/', `ziyaretçi: ana sayfada menü "Sınav Hazırlığı" ders sayfasını açar (${page.url().replace(BASE, '')})`);
+  await page.goto(`${BASE}/`); await page.waitForTimeout(800);
+  await page.click('.lang button[data-lang="de"]');
+  ok(await href('navExercises') === '/de/deutsch-uebungen/' && await href('navExams') === '/de/pruefungsvorbereitung-deutsch/', 'ziyaretçi: ana sayfada DE seçilince menü DE sürümlerine');
+  await page.click('.lang button[data-lang="tr"]');
+  await ctx.close();
+}
+// Öğretmen ipucu (baAccount = teacher; Firebase gerekmeyen sabit sayfalar). Gerçek oturumla: npm run test:kapi.
+{
+  const { ctx, page } = await newPage(1280);
+  await ctx.addInitScript(() => { try { localStorage.setItem('baAccount', 'teacher'); } catch (_) {} });
+  const href = (key) => page.getAttribute(`.nav-link[data-i18n="${key}"]`, 'href');
+  for (const start of ['/almanca-gramer/a1/artikel/', '/almanca-sinav-hazirlik/', '/de/kontakt/', '/en/german-exercises/', '/panel.html']) {
+    await page.goto(`${BASE}${start}`); await page.waitForTimeout(400);
+    ok(await href('navExercises') === '/#exercises' && await href('navExams') === '/#exams', `öğretmen ipucu: ${start} menü → /#exercises, /#exams`);
+  }
+  await page.goto(`${BASE}/almanca-gramer/a1/artikel/`); await page.waitForTimeout(400);
+  await page.click('.lang button[data-lang="en"]').catch(() => {}); await page.waitForTimeout(300);
+  ok(await href('navExams') === '/#exams', 'öğretmen ipucu: dil değişince de /#exams kalır');
+  await page.evaluate(() => { localStorage.removeItem('baAccount'); window.BA.gatedNav(); });
+  ok(await href('navExams') === '/en/german-exam-preparation/' && await href('navExercises') === '/en/german-exercises/', 'ipucu silinince (çıkış) menü yine SEO adreslerine, seçili dilde');
+  await page.evaluate(() => { localStorage.setItem('baLang', 'tr'); });
+  await ctx.close();
+}
+
 await browser.close();
 server.close();
 ok(errors.length === 0, `konsol/sayfa hatası yok${errors.length ? ': ' + [...new Set(errors)].slice(0, 5).join(' | ') : ''}`);

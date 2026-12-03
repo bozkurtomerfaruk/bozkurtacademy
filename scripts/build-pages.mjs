@@ -17,7 +17,7 @@ import { CSP } from './csp.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const check = process.argv.includes('--check');
 const SITEMAP_DATE = '2026-11-04';
-const V = { themeInit: 1, html: 1, style: 13, base: 17, landing: 1, app: 63, theme: 10, analytics: 7, a1lessons: 24, a1css: 11, grammarPages: 3, blog: 6 };
+const V = { themeInit: 1, html: 1, style: 13, base: 17, landing: 1, app: 64, theme: 10, analytics: 7, a1lessons: 24, a1css: 11, grammarPages: 3, blog: 6 };
 const OG_IMAGE = `${SITE}/images/og-bozkurt-academy.jpg`;
 
 const SECURITY = `
@@ -37,8 +37,10 @@ const NAV = [
   { key: 'home', label: 'Ana Sayfa', i18n: 'navHome', href: '/', spa: '#home' },
   { key: 'lessons', label: 'Almanca Dersleri', i18n: 'navLessons', href: '/online-almanca-dersi/' },
   { key: 'grammar', label: 'Gramer', i18n: 'navGrammar', href: '/almanca-gramer/' },
-  { key: 'exercises', label: 'Alıştırmalar', i18n: 'navExercises', href: '/#exercises', spa: '#exercises' },
-  { key: 'exams', label: 'Sınav Hazırlığı', i18n: 'navExams', href: '/#exams', spa: '#exams' },
+  // Alıştırmalar ve Sınav Hazırlığı: HTML'de (Google'ın gördüğü) tanıtım/ders sayfası; oturumlu tarayıcıda (baAccount
+  // teacher/student) js/app.js → gatedNav bağlantıyı /#exercises ve /#exams'e çevirir. Ana sayfada data-page vurgu içindir.
+  { key: 'exercises', label: 'Alıştırmalar', i18n: 'navExercises', href: '/almanca-alistirmalari/', page: 'exercises' },
+  { key: 'exams', label: 'Sınav Hazırlığı', i18n: 'navExams', href: '/almanca-sinav-hazirlik/', page: 'exams' },
   { key: 'blog', label: 'Blog', i18n: 'navBlog', href: '/blog/' },
   { key: 'about', label: 'Hakkımda', i18n: 'navAbout', href: '/hakkimda/' },
   { key: 'contact', label: 'İletişim', i18n: 'navContact', href: '/iletisim/' }
@@ -79,7 +81,7 @@ function header({ spa = false, current = null, langSwitch = true, lang = 'tr' } 
     const isSpa = spa && n.spa;
     const href = isSpa ? n.spa : localHref(n.href, lang);
     const attrs = [`class="nav-link${(spa ? n.key === 'home' : n.key === current) ? ' active' : ''}"`, `href="${href}"`];
-    if (isSpa) attrs.push(`data-page="${n.key}"`);
+    if (isSpa || (spa && n.page)) attrs.push(`data-page="${n.key}"`);
     if (!spa && n.key === current) attrs.push('aria-current="page"');
     attrs.push(`data-i18n="${n.i18n}"`);
     return `          <a ${attrs.join(' ')}>${L(lang, n.i18n, n.label)}</a>`;

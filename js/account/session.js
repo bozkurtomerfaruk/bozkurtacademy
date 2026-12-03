@@ -13,6 +13,7 @@ function setNav(role){
   link.href = href;
   link.dataset.i18n = key;
   link.textContent = window.BA?.t(key) || link.textContent;
+  window.BA?.gatedNav?.();
 }
 
 setNav(hint);

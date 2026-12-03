@@ -253,10 +253,17 @@ for (const [lang, want] of [['de', '/de/deutsch-uebungen/'], ['en', '/en/german-
   // Menü "Sınav Hazırlığı" ve sayfalardaki set bağlantıları tanıtım sayfasına değil, sınav setlerine gider.
   const visited = [];
   page.on('framenavigated', (f) => { if (f === page.mainFrame()) visited.push(new URL(f.url()).pathname); });
-  for (const start of ['/almanca-sinav-hazirlik/', '/almanca-gramer/a1/artikel/', '/de/deutschkurs-b1/', '/en/german-course-a1/']) {
+  // HTML'de SEO adresi (/almanca-sinav-hazirlik/, /almanca-alistirmalari/); ipucu öğretmen olduğu için JS /#exams, /#exercises yapar.
+  for (const start of ['/almanca-sinav-hazirlik/', '/almanca-gramer/a1/artikel/', '/de/deutschkurs-b1/', '/en/german-course-a1/', '/de/deutsch-uebungen/', '/']) {
     await page.goto(`${BASE}${start}`); await settle(page, 800);
+    const home = start === '/';
+    ok(await page.getAttribute('.nav-link[data-i18n="navExams"]', 'href') === (home ? '#exams' : '/#exams')
+      && await page.getAttribute('.nav-link[data-i18n="navExercises"]', 'href') === (home ? '#exercises' : '/#exercises'), `öğretmen: ${start} menü bağlantıları JS ile #exams / #exercises`);
     await page.locator('.nav-link[data-i18n="navExams"]').first().click(); await settle(page, 2500);
     ok(at(page).path === '/' && at(page).hash === '#exams' && await page.locator('#page-exams').isVisible(), `öğretmen: ${start} menü "Sınav Hazırlığı" → #exams (${page.url()})`);
+    await page.goto(`${BASE}${start}`); await settle(page, 800);
+    await page.locator('.nav-link[data-i18n="navExercises"]').first().click(); await settle(page, 2500);
+    ok(at(page).path === '/' && at(page).hash === '#exercises' && await page.locator('#page-exercises').isVisible(), `öğretmen: ${start} menü "Alıştırmalar" → #exercises (${page.url()})`);
   }
   await page.goto(`${BASE}/almanca-sinav-hazirlik/`); await settle(page, 800);
   await page.locator('.lp-hero a.ba-link, main a.ba-link').first().click(); await settle(page, 2500);

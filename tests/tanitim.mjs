@@ -113,7 +113,13 @@ for (const P of PAGES) {
         ok(await page.locator('[data-gt-cta]').isVisible() && (await page.locator('[data-gt-cta]').textContent()).includes(P.more) && /\d/.test(await page.locator('[data-gt-cta] strong').textContent()),
           `${P.lang}: cevaptan sonra "${P.more}" çağrısı, soru sayısı veriden`);
         if (P.lang === 'de') { const t = (await page.locator('[data-gt-cta] p').textContent()).replace(/\s+/g, ' '); ok(/Mehr als \d{1,3}(\.\d{3})* solcher Aufgaben/.test(t) && !t.includes('+'), `de: "Mehr als <Zahl> solcher Aufgaben" ohne + (${t.slice(0, 40)})`); }
-        if (cards.some((c) => c.id === 'oesd')) ok(cards.find((c) => c.id === 'oesd').meta === 'B1 = Goethe B1', `${P.lang}: ÖSD kartı "B1 = Goethe B1"`);
+        // ÖSD: kendi setleri varsa üst bilgi set sayısını, yoksa yalnız ortak sınav eşleşmesini (ör. "B1 = Goethe B1") gösterir.
+        const oesd = expected.find((e) => e.id === 'oesd');
+        if (oesd) {
+          const meta = cards.find((c) => c.id === 'oesd')?.meta || '';
+          const want = oesd.sets ? String(oesd.sets) : oesd.redirects.join(' · ');
+          ok(oesd.sets ? meta.includes(want) && !oesd.redirects.some((r) => meta.includes(r)) : meta === want, `${P.lang}: ÖSD kartı üst bilgisi veriden (${meta})`);
+        }
         ok(await q1.locator('input[value="wohne"]').isDisabled(), `${P.lang}: kontrol sonrası seçenekler kilitli`);
         await q1.locator('[data-gt-retry]').click();
         await q1.locator('input[value="wohne"]').check({ force: true });

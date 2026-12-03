@@ -2143,6 +2143,14 @@ window.addEventListener('hashchange',()=>{const url=baGrammarUrl(location.hash);
 function showPage(page, options={}){
   if(BA_MOVED[page]){ location.assign(localizedHref(BA_MOVED[page], currentLang)); return; }
   if(page==='grammar'){ const url=baGrammarUrl(location.hash); if(url){ location.assign(url); return; } }
+  // Öğrenci kapısı (js/student-gate.js): alıştırmalar, sınavlar ve seviye sonu yalnızca öğretmene ve onaylı öğrenciye.
+  // Durum açık değilse sayfa gösterilmez; kapı açılınca gösterilir, aksi hâlde tanıtım sayfasına gidilir.
+  const gate=window.BA_GATE;
+  if(gate?.GATED_PAGES?.includes(page) && gate.status!=='open'){
+    const hash=gate.isGatedHash(location.hash) && location.hash.slice(1).split('/')[0]===page ? location.hash : '#'+page;
+    gate.ensure(hash).then(ok=>{ if(ok) showPage(page, options); });
+    return;
+  }
   const {historyMode='push', scroll=true} = options;
   document.body.dataset.baPage = page;
   document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
@@ -2327,8 +2335,8 @@ document.addEventListener('DOMContentLoaded', ()=>{
 // "Öğretmen paneli". Yalnızca tarayıcıdaki ipucu (localStorage baAccount, js/account/common.js → setHint) okunur;
 // Firebase yüklenmez. Hesap sayfalarının kendi (etkin) bağlantısına dokunulmaz. Ana sayfada js/account/session.js
 // giriş durumunu Firebase ile doğrulayıp bağlantıyı ayrıca günceller.
-// Menüdeki "Alıştırmalar" ve "Sınav Hazırlığı": HTML'de tanıtım sayfası (/almanca-alistirmalari/) ve ders sayfası
-// (/almanca-sinav-hazirlik/, dil sürümleri), SEO için. Tarayıcıdaki ipucu (baAccount) öğretmen ya da öğrenci ise
+// Menüdeki "Alıştırmalar" ve "Sınav Hazırlığı": HTML'de ikisi de tanıtım sayfası (/almanca-alistirmalari/, dil sürümleri);
+// ziyaretçi #exercises ve #exams'i hiç görmez. Tarayıcıdaki ipucu (baAccount) öğretmen ya da öğrenci ise
 // bağlantılar doğrudan /#exercises ve /#exams'e gider (ana sayfada #…, yönlendirici açar). js/account/session.js giriş
 // durumu değişince yeniden çağırır (BA.gatedNav). Kapı (js/student-gate.js) asıl kararı verir; bu yalnızca kısayoldur.
 const BA_GATED_NAV = {navExercises:'exercises', navExams:'exams'};

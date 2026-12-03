@@ -8,6 +8,7 @@ import path from 'path';
 import { createRequire } from 'module';
 import vm from 'vm';
 import { spawnSync } from 'child_process';
+import { openGate } from './gate-open.mjs';
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PW || 'playwright');
 const B = (process.env.BASE || 'http://localhost:8765') + '/almanca-alfabe/';
@@ -282,6 +283,8 @@ async function playRound(p, wrongAt = []) {
 // 1b. Exercises page (A1): "Almanca Alfabe" card next to Artikel Evleri, in all three languages, no overflow on a phone.
 for (const [lang, title, width] of [[null, 'Almanca Alfabe', 1280], ['de', 'Deutsches Alphabet', 390], ['en', 'German Alphabet', 320]]) {
   const { ctx, page } = await newPage({ width });
+  // Alıştırmalar sayfası öğrenci kapısının arkasında: bu testte kapı açık başlar (tests/gate-open.mjs).
+  await openGate(ctx);
   if (lang) await page.addInitScript((l) => { try { localStorage.setItem('baLang', l); } catch (_) {} }, lang);
   await page.goto((process.env.BASE || 'http://localhost:8765') + '/index.html#exercises');
   await page.waitForSelector('.kids-card [data-alfabe-game]');

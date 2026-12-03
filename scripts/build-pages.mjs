@@ -17,7 +17,7 @@ import { CSP } from './csp.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const check = process.argv.includes('--check');
 const SITEMAP_DATE = '2026-11-04';
-const V = { themeInit: 1, html: 1, style: 13, base: 17, landing: 1, app: 64, theme: 10, analytics: 7, a1lessons: 24, a1css: 11, grammarPages: 3, blog: 6 };
+const V = { themeInit: 1, html: 1, style: 13, base: 18, landing: 1, app: 65, theme: 10, analytics: 7, a1lessons: 24, a1css: 11, grammarPages: 3, blog: 6 };
 const OG_IMAGE = `${SITE}/images/og-bozkurt-academy.jpg`;
 
 const SECURITY = `
@@ -37,10 +37,11 @@ const NAV = [
   { key: 'home', label: 'Ana Sayfa', i18n: 'navHome', href: '/', spa: '#home' },
   { key: 'lessons', label: 'Almanca Dersleri', i18n: 'navLessons', href: '/online-almanca-dersi/' },
   { key: 'grammar', label: 'Gramer', i18n: 'navGrammar', href: '/almanca-gramer/' },
-  // Alıştırmalar ve Sınav Hazırlığı: HTML'de (Google'ın gördüğü) tanıtım/ders sayfası; oturumlu tarayıcıda (baAccount
-  // teacher/student) js/app.js → gatedNav bağlantıyı /#exercises ve /#exams'e çevirir. Ana sayfada data-page vurgu içindir.
+  // Alıştırmalar ve Sınav Hazırlığı: HTML'de (Google'ın ve ziyaretçinin gördüğü) tanıtım sayfası /almanca-alistirmalari/;
+  // oturumlu tarayıcıda (baAccount teacher/student) js/app.js → gatedNav bağlantıyı /#exercises ve /#exams'e çevirir.
+  // Ana sayfada data-page vurgu içindir. Sınav hazırlık ders sayfası (/almanca-sinav-hazirlik/) alt bilgide ve "Dersler" altında.
   { key: 'exercises', label: 'Alıştırmalar', i18n: 'navExercises', href: '/almanca-alistirmalari/', page: 'exercises' },
-  { key: 'exams', label: 'Sınav Hazırlığı', i18n: 'navExams', href: '/almanca-sinav-hazirlik/', page: 'exams' },
+  { key: 'exams', label: 'Sınav Hazırlığı', i18n: 'navExams', href: '/almanca-alistirmalari/', page: 'exams' },
   { key: 'blog', label: 'Blog', i18n: 'navBlog', href: '/blog/' },
   { key: 'about', label: 'Hakkımda', i18n: 'navAbout', href: '/hakkimda/' },
   { key: 'contact', label: 'İletişim', i18n: 'navContact', href: '/iletisim/' }

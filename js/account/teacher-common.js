@@ -5,7 +5,7 @@ import { $, BERLIN, clearHint, consentGiven, currentUser, formatDate, h, setHint
 import * as cal from './calendar.js';
 import * as drive from './drive.js?v=3';
 import { deleteCalendarEvents, loadStudentLessons, needsCalendar } from './lessons.js';
-import { normalizeAssignment, SCHEMA_VERSION } from './assignments.js?v=1';
+import { normalizeAssignment, SCHEMA_VERSION } from './assignments.js?v=2';
 import { backupsFor, removeBackup } from './lesson-notes.js?v=1';
 
 export const fmtDate = (value) => formatDate(value, { lang: 'tr', timeZone: BERLIN });

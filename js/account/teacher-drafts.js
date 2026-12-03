@@ -3,7 +3,7 @@
 // ("Düzenle / öğe ekle" → ogretmen-odev.html?taslak=<id>) ve bir ya da birden çok taslağı tek seferde onaylar.
 // Onay: her taslak için ödev kopyaları + taslağın silinmesi tek yazmada; sonra yeni ödev e-postaları (Worker).
 import { $, exerciseNames, h, setStatus } from './common.js';
-import { linkLabel, topicTitles } from './assignments.js?v=1';
+import { linkLabel, topicTitles } from './assignments.js?v=2';
 import { approveDraft, deleteDraft, draftData, draftEmpty, loadDrafts, updateDraft } from './homework-drafts.js?v=2';
 import { mailConfigured, notifyHomework, rememberResult } from './homework-mail.js?v=1';
 import { loadLibrary, shareItems, unsharedIn } from './library.js?v=1';

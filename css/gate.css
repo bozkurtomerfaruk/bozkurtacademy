@@ -10,6 +10,8 @@
 .academy-theme .gt-status strong{display:block;font-family:var(--ba-sans);font-size:1.05rem;margin-bottom:4px}
 .academy-theme .gt-status p{margin:0 0 4px;font-family:var(--ba-sans);font-size:var(--ba-small);line-height:1.55}
 .academy-theme .gt-status .btn{margin-top:10px}
+.academy-theme .gt-status-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.academy-theme .gt-status-actions .btn{margin-top:0}
 .academy-theme .gt-status[data-state="open"]{border-left-color:var(--ba-right);background:var(--ba-right-bg)}
 
 /* Tanıtım: özellik bölümleri (metin + gerçek ekran görüntüsü). Görüntünün açık/koyu sürümü html[data-theme] ile seçilir. */

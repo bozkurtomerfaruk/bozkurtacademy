@@ -6,9 +6,9 @@ permissions:
 
 on:
   push:
-    paths: ['*/index.html', 'index.html', '404.html', 'sitemap.xml', 'scripts/build-pages.mjs', 'scripts/csp.mjs', 'scripts/site-pages.mjs', 'scripts/check-versions.mjs', 'scripts/check-html-escape.mjs', 'scripts/grammar-pages.mjs', 'scripts/blog-pages.mjs', '_blog/**', 'images/blog/**', 'data/catalog.json', 'data/a1/**', 'data/a2/**', 'data/b1/**', 'data/b2/**', 'tests/student-gate.test.mjs', 'data/grammar-index.json', 'data/*-grammar.json', '**/*.html', 'js/**', 'css/**', 'data/alfabe.json', 'tests/alfabe-logic.test.mjs', 'tests/alfabe-ses.test.mjs', 'audio/**', 'scripts/generate-alfabe-audio.mjs', 'scripts/build-audio-check-offline.mjs', 'tools/**', '_config.yml', '.github/workflows/site-pages.yml']
+    paths: ['*/index.html', 'index.html', '404.html', 'sitemap.xml', 'scripts/build-pages.mjs', 'scripts/csp.mjs', 'scripts/site-pages.mjs', 'scripts/check-versions.mjs', 'scripts/check-html-escape.mjs', 'scripts/grammar-pages.mjs', 'scripts/blog-pages.mjs', '_blog/**', 'images/blog/**', 'data/catalog.json', 'data/a1/**', 'data/a2/**', 'data/b1/**', 'data/b2/**', 'tests/student-gate.test.mjs', 'data/grammar-index.json', 'data/*-grammar.json', '**/*.html', 'js/**', 'css/**', 'data/alfabe.json', 'tests/alfabe-logic.test.mjs', 'tests/alfabe-ses.test.mjs', 'audio/**', 'scripts/generate-alfabe-audio.mjs', 'scripts/build-audio-check-offline.mjs', 'tools/**', '_config.yml', 'data/exams/**', 'images/tanitim/**', 'tests/tanitim.mjs', '.github/workflows/site-pages.yml']
   pull_request:
-    paths: ['*/index.html', 'index.html', '404.html', 'sitemap.xml', 'scripts/build-pages.mjs', 'scripts/csp.mjs', 'scripts/site-pages.mjs', 'scripts/check-versions.mjs', 'scripts/check-html-escape.mjs', 'scripts/grammar-pages.mjs', 'scripts/blog-pages.mjs', '_blog/**', 'images/blog/**', 'data/catalog.json', 'data/a1/**', 'data/a2/**', 'data/b1/**', 'data/b2/**', 'tests/student-gate.test.mjs', 'data/grammar-index.json', 'data/*-grammar.json', '**/*.html', 'js/**', 'css/**', 'data/alfabe.json', 'tests/alfabe-logic.test.mjs', 'tests/alfabe-ses.test.mjs', 'audio/**', 'scripts/generate-alfabe-audio.mjs', 'scripts/build-audio-check-offline.mjs', 'tools/**', '_config.yml', '.github/workflows/site-pages.yml']
+    paths: ['*/index.html', 'index.html', '404.html', 'sitemap.xml', 'scripts/build-pages.mjs', 'scripts/csp.mjs', 'scripts/site-pages.mjs', 'scripts/check-versions.mjs', 'scripts/check-html-escape.mjs', 'scripts/grammar-pages.mjs', 'scripts/blog-pages.mjs', '_blog/**', 'images/blog/**', 'data/catalog.json', 'data/a1/**', 'data/a2/**', 'data/b1/**', 'data/b2/**', 'tests/student-gate.test.mjs', 'data/grammar-index.json', 'data/*-grammar.json', '**/*.html', 'js/**', 'css/**', 'data/alfabe.json', 'tests/alfabe-logic.test.mjs', 'tests/alfabe-ses.test.mjs', 'audio/**', 'scripts/generate-alfabe-audio.mjs', 'scripts/build-audio-check-offline.mjs', 'tools/**', '_config.yml', 'data/exams/**', 'images/tanitim/**', 'tests/tanitim.mjs', '.github/workflows/site-pages.yml']
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -26,3 +26,24 @@ jobs:
       - run: node --test tests/alfabe-logic.test.mjs tests/alfabe-ses.test.mjs
       - run: node scripts/generate-alfabe-audio.mjs --check
       - run: node scripts/build-audio-check-offline.mjs --check
+  # Tanıtım sayfası (/almanca-alistirmalari/ + DE/EN) tarayıcıda: sınav dökümü js/examsData.js ile aynı mı,
+  # örnek sorular, ekran görüntüleri, taşma ve karanlık mod (tests/tanitim.mjs). Veri değişince eskiyen
+  # beklentiler burada hemen yakalanır. Playwright projenin bağımlılığı değil; ayrı bir klasöre sabit sürümle kurulur.
+  tanitim:
+    runs-on: ubuntu-latest
+    env:
+      PLAYWRIGHT_VERSION: 1.63.0
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Playwright ve Chromium kur
+        run: |
+          npm install --silent --no-audit --no-fund --prefix "$RUNNER_TEMP/pw" "playwright@${PLAYWRIGHT_VERSION}"
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+      - run: npm run test:tanitim
+        env:
+          PW: ${{ runner.temp }}/pw/node_modules/playwright

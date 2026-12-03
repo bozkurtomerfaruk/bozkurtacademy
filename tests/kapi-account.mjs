@@ -1,7 +1,7 @@
 // Öğrenci kapısı (js/student-gate.js) uçtan uca, Firebase Emulator ile (auth + firestore). Çalıştırma: npm run test:kapi
 // Roller: giriş yok (ziyaretçi), onay bekleyen öğrenci, veli onayı bekleyen 16 yaş altı öğrenci, onaylı öğrenci, öğretmen;
 // oturumu açık ama ipucu (baAccount) silinmiş öğretmen, onaylı ve onaysız öğrenci (tanıtım sayfasından en fazla bir geçiş).
-// Derin bağlantılar (paket, soru, sınav seti, Schreiben/form, seviye sonu), eski bağlantı, vitrin kilitleri, arama sonucu,
+// Derin bağlantılar (listeler, paket, soru, sınav seti, Schreiben/form, seviye sonu), eski bağlantı, menü, sınav hazırlık sayfası,
 // gramer sayfasındaki düğme, ödev bağlantısı, girişten sonra geri dönüş, tanıtım sayfası (TR/DE/EN, 390/1440, açık/koyu).
 // Ziyaretçide hiçbir soru dosyası ve Firebase dosyası istenmemeli. Ekran görüntüleri: $S ya da geçici klasör.
 import fs from 'node:fs';
@@ -98,7 +98,10 @@ const at = (page) => { const u = new URL(page.url()); return { path: u.pathname,
   const deep = [
     ['#exercises/A1/artikel', 'paket listesi'], ['#exercises/A1/artikel/kontext-1/q3', 'eski soru bağlantısı'],
     ['#exams/goethe/b1/lesen/1/set-1', 'Lesen seti'], ['#exams/telc/a1/schreiben/1/set-2', 'form/Schreiben seti'],
-    ['#exams/dtz/lesen/1/set-1', 'DTZ seti'], ['#seviye-sonu/A1', 'seviye sonu'], ['#seviye-sonu', 'seviye sonu (seviyesiz)']
+    ['#exams/dtz/lesen/1/set-1', 'DTZ seti'], ['#seviye-sonu/A1', 'seviye sonu'], ['#seviye-sonu', 'seviye sonu (seviyesiz)'],
+    // Vitrin yok: listeler, seviye/bölüm/Teil kartları da kapının arkasında.
+    ['#exercises', 'seviye listesi'], ['#exercises/A1', 'A1 konu listesi'], ['#exams', 'sınav listesi'], ['#exams/oesd', 'ÖSD seviyeleri'],
+    ['#exams/goethe/b1', 'Goethe B1 bölümleri'], ['#exams/goethe/b1/lesen', 'Goethe B1 Lesen Teil kartları'], ['#exams/oesd/b1/lesen/1/set-1', 'ÖSD B1 (Goethe) seti']
   ];
   for (const [hash, label] of deep) {
     await page.goto(`${BASE}/${hash}`); await settle(page, 700);
@@ -113,28 +116,38 @@ const at = (page) => { const u = new URL(page.url()); return { path: u.pathname,
   ok(await page.locator('a.btn.primary[href="/iletisim/"]').count() > 0, 'ziyaretçi: iletişim düğmesi');
   ok(/\d+\+/.test(await page.locator('.gt-stats').innerText()), 'ziyaretçi: içerik sayıları görünüyor');
 
-  // Vitrin: konu listesi açık, kilit simgesi ya da "öğrencilere özel" notu yok; konuya tıklayınca tanıtım sayfası.
-  await page.goto(`${BASE}/#exercises`); await settle(page);
-  ok(at(page).path === '/', 'ziyaretçi: #exercises vitrini açık');
-  ok(await page.locator('.exercise-discovery-topic').count() > 0 && await page.locator('.ba-lock, .ba-gate-banner').count() === 0, 'ziyaretçi: konu kartlarında kilit rozeti ve sayfada "öğrencilere özel" notu yok');
-  ok(await page.locator('[data-ba-gated]').count() === 0, 'ziyaretçi: menüde "Alıştırmalar" kilitsiz');
-  await page.locator('.exercise-discovery-topic.ready').first().click(); await settle(page, 1000);
-  ok(at(page).path === '/almanca-alistirmalari/' && /^#exercises\/A1\/[a-z-]+$/.test(at(page).devam || ''), `ziyaretçi: konu kartı → tanıtım sayfası (${at(page).devam})`);
+  // Menü: ziyaretçide "Alıştırmalar" ve "Sınav Hazırlığı" HTML'de ve tıklayınca tanıtım sayfası (ana sayfa, statik sayfalar, DE/EN).
+  for (const [start, want] of [['/', '/almanca-alistirmalari/'], ['/almanca-sinav-hazirlik/', '/almanca-alistirmalari/'], ['/almanca-gramer/a1/artikel/', '/almanca-alistirmalari/'],
+    ['/de/pruefungsvorbereitung-deutsch/', '/de/deutsch-uebungen/'], ['/en/german-course-a1/', '/en/german-exercises/']]) {
+    for (const key of ['navExams', 'navExercises']) {
+      await page.goto(`${BASE}${start}`); await settle(page, 700);
+      const href = await page.getAttribute(`.nav-link[data-i18n="${key}"]`, 'href');
+      await page.locator(`.nav-link[data-i18n="${key}"]`).first().click(); await settle(page, 1200);
+      ok(href === want && at(page).path === want, `ziyaretçi: ${start} menü ${key} → ${want} (href ${href}, ${page.url()})`);
+    }
+  }
+  ok(await page.locator('[data-ba-gated]').count() === 0, 'ziyaretçi: menüde kilit yok');
+  // DE/EN sayfası arayüz dilini kaydeder; aşağıdaki kontroller Türkçe arayüzle.
+  await page.evaluate(() => localStorage.setItem('baLang', 'tr'));
+  // Ana sayfadaki data-page düğmeleri ve sayfa içi #exams/#exercises bağlantıları da tanıtım sayfasına.
+  await page.goto(`${BASE}/`); await settle(page, 700);
+  await page.evaluate(() => window.BA.showPage('exams')); await settle(page, 1200);
+  ok(at(page).path === '/almanca-alistirmalari/' && at(page).devam === '#exams', `ziyaretçi: showPage('exams') → tanıtım sayfası (${page.url()})`);
   await page.goBack(); await settle(page, 1000);
-  ok(at(page).path === '/', 'ziyaretçi: geri tuşu vitrine döner');
-
-  // Arama sonucu (paket) → tanıtım sayfası.
-  await page.goto(`${BASE}/#exercises`); await settle(page);
-  await page.fill('#exerciseHubSearch', 'artikel'); await settle(page, 800);
-  const pkg = page.locator('[data-hub-package]').first();
-  if (await pkg.count()) { await pkg.click(); await settle(page, 1000); ok(at(page).path === '/almanca-alistirmalari/', 'ziyaretçi: arama sonucundaki paket → tanıtım sayfası'); }
-  else ok(false, 'ziyaretçi: aramada paket sonucu bulunamadı');
-
-  // Sınav vitrini açık, kilit rozeti yok; set düğmesi tanıtım sayfasına gider.
-  await page.goto(`${BASE}/#exams/goethe/b1/lesen`); await settle(page);
-  ok(at(page).path === '/' && await page.locator('.exam-set').count() > 0 && await page.locator('.ba-lock').count() === 0, 'ziyaretçi: sınav setleri listesi açık, kilit rozeti yok');
-  await page.locator('.exam-set a.exam-start').first().click(); await settle(page, 1000);
-  ok(at(page).path === '/almanca-alistirmalari/' && at(page).devam === '#exams/goethe/b1/lesen/1/set-1', 'ziyaretçi: set düğmesi → tanıtım sayfası');
+  ok(at(page).path === '/' && !(await page.locator('#page-exams').isVisible()), 'ziyaretçi: geri tuşu ana sayfaya, sınav sayfası görünmez');
+  await page.evaluate(() => { location.hash = '#exercises/A1'; }); await settle(page, 1200);
+  ok(at(page).path === '/almanca-alistirmalari/' && at(page).devam === '#exercises/A1', `ziyaretçi: sayfa içi #exercises/A1 → tanıtım sayfası (${page.url()})`);
+  // Sınav hazırlık (SEO) sayfası alt bilgide; oradaki set düğmeleri tanıtım sayfasına.
+  await page.goto(`${BASE}/`); await settle(page, 500);
+  ok(await page.locator('footer a[href="/almanca-sinav-hazirlik/"]').count() === 1, 'ziyaretçi: sınav hazırlık sayfası alt bilgide');
+  await page.goto(`${BASE}/almanca-sinav-hazirlik/`); await settle(page, 700);
+  const setLinks = await page.locator('main a[href^="/#exams"]').count();
+  await page.locator('main a[href^="/#exams"]').first().click(); await settle(page, 1200);
+  ok(setLinks > 0 && at(page).path === '/almanca-alistirmalari/' && at(page).devam === '#exams', `ziyaretçi: sınav hazırlık sayfasındaki set düğmesi → tanıtım sayfası (${page.url()})`);
+  await page.goto(`${BASE}/en/german-course-a1/`); await settle(page, 700);
+  await page.locator('main a[href="/#exams/goethe/a1/lesen"]').first().click(); await settle(page, 1200);
+  ok(at(page).path === '/en/german-exercises/' && at(page).devam === '#exams/goethe/a1/lesen', `ziyaretçi: EN A1 "practice sets" → EN tanıtım sayfası (${page.url()})`);
+  await page.evaluate(() => localStorage.setItem('baLang', 'tr'));
 
   // Gramer dersindeki düğme.
   await page.goto(`${BASE}/almanca-gramer/a1/artikel/`); await settle(page, 800);
@@ -174,6 +187,13 @@ for (const [lang, want] of [['de', '/de/deutsch-uebungen/'], ['en', '/en/german-
   ok(at(page).durum === 'onay-bekliyor', 'onaysız: sınav seti → onay bekliyor');
   await page.goto(`${BASE}/#seviye-sonu/A1`); await settle(page, 3000);
   ok(at(page).durum === 'onay-bekliyor', 'onaysız: seviye sonu → onay bekliyor');
+  for (const hash of ['#exams', '#exams/goethe/b1/lesen', '#exercises/A1']) {
+    await page.goto(`${BASE}/${hash}`); await settle(page, 3000);
+    ok(at(page).path === '/almanca-alistirmalari/' && at(page).durum === 'onay-bekliyor' && at(page).devam === hash, `onaysız: ${hash} → onay bekliyor (${page.url()})`);
+  }
+  await page.goto(`${BASE}/`); await settle(page, 2500);
+  await page.locator('.nav-link[data-i18n="navExams"]').first().click(); await settle(page, 3000);
+  ok(at(page).path === '/almanca-alistirmalari/' && at(page).durum === 'onay-bekliyor', `onaysız: menü "Sınav Hazırlığı" → onay bekliyor (${page.url()})`);
   ok(questionFiles(requests).length === 0, 'onaysız: hiçbir soru dosyası indirilmedi');
   await page.screenshot({ path: path.join(shotDir, 'kapi-onay-bekliyor-1440.png'), fullPage: false });
   // Almanca arayüzde de "du".
@@ -203,6 +223,10 @@ for (const [lang, want] of [['de', '/de/deutsch-uebungen/'], ['en', '/en/german-
   // Kötü niyetli next yok sayılır.
   await page.goto(`${BASE}/#exercises/A1/artikel/kontext-1/q2`); await settle(page, 3000);
   ok(await page.locator('#exerciseQuizView').isVisible() && (await page.locator('#quizQuestion').innerText()).trim().length > 0, 'onaylı: soru bağlantısı açılıyor');
+  for (const [hash, sel] of [['#exams', '#page-exams .exam-card'], ['#exams/oesd', '#page-exams .exam-card'], ['#exams/goethe/b1/lesen', '.exam-set'], ['#exercises', '#page-exercises'], ['#exercises/A1', '.exercise-discovery-topic']]) {
+    await page.goto(`${BASE}/${hash}`); await settle(page, 2500);
+    ok(at(page).path === '/' && await page.locator(sel).first().isVisible(), `onaylı: ${hash} açılıyor`);
+  }
   await page.goto(`${BASE}/#exams/goethe/b1/lesen/1/set-1`); await settle(page, 3000);
   ok(at(page).path === '/' && (await page.locator('#examTask').innerText()).trim().length > 20, 'onaylı: Lesen seti açılıyor');
   await page.goto(`${BASE}/#exams/telc/a1/schreiben/1/set-2`); await settle(page, 3000);
@@ -250,10 +274,14 @@ for (const [lang, want] of [['de', '/de/deutsch-uebungen/'], ['en', '/en/german-
   ok(at(page).path === '/' && (await page.locator('#examTask').innerText()).trim().length > 20, 'öğretmen: sınav seti açılıyor');
   await page.goto(`${BASE}/#seviye-sonu/B1`); await settle(page, 3000);
   ok(at(page).path === '/' && await page.locator('[data-le-start]').count() > 0, 'öğretmen: seviye sonu açılıyor');
+  for (const [hash, sel] of [['#exams', '#page-exams .exam-card'], ['#exams/oesd', '#page-exams .exam-card'], ['#exams/goethe/b1/lesen', '.exam-set'], ['#exercises/A1', '.exercise-discovery-topic']]) {
+    await page.goto(`${BASE}/${hash}`); await settle(page, 2500);
+    ok(at(page).path === '/' && await page.locator(sel).first().isVisible(), `öğretmen: ${hash} açılıyor`);
+  }
   // Menü "Sınav Hazırlığı" ve sayfalardaki set bağlantıları tanıtım sayfasına değil, sınav setlerine gider.
   const visited = [];
   page.on('framenavigated', (f) => { if (f === page.mainFrame()) visited.push(new URL(f.url()).pathname); });
-  // HTML'de SEO adresi (/almanca-sinav-hazirlik/, /almanca-alistirmalari/); ipucu öğretmen olduğu için JS /#exams, /#exercises yapar.
+  // HTML'de tanıtım sayfası (/almanca-alistirmalari/); ipucu öğretmen olduğu için JS /#exams, /#exercises yapar.
   for (const start of ['/almanca-sinav-hazirlik/', '/almanca-gramer/a1/artikel/', '/de/deutschkurs-b1/', '/en/german-course-a1/', '/de/deutsch-uebungen/', '/']) {
     await page.goto(`${BASE}${start}`); await settle(page, 800);
     const home = start === '/';
@@ -370,15 +398,16 @@ for (const [lang, p] of [['tr', '/almanca-alistirmalari/'], ['de', '/de/deutsch-
     }
   }
 }
-// Alıştırma vitrini 390 koyu: kilitler taşmıyor.
+// Öğretmen 390 koyu: alıştırma ve sınav listeleri taşmıyor.
 {
   const { ctx, page } = await newPage({ width: 390, theme: 'dark' });
+  await signIn(page, ACCOUNTS.teacher, 'teacher');
   await page.goto(`${BASE}/#exercises`); await settle(page);
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
-  ok(overflow <= 0, `vitrin 390 koyu: yatay taşma yok (${overflow})`);
-  await page.screenshot({ path: path.join(shotDir, 'kapi-vitrin-390-dark.png'), fullPage: false });
+  ok(overflow <= 0 && await page.locator('#page-exercises').isVisible(), `öğretmen 390 koyu: alıştırma listesi, yatay taşma yok (${overflow})`);
+  await page.screenshot({ path: path.join(shotDir, 'kapi-alistirma-390-dark.png'), fullPage: false });
   await page.goto(`${BASE}/#exams/goethe/b1/lesen`); await settle(page);
-  await page.screenshot({ path: path.join(shotDir, 'kapi-sinav-vitrin-390-dark.png'), fullPage: false });
+  await page.screenshot({ path: path.join(shotDir, 'kapi-sinav-390-dark.png'), fullPage: false });
   await ctx.close();
 }
 

@@ -154,7 +154,7 @@ ok(await page.locator('.ba-sticky-cta').count() === 0, '/en/contact/: sabit ilet
 // 10b) Ders sayfaları (Aşama 2 / PR 2): menü, alt bilgi, sayfa yolu ve dil düğmesi.
 await page.goto(B + '/de/deutsch-einzelunterricht/');
 ok(await page.getAttribute('.nav-link[data-i18n="navLessons"]', 'href') === '/de/online-deutschunterricht/', '/de/deutsch-einzelunterricht/: menü Deutschunterricht → DE');
-ok(await page.getAttribute('.nav-link[data-i18n="navExams"]', 'href') === '/de/pruefungsvorbereitung-deutsch/', '/de/deutsch-einzelunterricht/: menü Prüfungen → DE ders sayfası (ziyaretçi)');
+ok(await page.getAttribute('.nav-link[data-i18n="navExams"]', 'href') === '/de/deutsch-uebungen/', '/de/deutsch-einzelunterricht/: menü Prüfungen → DE tanıtım sayfası (ziyaretçi)');
 ok(await page.getAttribute('.nav-link[data-i18n="navExercises"]', 'href') === '/de/deutsch-uebungen/', '/de/deutsch-einzelunterricht/: menü Übungen → DE tanıtım sayfası (ziyaretçi)');
 ok(await page.getAttribute('footer a[data-i18n="footerExamPrep"]', 'href') === '/de/pruefungsvorbereitung-deutsch/', '/de/deutsch-einzelunterricht/: alt bilgi Prüfungsvorbereitung → DE');
 ok(await page.getAttribute('.nav-link[aria-current="page"]', 'href') === '/de/online-deutschunterricht/', '/de/deutsch-einzelunterricht/: menüde "Deutschunterricht" etkin');

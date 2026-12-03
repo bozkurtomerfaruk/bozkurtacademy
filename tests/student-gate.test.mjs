@@ -6,13 +6,14 @@ import assert from 'node:assert/strict';
 await import('../js/student-gate.js');
 const G = globalThis.BA_GATE;
 
-test('soru yükleyen adresler kapının arkasında, listeler vitrin', () => {
-  for (const h of ['#exercises/A1/artikel', '#exercises/A1/artikel/kontext-1', '#exercises/B2/konjunktiv-i/x/q3',
-    '#exams/goethe/b1/lesen/1/set-1', '#exams/dtz/lesen/2/set-3', '#exams/telc/a1/schreiben/1/set-2', '#seviye-sonu', '#seviye-sonu/A1'])
+test('#exercises, #exams ve #seviye-sonu altındaki her adres kapının arkasında (vitrin yok)', () => {
+  for (const h of ['#exercises', '#exercises/A1', '#exercises/A1/artikel', '#exercises/A1/artikel/kontext-1', '#exercises/B2/konjunktiv-i/x/q3',
+    '#exams', '#exams/oesd', '#exams/goethe', '#exams/goethe/b1', '#exams/goethe/b1/lesen', '#exams/goethe/b1/lesen/1/set-1',
+    '#exams/dtz/lesen/2/set-3', '#exams/telc/a1/schreiben/1/set-2', '#seviye-sonu', '#seviye-sonu/A1'])
     assert.equal(G.isGatedHash(h), true, h);
-  for (const h of ['', '#home', '#exercises', '#exercises/A1', '#exams', '#exams/goethe', '#exams/goethe/b1', '#exams/goethe/b1/lesen',
-    '#seviye-testi', '#artikel-evleri', '#grammar/A1/artikel', '#exercises-x'])
+  for (const h of ['', '#home', '#seviye-testi', '#artikel-evleri', '#grammar', '#grammar/A1/artikel', '#exercises-x', '#examsx', '#yonetim'])
     assert.equal(G.isGatedHash(h), false, h);
+  assert.deepEqual(G.GATED_PAGES, ['exercises', 'exams', 'seviye-sonu']);
 });
 
 test('girişten sonra yalnızca site içi kapı adreslerine dönülür', () => {
@@ -35,4 +36,6 @@ test('tanıtım sayfasının adresi dile göre, devam ve durum güvenli', () => 
   assert.equal(G.gateUrl('tr', { devam: 'javascript:alert(1)', durum: 'x' }), '/almanca-alistirmalari/');
   assert.equal(G.safeDevam('#exercises/A1/artikel'), '#exercises/A1/artikel');
   assert.equal(G.safeDevam('//evil'), '');
+  assert.equal(G.gateUrl('tr', { devam: '#exams' }), '/almanca-alistirmalari/?devam=%23exams');
+  assert.equal(G.gateUrl('en', { devam: '#exams/oesd' }), '/en/german-exercises/?devam=%23exams%2Foesd');
 });

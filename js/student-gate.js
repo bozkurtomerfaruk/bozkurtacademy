@@ -67,6 +67,8 @@
     mark();
     const list = waiters; waiters = [];
     list.forEach(resolve => resolve());
+    // Durum gelmeden açılmış bir kapı sayfası (ör. menüden #exams; sayfa css ile gizliydi): şimdi tanıtım sayfasına.
+    if (!list.length && (status === 'visitor' || status === 'pending') && isGatedHash(location.hash)) leave(location.hash);
   }
 
   let notice = null;
@@ -113,7 +115,9 @@
     return false;
   }
 
-  Object.assign(api, { ensure, settle, get status() { return status; } });
+  // status canlı okunur (Object.assign bir getter'ı yalnızca o anki değeriyle kopyalardı).
+  Object.assign(api, { ensure, settle });
+  Object.defineProperty(api, 'status', { get: () => status, enumerable: true });
 
   // Ziyaretçi doğrudan bağlantıyla ya da eski bir bağlantıyla geldi: sayfa çizilmeden tanıtım sayfasına.
   if (status === 'visitor' && isGatedHash(location.hash)) location.replace(gateUrl(uiLang(), { devam: location.hash }));

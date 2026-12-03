@@ -2144,11 +2144,11 @@ function showPage(page, options={}){
   if(BA_MOVED[page]){ location.assign(localizedHref(BA_MOVED[page], currentLang)); return; }
   if(page==='grammar'){ const url=baGrammarUrl(location.hash); if(url){ location.assign(url); return; } }
   // Öğrenci kapısı (js/student-gate.js): alıştırmalar, sınavlar ve seviye sonu yalnızca öğretmene ve onaylı öğrenciye.
-  // Durum açık değilse sayfa gösterilmez; kapı açılınca gösterilir, aksi hâlde tanıtım sayfasına gidilir.
+  // Erişim kesin kapalıysa (ziyaretçi, onay bekleyen, hata) sayfa açılmaz: tanıtım sayfasına gidilir ya da hata notu çıkar.
+  // Durum henüz bilinmiyorsa sayfa açılır ama css/base.css onu kapı açılana kadar gizler; kapı kendisi yönlendirir.
   const gate=window.BA_GATE;
-  if(gate?.GATED_PAGES?.includes(page) && gate.status!=='open'){
-    const hash=gate.isGatedHash(location.hash) && location.hash.slice(1).split('/')[0]===page ? location.hash : '#'+page;
-    gate.ensure(hash).then(ok=>{ if(ok) showPage(page, options); });
+  if(gate?.GATED_PAGES?.includes(page) && ['visitor','pending','error'].includes(gate.status)){
+    gate.ensure(location.hash.slice(1).split('/')[0]===page ? location.hash : '#'+page);
     return;
   }
   const {historyMode='push', scroll=true} = options;

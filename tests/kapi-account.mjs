@@ -127,6 +127,8 @@ const at = (page) => { const u = new URL(page.url()); return { path: u.pathname,
     }
   }
   ok(await page.locator('[data-ba-gated]').count() === 0, 'ziyaretçi: menüde kilit yok');
+  // DE/EN sayfası arayüz dilini kaydeder; aşağıdaki kontroller Türkçe arayüzle.
+  await page.evaluate(() => localStorage.setItem('baLang', 'tr'));
   // Ana sayfadaki data-page düğmeleri ve sayfa içi #exams/#exercises bağlantıları da tanıtım sayfasına.
   await page.goto(`${BASE}/`); await settle(page, 700);
   await page.evaluate(() => window.BA.showPage('exams')); await settle(page, 1200);
@@ -144,7 +146,8 @@ const at = (page) => { const u = new URL(page.url()); return { path: u.pathname,
   ok(setLinks > 0 && at(page).path === '/almanca-alistirmalari/' && at(page).devam === '#exams', `ziyaretçi: sınav hazırlık sayfasındaki set düğmesi → tanıtım sayfası (${page.url()})`);
   await page.goto(`${BASE}/en/german-course-a1/`); await settle(page, 700);
   await page.locator('main a[href="/#exams/goethe/a1/lesen"]').first().click(); await settle(page, 1200);
-  ok(at(page).path === '/almanca-alistirmalari/' && at(page).devam === '#exams/goethe/a1/lesen', `ziyaretçi: EN A1 "practice sets" → tanıtım sayfası (${page.url()})`);
+  ok(at(page).path === '/en/german-exercises/' && at(page).devam === '#exams/goethe/a1/lesen', `ziyaretçi: EN A1 "practice sets" → EN tanıtım sayfası (${page.url()})`);
+  await page.evaluate(() => localStorage.setItem('baLang', 'tr'));
 
   // Gramer dersindeki düğme.
   await page.goto(`${BASE}/almanca-gramer/a1/artikel/`); await settle(page, 800);

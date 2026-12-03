@@ -322,7 +322,8 @@ html[data-theme="dark"] .academy-theme .brand-logo-dark{display:block}
 .academy-theme .ba-lang-note-close:hover{color:var(--ba-ink);background:var(--ba-paper)}
 .academy-theme .ba-lang-note-close:focus-visible{outline:2px solid var(--ba-focus);outline-offset:2px}
 
-/* Öğrenci kapısı (js/student-gate.js): kilit rozeti, vitrin notu, menüde kilit ve "kontrol ediliyor" bildirimi.
-   html[data-ba-access="open"]: onaylı öğrenci ya da öğretmen; kilitler gizlenir. */
+/* Öğrenci kapısı (js/student-gate.js): "kontrol ediliyor" bildirimi. html[data-ba-access="open"]: onaylı öğrenci ya da
+   öğretmen. Erişim açık değilken alıştırma, sınav ve seviye sonu sayfaları hiç görünmez (ziyaretçi zaten yönlenir). */
+html:not([data-ba-access="open"]) .academy-theme #page-exercises,html:not([data-ba-access="open"]) .academy-theme #page-exams,html:not([data-ba-access="open"]) .academy-theme #page-seviye-sonu{display:none!important}
 .academy-theme .ba-gate-notice{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;max-width:calc(100% - 32px);padding:10px 16px;border:1px solid var(--ba-line-strong);border-radius:var(--ba-radius-small);background:var(--ba-paper);color:var(--ba-ink);font-family:var(--ba-sans);font-size:var(--ba-small);box-shadow:0 8px 24px rgba(0,0,0,.14)}
 .academy-theme .ba-gate-notice[data-kind="error"]{border-color:var(--ba-wrong);background:var(--ba-wrong-bg)}

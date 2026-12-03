@@ -1,6 +1,6 @@
-// Öğrenci kapısı: alıştırma paketleri (#exercises/<seviye>/<konu>…), sınav setleri (#exams/…/set-n) ve seviye sonu
-// sınavı (#seviye-sonu…) yalnızca onaylı öğrenciye ve öğretmene açılır. Seviye ve konu listeleri ile sınav listesi
-// vitrin olarak açık kalır (kilit simgesiyle). Diğer herkes tanıtım sayfasına gider: /almanca-alistirmalari/
+// Öğrenci kapısı: #exercises ve #exams altındaki her adres (seviye ve konu listeleri, paketler, sınav listesi, seviye/bölüm/Teil
+// kartları, setler) ve seviye sonu sınavı (#seviye-sonu…) yalnızca onaylı öğrenciye ve öğretmene açılır; vitrin yoktur.
+// Diğer herkes tanıtım sayfasına gider: /almanca-alistirmalari/
 // (DE /de/deutsch-uebungen/, EN /en/german-exercises/), ?devam=<adres> ile; onay bekleyen öğrenci &durum=onay-bekliyor ile.
 //
 // Kapı ARAYÜZDEDİR: data/*.json dosyaları teknik olarak indirilebilir kalır (gerçek koruma: docs/durum.md).
@@ -19,13 +19,9 @@
   const CHECK_TIMEOUT_MS = 20000;
 
   const parts = hash => String(hash || '').replace(/^#/, '').split('/').filter(Boolean);
-  // Soru yükleyen adresler. Seviye/konu listesi (#exercises, #exercises/A1) ve sınav adımları (#exams/goethe/b1/lesen) açık.
-  function isGatedHash(hash) {
-    const p = parts(hash);
-    if (p[0] === 'exercises') return p.length >= 3;
-    if (p[0] === 'exams') return p.some(x => /^set-\d+$/i.test(x));
-    return p[0] === 'seviye-sonu';
-  }
+  // Kapının arkasındaki sayfalar: #exercises…, #exams…, #seviye-sonu… (listeler dahil).
+  const GATED_PAGES = ['exercises', 'exams', 'seviye-sonu'];
+  const isGatedHash = hash => GATED_PAGES.includes(parts(hash)[0]);
   // Girişten sonra dönülecek adres: yalnızca bu sitenin kapı arkasındaki adresleri ("/#exercises/A1/artikel" gibi).
   // Başka site, //, javascript: ya da garip karakterler kabul edilmez.
   const NEXT_RE = /^\/#(exercises|exams|seviye-sonu)(\/[A-Za-z0-9%._~-]+)*$/;
@@ -44,7 +40,7 @@
     return (PAGES[lang] || PAGES.tr) + (s ? '?' + s : '');
   }
 
-  const api = { PAGES, isGatedHash, safeNext, safeDevam, gateUrl };
+  const api = { PAGES, GATED_PAGES, isGatedHash, safeNext, safeDevam, gateUrl };
   globalThis.BA_GATE = api;
   if (typeof document === 'undefined' || typeof location === 'undefined') return; // node testleri
   // Yalnızca tek sayfa uygulamasında (index.html) çalışır; giris.html yalnızca yardımcıları kullanır.
@@ -71,6 +67,8 @@
     mark();
     const list = waiters; waiters = [];
     list.forEach(resolve => resolve());
+    // Durum gelmeden açılmış bir kapı sayfası (ör. menüden #exams; sayfa css ile gizliydi): şimdi tanıtım sayfasına.
+    if (!list.length && (status === 'visitor' || status === 'pending') && isGatedHash(location.hash)) leave(location.hash);
   }
 
   let notice = null;
@@ -117,8 +115,14 @@
     return false;
   }
 
-  Object.assign(api, { ensure, settle, get status() { return status; } });
+  // status canlı okunur (Object.assign bir getter'ı yalnızca o anki değeriyle kopyalardı).
+  Object.assign(api, { ensure, settle });
+  Object.defineProperty(api, 'status', { get: () => status, enumerable: true });
 
   // Ziyaretçi doğrudan bağlantıyla ya da eski bir bağlantıyla geldi: sayfa çizilmeden tanıtım sayfasına.
   if (status === 'visitor' && isGatedHash(location.hash)) location.replace(gateUrl(uiLang(), { devam: location.hash }));
+  // İpucu var ama durum henüz bilinmiyor: durum gelince açılır ya da (onay bekleyen, ziyaretçi) tanıtım sayfasına gidilir.
+  else if (status === 'unknown' && isGatedHash(location.hash)) ensure(location.hash);
+  // Sayfa içinden açılan kapı adresleri (menü, kart, geri tuşu, eski bağlantılar). js/app.js → showPage de aynı kontrolü yapar.
+  window.addEventListener('hashchange', () => { if (status !== 'open' && isGatedHash(location.hash)) ensure(location.hash); });
 })();

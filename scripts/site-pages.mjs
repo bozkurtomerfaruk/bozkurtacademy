@@ -120,7 +120,7 @@ export const PAGES = [
   {
     path: '/almanca-sinav-hazirlik/',
     group: 'exams',
-    nav: 'exams',
+    nav: 'lessons',
     crumb: 'Almanca Sınav Hazırlık',
     title: 'Goethe ve telc Almanca Sınav Hazırlık | Bozkurt Academy',
     description: 'Goethe, telc, ÖSD, DTZ ve TestDaF sınav hazırlık: görev türleri, okuma, dinleme, yazma ve konuşma çalışması. Online birebir ders ve öğrencilere özel deneme setleri.',
@@ -135,7 +135,7 @@ export const PAGES = [
     description: 'A1–B2 gramer alıştırmaları, C1’e kadar Goethe, telc, DTZ ve TestDaF sınav setleri, yazmada yapay zekâ ile anında Türkçe geri bildirim. Deneme dersi ücretsiz.',
     // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar ve sınav dökümü veriden: ba:gate-stats, ba:gate-exams, ba:gate-questions (scripts/build-pages.mjs); örnek sorular js/gate-demo.js.
     css: ['/css/gate.css?v=3'],
-    js: ['/js/student-gate.js?v=2', '/js/gate-page.js?v=3', '/js/gate-demo.js?v=1'],
+    js: ['/js/student-gate.js?v=3', '/js/gate-page.js?v=3', '/js/gate-demo.js?v=1'],
   },
   {
     path: '/hakkimda/',
@@ -290,7 +290,7 @@ export const PAGES = [
     lang: 'de',
     group: 'exams',
     updated: '2026-11-16',
-    nav: 'exams',
+    nav: 'lessons',
     crumb: 'Prüfungsvorbereitung',
     title: 'Prüfungsvorbereitung Deutsch: Goethe, telc, DTZ | Bozkurt Academy',
     description: 'Vorbereitung auf Goethe, telc, ÖSD, DTZ und TestDaF sowie auf Klassenarbeiten: Aufgabentypen, Lesen, Hören, Schreiben und Sprechen. Online-Einzelunterricht und Übungssätze für meine Schüler.',
@@ -306,7 +306,7 @@ export const PAGES = [
     description: 'Grammatikübungen A1–B2, Prüfungssets bis C1 (Goethe, telc, DTZ, TestDaF) und sofortiges KI-Feedback zu Schreibaufgaben. Kostenlose Probestunde.',
     // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar ve sınav dökümü veriden: ba:gate-stats, ba:gate-exams, ba:gate-questions (scripts/build-pages.mjs); örnek sorular js/gate-demo.js.
     css: ['/css/gate.css?v=3'],
-    js: ['/js/student-gate.js?v=2', '/js/gate-page.js?v=3', '/js/gate-demo.js?v=1'],
+    js: ['/js/student-gate.js?v=3', '/js/gate-page.js?v=3', '/js/gate-demo.js?v=1'],
   },
 
   // ---- Aşama 2 / PR 2: ders sayfaları (İngilizce) ----
@@ -350,7 +350,7 @@ export const PAGES = [
     lang: 'en',
     group: 'exams',
     updated: '2026-11-16',
-    nav: 'exams',
+    nav: 'lessons',
     crumb: 'Exam preparation',
     title: 'German Exam Preparation: Goethe, telc, TestDaF | Bozkurt Academy',
     description: 'Prepare for Goethe, telc, ÖSD, DTZ and TestDaF with real task types: reading, listening, writing and speaking. One-to-one online lessons and practice sets for my students.',
@@ -366,7 +366,7 @@ export const PAGES = [
     description: 'A1–B2 grammar exercises, exam sets up to C1 for Goethe, telc, DTZ and TestDaF, and instant AI feedback on writing tasks. Free trial lesson.',
     // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar ve sınav dökümü veriden: ba:gate-stats, ba:gate-exams, ba:gate-questions (scripts/build-pages.mjs); örnek sorular js/gate-demo.js.
     css: ['/css/gate.css?v=3'],
-    js: ['/js/student-gate.js?v=2', '/js/gate-page.js?v=3', '/js/gate-demo.js?v=1'],
+    js: ['/js/student-gate.js?v=3', '/js/gate-page.js?v=3', '/js/gate-demo.js?v=1'],
   },
 
   // ---- Aşama 2 / PR 3: A1–B2 kurs sayfaları (Almanca, sonra İngilizce) ----

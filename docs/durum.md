@@ -2,9 +2,15 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
-## 2026-12-03 · ÖSD C1 Schreiben: pilot (dal `claude/oesd-c1-schreiben`, PR açık, birleştirilmedi)
+## 2026-12-03 · ÖSD C1 Schreiben: 11 set (dal `claude/oesd-c1-schreiben`, PR açık, birleştirilmedi)
 
-**Pilot:** Aufgabe 1 set 1 ve Aufgabe 2 set 1 (Thema A); örnek cevaplar ve notlar öğretmen onayında.
+**Durum:** Pilotlar onaylı. Aufgabe 1: 5 set, Aufgabe 2: 6 set (Thema A 2, B 2, C 2). Yapay zekâ deneme metinleri eklendi; deneme henüz yapılmadı (öğretmen onayı bekleniyor).
+- **Aufgabe 1 set 2–5:** Der Platz in der Kinderkrippe (süre ve hatırlatma), Mein Vortrag auf der Tagung (geç gönderilen özet), Die Gruppenreise nach Salzburg (kapora, iptal), Mein Platz im Abendkurs (kaçırılan seviye testi). Örnek cevaplar 155–165 kelime; talepler setten sete farklı.
+- **Aufgabe 2 set 2–6:** B „Erste Hilfe: alle fünf Jahre Pflicht?“ (dafür), C „Gerüchte im Netz“ = Lesen A1 set 1 „Flüsterpost im Netz“ (bedingt), A „Warum Beschäftigte die Stelle wechseln“ (kritisch), B „Gratis-Krippe für alle?“ (dagegen), C „Das Handwerk im Aufwind“ = Lesen A1 set 4 „Goldener Boden“ (dafür); set 1 positiv. Örnek cevaplar 278–292 kelime, makaleden 5 kelimelik dizi yok. `model.conclusion`: aynı sonuç en çok iki sette (betik denetler).
+- **Thema B/C görünümü:** Thema B makalesi durum cümlesinin hemen altında (`readingFirst`); Thema C'de Lesen makalesinin tamamı (alt başlık ve ara başlıklarla) görevin altında; `reading.source` ile betik metni Lesen dosyasıyla birebir karşılaştırır.
+- **Yapay zekâ deneme metinleri:** `tests/ai-deneme/oesd-c1-teil1.json` ve `-teil2.json`: 6 metin, 12 hata (dört metinde üçer), 2 hatasız metin (oesdc1-1b: Konjunktiv II, Passiv, das E-Mail, Jänner, heuer, Herr Dr.; oesdc1-2b: Nominalstil, Konjunktiv I, Konjunktiv II yerine geçen biçimler, Passiv, heuer). Tam tur 106 metin (tahmin ~3.700 Neuron, sınır 4.000); yalnız ÖSD C1: `scripts/ai-deneme.mjs oesd-c1-teil1 oesd-c1-teil2`.
+
+**İlk pilot notu:** Aufgabe 1 set 1 ve Aufgabe 2 set 1 (Thema A).
 
 - **Format (onaylı):** ZC1 Modellsatz 2026/08, Auswertungsbogen Vers. 3.0, Mustertexte 2024 (geçme sınırı PDF'ten doğrulandı: „Schreiben 1: mindestens 7 Punkte · Schreiben 2: mindestens 7 Punkte · Schreiben insgesamt: mindestens 15 Punkte“). 90 dk (sitede 45 + 45). Aufgabe 1: gelen resmî e-postaya cevap, adayın 6 notu („➩ …“), resmî kelime sınırı yok (sitede önerilen 150–200, `words.recommended`). Aufgabe 2: üç temadan biri (A istatistik + sunumun yazılı hâli, B makaleye Stellungnahme, C Lesen Aufgabe 1 makalesine Kommentar), en az 250 kelime (−1 … −4 puan basamakları, 170 altı n. b.; sitede 250–350, `zeroBelow` 170). Ölçütler: A, K 3/2, T 2/3, L 5, F 5.
 - **Yeni alanlar:** `mail.notes` (gelen e-postanın altında „Ihre Notizen:“, ➩), `examChoice: "thema3"` (üç tema notu, TR/DE/EN). Mevcut: `emailHead`, `chart` (tablo), `textType` `grafik` (Thema A), `essay` (Thema B/C), `words.recommended`, `atLeast`, `zeroBelow`.

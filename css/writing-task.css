@@ -119,6 +119,8 @@
 #page-exams .wt-material{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px;align-items:start}
 #page-exams .wt-reading,#page-exams .wt-chart{box-shadow:inset 0 0 0 2px var(--ba-line);min-width:0}
 #page-exams .wt-reading p:not(.wt-ad-title){margin:0;color:var(--ba-ink);line-height:1.6}
+#page-exams .wt-reading p.wt-reading-byline{color:var(--ba-muted);font-style:italic}
+#page-exams .wt-reading p.wt-reading-heading{font-weight:700;margin-top:6px}
 #page-exams .wt-chart .wt-post-site{margin-top:-4px}
 #page-exams .wt-chart-plot svg{display:block;width:100%;max-width:460px;height:auto;overflow:visible}
 /* .wt-task p alan rengini (açık metin) verir; kâğıt renkli kartlardaki başlık ve alt satır kendi rengini alır. */

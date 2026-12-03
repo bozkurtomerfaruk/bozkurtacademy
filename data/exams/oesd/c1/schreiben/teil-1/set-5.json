@@ -1,0 +1,119 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "schreiben",
+  "teil": 1,
+  "minutes": 45,
+  "kind": "writing",
+  "sharedMinutes": 90,
+  "sharedWith": "aufgaben",
+  "register": "Sie",
+  "textType": "email-formal",
+  "points": [],
+  "task": "Formulieren Sie nun ein formal angemessenes Antwortschreiben, in dem Sie auf alle notierten Punkte auf höfliche und formelle Weise eingehen.",
+  "words": {
+    "target": 180,
+    "min": 150,
+    "max": 200,
+    "recommended": true
+  },
+  "set": "set-5",
+  "title": "Mein Platz im Abendkurs",
+  "situation": "Situation: Sie haben sich für einen Abendkurs an einer Sprachschule angemeldet und erhalten nun ein E-Mail der Kursleitung. Als Vorbereitung für die Antwort haben Sie sich schnell ein paar Notizen gemacht.",
+  "mail": {
+    "from": "Mag. Julia Steiner, Kursorganisation Sprachinstitut Wien",
+    "subject": "Ihre Anmeldung zum Kurs „Wirtschaftsenglisch C1“",
+    "text": "Sehr geehrte/-r …,\n\nvielen Dank für Ihre Anmeldung zum Abendkurs „Wirtschaftsenglisch C1“, der am 7. Oktober beginnt.\n\nWie in der Anmeldebestätigung angegeben, ist für alle Teilnehmenden ein Einstufungstest verpflichtend. Zu Ihrem Termin am 23. September sind Sie leider nicht erschienen.\n\nDa wir ohne Einstufung nicht sicherstellen können, dass das Kursniveau für Sie passend ist, haben wir Ihre Anmeldung storniert. Der Platz wurde inzwischen an eine Person auf der Warteliste vergeben.\n\nDie Kursgebühr wird Ihnen selbstverständlich in voller Höhe rückerstattet.\n\nGerne können Sie sich für den nächsten Kurs im Februar anmelden.\n\nMit freundlichen Grüßen\nMag. Julia Steiner",
+    "notes": [
+      "Test verpasst – Krankenhaus, Kind krank!",
+      "Absage per E-Mail geschickt – nicht angekommen?",
+      "C1-Zertifikat vom Juni – Einstufung eigentlich unnötig!",
+      "Warteliste? Kurs laut Website noch nicht voll!",
+      "Geld zurück – nein danke, will den Kurs!",
+      "Februar zu spät – Firma braucht Zertifikat bis Jänner!"
+    ]
+  },
+  "emailHead": {
+    "to": "j.steiner@sprachinstitut-wien.at",
+    "subject": "AW: Ihre Anmeldung zum Kurs „Wirtschaftsenglisch C1“"
+  },
+  "instructions": "Übernehmen Sie die Vorgaben nicht wortwörtlich, sondern verwenden Sie eigene, situationsangemessene Formulierungen. Es geht vor allem darum, trotz des versäumten Einstufungstests doch noch am Kurs im Oktober teilnehmen zu können. Beachten Sie dabei die textsortenspezifischen Anforderungen eines formellen Schreibens (Anrede, Schlussformeln, Höflichkeitsformen).",
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Altı notun hepsine değindim: testi çocuğum hastanede olduğu için kaçırdım, iptal e-postası göndermiştim, Haziran'dan C1 sertifikam var, sitede kurs hâlâ dolu görünmüyor, para iadesi değil kurs istiyorum, Şubat çok geç (şirketin Ocak'a kadar sertifikaya ihtiyacı var)."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Notları kopyalamadım, kendi cümlelerimle yazdım („Test verpasst – Krankenhaus!“ değil: „Leider konnte ich den Termin nicht wahrnehmen, da mein Sohn ins Krankenhaus musste.“). Kendi hatamı kabul ettim ve asıl isteğimi net olarak söyledim."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: resmî bir kelime sınırı yok; sitede önerilen 150–200 kelime. Bu Aufgabe'de en az 7 puan gerekiyor (toplam Schreiben'de en az 15)."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Resmî iş mektubu: baştan sona Sie/Ihr, kişiye hitap, resmî kapanış. Kararlı ama nazik; suçlayıcı ya da duygusal ifadeler yok."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Teşekkür ve özür → itiraz → çözüm → neden acil → rica ve kapanış. Bağlantılar: Zunächst …, Umso …, Zudem …, Da …, Ich wäre Ihnen daher dankbar, wenn …"
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Kurs ve resmî kelimeler: den Termin wahrnehmen, der Einstufungstest, das Zertifikat vorlegen, nachweisen, einen Nachtermin vereinbaren, die Rückerstattung."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Konjunktiv II (Wäre es möglich, …; ich würde … gerne nachholen), yan cümlede fiil sonda (…, da mein Sohn … musste), Passiv (wurde vergeben), Sie/Ihr büyük harfle."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Entschuldigung und Erklärung",
+      "items": [
+        {
+          "de": "Leider konnte ich den Termin nicht wahrnehmen, da …",
+          "tr": "Maalesef randevuya gelemedim, çünkü …"
+        },
+        {
+          "de": "Meine Absage ist offenbar nicht bei Ihnen eingegangen.",
+          "tr": "Görünüşe göre iptal mesajım size ulaşmamış."
+        }
+      ]
+    },
+    {
+      "group": "Nachweis",
+      "items": [
+        {
+          "de": "Mein Niveau kann ich durch ein Zertifikat vom Juni nachweisen.",
+          "tr": "Seviyemi Haziran tarihli bir sertifikayla kanıtlayabilirim."
+        }
+      ]
+    },
+    {
+      "group": "Anliegen",
+      "items": [
+        {
+          "de": "Auf die Rückerstattung verzichte ich gerne, sofern …",
+          "tr": "… olması koşuluyla iadeden memnuniyetle vazgeçerim."
+        },
+        {
+          "de": "Wäre es möglich, den Test nachzuholen?",
+          "tr": "Testi sonradan yapmam mümkün olur mu?"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Sehr geehrte Frau Mag. Steiner,\n\nvielen Dank für Ihre Nachricht. Leider konnte ich den Einstufungstest am 23. September nicht wahrnehmen, da mein Sohn an diesem Tag überraschend ins Krankenhaus musste. Ich habe Ihnen noch am selben Morgen eine Absage geschickt, die offenbar nicht bei Ihnen eingegangen ist.\n\nIm Übrigen kann ich mein Sprachniveau durch ein C1-Zertifikat vom vergangenen Juni nachweisen, das ich diesem E-Mail beilege. Eine erneute Einstufung wäre daher meiner Ansicht nach nicht unbedingt erforderlich.\n\nZudem ist der Kurs laut Ihrer Website derzeit noch nicht ausgebucht, sodass vielleicht doch noch ein Platz frei ist.\n\nAuf die Rückerstattung der Kursgebühr verzichte ich gerne, denn mir geht es ausschließlich um die Teilnahme. Ein Kursbeginn im Februar kommt für mich leider nicht infrage, da mein Arbeitgeber das Zertifikat bis Ende Jänner benötigt.\n\nIch wäre Ihnen daher sehr dankbar, wenn Sie mir einen Platz im Oktoberkurs anbieten oder einen Nachtermin für den Test ermöglichen könnten.\n\nMit freundlichen Grüßen\nOkan Yıldız",
+    "notes": [
+      "Altı notun hepsi işlendi; kaçırılan sınavın nedeni ve gönderilmiş iptal mesajı açıklanıyor.",
+      "Seviye kanıtı: Haziran tarihli C1 sertifikası ekte.",
+      "Para iadesi kibarca reddediliyor („Auf die Rückerstattung … verzichte ich gerne“).",
+      "Bu sette talep: Ekim kursunda yer ya da sınav için yeni tarih.",
+      "Avusturya kullanımı: „Frau Mag. Steiner“, „das E-Mail“ (diesem E-Mail), „Jänner“."
+    ]
+  }
+}

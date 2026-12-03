@@ -1,0 +1,131 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "schreiben",
+  "minutes": 45,
+  "kind": "writing",
+  "sharedMinutes": 90,
+  "sharedWith": "aufgaben",
+  "teil": 2,
+  "set": "set-5",
+  "title": "Gratis-Krippe für alle?",
+  "register": "neutral",
+  "textType": "essay",
+  "examChoice": "thema3",
+  "situation": "Thema B · Situation: In einer Zeitung haben Sie folgenden Artikel gelesen:",
+  "readingFirst": true,
+  "reading": {
+    "title": "Gratis-Krippe für alle?",
+    "paragraphs": [
+      "Eine Elterninitiative fordert, dass die Kinderbetreuung künftig ab dem ersten Geburtstag kostenlos sein soll – und zwar für alle Familien, unabhängig vom Einkommen. Derzeit zahlen Eltern je nach Wohnort zwischen null und mehreren Hundert Euro im Monat.",
+      "Die Initiative argumentiert, dass hohe Gebühren vor allem Mütter davon abhalten, nach der Karenz wieder in den Beruf einzusteigen. Zudem profitierten Kinder aus benachteiligten Familien besonders von einer frühen Förderung.",
+      "Gemeinden warnen hingegen vor den Kosten. Schon heute fehlen Betreuungsplätze und vor allem qualifiziertes Personal. Wer die Gebühren abschaffe, ohne gleichzeitig in den Ausbau und die Qualität zu investieren, schaffe volle Gruppen und lange Wartelisten, kritisiert ein Gemeindevertreter."
+    ]
+  },
+  "task": "Schreiben Sie nun für ein Seminar eine Stellungnahme. Schreiben Sie mindestens 250 Wörter und gehen Sie dabei auf folgende Punkte ein:",
+  "points": [
+    "Fassen Sie die relevanten Informationen des Artikels zusammen.",
+    "Argumentieren Sie: Welche Vor- und Nachteile sehen Sie bei einer kostenlosen Kinderbetreuung ab dem ersten Lebensjahr?",
+    "Erläutern Sie: Wie ist Ihre persönliche Meinung zu diesem Vorschlag?",
+    "Erläutern Sie: Wie ist die Situation in Ihrem Land?"
+  ],
+  "instructions": "Berücksichtigen Sie dabei auch den Aufbau des Textes (Einführung in das Thema, Aufbau einer Argumentation, Schlussfolgerung). Übernehmen Sie die Vorgaben nicht wortwörtlich, sondern verwenden Sie eigene, situationsangemessene Formulierungen.",
+  "words": {
+    "target": 280,
+    "min": 250,
+    "max": 350,
+    "atLeast": true,
+    "zeroBelow": 170
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört maddenin hepsine değindim: makalenin özeti (talep, gerekçeler, belediyelerin itirazı), artılar ve eksiler, kendi görüşüm, kendi ülkemdeki durum."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Makaledeki cümleleri kopyalamadım; özeti kendi kelimelerimle yazdım. Görüşüm net (genel ücretsizliğe şimdilik karşıyım) ve bir alternatif öneriyorum."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: en az 250 kelime (sitede 250–350). 249–230 kelime −1, 229–210 −2, 209–190 −3, 189–170 −4 puan; 170'in altında görev değerlendirilmez. Bu Aufgabe'de en az 7 puan gerekiyor."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Seminer için bir Stellungnahme: nesnel giriş, dengeli tartışma, açık görüş; okuyucuya hitap yok, selam ve imza yok."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Giriş (makale ve talep) → özet → artılar/eksiler → kendi ülke → görüş, alternatif ve sonuç. Bağlantılar: begründet wird dies damit, dass …, dem steht … gegenüber, zudem, aus diesen Gründen, erst wenn …"
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Tartışma dili: eine Forderung aufgreifen, zu bedenken geben, finanziell entlasten, die Chancengleichheit stärken, ein gewichtiger Nachteil, Beiträge nach dem Einkommen staffeln."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Konjunktiv II (würden entlastet, hinge … ab, erschiene), Passiv (könnte gestärkt werden), dolaylı aktarma (würden … profitieren), yan cümlede fiil sonda (…, sodass Familien … nichts bezahlen)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Einleitung",
+      "items": [
+        {
+          "de": "Der Zeitungsartikel „…“ greift eine Forderung auf, die …",
+          "tr": "„…“ gazete makalesi … bir talebi ele alıyor."
+        }
+      ]
+    },
+    {
+      "group": "Zusammenfassen",
+      "items": [
+        {
+          "de": "Begründet wird dies damit, dass …",
+          "tr": "Bu, … ile gerekçelendiriliyor."
+        },
+        {
+          "de": "Die Gemeinden geben dagegen zu bedenken, dass …",
+          "tr": "Belediyeler ise … olduğunu hatırlatıyor."
+        }
+      ]
+    },
+    {
+      "group": "Abwägen",
+      "items": [
+        {
+          "de": "Die Vorteile liegen auf der Hand.",
+          "tr": "Avantajlar ortada."
+        },
+        {
+          "de": "Dem steht jedoch ein gewichtiger Nachteil gegenüber: …",
+          "tr": "Ancak buna karşı ağır bir dezavantaj var: …"
+        }
+      ]
+    },
+    {
+      "group": "Stellung nehmen",
+      "items": [
+        {
+          "de": "Aus diesen Gründen lehne ich … zum jetzigen Zeitpunkt ab.",
+          "tr": "Bu nedenlerle …'i şu an için reddediyorum."
+        },
+        {
+          "de": "Sinnvoller erschiene es mir, …",
+          "tr": "Bana … daha mantıklı görünürdü."
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Der Zeitungsartikel „Gratis-Krippe für alle?“ greift eine Forderung auf, die derzeit viele Familien beschäftigt: Eine Elterninitiative verlangt, dass die Betreuung von Kindern ab dem ersten Lebensjahr unabhängig vom Einkommen der Eltern gebührenfrei wird.\n\nBegründet wird dies damit, dass die Kosten insbesondere Frauen den Wiedereinstieg ins Berufsleben erschweren. Außerdem würden gerade Kinder aus sozial schwächeren Familien von früher Bildung profitieren. Die Gemeinden geben dagegen zu bedenken, dass bereits jetzt Plätze und Fachkräfte fehlen, und befürchten eine Verschlechterung der Betreuungsqualität.\n\nDie Vorteile einer kostenlosen Betreuung liegen auf der Hand. Eltern würden finanziell entlastet, und die Entscheidung für eine Berufstätigkeit hinge nicht mehr von der Höhe der Gebühren ab. Auch die Chancengleichheit könnte gestärkt werden. Davon würde langfristig auch die Wirtschaft profitieren, die dringend qualifizierte Arbeitskräfte benötigt. Dem steht jedoch ein gewichtiger Nachteil gegenüber: Wenn die Nachfrage steigt, ohne dass ausreichend Personal vorhanden ist, werden die Gruppen größer und die Betreuung schlechter. Zudem würden auch gut verdienende Familien entlastet, die auf diese Unterstützung gar nicht angewiesen sind.\n\nIn der Türkei ist die Situation eine ganz andere. Öffentliche Krippen für Kinder unter drei Jahren gibt es kaum, private Einrichtungen sind teuer. Zwar gibt es in einigen Städten inzwischen kommunale Angebote, die Wartelisten sind jedoch lang. Deshalb übernehmen meist die Großeltern die Betreuung, wenn beide Elternteile berufstätig sind.\n\nAus diesen Gründen lehne ich eine generelle Gebührenfreiheit zum jetzigen Zeitpunkt ab. Sinnvoller erschiene es mir, die Beiträge nach dem Einkommen zu staffeln, sodass Familien mit geringem Verdienst nichts bezahlen, und die zusätzlichen Mittel in neue Plätze sowie in die Ausbildung von Pädagoginnen und Pädagogen zu investieren. Erst wenn das Angebot ausreicht und die Qualität gesichert ist, sollte über eine vollständig kostenlose Betreuung nachgedacht werden.",
+    "conclusion": "dagegen",
+    "notes": [
+      "Sonuç bu sette: herkese ücretsiz kreşe şimdilik karşı (dagegen); alternatif: gelire göre ücret, önce yer ve kalite.",
+      "Dört madde sırayla: özet, artılar/eksiler („Die Vorteile liegen auf der Hand … Dem steht jedoch … gegenüber“), kendi ülke, görüş.",
+      "Avusturya kelimesi „Karenz“ (doğum izni) makalede; cevapta „Wiedereinstieg ins Berufsleben“ ile kendi kelimeleriyle aktarılıyor.",
+      "Karşı görüş de ciddiye alınıyor; ret gerekçeli ve koşullu bir gelecek perspektifiyle bitiyor („Erst wenn …“)."
+    ]
+  }
+}

@@ -1438,13 +1438,22 @@ window.BA_EXAMS = {
               {
                 title: { tr: 'Resmî cevap e-postası · gelen e-posta ve notlar', de: 'Formelles Antwortschreiben · E-Mail und Notizen', en: 'Formal reply · e-mail and notes' },
                 exercises: [
-                  { set: 'set-1', title: 'Die Wohnung in der Kaiserstraße' }
+                  { set: 'set-1', title: 'Die Wohnung in der Kaiserstraße' },
+                  { set: 'set-2', title: 'Der Platz in der Kinderkrippe' },
+                  { set: 'set-3', title: 'Mein Vortrag auf der Tagung' },
+                  { set: 'set-4', title: 'Die Gruppenreise nach Salzburg' },
+                  { set: 'set-5', title: 'Mein Platz im Abendkurs' }
                 ]
               }, // Aufgabe 1
               {
                 title: { tr: 'Seminer yazısı · üç temadan biri', de: 'Text für ein Seminar · eines von drei Themen', en: 'Seminar text · one of three topics' },
                 exercises: [
-                  { set: 'set-1', title: 'Woher wir unsere Nachrichten beziehen' }
+                  { set: 'set-1', title: 'Woher wir unsere Nachrichten beziehen' },
+                  { set: 'set-2', title: 'Erste Hilfe: alle fünf Jahre Pflicht?' },
+                  { set: 'set-3', title: 'Gerüchte im Netz' },
+                  { set: 'set-4', title: 'Warum Beschäftigte die Stelle wechseln' },
+                  { set: 'set-5', title: 'Gratis-Krippe für alle?' },
+                  { set: 'set-6', title: 'Das Handwerk im Aufwind' }
                 ]
               }, // Aufgabe 2
             ] },

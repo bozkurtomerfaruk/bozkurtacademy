@@ -1,0 +1,135 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "schreiben",
+  "minutes": 45,
+  "kind": "writing",
+  "sharedMinutes": 90,
+  "sharedWith": "aufgaben",
+  "teil": 2,
+  "set": "set-2",
+  "title": "Erste Hilfe: alle fünf Jahre Pflicht?",
+  "register": "neutral",
+  "textType": "essay",
+  "examChoice": "thema3",
+  "situation": "Thema B · Situation: In einer Zeitung haben Sie folgenden Artikel gelesen:",
+  "readingFirst": true,
+  "reading": {
+    "title": "Erste Hilfe: Pflichtkurs alle fünf Jahre?",
+    "paragraphs": [
+      "Viele Menschen haben ihren letzten Erste-Hilfe-Kurs vor Jahrzehnten besucht – meist kurz vor der Führerscheinprüfung. Mehrere Rettungsorganisationen schlagen nun vor, dass alle Erwachsenen ihre Kenntnisse künftig alle fünf Jahre in einem verpflichtenden Auffrischungskurs von acht Stunden erneuern müssen.",
+      "Die Befürworter verweisen auf eine aktuelle Umfrage: Nur ein Viertel der Befragten traut sich zu, im Notfall eine Herzdruckmassage durchzuführen. Dabei entscheiden bei einem Herzstillstand oft die ersten Minuten bis zum Eintreffen der Rettung über Leben und Tod.",
+      "Kritiker halten eine Pflicht dagegen für überzogen. Sie bezweifeln, dass sie sich kontrollieren lässt, und befürchten zusätzliche Kosten für Berufstätige und Familien. Stattdessen fordern sie kostenlose freiwillige Kurse sowie regelmäßige Übungen in Schulen und Betrieben."
+    ]
+  },
+  "task": "Schreiben Sie nun für ein Seminar eine Stellungnahme. Schreiben Sie mindestens 250 Wörter und gehen Sie dabei auf folgende Punkte ein:",
+  "points": [
+    "Fassen Sie die relevanten Informationen des Artikels zusammen.",
+    "Argumentieren Sie: Welche Vor- und Nachteile sehen Sie bei einem verpflichtenden Erste-Hilfe-Kurs alle fünf Jahre?",
+    "Erläutern Sie: Wie ist Ihre persönliche Meinung zu einer solchen Verpflichtung?",
+    "Erläutern Sie: Wie ist die Situation in Ihrem Land?"
+  ],
+  "instructions": "Berücksichtigen Sie dabei auch den Aufbau des Textes (Einführung in das Thema, Aufbau einer Argumentation, Schlussfolgerung). Übernehmen Sie die Vorgaben nicht wortwörtlich, sondern verwenden Sie eigene, situationsangemessene Formulierungen.",
+  "words": {
+    "target": 280,
+    "min": 250,
+    "max": 350,
+    "atLeast": true,
+    "zeroBelow": 170
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört maddenin hepsine değindim: makalenin özeti (öneri, gerekçe, eleştiri), artılar ve eksiler, kendi görüşüm, kendi ülkemdeki durum."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Makaledeki cümleleri kopyalamadım; özeti kendi kelimelerimle yazdım (ör. „Nur ein Viertel … traut sich zu“ yerine „der zufolge sich lediglich 25 Prozent … zutrauen“). Görüşümü gerekçelendirdim."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: en az 250 kelime (sitede 250–350). 249–230 kelime −1, 229–210 −2, 209–190 −3, 189–170 −4 puan; 170'in altında görev değerlendirilmez. Bu Aufgabe'de en az 7 puan gerekiyor."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Seminer için bir Stellungnahme: nesnel giriş, tartışma, açık bir görüş. Okuyucuya hitap yok, selam ve imza yok."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Giriş (konu, öneri) → özet → artılar/eksiler → kendi ülke → kendi görüş ve sonuç. Bağlantılar: laut dem Artikel, hingegen, für … spricht vor allem, als Nachteil ist … zu nennen, letztlich."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Tartışma dili: eine Forderung begründen, unverhältnismäßig, für … plädieren, die Einhaltung überprüfen, eine zusätzliche Belastung, zumutbar, auf … angewiesen sein."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Dolaylı aktarma Konjunktiv I ile (könne … haben), Konjunktiv II (müsste, wären, wüssten), Passiv (überprüft werden), Nominalstil (die Einhaltung der Pflicht), yan cümlede fiil sonda."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Einleitung",
+      "items": [
+        {
+          "de": "Die Frage, ob …, wird derzeit kontrovers diskutiert.",
+          "tr": "… sorusu şu sıralar tartışmalı biçimde konuşuluyor."
+        },
+        {
+          "de": "Anlass ist der Vorschlag, …",
+          "tr": "Konunun çıkış noktası … önerisi."
+        }
+      ]
+    },
+    {
+      "group": "Zusammenfassen",
+      "items": [
+        {
+          "de": "Laut dem Artikel begründen die Befürworter ihre Forderung mit …",
+          "tr": "Makaleye göre destekçiler taleplerini … ile gerekçelendiriyor."
+        },
+        {
+          "de": "Gegner des Vorschlags halten … hingegen für unverhältnismäßig.",
+          "tr": "Önerinin karşıtları ise …'i orantısız buluyor."
+        }
+      ]
+    },
+    {
+      "group": "Abwägen",
+      "items": [
+        {
+          "de": "Für … spricht vor allem, dass …",
+          "tr": "… lehine konuşan en önemli şey, …"
+        },
+        {
+          "de": "Als Nachteil ist sicherlich … zu nennen.",
+          "tr": "Dezavantaj olarak kesinlikle … sayılmalı."
+        }
+      ]
+    },
+    {
+      "group": "Stellung nehmen",
+      "items": [
+        {
+          "de": "Ich persönlich befürworte den Vorschlag.",
+          "tr": "Ben şahsen öneriyi destekliyorum."
+        },
+        {
+          "de": "… erscheint mir durchaus zumutbar.",
+          "tr": "… bana gayet makul görünüyor."
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Die Frage, ob Erste-Hilfe-Kenntnisse regelmäßig aufgefrischt werden sollten, wird derzeit kontrovers diskutiert. Anlass ist der Vorschlag mehrerer Rettungsorganisationen, für alle Erwachsenen im Abstand von fünf Jahren einen achtstündigen Pflichtkurs einzuführen.\n\nLaut dem Artikel begründen die Befürworter ihre Forderung mit einer Befragung, der zufolge sich lediglich 25 Prozent der Menschen eine Wiederbelebung zutrauen. Da bei einem Herzstillstand jede Minute zähle, könne mangelndes Wissen fatale Folgen haben. Gegner des Vorschlags halten eine Verpflichtung hingegen für unverhältnismäßig und plädieren für kostenlose, freiwillige Angebote.\n\nFür eine regelmäßige Auffrischung spricht vor allem, dass Wissen, das man nie anwendet, rasch verloren geht. Wer vor zwanzig Jahren einen Kurs besucht hat, erinnert sich im Ernstfall kaum noch an die richtigen Handgriffe. Zudem nimmt ein Kurs vielen die Angst, etwas falsch zu machen – und gerade diese Unsicherheit hält Menschen häufig davon ab, überhaupt zu helfen. Hinzu kommt, dass sich die empfohlenen Maßnahmen im Laufe der Jahre ändern können. Als Nachteil ist sicherlich der organisatorische Aufwand zu nennen: Die Einhaltung der Pflicht müsste überprüft werden, und für Menschen mit geringem Einkommen wären die Kursgebühren eine zusätzliche Belastung.\n\nIn der Türkei ist ein Erste-Hilfe-Kurs ebenfalls Voraussetzung für den Führerschein, eine spätere Auffrischung ist jedoch nicht vorgesehen. Viele meiner Bekannten geben offen zu, dass sie in einer Notsituation nicht wüssten, was zu tun ist. Freiwillige Auffrischungskurse werden zwar angeboten, aber nur selten genutzt.\n\nIch persönlich befürworte den Vorschlag daher uneingeschränkt. Damit niemand finanziell überfordert wird, sollten die Kurse allerdings kostenlos sein und während der Arbeitszeit besucht werden können. Ein Tag alle fünf Jahre erscheint mir angesichts der Tatsache, dass dadurch Leben gerettet werden können, durchaus zumutbar. Letztlich kann jeder von uns einmal selbst auf die Hilfe eines Fremden angewiesen sein.",
+    "conclusion": "dafür",
+    "notes": [
+      "Sonuç bu sette: öneri tamamen destekleniyor (dafür); kursların ücretsiz olması yalnızca uygulama için bir öneri.",
+      "Dört madde sırayla: özet, artılar/eksiler, kendi ülke, kendi görüş.",
+      "Özetteki iddialar Konjunktiv I ile aktarılıyor (zähle, könne): yazarın değil makalenin görüşü olduğu belli.",
+      "Makaledeki cümleler kopyalanmıyor: „nur ein Viertel“ → „lediglich 25 Prozent“, „überzogen“ → „unverhältnismäßig“."
+    ]
+  }
+}

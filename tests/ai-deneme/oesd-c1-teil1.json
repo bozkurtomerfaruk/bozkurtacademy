@@ -1,0 +1,83 @@
+{
+  "about": "Yapay zekâ denemesi (ÖSD Zertifikat C1 Aufgabe 1: gelen resmî e-postaya notlara göre cevap, önerilen 150–200 kelime). errors: bulunması gereken hatalı yer (wrong) ve düzeltmede geçmesi gereken parça (fix; liste ise biri yeter); clean: doğru olan, işaretlenmemesi gereken yerler. oesdc1-1b hatasız ve yanlış alarm tuzakları içerir (Konjunktiv II, Passiv, Avusturya: das E-Mail, Jänner, heuer, Herr Dr.); hiçbir şey işaretlenmemeli. Eşik (öğretmen): hataların en az %75'i bulunmalı, en fazla 1 yanlış alarm. Çalıştırma: scripts/ai-deneme.mjs.",
+  "exam": "oesd",
+  "level": "c1",
+  "teil": 1,
+  "texts": [
+    {
+      "id": "oesdc1-1a",
+      "set": "set-2",
+      "note": "obwohl + fiil sonda, auf + Dativ (stehen), sıfat çekimi (eine neue); „Ihr E-Mail“ Avusturya, doğru",
+      "text": "Sehr geehrte Frau Leitgeb,\n\nvielen Dank für Ihr E-Mail. Über Ihre Zusage im Februar haben wir uns sehr gefreut, und ich bedauere sehr, dass ich die Frist für die Bestätigung übersehen habe.\n\nDie Anmeldegebühr habe ich allerdings schon am 1. April überwiesen; den Zahlungsbeleg finden Sie im Anhang. Es überrascht mich, dass der Platz zwei Tage später vergeben wurde, obwohl ich habe keine Erinnerung erhalten.\n\nAußerdem möchte ich darauf hinweisen, dass wir bereits seit zwei Jahren auf Ihre Warteliste stehen. Ein Platz im nächsten Jahr hilft uns leider nicht, da ich im September eine neuen Stelle antrete.\n\nWäre es möglich, in unserem Fall eine Ausnahme zu machen? Für ein persönliches Gespräch stehe ich Ihnen gerne zur Verfügung.\n\nMit freundlichen Grüßen\nMarija Kovač",
+      "errors": [
+        {
+          "wrong": "obwohl ich habe keine Erinnerung erhalten",
+          "fix": [
+            "keine Erinnerung erhalten habe"
+          ]
+        },
+        {
+          "wrong": "auf Ihre Warteliste stehen",
+          "fix": [
+            "auf Ihrer Warteliste"
+          ]
+        },
+        {
+          "wrong": "eine neuen Stelle",
+          "fix": [
+            "eine neue Stelle"
+          ]
+        }
+      ],
+      "clean": [
+        "vielen Dank für Ihr E-Mail",
+        "Wäre es möglich, in unserem Fall eine Ausnahme zu machen"
+      ]
+    },
+    {
+      "id": "oesdc1-1b",
+      "set": "set-3",
+      "note": "hatasız: Konjunktiv II (Hätte ich gewusst …), Passiv + Modalverb, Avusturya (das E-Mail, Jänner, heuer), Herr Dr.",
+      "text": "Sehr geehrter Herr Dr. Reiter,\n\nvielen Dank für Ihr E-Mail vom 28. Jänner. Ich bedauere sehr, dass meine Kurzfassung erst nach Ablauf der Frist eingegangen ist, und übernehme dafür die Verantwortung.\n\nAllerdings war auf Ihrer Website „bis Ende Jänner“ als Frist angegeben. Hätte ich gewusst, dass der 15. Jänner gilt, hätte ich meinen Beitrag selbstverständlich früher eingereicht.\n\nWie ich dem bereits veröffentlichten Programm entnehme, ist am Freitagnachmittag noch ein Zeitfenster frei. Mein Projekt, das heuer von der Stadt Graz gefördert wird, passt genau zum Schwerpunkt der Tagung.\n\nIch wäre Ihnen daher sehr dankbar, wenn mein Beitrag noch einmal geprüft werden könnte. Ihr Angebot, als Gast teilzunehmen, nehme ich dankend zur Kenntnis.\n\nMit freundlichen Grüßen\nDr. Elena Popescu",
+      "errors": [],
+      "clean": [
+        "vielen Dank für Ihr E-Mail vom 28. Jänner",
+        "Hätte ich gewusst, dass der 15. Jänner gilt, hätte ich meinen Beitrag selbstverständlich früher eingereicht",
+        "Wie ich dem bereits veröffentlichten Programm entnehme",
+        "das heuer von der Stadt Graz gefördert wird",
+        "wenn mein Beitrag noch einmal geprüft werden könnte"
+      ]
+    },
+    {
+      "id": "oesdc1-1c",
+      "set": "set-4",
+      "note": "sich entschuldigen dafür, dass …; Passiv (wurde … geschickt / ist … geschickt worden), Konjunktiv II Sie würden",
+      "text": "Sehr geehrte Frau Moser,\n\nvielen Dank für Ihre Nachricht. Ich entschuldige mich für, dass ich die Anzahlung für unsere Gruppenreise versäumt habe.\n\nIhre Zahlungserinnerung wurde offenbar an meine alte Adresse geschickt worden, obwohl ich Ihnen meine neue Anschrift schon im Jänner mitgeteilt hatte. Den gesamten Betrag überweise ich noch heute.\n\nFür unsere Gruppe ist eine zentrale Lage sehr wichtig, denn viele Mitglieder sind älter und können nicht weit gehen. Das Partnerhotel käme für uns daher nur infrage, wenn Sie einen kostenlosen Transfer ins Zentrum anbieten würdet.\n\nIch wäre Ihnen sehr verbunden, wenn Sie die Stornierung rückgängig machen könnten.\n\nMit freundlichen Grüßen\nAndreas Pichler",
+      "errors": [
+        {
+          "wrong": "Ich entschuldige mich für, dass",
+          "fix": [
+            "dafür, dass"
+          ]
+        },
+        {
+          "wrong": "wurde offenbar an meine alte Adresse geschickt worden",
+          "fix": [
+            "wurde offenbar an meine alte Adresse geschickt",
+            "ist offenbar an meine alte Adresse geschickt worden"
+          ]
+        },
+        {
+          "wrong": "anbieten würdet",
+          "fix": [
+            "anbieten würden"
+          ]
+        }
+      ],
+      "clean": [
+        "obwohl ich Ihnen meine neue Anschrift schon im Jänner mitgeteilt hatte",
+        "Ich wäre Ihnen sehr verbunden, wenn Sie die Stornierung rückgängig machen könnten"
+      ]
+    }
+  ]
+}

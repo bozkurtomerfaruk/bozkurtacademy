@@ -1,6 +1,6 @@
 // ÖSD C1 Schreiben: Aufgabe 1 shows the received e-mail with the candidate's notes (➩) and the reply head (An, Betreff),
 // recommended length 150–200; Aufgabe 2 shows the three-topic note, the statistics table (Thema A) or the article
-// (Thema B/C), at least 250 words, and warns below 170. Shared time note, overflow at 390 px light and dark.
+// (Thema B under the situation, Thema C: the whole Lesen article with its subheadings), at least 250 words, and warns below 170. Shared time note, overflow at 390 px light and dark.
 // Run like the other exam tests (static server on port 8765): node tests/exams/oesd-c1-schreiben.mjs
 import fs from 'fs';
 import { chromium, B, shot, shotDir, checker } from './lib.mjs';
@@ -30,13 +30,26 @@ for (const [w, theme] of [[1280, 'light'], [390, 'light'], [390, 'dark']]) {
     } else {
       ok((await page.locator('[data-wt-choice]').textContent()).includes('üç temadan'), `${label}: note about three topics`);
       if (set.chart) ok(await page.locator('.wt-task table tr').count() === set.chart.rows.length + 1, `${label}: statistics table`);
-      if (set.reading) ok(await page.locator('.wt-reading').count() === 1, `${label}: the article on the task page`);
+      if (set.reading) {
+        const reading = page.locator('.wt-reading');
+        ok(await reading.count() === 1, `${label}: the article on the task page`);
+        const plain = set.reading.paragraphs.filter(p => typeof p === 'string');
+        const shown = await reading.locator('p:not(.wt-ad-title):not(.wt-reading-byline):not(.wt-reading-heading)').allTextContents();
+        ok(shown.join('|') === plain.join('|'), `${label}: every paragraph of the article (${plain.length})`);
+        ok(await reading.locator('.wt-reading-heading').count() === set.reading.paragraphs.length - plain.length, `${label}: subheadings`);
+        // Thema B: article right under the situation (before the task); Thema C: the Lesen article after the task.
+        const first = await page.locator('.wt-task').evaluate(el => {
+          const r = el.querySelector('.wt-reading'), p = el.querySelector('.wt-points');
+          return !!(r.compareDocumentPosition(p) & Node.DOCUMENT_POSITION_FOLLOWING);
+        });
+        ok(first === !!set.readingFirst, `${label}: article ${set.readingFirst ? 'before' : 'after'} the points`);
+      }
       await page.fill('textarea', 'Die Statistik zeigt interessante Unterschiede zwischen den Altersgruppen.');
       ok((await page.locator('[data-wt-state]').textContent()).includes('170'), `${label}: counter warns below 170 words`);
       await page.fill('textarea', '');
     }
     ok(await overflow(page) <= 0, `${label}: no horizontal overflow`);
-    if (s === 1) await page.screenshot({ path: shot(`oesd-c1-schreiben-a${n}-${w}-${theme}.png`), fullPage: true });
+    if (s === 1 || (n === 2 && s <= 3)) await page.screenshot({ path: shot(`oesd-c1-schreiben-a${n}-s${s}-${w}-${theme}.png`), fullPage: true });
   }
   await ctx.close();
 }

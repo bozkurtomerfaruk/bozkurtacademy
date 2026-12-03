@@ -1,0 +1,167 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "schreiben",
+  "minutes": 45,
+  "kind": "writing",
+  "sharedMinutes": 90,
+  "sharedWith": "aufgaben",
+  "teil": 2,
+  "set": "set-4",
+  "title": "Warum Beschäftigte die Stelle wechseln",
+  "register": "neutral",
+  "textType": "grafik",
+  "examChoice": "thema3",
+  "situation": "Thema A · Situation: Sie haben in einem Seminar ein Referat zum Thema „Arbeitswelt im Wandel“ gehalten und dafür folgende Statistik verwendet. Sie sollen nun für den Abschluss des Seminars eine schriftliche Ausarbeitung des Referats verfassen.",
+  "chart": {
+    "type": "table",
+    "title": "Gründe für den letzten Wechsel des Arbeitsplatzes in Österreich (nach Altersgruppen, Mehrfachnennungen möglich)",
+    "columns": [
+      "Grund",
+      "20–34 Jahre",
+      "35–49 Jahre",
+      "50–64 Jahre"
+    ],
+    "rows": [
+      [
+        "höheres Gehalt",
+        "58 %",
+        "49 %",
+        "31 %"
+      ],
+      [
+        "bessere Aufstiegschancen",
+        "47 %",
+        "33 %",
+        "12 %"
+      ],
+      [
+        "flexible Arbeitszeiten, Homeoffice",
+        "39 %",
+        "52 %",
+        "36 %"
+      ],
+      [
+        "schlechtes Verhältnis zur Führungskraft",
+        "28 %",
+        "35 %",
+        "41 %"
+      ],
+      [
+        "Wunsch nach einer sinnvollen Tätigkeit",
+        "33 %",
+        "30 %",
+        "38 %"
+      ],
+      [
+        "kürzerer Arbeitsweg",
+        "18 %",
+        "27 %",
+        "25 %"
+      ]
+    ],
+    "source": "Quelle: fiktive Daten"
+  },
+  "task": "Verfassen Sie nun einen Text, in dem Sie die wichtigsten Punkte Ihres Referats schriftlich darlegen. Schreiben Sie mindestens 250 Wörter und gehen Sie dabei auf folgende Punkte ein:",
+  "points": [
+    "Fassen Sie die wichtigsten Informationen der Statistik zusammen.",
+    "Interpretieren Sie die Informationen: Wie erklären Sie sich die Zahlen? Warum unterscheiden sich die Gründe je nach Alter?",
+    "Erläutern Sie: Wie schätzen Sie im Vergleich dazu die Situation in Ihrem Land ein?",
+    "Erläutern Sie: Wie ist Ihre persönliche Meinung zum Thema „häufiger Jobwechsel“ bzw. was wäre für Sie ein Grund, die Stelle zu wechseln?"
+  ],
+  "instructions": "Berücksichtigen Sie dabei auch den Aufbau des Textes (Einführung in das Thema, Aufbau einer Argumentation, Schlussfolgerung). Übernehmen Sie die Vorgaben nicht wortwörtlich, sondern verwenden Sie eigene, situationsangemessene Formulierungen. Beachten Sie, dass es sich um die schriftliche Ausarbeitung des Referats handelt. Vermeiden Sie daher direkte Anreden und Phrasen, die sich an ein Publikum wenden.",
+  "words": {
+    "target": 280,
+    "min": 250,
+    "max": 350,
+    "atLeast": true,
+    "zeroBelow": 170
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört maddenin hepsine değindim: istatistiğin özeti (her yaş grubunun en önemli nedeni, sayılarla), yorum (yaşam evreleri), kendi ülkem, kendi görüşüm ve benim için geçerli bir neden."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Tablodaki 18 sayıyı tek tek saymadım; her yaş grubunun en önemli nedenini ve dikkat çeken farkları seçtim. Görev cümlelerini kopyalamadım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: en az 250 kelime (sitede 250–350). 249–230 kelime −1, 229–210 −2, 209–190 −3, 189–170 −4 puan; 170'in altında görev değerlendirilmez. Bu Aufgabe'de en az 7 puan gerekiyor."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Bir sunumun yazılı hâli: nesnel, bilgilendirici; dinleyiciye hitap yok („Wie Sie sehen“ yok)."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Giriş (konu ve veri) → bulgular → yorum → kendi ülke → kendi görüş. Bağlantılar: dagegen, während, weshalb, zwar … doch, daher, statt …"
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Grafik ve iş dünyası dili: im Vordergrund stehen, knapp die Hälfte, am häufigsten genannt, eine Rolle spielen, Beruf und Familie vereinbaren, Wertschätzung, Erfahrungswissen."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Sayılar ve karşılaştırma (die 20- bis 34-Jährigen, mit 52 Prozent der wichtigste Grund), yan cümlede fiil sonda, Konjunktiv II (wäre), Konjunktiv I'siz tahmin (dürfte), Passiv (genannt wurde)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Einleitung",
+      "items": [
+        {
+          "de": "Die vorliegende Ausarbeitung beschäftigt sich mit den Gründen, aus denen …",
+          "tr": "Bu çalışma …'in nedenlerini ele alıyor."
+        }
+      ]
+    },
+    {
+      "group": "Daten beschreiben",
+      "items": [
+        {
+          "de": "Für die jüngste Gruppe steht eindeutig … im Vordergrund.",
+          "tr": "En genç grup için açıkça … ön planda."
+        },
+        {
+          "de": "… wurde mit 41 Prozent am häufigsten genannt.",
+          "tr": "… yüzde 41 ile en sık söylenen neden oldu."
+        },
+        {
+          "de": "Fast sechs von zehn nannten …",
+          "tr": "Neredeyse ondan altısı …'i söyledi."
+        }
+      ]
+    },
+    {
+      "group": "Interpretieren",
+      "items": [
+        {
+          "de": "Diese Unterschiede spiegeln die jeweilige Lebensphase wider.",
+          "tr": "Bu farklar ilgili yaşam evresini yansıtıyor."
+        }
+      ]
+    },
+    {
+      "group": "Stellung nehmen",
+      "items": [
+        {
+          "de": "Persönlich sehe ich diese Entwicklung eher kritisch.",
+          "tr": "Şahsen bu gelişmeye daha çok eleştirel bakıyorum."
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Die vorliegende Ausarbeitung beschäftigt sich mit den Gründen, aus denen Beschäftigte in Österreich ihren Arbeitsplatz wechseln. Die zugrunde liegende Befragung unterscheidet dabei drei Altersgruppen.\n\nFür die 20- bis 34-Jährigen steht eindeutig das Gehalt im Vordergrund: Fast sechs von zehn nannten eine bessere Bezahlung als Motiv, knapp die Hälfte zudem bessere Aufstiegschancen. In der mittleren Altersgruppe sind dagegen flexible Arbeitszeiten und die Möglichkeit, von zu Hause aus zu arbeiten, mit 52 Prozent der wichtigste Grund. Bei den über 50-Jährigen fällt auf, dass ein schlechtes Verhältnis zur Führungskraft mit 41 Prozent am häufigsten genannt wurde, während Karrierechancen kaum noch eine Rolle spielen.\n\nDiese Unterschiede spiegeln die jeweilige Lebensphase wider. Berufseinsteiger möchten sich finanziell absichern und beruflich vorankommen. Wer zwischen 35 und 49 ist, muss häufig Beruf und Kinderbetreuung vereinbaren, weshalb Flexibilität besonders gefragt ist. Ältere Beschäftigte haben ihre Karriereziele dagegen meist erreicht und legen mehr Wert auf ein gutes Arbeitsklima und eine sinnvolle Aufgabe. Dazu passt, dass der Wunsch nach einer sinnvollen Tätigkeit bei ihnen mit 38 Prozent etwas stärker ausgeprägt ist als bei den Jüngeren.\n\nIn der Türkei dürfte das Gehalt angesichts der hohen Inflation in allen Altersgruppen der wichtigste Grund sein. Flexible Arbeitsmodelle sind zwar auch dort gefragt, werden aber von deutlich weniger Unternehmen angeboten.\n\nPersönlich sehe ich die Entwicklung, dass immer mehr Menschen in kurzen Abständen die Stelle wechseln, eher kritisch. Ein Wechsel kann zwar das Einkommen erhöhen, doch geht dabei oft wertvolles Erfahrungswissen verloren, und Teams müssen sich ständig neu finden. Bemerkenswert finde ich außerdem, dass so viele Befragte wegen ihrer Vorgesetzten kündigen. Unternehmen sollten daher mehr in die Ausbildung ihrer Führungskräfte investieren, statt neue Mitarbeitende mit immer höheren Gehältern anzuwerben. Für mich selbst wäre fehlende Wertschätzung der einzige Grund, meine Stelle aufzugeben.",
+    "conclusion": "kritisch",
+    "notes": [
+      "Sonuç bu sette: sık iş değiştirmeye eleştirel bakış (kritisch); şirketlere yönetici eğitimi önerisi.",
+      "Her yaş grubunun en önemli nedeni sayıyla veriliyor: %58 („fast sechs von zehn“), %52, %41; tablonun tamamı sayılmıyor.",
+      "Yorum yaşam evreleriyle: kariyer başı, aile ve iş, deneyim.",
+      "Dinleyiciye hitap yok; giriş „Die vorliegende Ausarbeitung …“ ile nesnel."
+    ]
+  }
+}

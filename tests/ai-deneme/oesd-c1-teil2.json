@@ -1,0 +1,85 @@
+{
+  "about": "Yapay zekâ denemesi (ÖSD Zertifikat C1 Aufgabe 2: Thema A sunumun yazılı hâli, Thema B Stellungnahme, Thema C Lesen makalesine Kommentar; en az 250 kelime, burada bilerek kısa: uzunluk modele değerlendirtilmez). errors / clean Aufgabe 1 dosyasındaki gibi. oesdc1-2b hatasız ve yanlış alarm tuzakları içerir (Nominalstil, Konjunktiv I ve Konjunktiv II yerine geçen biçimler, Passiv, Avusturya: heuer); hiçbir şey işaretlenmemeli. Eşik: hataların en az %75'i bulunmalı, en fazla 1 yanlış alarm.",
+  "exam": "oesd",
+  "level": "c1",
+  "teil": 2,
+  "texts": [
+    {
+      "id": "oesdc1-2a",
+      "set": "set-2",
+      "note": "sich berufen auf (nicht an), das wichtigste Argument (Genus + sıfat), Komparativ sinnvoller",
+      "text": "Die Frage, ob Erste-Hilfe-Kenntnisse regelmäßig aufgefrischt werden sollten, wird derzeit intensiv diskutiert. Mehrere Rettungsorganisationen schlagen vor, für alle Erwachsenen alle fünf Jahre einen Pflichtkurs einzuführen.\n\nDie Befürworter berufen sich an eine Umfrage, nach der sich nur ein Viertel der Menschen eine Herzdruckmassage zutraut. Kritiker halten eine Pflicht hingegen für überzogen und befürchten zusätzliche Kosten.\n\nDer wichtigsten Argument für den Vorschlag ist meiner Ansicht nach, dass Wissen, das man nie anwendet, schnell verloren geht. Ein regelmäßiger Kurs ist deshalb mehr sinnvoll als ein einziger Kurs vor der Führerscheinprüfung. Allerdings müsste geklärt werden, wer die Kosten übernimmt.\n\nIn der Türkei gibt es keine Pflicht zur Auffrischung, und viele Menschen wüssten im Notfall nicht, was zu tun ist.\n\nIch befürworte den Vorschlag daher, sofern die Kurse kostenlos angeboten werden.",
+      "errors": [
+        {
+          "wrong": "berufen sich an eine Umfrage",
+          "fix": [
+            "auf eine Umfrage"
+          ]
+        },
+        {
+          "wrong": "Der wichtigsten Argument",
+          "fix": [
+            "Das wichtigste Argument"
+          ]
+        },
+        {
+          "wrong": "mehr sinnvoll",
+          "fix": [
+            "sinnvoller"
+          ]
+        }
+      ],
+      "clean": [
+        "Allerdings müsste geklärt werden, wer die Kosten übernimmt",
+        "viele Menschen wüssten im Notfall nicht, was zu tun ist"
+      ]
+    },
+    {
+      "id": "oesdc1-2b",
+      "set": "set-3",
+      "note": "hatasız: Konjunktiv I (sei, werde), Konjunktiv II yerine geçen biçimler (aushielten, erreichten), Nominalstil, Passiv, Avusturya (heuer)",
+      "text": "Der Artikel „Flüsterpost im Netz“ befasst sich mit der Entstehung und Verbreitung von Gerüchten im digitalen Zeitalter.\n\nLaut der Grazer Kommunikationswissenschaftlerin Verena Lechner sei ein Gerücht zunächst ein Erklärungsversuch, da Menschen Ungewissheit schlecht aushielten. Durch die Weitergabe in sozialen Netzwerken werde dieser Prozess erheblich beschleunigt. Richtigstellungen erreichten dagegen oft nicht dieselben Personen.\n\nDie Forderung nach einer frühzeitigen und offenen Kommunikation seitens der Behörden halte ich für berechtigt. Allerdings setzt die Wirksamkeit solcher Maßnahmen das Vertrauen der Bevölkerung voraus. Wäre dieses Vertrauen größer, würden Falschmeldungen vermutlich seltener geglaubt.\n\nIn der Türkei wurden heuer mehrere Plattformen gegründet, auf denen Meldungen überprüft werden. Ihre Reichweite ist jedoch nach wie vor begrenzt.\n\nIch selbst leite eine Nachricht erst dann weiter, wenn sie von einer zweiten, seriösen Quelle bestätigt worden ist.",
+      "errors": [],
+      "clean": [
+        "sei ein Gerücht zunächst ein Erklärungsversuch",
+        "da Menschen Ungewissheit schlecht aushielten",
+        "werde dieser Prozess erheblich beschleunigt",
+        "Richtigstellungen erreichten dagegen oft nicht dieselben Personen",
+        "Die Forderung nach einer frühzeitigen und offenen Kommunikation seitens der Behörden",
+        "Wäre dieses Vertrauen größer, würden Falschmeldungen vermutlich seltener geglaubt",
+        "wurden heuer mehrere Plattformen gegründet",
+        "wenn sie von einer zweiten, seriösen Quelle bestätigt worden ist"
+      ]
+    },
+    {
+      "id": "oesdc1-2c",
+      "set": "set-4",
+      "note": "özne-fiil uyumu (sind flexible Arbeitszeiten), ilgi zamiri (das Verhältnis → das), lassen sich + Infinitiv (erklären); sayılar tabloya uygun",
+      "text": "Die vorliegende Ausarbeitung beschäftigt sich mit den Gründen für einen Wechsel des Arbeitsplatzes in Österreich.\n\nFür die 20- bis 34-Jährigen steht das Gehalt im Vordergrund: 58 Prozent nannten eine bessere Bezahlung. In der mittleren Altersgruppe ist flexible Arbeitszeiten mit 52 Prozent der wichtigste Grund. Besonders auffällig finde ich das schlechte Verhältnis zur Führungskraft, den 41 Prozent der über 50-Jährigen als Grund nennen.\n\nDie Unterschiede lassen sich durch die verschiedenen Lebensphasen erklärt. Jüngere möchten beruflich vorankommen, während Eltern mittleren Alters Beruf und Familie vereinbaren müssen.\n\nIn der Türkei dürfte das Gehalt für alle Altersgruppen der wichtigste Grund sein.\n\nPersönlich sehe ich häufige Jobwechsel eher kritisch, da dabei viel Erfahrung verloren geht.",
+      "errors": [
+        {
+          "wrong": "ist flexible Arbeitszeiten",
+          "fix": [
+            "sind flexible Arbeitszeiten"
+          ]
+        },
+        {
+          "wrong": "den 41 Prozent",
+          "fix": [
+            "das 41 Prozent"
+          ]
+        },
+        {
+          "wrong": "lassen sich durch die verschiedenen Lebensphasen erklärt",
+          "fix": [
+            "erklären"
+          ]
+        }
+      ],
+      "clean": [
+        "In der Türkei dürfte das Gehalt für alle Altersgruppen der wichtigste Grund sein",
+        "während Eltern mittleren Alters Beruf und Familie vereinbaren müssen"
+      ]
+    }
+  ]
+}

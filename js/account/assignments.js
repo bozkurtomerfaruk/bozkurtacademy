@@ -8,7 +8,7 @@
 //   exercises: [{ level, topic, exercise }]      (tek tek seçilen paketler, sınav setleri, Schreiben görevleri)
 //   done, doneAt, studentDocUrl                  (öğrencinin değiştirebildiği tek alanlar, firestore.rules)
 // Eski ödevler (schemaVersion yok): docUrl + copyPerStudent tek bir bağlantı olarak okunur; veritabanına yazılmaz.
-import { berlinParts, bestResultSince, BERLIN, exerciseNames, h, LEVEL_EXAM, loadTopicExercises, SINAV, toDate, WRITING } from './common.js';
+import { berlinParts, bestResultSince, BERLIN, exerciseNames, h, LEVEL_EXAM, loadTopicExercises, SINAV, toDate, WRITING, writingId } from './common.js';
 
 export const SCHEMA_VERSION = 2;
 export const MAX_LINKS = 10;
@@ -124,9 +124,45 @@ export async function topicTitles(topics, lang = 'tr'){
   return out;
 }
 
-// Her alıştırma için ödev verildikten sonraki en iyi sonuç.
-export function withResults(exercises, results, since){
-  return exercises.map((e) => ({ ...e, best: bestResultSince(results, e, since) }));
+// Ödevdeki Schreiben görevi bu ödev verildikten sonra gönderildi mi (users/{uid}/writings; puanı yok).
+// Dönen: { at, aiChecked, teacherRead } (en son gönderim tarihi; herhangi bir gönderim kontrol edildiyse/okunduysa) ya da null.
+// aiChecked: "Anında göster" modunda yapay zekâ sonucu (aiFeedback); teacherRead: öğretmenin geri bildirimi (feedbackAt).
+export function writingSince(writings, exercise, since){
+  if(exercise.topic !== WRITING) return null;
+  const from = toDate(since);
+  let out = null;
+  for(const w of writings || []){
+    if(writingId(w) !== exercise.exercise) continue;
+    const at = toDate(w.at);
+    if(from && (!at || at < from)) continue;
+    out ||= { at: null, aiChecked: false, teacherRead: false };
+    if(at && (!out.at || at > out.at)) out.at = at;
+    if(w.aiFeedback || w.aiAt) out.aiChecked = true;
+    if(w.feedbackAt) out.teacherRead = true;
+  }
+  return out;
+}
+
+// Her alıştırma için ödev verildikten sonraki en iyi sonuç. Schreiben görevleri results'a değil writings'e yazılır:
+// onlarda best yok, written (writingSince) var. Form görevleri (konu "sinav") results'tan okunur.
+export function withResults(exercises, results, since, writings = []){
+  return exercises.map((e) => e.topic === WRITING
+    ? { ...e, best: null, written: writingSince(writings, e, since) }
+    : { ...e, best: bestResultSince(results, e, since), written: null });
+}
+
+// Alıştırma yapıldı mı: puanlı sonuç ya da gönderilmiş metin.
+export const exerciseDone = (e) => Boolean(e.best || e.written);
+
+// Durum rozeti: "Çözüldü · 8/10", "Henüz çözülmedi"; Schreiben: "Gönderildi · 03.12.2026 · kontrol edildi", "Gönderilmedi".
+export function statusBadge(e, { tx, scoreText = (r) => `${r.score}/${r.total}`, dateText = berlinDateLabel }){
+  if(e.topic === WRITING){
+    if(!e.written) return h('span', { class: 'acc-badge', 'data-status': 'not-sent' }, tx('assignNotSent'));
+    const extra = e.written.teacherRead ? tx('assignTeacherRead') : e.written.aiChecked ? tx('assignAiChecked') : '';
+    return h('span', { class: 'acc-badge success', 'data-status': 'sent' },
+      [tx('assignSent'), e.written.at ? dateText(e.written.at) : '', extra].filter(Boolean).join(' · '));
+  }
+  return h('span', { class: `acc-badge ${e.best ? 'success' : ''}` }, e.best ? `${tx('assignSolved')} · ${scoreText(e.best)}` : tx('assignNotSolved'));
 }
 
 // "Konunun tamamı" sadece normal konular için (sınav setleri, Schreiben ve seviye sonu sınavı tek tek seçilir).
@@ -152,7 +188,7 @@ export function linkChip(link, { copyLabel = 'kopya', extra } = {}){
 // Ödevin içeriği (öğretmen ve öğrenci sayfalarında aynı): açıklama, bağlantılar, alıştırmalar ve durumları.
 // tx(key) metinleri verir (öğrenci: i18n, öğretmen: Türkçe sabitler). exercises: expandExercises + withResults çıktısı;
 // showStatus false ise (öğretmenin "tüm öğrenciler" görünümü) çözüldü/çözülmedi rozeti yazılmaz.
-export function assignmentBody(a, exercises, { tx, showStatus = true, scoreText = (r) => `${r.score}/${r.total}`, exerciseUrl }){
+export function assignmentBody(a, exercises, { tx, showStatus = true, scoreText = (r) => `${r.score}/${r.total}`, dateText = berlinDateLabel, exerciseUrl }){
   const parts = [];
   if(a.description) parts.push(h('p', { class: 'odev-text' }, a.description));
   if(a.links.length){
@@ -172,12 +208,12 @@ export function assignmentBody(a, exercises, { tx, showStatus = true, scoreText 
       h('h4', {}, b.head),
       h('ul', { class: 'odev-ex-list' }, b.items.map((e) => h('li', {},
         h('a', { class: 'ba-link', href: exerciseUrl(e) }, b.whole ? e.title : `${e.level} · ${e.topicTitle} · ${e.title}`),
-        showStatus ? h('span', { class: `acc-badge ${e.best ? 'success' : ''}` }, e.best ? `${tx('assignSolved')} · ${scoreText(e.best)}` : tx('assignNotSolved')) : null)))))));
+        showStatus ? statusBadge(e, { tx, scoreText, dateText }) : null)))))));
   }
   return parts;
 }
 
-// "2/6" gibi çözülen paket sayısı (sadece alıştırma varsa).
+// "2/6" gibi yapılan paket sayısı (sadece alıştırma varsa); gönderilmiş Schreiben metinleri de sayılır.
 export function solvedCount(exercises){
-  return exercises.length ? { solved: exercises.filter((e) => e.best).length, total: exercises.length } : null;
+  return exercises.length ? { solved: exercises.filter(exerciseDone).length, total: exercises.length } : null;
 }

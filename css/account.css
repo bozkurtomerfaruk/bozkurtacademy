@@ -205,6 +205,8 @@
 .acc-status-list li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:8px 0;border-top:2px solid var(--ba-paper-2);font-size:var(--ba-small)}
 .acc-status-list li:first-child{border-top:0}
 .acc-status-list .acc-badge{margin-left:auto}
+.acc-status-list .acc-assign-writing{flex-basis:100%}
+.acc-status-list .acc-assign-writing .acc-badge{margin-left:6px}
 .acc-resource-list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
 .acc-resource-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-radius:var(--ba-radius);background:var(--ba-paper)}
 .acc-resource-list a{font-weight:600;color:var(--ba-ink);overflow-wrap:anywhere}

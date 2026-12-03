@@ -13,7 +13,7 @@ import {
 import * as cal from './calendar.js';
 import { db, fs } from './firebase.js';
 import { applyAttendees, loadStudentLessons } from './lessons.js';
-import { normalizeAssignment } from './assignments.js?v=1';
+import { expandExercises, normalizeAssignment, solvedCount, statusBadge, withResults } from './assignments.js?v=2';
 import * as drive from './drive.js?v=3';
 import { libraryUrl, loadLibrary, shareItems } from './library.js?v=1';
 import { addResourceCopies, deleteResourceCopy, groupCounts, loadResourceList, MAX_TITLE, resourceItem } from './resources.js?v=1';
@@ -353,7 +353,20 @@ function homeworkMailControl(){
     status);
 }
 
-async function renderAssignments(){
+// Açık ödevlerde "2/3 yapıldı" ve Schreiben görevlerinin durumu (ödev sayfasıyla aynı: results + writings, bir kez okunur).
+const ASSIGN_TX = { assignSolved: 'Çözüldü', assignNotSolved: 'Henüz çözülmedi', assignSent: 'Gönderildi', assignNotSent: 'Gönderilmedi',
+  assignAiChecked: 'kontrol edildi', assignTeacherRead: 'öğretmen okudu' };
+async function assignmentProgress(a, results, writings){
+  const exercises = withResults(await expandExercises(a, 'tr').catch(() => []), results, a.createdAt, writings);
+  const count = solvedCount(exercises);
+  return {
+    count: count ? h('span', { class: `acc-badge ${count.solved === count.total ? 'success' : ''}` }, `${count.solved}/${count.total} yapıldı`) : null,
+    writing: exercises.filter((e) => e.topic === 'schreiben').map((e) => h('span', { class: 'acc-sub acc-assign-writing', 'data-writing-status': e.exercise },
+      `${e.title}: `, statusBadge(e, { tx: (k) => ASSIGN_TX[k] || k, dateText: fmtDate })))
+  };
+}
+
+async function renderAssignments(results = [], writings = []){
   const assignments = (await loadAssignments(uid)).map(normalizeAssignment);
   const box = $('assignmentsList');
   $('homeworkMailBox').replaceChildren(homeworkMailControl());
@@ -366,10 +379,15 @@ async function renderAssignments(){
   const now = new Date();
   box.replaceChildren(
     h('p', { class: 'acc-hint' }, `${assignments.length} ödev, ${open.length} açık. `, pageLink),
-    open.length ? h('ul', { class: 'acc-status-list' }, open.slice(0, 5).map((a) => h('li', {},
-      h('span', {}, a.title),
-      h('span', { class: 'acc-badge' }, a.due ? `Teslim ${fmtDateTime(a.due)}` : 'Teslim tarihi yok'),
-      a.due && a.due < now ? h('span', { class: 'acc-badge warning' }, 'Süresi geçti') : null))) : null);
+    open.length ? h('ul', { class: 'acc-status-list' }, await Promise.all(open.slice(0, 5).map(async (a) => {
+      const progress = await assignmentProgress(a, results, writings);
+      return h('li', {},
+        h('span', {}, a.title),
+        progress.count,
+        h('span', { class: 'acc-badge' }, a.due ? `Teslim ${fmtDateTime(a.due)}` : 'Teslim tarihi yok'),
+        a.due && a.due < now ? h('span', { class: 'acc-badge warning' }, 'Süresi geçti') : null,
+        ...progress.writing);
+    }))) : null);
 }
 
 // Yardımcı kaynaklar (js/account/resources.js). Aynı kaynak birden çok öğrenciye verildiyse "X öğrenciye verildi".
@@ -539,10 +557,10 @@ function aiConsentForm(){
       return form;
 }
 
-async function renderWritings(){
+async function renderWritings(preloaded = null){
   renderAiConsent();
   const box = $('writingsList');
-  const [writings, drafts] = await Promise.all([loadWritings(uid), loadAiDrafts(uid)]);
+  const [writings, drafts] = await Promise.all([preloaded || loadWritings(uid), loadAiDrafts(uid)]);
   const draftById = new Map(drafts.map((d) => [d.writingId, d]));
   const pending = writings.filter(needsTeacher).length;
   $('writingsCount').textContent = pending ? `${pending} yazı sana bakıyor` : '';
@@ -664,13 +682,13 @@ async function reload(){
   $('newAssignmentLink').hidden = !isEnabled(student);
   $('newLessonLink').href = `ogretmen-takvim.html?yeni=1&ogrenci=${encodeURIComponent(uid)}`;
   $('newLessonLink').hidden = !isEnabled(student);
-  const [results, studentLessons, studentNotes] = await Promise.all([loadResults(uid), loadStudentLessons(uid),
-    loadNotes(uid).catch((error) => { console.warn(error); return []; })]);
+  const [results, studentLessons, studentNotes, writings] = await Promise.all([loadResults(uid), loadStudentLessons(uid),
+    loadNotes(uid).catch((error) => { console.warn(error); return []; }), loadWritings(uid)]);
   lessons = studentLessons;
   notes = studentNotes;
   renderLessons();
   renderNotes();
-  await Promise.all([renderAssignments(), renderResources(), renderResults(results), renderWritings(), renderTargetExam()]);
+  await Promise.all([renderAssignments(results, writings), renderResources(), renderResults(results), renderWritings(writings), renderTargetExam()]);
   $('studentLoading').hidden = true;
   $('studentApp').hidden = false;
   // Öğretmen panelindeki "geri bildirim bekliyor" işareti #yazilar ile buraya gelir.

@@ -5,10 +5,10 @@ import { configured, db, fs } from './firebase.js';
 import { TEACHER_UID } from './config.js';
 import { registerStrings, t, lang } from './i18n.js';
 import {
-  $, accountState, clearHint, currentUser, exerciseUrl, formatDateTime, h, loadAssignments, loadProfile, loadResults,
+  $, accountState, clearHint, currentUser, exerciseUrl, formatDateTime, h, loadAssignments, loadProfile, loadResults, loadWritings,
   scoreText, setStatus, syncLang, validStudentDocUrl
 } from './common.js';
-import { assignmentBody, expandExercises, groupByDay, normalizeAssignment, solvedCount, withResults } from './assignments.js?v=1';
+import { assignmentBody, expandExercises, groupByDay, normalizeAssignment, solvedCount, withResults } from './assignments.js?v=2';
 
 registerStrings();
 
@@ -16,6 +16,7 @@ let uid = null;
 let profile = null;
 let assignments = [];
 let results = [];
+let writings = []; // Schreiben görevlerinin durumu (users/{uid}/writings, sayfa açılınca bir kez okunur)
 const opened = new Set(); // kullanıcının açıp kapattığı ödevler yeniden çizimde korunur
 
 const fmt = (value) => formatDateTime(value, { lang: lang() });
@@ -50,7 +51,7 @@ function docField(a, status){
 }
 
 async function card(a){
-  const exercises = withResults(await expandExercises(a, lang()), results, a.createdAt);
+  const exercises = withResults(await expandExercises(a, lang()), results, a.createdAt, writings);
   const count = solvedCount(exercises);
   const overdue = !a.done && a.due && a.due < new Date();
   const status = h('p', { class: 'acc-status', role: 'status', hidden: true });
@@ -138,9 +139,11 @@ async function start(){
     }
     uid = user.uid;
     syncLang(uid, profile, lang());
-    const [list, res] = await Promise.all([loadAssignments(uid), loadResults(uid)]);
+    const [list, res, texts] = await Promise.all([loadAssignments(uid), loadResults(uid),
+      loadWritings(uid).catch((error) => { console.warn(error); return []; })]);
     assignments = list.map(normalizeAssignment);
     results = res;
+    writings = texts;
     await render();
     $('odevApp').hidden = false;
     if(location.hash.startsWith('#odev-')) document.getElementById(location.hash.slice(1))?.scrollIntoView();

@@ -3,7 +3,7 @@ import { auth, configured, db, fa, fs } from './firebase.js';
 import { TEACHER_EMAIL, TEACHER_UID } from './config.js';
 import { registerStrings, t, lang } from './i18n.js';
 import { feedbackView } from './writing-feedback.js?v=1';
-import { normalizeAssignment } from './assignments.js?v=1';
+import { normalizeAssignment } from './assignments.js?v=2';
 import { loadResourceList, resourceItem } from './resources.js?v=1';
 import { isLive, loadNotes } from './lesson-notes.js?v=1';
 import { defaultTitle } from './note-format.js?v=1';

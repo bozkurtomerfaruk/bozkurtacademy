@@ -4,7 +4,7 @@ import { TEACHER_UID } from './config.js';
 import { registerStrings, t, lang } from './i18n.js';
 import { $, authErrorKey, clearHint, loadProfile, setHint, setStatus, validEmail } from './common.js';
 // Öğrenci kapısının yardımcıları (globalThis.BA_GATE.safeNext): girişten sonra alıştırmaya geri dönüş.
-import '../student-gate.js?v=1';
+import '../student-gate.js?v=2';
 
 registerStrings();
 

@@ -55,14 +55,19 @@
   const uiLang = () => { const l = store('baLang'); return PAGES[l] ? l : 'tr'; };
   const tx = key => (TEXT[uiLang()] || TEXT.tr)[key];
 
-  // unknown → open | visitor | pending | error. İpucu yoksa Firebase hiç yüklenmez: ziyaretçi.
-  let status = hint() ? 'unknown' : 'visitor';
+  // unknown → open | visitor | pending | error. İpucu yoksa Firebase hiç yüklenmez: ziyaretçi. Oturumu açık ama ipucu
+  // silinmiş biri tanıtım sayfasına gider; orada oturum bulunur, ipucu yazılır ve en fazla bir kez geri gönderilir
+  // (js/gate-page.js). Öğretmen ipucunda kapı beklemeden açılır ve Firebase'e ulaşılamasa da kapanmaz: kapı yalnızca
+  // arayüzdür (dosyalar zaten indirilebilir); oturum kapanmışsa ya da hesap öğretmen değilse session.js durumu düzeltir.
+  const teacherHint = hint() === 'teacher';
+  let status = teacherHint ? 'open' : hint() ? 'unknown' : 'visitor';
   let waiters = [];
   const mark = () => { document.documentElement.dataset.baAccess = status === 'open' ? 'open' : 'closed'; };
   mark();
 
   function settle(next) {
     status = ['open', 'visitor', 'pending', 'error'].includes(next) ? next : 'error';
+    if (teacherHint && status === 'error') status = 'open';
     mark();
     const list = waiters; waiters = [];
     list.forEach(resolve => resolve());

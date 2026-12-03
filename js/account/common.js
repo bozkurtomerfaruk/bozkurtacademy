@@ -1,5 +1,6 @@
 // Giriş, kayıt ve panellerin ortak yardımcıları.
 import { auth, db, fa, fs } from './firebase.js';
+import { TEACHER_UID } from './config.js';
 import '../html.js'; // window.baHtml (escapeHtml, safeUrl): sitenin geri kalanıyla aynı denetim
 const { safeUrl } = window.baHtml;
 
@@ -66,6 +67,11 @@ const HINT = 'baAccount';
 export function setHint(role){ try{ localStorage.setItem(HINT, role); }catch(_){} }
 export function clearHint(){ try{ localStorage.removeItem(HINT); }catch(_){} }
 export function getHint(){ try{ return localStorage.getItem(HINT); }catch(_){ return null; } }
+export const roleOf = (user) => user ? (user.uid === TEACHER_UID ? 'teacher' : 'student') : null;
+// Oturumu açık herkes için ipucu her hesap sayfasında yazılır (giriş, kayıt, paneller, tanıtım sayfası): ipucu silinmiş
+// ya da hiç yazılmamışsa öğrenci kapısı (js/student-gate.js) öğretmeni ve onaylı öğrenciyi ziyaretçi sanmasın.
+// Oturum kapanınca ipucunu sayfalar kendisi siler (clearHint); burada silinmez.
+auth?.onAuthStateChanged((user) => { const role = roleOf(user); if(role && getHint() !== role) setHint(role); });
 
 export function authErrorKey(error){
   switch(error?.code){

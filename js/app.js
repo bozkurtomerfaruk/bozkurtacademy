@@ -2162,6 +2162,7 @@ window.BA = {
   t,
   showPage,
   applyLanguage,
+  gatedNav,
   get lang(){ return contentLang(); },
   get uiLang(){ return currentLang; },
   translations
@@ -2180,6 +2181,8 @@ document.addEventListener('DOMContentLoaded', ()=>{
   document.querySelectorAll('[data-page]').forEach(btn=>btn.addEventListener('click',event=>{
     // Let modified clicks on real links open the page in a new tab or window.
     if(btn.tagName==='A' && (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) return;
+    // Menüde ziyaretçiye tanıtım sayfasına giden gerçek bağlantı (gatedNav): yönlendirici araya girmez.
+    if(btn.tagName==='A' && !(btn.getAttribute('href')||'').startsWith('#')) return;
     event.preventDefault();
     showPage(btn.dataset.page);
   }));
@@ -2315,6 +2318,7 @@ document.addEventListener('DOMContentLoaded', ()=>{
 
   const startPage=pageFromHash();
   accountNav();
+  gatedNav();
   applyLanguage(currentLang);
   if(hasPages()) showPage(startPage, {historyMode:'replace', scroll:false});
 });
@@ -2323,6 +2327,27 @@ document.addEventListener('DOMContentLoaded', ()=>{
 // "Öğretmen paneli". Yalnızca tarayıcıdaki ipucu (localStorage baAccount, js/account/common.js → setHint) okunur;
 // Firebase yüklenmez. Hesap sayfalarının kendi (etkin) bağlantısına dokunulmaz. Ana sayfada js/account/session.js
 // giriş durumunu Firebase ile doğrulayıp bağlantıyı ayrıca günceller.
+// Menüdeki "Alıştırmalar" ve "Sınav Hazırlığı": HTML'de tanıtım sayfası (/almanca-alistirmalari/) ve ders sayfası
+// (/almanca-sinav-hazirlik/, dil sürümleri), SEO için. Tarayıcıdaki ipucu (baAccount) öğretmen ya da öğrenci ise
+// bağlantılar doğrudan /#exercises ve /#exams'e gider (ana sayfada #…, yönlendirici açar). js/account/session.js giriş
+// durumu değişince yeniden çağırır (BA.gatedNav). Kapı (js/student-gate.js) asıl kararı verir; bu yalnızca kısayoldur.
+const BA_GATED_NAV = {navExercises:'exercises', navExams:'exams'};
+function gatedNav(){
+  let role=null;
+  try{ role=localStorage.getItem('baAccount'); }catch(_){}
+  const open = role==='teacher' || role==='student';
+  document.querySelectorAll('.nav-link[data-i18n="navExercises"], .nav-link[data-i18n="navExams"]').forEach(a=>{
+    if(!a.dataset.baSeoHref) a.dataset.baSeoHref = a.dataset.baHref || a.getAttribute('href');
+    if(open){
+      delete a.dataset.baHref;
+      a.setAttribute('href', (hasPages() ? '#' : '/#') + BA_GATED_NAV[a.dataset.i18n]);
+    }else{
+      a.dataset.baHref = a.dataset.baSeoHref;
+      a.setAttribute('href', localizedHref(a.dataset.baSeoHref, currentLang));
+    }
+  });
+}
+
 function accountNav(){
   const link=document.getElementById('navAccount');
   if(!link || link.classList.contains('active')) return;

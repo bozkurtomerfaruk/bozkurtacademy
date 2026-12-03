@@ -57,6 +57,14 @@ for (let s = 1; s <= sets(4); s++) {
   }
 }
 
+// Teacher additions (approved lists): each is accepted in its gap.
+for (const [set, gap, word] of [[3, 7, 'weiterhin'], [4, 2, 'bei'], [4, 14, 'bauen'], [5, 1, 'entkommen']]) {
+  await page.goto('about:blank'); await page.goto(`${B}#exams/oesd/c1/lesen/4/set-${set}`); await page.waitForTimeout(600);
+  await page.locator('input.task-fill-input').nth(gap - 1).fill(word);
+  await page.click('[data-task-check]'); await page.waitForTimeout(300);
+  ok((await page.locator(`.task-fill[data-fill="${gap}"]`).getAttribute('class')).includes('is-right'), `Aufgabe 4 set-${set} gap ${gap}: "${word}" is accepted`);
+}
+
 // Wrong answers in the pilot: a wrong word, an umlaut slip ("lasst" for "lässt"), an empty gap; Enter moves on.
 await page.goto('about:blank'); await page.goto(`${B}#exams/oesd/c1/lesen/4/set-1`); await page.waitForTimeout(700);
 const boxes = page.locator('input.task-fill-input');

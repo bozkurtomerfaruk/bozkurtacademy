@@ -134,8 +134,8 @@ export const PAGES = [
     title: 'Almanca Alıştırma ve Sınav Setleri A1–C1, Yapay Zekâ Geri Bildirimi | Bozkurt Academy',
     description: 'A1–B2 gramer alıştırmaları, C1’e kadar Goethe, telc, DTZ ve TestDaF sınav setleri, yazmada yapay zekâ ile anında Türkçe geri bildirim. Deneme dersi ücretsiz.',
     // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar ve sınav dökümü veriden: ba:gate-stats, ba:gate-exams, ba:gate-questions (scripts/build-pages.mjs); örnek sorular js/gate-demo.js.
-    css: ['/css/gate.css?v=2'],
-    js: ['/js/student-gate.js?v=2', '/js/gate-page.js?v=2', '/js/gate-demo.js?v=1'],
+    css: ['/css/gate.css?v=3'],
+    js: ['/js/student-gate.js?v=2', '/js/gate-page.js?v=3', '/js/gate-demo.js?v=1'],
   },
   {
     path: '/hakkimda/',
@@ -305,8 +305,8 @@ export const PAGES = [
     title: 'Deutsch-Übungen und Prüfungssets A1–C1 mit KI-Feedback | Bozkurt Academy',
     description: 'Grammatikübungen A1–B2, Prüfungssets bis C1 (Goethe, telc, DTZ, TestDaF) und sofortiges KI-Feedback zu Schreibaufgaben. Kostenlose Probestunde.',
     // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar ve sınav dökümü veriden: ba:gate-stats, ba:gate-exams, ba:gate-questions (scripts/build-pages.mjs); örnek sorular js/gate-demo.js.
-    css: ['/css/gate.css?v=2'],
-    js: ['/js/student-gate.js?v=2', '/js/gate-page.js?v=2', '/js/gate-demo.js?v=1'],
+    css: ['/css/gate.css?v=3'],
+    js: ['/js/student-gate.js?v=2', '/js/gate-page.js?v=3', '/js/gate-demo.js?v=1'],
   },
 
   // ---- Aşama 2 / PR 2: ders sayfaları (İngilizce) ----
@@ -365,8 +365,8 @@ export const PAGES = [
     title: 'German Exercises and Exam Sets A1–C1 with AI Feedback | Bozkurt Academy',
     description: 'A1–B2 grammar exercises, exam sets up to C1 for Goethe, telc, DTZ and TestDaF, and instant AI feedback on writing tasks. Free trial lesson.',
     // Öğrenci kapısının tanıtım sayfası (js/student-gate.js). Sayılar ve sınav dökümü veriden: ba:gate-stats, ba:gate-exams, ba:gate-questions (scripts/build-pages.mjs); örnek sorular js/gate-demo.js.
-    css: ['/css/gate.css?v=2'],
-    js: ['/js/student-gate.js?v=2', '/js/gate-page.js?v=2', '/js/gate-demo.js?v=1'],
+    css: ['/css/gate.css?v=3'],
+    js: ['/js/student-gate.js?v=2', '/js/gate-page.js?v=3', '/js/gate-demo.js?v=1'],
   },
 
   // ---- Aşama 2 / PR 3: A1–B2 kurs sayfaları (Almanca, sonra İngilizce) ----

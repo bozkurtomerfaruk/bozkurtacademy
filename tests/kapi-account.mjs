@@ -222,7 +222,11 @@ for (const [lang, want] of [['de', '/de/deutsch-uebungen/'], ['en', '/en/german-
   // Aynı adrese kısa sürede ikinci kez gelinirse döngü olmasın: kalır, "Hesabın açık" ve devam bağlantısı.
   await page.goto(`${BASE}/almanca-alistirmalari/?devam=${encodeURIComponent('#exercises/A1/artikel')}`); await settle(page, 3000);
   const box = page.locator('#gtStatus');
-  ok(at(page).path === '/almanca-alistirmalari/' && /Hesabın açık/.test(await box.innerText().catch(() => '')) && (await box.locator('a').getAttribute('href')) === '/#exercises/A1/artikel', 'onaylı: ikinci gelişte geri göndermez, "Hesabın açık" ve devam bağlantısı');
+  ok(at(page).path === '/almanca-alistirmalari/' && /Hesabın açık/.test(await box.innerText().catch(() => '')) && (await box.locator('a').first().getAttribute('href')) === '/#exercises/A1/artikel', 'onaylı: ikinci gelişte geri göndermez, "Hesabın açık" ve devam bağlantısı');
+  // Devam adresi olmadan (alt bilgideki tanıtım bağlantısı): iki düğme, öğretmen paneli yok.
+  await page.goto(`${BASE}/almanca-alistirmalari/`); await settle(page, 3000);
+  const hrefs = await box.locator('a').evaluateAll((list) => list.map((a) => a.getAttribute('href')));
+  ok(at(page).path === '/almanca-alistirmalari/' && JSON.stringify(hrefs) === JSON.stringify(['/#exercises', '/#exams']), `onaylı, devam yok: "Alıştırmalara git" ve "Sınav setlerine git" (${hrefs.join(', ')})`);
   ok(questionFiles(requests).length > 0, 'onaylı: soru dosyaları indirildi');
   await ctx.close();
 }
@@ -246,6 +250,23 @@ for (const [lang, want] of [['de', '/de/deutsch-uebungen/'], ['en', '/en/german-
   ok(at(page).path === '/' && (await page.locator('#examTask').innerText()).trim().length > 20, 'öğretmen: sınav seti açılıyor');
   await page.goto(`${BASE}/#seviye-sonu/B1`); await settle(page, 3000);
   ok(at(page).path === '/' && await page.locator('[data-le-start]').count() > 0, 'öğretmen: seviye sonu açılıyor');
+  // Menü "Sınav Hazırlığı" ve sayfalardaki set bağlantıları tanıtım sayfasına değil, sınav setlerine gider.
+  const visited = [];
+  page.on('framenavigated', (f) => { if (f === page.mainFrame()) visited.push(new URL(f.url()).pathname); });
+  for (const start of ['/almanca-sinav-hazirlik/', '/almanca-gramer/a1/artikel/', '/de/deutschkurs-b1/', '/en/german-course-a1/']) {
+    await page.goto(`${BASE}${start}`); await settle(page, 800);
+    await page.locator('.nav-link[data-i18n="navExams"]').first().click(); await settle(page, 2500);
+    ok(at(page).path === '/' && at(page).hash === '#exams' && await page.locator('#page-exams').isVisible(), `öğretmen: ${start} menü "Sınav Hazırlığı" → #exams (${page.url()})`);
+  }
+  await page.goto(`${BASE}/almanca-sinav-hazirlik/`); await settle(page, 800);
+  await page.locator('.lp-hero a.ba-link, main a.ba-link').first().click(); await settle(page, 2500);
+  ok(at(page).path === '/' && at(page).hash === '#exams', `öğretmen: sınav hazırlık sayfasındaki "deneme setleri" düğmesi → #exams (${page.url()})`);
+  await page.goto(`${BASE}/en/german-course-a1/`); await settle(page, 800);
+  await page.locator('main a.ba-link').first().click(); await settle(page, 2500);
+  ok(at(page).path === '/' && at(page).hash === '#exams/goethe/a1/lesen', `öğretmen: EN A1 "practice sets" → Goethe A1 Lesen (${page.url()})`);
+  await page.goto(`${BASE}/#exams/oesd/b2/lesen/1/set-1`); await settle(page, 3000);
+  ok(at(page).path === '/' && (await page.locator('#examTask').innerText()).trim().length > 20, 'öğretmen: ÖSD seti açılıyor');
+  ok(!visited.includes('/almanca-alistirmalari/'), `öğretmen: tanıtım sayfasına hiç gidilmedi (${[...new Set(visited)].join(' → ')})`);
   await ctx.close();
 }
 
@@ -276,7 +297,12 @@ for (const [role, account, hintValue] of [['öğretmen', ACCOUNTS.teacher, 'teac
   await page.evaluate(() => localStorage.removeItem('baAccount'));
   await page.goto(`${BASE}/almanca-alistirmalari/`); await settle(page, 3000);
   const box = page.locator('#gtStatus');
-  ok(at(page).path === '/almanca-alistirmalari/' && /Hesabın açık/.test(await box.innerText().catch(() => '')) && (await box.locator('a').getAttribute('href')) === '/#exercises', 'öğretmen, ipucu yok, devam yok: tanıtım sayfasında kalır, "Devam" düğmesi');
+  const hrefs = await box.locator('a').evaluateAll((list) => list.map((a) => a.getAttribute('href')));
+  ok(at(page).path === '/almanca-alistirmalari/' && /Öğretmen hesabıyla giriş yaptın/.test(await box.innerText().catch(() => '')) && JSON.stringify(hrefs) === JSON.stringify(['/#exercises', '/#exams', '/ogretmen.html']),
+    `öğretmen, ipucu yok, devam yok: tanıtım sayfasında kalır; alıştırmalar, sınav setleri, öğretmen paneli (${hrefs.join(', ')})`);
+  ok(/Alıştırmalara git/.test(await box.innerText()) && /Sınav setlerine git/.test(await box.innerText()) && /Öğretmen paneli/.test(await box.innerText()), 'öğretmen: düğme yazıları');
+  await box.locator('a[href="/#exams"]').click(); await settle(page, 2500);
+  ok(at(page).path === '/' && at(page).hash.startsWith('#exams') && await page.locator('#page-exams').isVisible(), `öğretmen: "Sınav setlerine git" sınav sayfasını açar (${page.url()})`);
   ok(await page.evaluate(() => localStorage.getItem('baAccount')) === 'teacher', 'öğretmen, ipucu yok: tanıtım sayfası ipucunu yazdı');
   await ctx.close();
 }

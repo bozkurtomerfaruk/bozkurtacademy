@@ -1299,13 +1299,21 @@ window.BA_EXAMS = {
               {
                 title: { tr: 'Kısa gazete metinleri · başlık eşleştirme', de: 'Kurze Zeitungstexte · Überschriften zuordnen', en: 'Short newspaper texts · matching headings' },
                 exercises: [
-                  { set: 'set-1', title: 'Eis, Bahn und Küche' }
+                  { set: 'set-1', title: 'Eis, Bahn und Küche' },
+                  { set: 'set-2', title: 'Berge, Tanz und Nachbarn' },
+                  { set: 'set-3', title: 'Feste, Müll und Ferien' },
+                  { set: 'set-4', title: 'Musik, Hunde und Sport' },
+                  { set: 'set-5', title: 'Markt, Sprachen und Schnee' }
                 ]
               }, // Aufgabe 1
               {
                 title: { tr: 'Gazete makalesi · A/B/C', de: 'Zeitungsartikel · A/B/C', en: 'Newspaper article · A/B/C' },
                 exercises: [
-                  { set: 'set-1', title: 'Der Briefträger, der Gedichte schreibt' }
+                  { set: 'set-1', title: 'Der Briefträger, der Gedichte schreibt' },
+                  { set: 'set-2', title: 'Ein Dorf rettet sein Gasthaus' },
+                  { set: 'set-3', title: 'Der Hund, der allein Bus fährt' },
+                  { set: 'set-4', title: 'Mit 83 an der Uni' },
+                  { set: 'set-5', title: 'Die Bergbäuerin und ihr Käse' }
                 ]
               }, // Aufgabe 2
             ] },

@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-5",
+  "title": "Die Bergbäuerin und ihr Käse",
+  "minutes": 15,
+  "sharedMinutes": 30,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A oder B oder C) markieren. Für jede Aufgabe (1 – 5) gibt es nur eine richtige Lösung (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Die Bergbäuerin und ihr Käse",
+          "byline": "[aus einer österreichischen Zeitung]",
+          "paragraphs": [
+            "Auf 1 400 Metern Höhe, im Salzburger Lungau, liegt der Hof von Elisabeth Moser. Die 41-Jährige hat 20 Kühe und 15 Ziegen. Aus ihrer Milch macht sie Käse – und der ist inzwischen in ganz Österreich bekannt.",
+            "Früher hat Elisabeth Moser als Lehrerin in der Stadt Salzburg gearbeitet. Vor zehn Jahren ist ihr Vater krank geworden, und sie musste sich entscheiden: Soll sie den Hof verkaufen oder selbst Bäuerin werden? Sie ist zurück in ihr Dorf gezogen. „Das war die beste Entscheidung in meinem Leben“, sagt sie heute.",
+            "Das Käsemachen hat sie in einem Kurs gelernt. Am Anfang hat sie viele Fehler gemacht. „Ein Käse war so hart wie ein Stein“, erzählt sie und lacht. Heute macht sie sechs verschiedene Sorten. Im letzten Jahr hat ihr Bergkäse bei einem Wettbewerb in Wien den ersten Preis gewonnen.",
+            "Im Sommer sind die Tiere auf der Alm. Dann steht Elisabeth Moser jeden Tag um fünf Uhr auf. Ihr Mann und die zwei Kinder helfen mit. Urlaub macht die Familie nur im Winter, und höchstens eine Woche.",
+            "Ihren Käse verkauft sie im eigenen Hofladen und auf dem Bauernmarkt in Tamsweg. Viele Gäste kommen auch direkt auf den Hof, weil sie sehen möchten, wie der Käse gemacht wird."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "Elisabeth Moser",
+          "options": {
+            "a": "hat Kühe und Ziegen.",
+            "b": "wohnt in der Stadt Salzburg.",
+            "c": "verkauft Milch in ganz Österreich."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Die 41-Jährige hat 20 Kühe und 15 Ziegen"
+            }
+          ],
+          "explanation": "Örnek: Elisabeth Moser'in 20 ineği ve 15 keçisi var: a. b yanlış: Salzburg şehrinde eskiden çalışıyordu. c yanlış: Bütün Avusturya'da tanınan sütü değil, peyniri."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Vor zehn Jahren",
+          "options": {
+            "a": "hat Frau Moser den Hof verkauft.",
+            "b": "hat sie eine Stelle als Lehrerin gefunden.",
+            "c": "ist sie zurück in ihr Dorf gezogen."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Sie ist zurück in ihr Dorf gezogen"
+            }
+          ],
+          "explanation": "Babası hastalanınca çiftliği satmadı, köyüne geri döndü: c. a yanlış: Satmayı düşündü ama satmadı. b yanlış: Öğretmenliği eskiden yapıyordu."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Das Käsemachen",
+          "options": {
+            "a": "hat sie von ihrem Vater gelernt.",
+            "b": "hat sie in einem Kurs gelernt.",
+            "c": "war für sie von Anfang an leicht."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Das Käsemachen hat sie in einem Kurs gelernt"
+            }
+          ],
+          "explanation": "Peynir yapmayı bir kursta öğrendi: b. c yanlış: Başta çok hata yaptı; bir peynir taş gibi sert oldu."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "Ihr Bergkäse",
+          "options": {
+            "a": "hat einen Preis gewonnen.",
+            "b": "ist so hart wie ein Stein.",
+            "c": "wird in Wien gemacht."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "den ersten Preis gewonnen"
+            }
+          ],
+          "explanation": "Dağ peyniri Viyana'daki bir yarışmada birincilik ödülü kazandı: a. b bir tuzak: Taş gibi sert olan, ilk zamanlardaki bir peynirdi. c yanlış: Viyana yarışmanın yeri."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "Im Sommer",
+          "options": {
+            "a": "macht die Familie Urlaub.",
+            "b": "steht Frau Moser sehr früh auf.",
+            "c": "sind die Tiere im Stall."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "steht Elisabeth Moser jeden Tag um fünf Uhr auf"
+            }
+          ],
+          "explanation": "Yazın her gün sabah beşte kalkıyor: b. a yanlış: Tatil yalnızca kışın. c yanlış: Hayvanlar yazın yaylada (Alm)."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Viele Gäste",
+          "options": {
+            "a": "kaufen den Käse in Wien.",
+            "b": "machen auf dem Hof Urlaub.",
+            "c": "möchten sehen, wie der Käse gemacht wird."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "weil sie sehen möchten, wie der Käse gemacht wird"
+            }
+          ],
+          "explanation": "Birçok misafir peynirin nasıl yapıldığını görmek için doğrudan çiftliğe geliyor: c. b yanlış: Çiftlikte tatil yaptıkları yazmıyor."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-2",
+  "title": "Berge, Tanz und Nachbarn",
+  "minutes": 15,
+  "sharedMinutes": 30,
+  "instructions": "Lesen Sie die 10 Überschriften und die 5 Texte. Suchen Sie dann zu jedem Text (1 – 5) die passende Überschrift (A – K). Pro Text gibt es nur eine richtige Lösung.",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "text-1",
+          "title": "Text 1",
+          "byline": "[aus einer österreichischen Zeitung]",
+          "paragraphs": [
+            "Der Alpenverein in Salzburg bietet im Sommer jeden Samstag eine leichte Wanderung für Familien an. Die Touren dauern etwa drei Stunden, und auch kleine Kinder können mitgehen. Treffpunkt ist um 9 Uhr am Hauptbahnhof. Wichtig sind gute Schuhe und eine Regenjacke. Die Teilnahme ist kostenlos."
+          ]
+        },
+        {
+          "id": "text-2",
+          "title": "Text 2",
+          "byline": "[aus einer deutschen Tageszeitung]",
+          "paragraphs": [
+            "Sie möchten auf der Hochzeit Ihrer Tochter tanzen, können es aber nicht? Die Tanzschule Weber in Leipzig hat einen Kurs nur für Paare über 50. An sechs Abenden lernen Sie Walzer und Foxtrott. Man braucht keine Erfahrung. Der Kurs beginnt am 12. April und kostet 90 Euro pro Paar."
+          ]
+        },
+        {
+          "id": "text-3",
+          "title": "Text 3",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "In vielen Wohnhäusern gibt es Streit wegen Lärm. Eine neue Broschüre der Stadt Linz erklärt die wichtigsten Regeln: Von 22 bis 6 Uhr soll es im Haus ruhig sein, und am Sonntag darf man nicht bohren. Die Broschüre ist kostenlos und liegt im Rathaus und in allen Bibliotheken auf."
+          ]
+        },
+        {
+          "id": "text-4",
+          "title": "Text 4",
+          "byline": "[aus einer Schweizer Zeitung]",
+          "paragraphs": [
+            "Im Sommer passieren in den Bergen viele Unfälle, weil Wanderer zu schnell gehen oder nicht an das Wetter denken. Die Bergrettung rät: Planen Sie Ihre Tour gut, nehmen Sie genug Wasser mit und gehen Sie bei Gewitter sofort zurück. Und sagen Sie immer jemandem, wohin Sie gehen."
+          ]
+        },
+        {
+          "id": "text-5",
+          "title": "Text 5",
+          "byline": "[aus einer deutschen Zeitung]",
+          "paragraphs": [
+            "Die Mieterinnen und Mieter in der Gartenstraße 8 in Kassel feiern jedes Jahr im Juni ein Fest im Hof. Jeder bringt etwas zu essen mit, die Kinder spielen, und am Abend gibt es Musik. „So lernen sich alle Nachbarn kennen“, sagt Petra Lang. Dieses Jahr ist auch das Haus gegenüber eingeladen."
+          ]
+        },
+        {
+          "id": "h-a",
+          "label": "A",
+          "paragraphs": [
+            "Neue Regeln für Hunde im Haus"
+          ]
+        },
+        {
+          "id": "h-b",
+          "label": "B",
+          "paragraphs": [
+            "Tanzen lernen ist nie zu spät"
+          ]
+        },
+        {
+          "id": "h-c",
+          "label": "C",
+          "paragraphs": [
+            "Tanzkurs für Kinder und Jugendliche"
+          ]
+        },
+        {
+          "id": "h-d",
+          "label": "D",
+          "paragraphs": [
+            "Gemeinsam wandern mit der ganzen Familie"
+          ]
+        },
+        {
+          "id": "h-e",
+          "label": "E",
+          "paragraphs": [
+            "Wanderwege im Winter geschlossen"
+          ]
+        },
+        {
+          "id": "h-f",
+          "label": "F",
+          "paragraphs": [
+            "Nachbarn feiern zusammen im Hof"
+          ]
+        },
+        {
+          "id": "h-g",
+          "label": "G",
+          "paragraphs": [
+            "Wann muss es im Haus ruhig sein?"
+          ]
+        },
+        {
+          "id": "h-h",
+          "label": "H",
+          "paragraphs": [
+            "Neue Wohnungen in der Stadt"
+          ]
+        },
+        {
+          "id": "h-i",
+          "label": "I",
+          "paragraphs": [
+            "So wandern Sie sicher in den Bergen"
+          ]
+        },
+        {
+          "id": "h-k",
+          "label": "K",
+          "paragraphs": [
+            "Tanzabend im Rathaus"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Text 1",
+          "answer": "D",
+          "evidence": [
+            {
+              "text": "text-1",
+              "quote": "eine leichte Wanderung für Familien"
+            }
+          ],
+          "explanation": "Alp Kulübü yazın her cumartesi aileler için kolay bir yürüyüş düzenliyor; küçük çocuklar da gelebiliyor: D. E yanlış: Metin kışı ya da kapalı yolları anlatmıyor."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Text 2",
+          "answer": "B",
+          "evidence": [
+            {
+              "text": "text-2",
+              "quote": "einen Kurs nur für Paare über 50"
+            }
+          ],
+          "explanation": "Dans kursu 50 yaş üstü çiftler için ve deneyim gerekmiyor: dans öğrenmek için hiçbir zaman geç değil, B. C yanlış: Kurs çocuklar için değil. K yanlış: Bu bir kurs, belediyede bir dans gecesi değil."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Text 3",
+          "answer": "G",
+          "evidence": [
+            {
+              "text": "text-3",
+              "quote": "Von 22 bis 6 Uhr soll es im Haus ruhig sein"
+            }
+          ],
+          "explanation": "Broşür evdeki sessizlik kurallarını anlatıyor: 22'den 6'ya kadar sessizlik, pazar günü matkap yok. Bu G. Metindeki „Rathaus“ ve „Bibliotheken“ yalnızca broşürün bulunduğu yerler; A'daki köpek kuralları metinde yok."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Text 4",
+          "answer": "I",
+          "evidence": [
+            {
+              "text": "text-4",
+              "quote": "Planen Sie Ihre Tour gut, nehmen Sie genug Wasser mit"
+            }
+          ],
+          "explanation": "Dağ kurtarma ekibi güvenli yürüyüş için öneriler veriyor (iyi plan, yeterli su, fırtınada geri dönmek): I. D yanlış: Burada aileler için ortak bir yürüyüş yok, kazalar ve öneriler var."
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Text 5",
+          "answer": "F",
+          "evidence": [
+            {
+              "text": "text-5",
+              "quote": "feiern jedes Jahr im Juni ein Fest im Hof"
+            }
+          ],
+          "explanation": "Kiracılar her yıl avluda bir şenlik yapıyor ve komşular tanışıyor: F. H yanlış: Yeni daireler değil, aynı evdeki komşular anlatılıyor."
+        }
+      ]
+    }
+  ]
+}

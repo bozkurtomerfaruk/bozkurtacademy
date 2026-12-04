@@ -1,0 +1,197 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-5",
+  "title": "Markt, Sprachen und Schnee",
+  "minutes": 15,
+  "sharedMinutes": 30,
+  "instructions": "Lesen Sie die 10 Überschriften und die 5 Texte. Suchen Sie dann zu jedem Text (1 – 5) die passende Überschrift (A – K). Pro Text gibt es nur eine richtige Lösung.",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "text-1",
+          "title": "Text 1",
+          "byline": "[aus einer österreichischen Zeitung]",
+          "paragraphs": [
+            "Jeden Freitag von 8 bis 12 Uhr verkaufen Bäuerinnen und Bauern aus der Region ihre Produkte am Hauptplatz in Krems. Es gibt frisches Obst und Gemüse, Brot, Käse und Eier. Neu ist ab diesem Monat ein Stand mit Fisch aus der Donau. Wer mit dem Fahrrad kommt, bekommt einen Apfel geschenkt."
+          ]
+        },
+        {
+          "id": "text-2",
+          "title": "Text 2",
+          "byline": "[aus einer deutschen Zeitung]",
+          "paragraphs": [
+            "Sie lernen Deutsch und möchten mehr sprechen? Im Sprachcafé in der Stadtbibliothek Dortmund treffen sich jeden Mittwoch um 17 Uhr Menschen aus vielen Ländern. Freiwillige helfen beim Sprechen, und es gibt Kaffee und Kuchen. Man muss sich nicht anmelden, und alles ist kostenlos."
+          ]
+        },
+        {
+          "id": "text-3",
+          "title": "Text 3",
+          "byline": "[aus einer Schweizer Zeitung]",
+          "paragraphs": [
+            "In diesem Winter gibt es in vielen Skigebieten wenig Schnee. Am Rotberg sind deshalb nur vier von zehn Pisten offen. Die Liftkarten sind jetzt billiger: Ein Tag kostet 35 statt 55 Franken. Schlittenfahren und Winterwandern sind aber weiter möglich."
+          ]
+        },
+        {
+          "id": "text-4",
+          "title": "Text 4",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Skifahren lernen ohne Stress: Die Skischule in Schladming hat einen Kurs für Erwachsene, die noch nie auf Skiern gestanden sind. In kleinen Gruppen lernt man in drei Tagen die wichtigsten Dinge. Ski und Schuhe kann man direkt bei der Skischule ausleihen."
+          ]
+        },
+        {
+          "id": "text-5",
+          "title": "Text 5",
+          "byline": "[aus einer deutschen Tageszeitung]",
+          "paragraphs": [
+            "Nach 40 Jahren schließt der Wochenmarkt am Lindenplatz in Hannover. Viele Händler sind alt und finden keine jungen Leute, die weitermachen. Außerdem kommen immer weniger Kunden. Ab Mai gibt es Obst und Gemüse nur noch am Samstag auf dem Marktplatz in der Innenstadt."
+          ]
+        },
+        {
+          "id": "h-a",
+          "label": "A",
+          "paragraphs": [
+            "Wenig Schnee: Skifahren kostet weniger"
+          ]
+        },
+        {
+          "id": "h-b",
+          "label": "B",
+          "paragraphs": [
+            "Neuer Markt jeden Sonntag"
+          ]
+        },
+        {
+          "id": "h-c",
+          "label": "C",
+          "paragraphs": [
+            "Erwachsene lernen Skifahren in drei Tagen"
+          ]
+        },
+        {
+          "id": "h-d",
+          "label": "D",
+          "paragraphs": [
+            "Deutschkurse werden teurer"
+          ]
+        },
+        {
+          "id": "h-e",
+          "label": "E",
+          "paragraphs": [
+            "Frisches aus der Region am Hauptplatz"
+          ]
+        },
+        {
+          "id": "h-f",
+          "label": "F",
+          "paragraphs": [
+            "Skilifte schließen wegen zu viel Schnee"
+          ]
+        },
+        {
+          "id": "h-g",
+          "label": "G",
+          "paragraphs": [
+            "Kein Markt mehr am Lindenplatz"
+          ]
+        },
+        {
+          "id": "h-h",
+          "label": "H",
+          "paragraphs": [
+            "Kinder lernen Englisch im Kindergarten"
+          ]
+        },
+        {
+          "id": "h-i",
+          "label": "I",
+          "paragraphs": [
+            "Deutsch sprechen bei Kaffee und Kuchen"
+          ]
+        },
+        {
+          "id": "h-k",
+          "label": "K",
+          "paragraphs": [
+            "Fisch wird teurer"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Text 1",
+          "answer": "E",
+          "evidence": [
+            {
+              "text": "text-1",
+              "quote": "verkaufen Bäuerinnen und Bauern aus der Region ihre Produkte am Hauptplatz"
+            }
+          ],
+          "explanation": "Bölgedeki çiftçiler ürünlerini her cuma ana meydanda satıyor: E. K bir tuzak: Metinde balık geçiyor (yeni bir stand), ama fiyatlardan söz edilmiyor."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Text 2",
+          "answer": "I",
+          "evidence": [
+            {
+              "text": "text-2",
+              "quote": "Freiwillige helfen beim Sprechen, und es gibt Kaffee und Kuchen"
+            }
+          ],
+          "explanation": "Dil kafesinde Almanca öğrenenler konuşma pratiği yapıyor; kahve ve pasta da var: I. D yanlış: Kafe ücretsiz („alles ist kostenlos“), bir kurs da değil."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Text 3",
+          "answer": "A",
+          "evidence": [
+            {
+              "text": "text-3",
+              "quote": "Die Liftkarten sind jetzt billiger"
+            }
+          ],
+          "explanation": "Kar az olduğu için pistlerin çoğu kapalı ve teleferik biletleri ucuzladı: A. F bunun tersi: Çok kar değil, az kar var."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Text 4",
+          "answer": "C",
+          "evidence": [
+            {
+              "text": "text-4",
+              "quote": "einen Kurs für Erwachsene, die noch nie auf Skiern gestanden sind"
+            }
+          ],
+          "explanation": "Daha önce hiç kayak yapmamış yetişkinler için üç günlük bir kurs: C. („gestanden sind“ Avusturya ve Güney Almanya kullanımı; Almanya'da çoğunlukla „gestanden haben“.)"
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Text 5",
+          "answer": "G",
+          "evidence": [
+            {
+              "text": "text-5",
+              "quote": "schließt der Wochenmarkt am Lindenplatz in Hannover"
+            }
+          ],
+          "explanation": "Lindenplatz'taki haftalık pazar 40 yıl sonra kapanıyor: G. B yanlış: Yeni bir pazar açılmıyor; meyve ve sebze yalnızca cumartesi şehir merkezindeki pazarda olacak."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-3",
+  "title": "Feste, Müll und Ferien",
+  "minutes": 15,
+  "sharedMinutes": 30,
+  "instructions": "Lesen Sie die 10 Überschriften und die 5 Texte. Suchen Sie dann zu jedem Text (1 – 5) die passende Überschrift (A – K). Pro Text gibt es nur eine richtige Lösung.",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "text-1",
+          "title": "Text 1",
+          "byline": "[aus einer deutschen Zeitung]",
+          "paragraphs": [
+            "Am letzten Wochenende im August feiert Regensburg wieder sein Stadtfest. In der Altstadt gibt es drei Bühnen mit Live-Musik, viele Stände mit Essen und ein großes Programm für Kinder. Am Sonntagabend endet das Fest mit einem Feuerwerk an der Donau. Der Eintritt ist frei."
+          ]
+        },
+        {
+          "id": "text-2",
+          "title": "Text 2",
+          "byline": "[aus einer österreichischen Zeitung]",
+          "paragraphs": [
+            "Ab Jänner gibt es in Graz eine neue Regel: Plastikflaschen und Dosen kommen dann zusammen in die gelbe Tonne. Papier, Glas und Bioabfall trennt man weiter wie bisher. Die Stadt schickt allen Haushalten im Dezember einen Brief mit allen Informationen. Fragen beantwortet auch das Umweltamt am Telefon."
+          ]
+        },
+        {
+          "id": "text-3",
+          "title": "Text 3",
+          "byline": "[aus einer Schweizer Zeitung]",
+          "paragraphs": [
+            "Was machen Kinder in den Sommerferien, wenn die Eltern arbeiten müssen? In Luzern gibt es auch dieses Jahr wieder ein Ferienprogramm für Kinder von 6 bis 12 Jahren. Sie können basteln, schwimmen gehen oder den Zoo besuchen. Ein Tag kostet 25 Franken, das Mittagessen ist dabei."
+          ]
+        },
+        {
+          "id": "text-4",
+          "title": "Text 4",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Jedes Jahr landen viele Lebensmittel im Müll, obwohl man sie noch essen kann. In Salzburg haben deshalb drei Supermärkte einen „Teilen-Kühlschrank“ vor die Tür gestellt. Dort kann jeder Brot, Obst oder Gemüse hineinlegen oder gratis mitnehmen. Fleisch und Fisch sind aber nicht erlaubt."
+          ]
+        },
+        {
+          "id": "text-5",
+          "title": "Text 5",
+          "byline": "[aus einer deutschen Tageszeitung]",
+          "paragraphs": [
+            "Wegen des Stadtfestes ist die Domstraße von Freitag, 14 Uhr, bis Montag, 6 Uhr, für Autos gesperrt. Die Busse der Linien 3 und 5 fahren in dieser Zeit einen anderen Weg. Wer in der Domstraße wohnt, kann sein Auto kostenlos im Parkhaus am Bahnhof parken."
+          ]
+        },
+        {
+          "id": "h-a",
+          "label": "A",
+          "paragraphs": [
+            "Essen teilen statt wegwerfen"
+          ]
+        },
+        {
+          "id": "h-b",
+          "label": "B",
+          "paragraphs": [
+            "Stadtfest fällt dieses Jahr aus"
+          ]
+        },
+        {
+          "id": "h-c",
+          "label": "C",
+          "paragraphs": [
+            "Gelbe Tonne: Flaschen und Dosen zusammen"
+          ]
+        },
+        {
+          "id": "h-d",
+          "label": "D",
+          "paragraphs": [
+            "Neue Buslinie zum Bahnhof"
+          ]
+        },
+        {
+          "id": "h-e",
+          "label": "E",
+          "paragraphs": [
+            "Ferien in der Stadt: Programm für Schulkinder"
+          ]
+        },
+        {
+          "id": "h-f",
+          "label": "F",
+          "paragraphs": [
+            "Müll wird teurer"
+          ]
+        },
+        {
+          "id": "h-g",
+          "label": "G",
+          "paragraphs": [
+            "Stadtfest: Straße für Autos gesperrt"
+          ]
+        },
+        {
+          "id": "h-h",
+          "label": "H",
+          "paragraphs": [
+            "Sommerkurse für Eltern"
+          ]
+        },
+        {
+          "id": "h-i",
+          "label": "I",
+          "paragraphs": [
+            "Kinder sammeln Müll im Park"
+          ]
+        },
+        {
+          "id": "h-k",
+          "label": "K",
+          "paragraphs": [
+            "Musik, Essen und Feuerwerk in der Altstadt"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Text 1",
+          "answer": "K",
+          "evidence": [
+            {
+              "text": "text-1",
+              "quote": "drei Bühnen mit Live-Musik, viele Stände mit Essen"
+            }
+          ],
+          "explanation": "Şehir şenliğinde müzik, yemek standları ve havai fişek var: K. B yanlış: Şenlik iptal edilmiyor, „feiert … wieder“ (yine kutlanıyor)."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Text 2",
+          "answer": "C",
+          "evidence": [
+            {
+              "text": "text-2",
+              "quote": "Plastikflaschen und Dosen kommen dann zusammen in die gelbe Tonne"
+            }
+          ],
+          "explanation": "Yeni kural: plastik şişeler ve kutular birlikte sarı çöp kutusuna. Bu C. F yanlış: Çöp ücretinden söz edilmiyor."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Text 3",
+          "answer": "E",
+          "evidence": [
+            {
+              "text": "text-3",
+              "quote": "ein Ferienprogramm für Kinder von 6 bis 12 Jahren"
+            }
+          ],
+          "explanation": "Yaz tatilinde 6–12 yaş çocuklar için bir program var: E. H yanlış: Kurslar ebeveynler için değil, çocuklar için."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Text 4",
+          "answer": "A",
+          "evidence": [
+            {
+              "text": "text-4",
+              "quote": "Dort kann jeder Brot, Obst oder Gemüse hineinlegen oder gratis mitnehmen"
+            }
+          ],
+          "explanation": "Süpermarketlerin önündeki „paylaşım buzdolabına“ herkes yiyecek koyabiliyor ya da ücretsiz alabiliyor; böylece yiyecekler çöpe gitmiyor: A. I yanlış: Parkta çöp toplayan çocuklar metinde yok."
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Text 5",
+          "answer": "G",
+          "evidence": [
+            {
+              "text": "text-5",
+              "quote": "ist die Domstraße von Freitag, 14 Uhr, bis Montag, 6 Uhr, für Autos gesperrt"
+            }
+          ],
+          "explanation": "Şenlik yüzünden bir cadde arabalara kapalı: G. D yanlış: Yeni bir otobüs hattı yok; mevcut otobüsler sadece başka yoldan gidiyor."
+        }
+      ]
+    }
+  ]
+}

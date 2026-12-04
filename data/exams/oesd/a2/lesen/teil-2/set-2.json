@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-2",
+  "title": "Ein Dorf rettet sein Gasthaus",
+  "minutes": 15,
+  "sharedMinutes": 30,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A oder B oder C) markieren. Für jede Aufgabe (1 – 5) gibt es nur eine richtige Lösung (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Ein Dorf rettet sein Gasthaus",
+          "byline": "[aus einer österreichischen Zeitung]",
+          "paragraphs": [
+            "In Kirchberg, einem kleinen Dorf in der Steiermark, war das Gasthaus „Zur Linde“ über 100 Jahre lang der wichtigste Treffpunkt. Hier haben die Menschen Geburtstage und Hochzeiten gefeiert, Karten gespielt oder nach der Arbeit etwas getrunken. Vor zwei Jahren wollte der alte Wirt in Pension gehen. Einen neuen Wirt hat er nicht gefunden, und das Gasthaus sollte schließen.",
+            "„Ohne Gasthaus ist ein Dorf kein richtiges Dorf mehr“, sagt Bürgermeisterin Andrea Gruber. Deshalb hatten einige Leute eine Idee: Sie haben einen Verein gegründet und Geld gesammelt. 230 Familien haben mitgemacht. Zusammen haben sie das Haus gekauft.",
+            "Danach gab es viel Arbeit. Am Wochenende haben Freiwillige die Küche renoviert, die Wände gestrichen und neue Tische gebaut. Ein Tischler aus dem Dorf hat dafür kein Geld genommen.",
+            "Seit April ist das Gasthaus wieder offen. Gekocht wird von Thomas und Lena Berger, einem jungen Paar aus Graz. Sie bieten vor allem Gerichte aus der Region an. Am Donnerstag gibt es einen Stammtisch für alle, und einmal im Monat spielt eine Band aus dem Dorf.",
+            "„Das Gasthaus gehört jetzt uns allen“, sagt Gruber. „Darum kommen auch mehr Leute als früher.“"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "Im Gasthaus „Zur Linde“",
+          "options": {
+            "a": "haben früher vor allem Touristen gegessen.",
+            "b": "haben die Menschen aus dem Dorf viele Feste gefeiert.",
+            "c": "gab es nie Musik."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Hier haben die Menschen Geburtstage und Hochzeiten gefeiert"
+            }
+          ],
+          "explanation": "Örnek: Köylüler burada doğum günleri ve düğünler kutladı: b. a yanlış: Turistlerden söz edilmiyor; han köyün buluşma yeri."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Das Gasthaus sollte schließen,",
+          "options": {
+            "a": "weil es zu wenig Gäste hatte.",
+            "b": "weil das Haus sehr alt und kaputt war.",
+            "c": "weil der Wirt in Pension gehen wollte und niemanden gefunden hat."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Einen neuen Wirt hat er nicht gefunden"
+            }
+          ],
+          "explanation": "Yaşlı işletmeci emekli olmak istedi ve yerine yeni birini bulamadı: c. a yanlış: Az misafir değil; b yanlış: Evin bozuk olduğu yazmıyor."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Das Haus",
+          "options": {
+            "a": "haben viele Familien aus dem Dorf zusammen gekauft.",
+            "b": "hat die Gemeinde gekauft.",
+            "c": "hat die Bürgermeisterin gekauft."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Zusammen haben sie das Haus gekauft"
+            }
+          ],
+          "explanation": "230 aile bir dernek kurdu, para topladı ve evi birlikte satın aldı: a. c bir tuzak: Belediye başkanı metinde konuşuyor, ama evi o almadı."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "Die Küche",
+          "options": {
+            "a": "hat eine Firma aus Graz renoviert.",
+            "b": "haben Freiwillige am Wochenende renoviert.",
+            "c": "war sehr teuer."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Am Wochenende haben Freiwillige die Küche renoviert"
+            }
+          ],
+          "explanation": "Mutfağı gönüllüler hafta sonları yeniledi: b. a yanlış: Graz'dan gelenler yeni aşçılar, bir firma değil. c yanlış: Marangoz bile para almadı."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "Thomas und Lena Berger",
+          "options": {
+            "a": "kommen aus Kirchberg.",
+            "b": "kochen vor allem Gerichte aus der Region.",
+            "c": "sind nur am Donnerstag im Gasthaus."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Sie bieten vor allem Gerichte aus der Region an"
+            }
+          ],
+          "explanation": "Yeni aşçılar özellikle yöresel yemekler sunuyor: b. a yanlış: Graz'dan gelen genç bir çift. c yanlış: Perşembe günü yalnızca herkesin katıldığı sohbet masası (Stammtisch) var."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Heute",
+          "options": {
+            "a": "kommen mehr Gäste als früher ins Gasthaus.",
+            "b": "trifft man sich nur noch einmal im Monat.",
+            "c": "gehört das Gasthaus Thomas und Lena Berger."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Darum kommen auch mehr Leute als früher"
+            }
+          ],
+          "explanation": "Belediye başkanına göre han artık herkesin ve bu yüzden eskisinden daha çok insan geliyor: a. c yanlış: Han „uns allen“, yani bütün köyün."
+        }
+      ]
+    }
+  ]
+}

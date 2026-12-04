@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-4",
+  "title": "Mit 83 an der Uni",
+  "minutes": 15,
+  "sharedMinutes": 30,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A oder B oder C) markieren. Für jede Aufgabe (1 – 5) gibt es nur eine richtige Lösung (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Mit 83 an der Uni",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Wenn Maria Steiner am Montagmorgen in den Hörsaal kommt, denken manche Studentinnen und Studenten zuerst, sie ist die Professorin. Aber die 83-Jährige sitzt nicht vorne, sondern in der dritten Reihe – mit Heft und Kugelschreiber. Seit einem Jahr studiert sie Geschichte an der Universität Graz.",
+            "Als junges Mädchen wollte Maria Steiner gern studieren. Aber ihre Eltern hatten nicht genug Geld, und sie musste mit 15 Jahren in einem Geschäft arbeiten. Später hat sie geheiratet, drei Kinder bekommen und viele Jahre als Verkäuferin gearbeitet.",
+            "„Mein Enkel hat zu mir gesagt: Oma, du kannst doch jetzt studieren!“, erzählt sie. Zuerst hat sie gelacht. Dann hat sie sich informiert und angemeldet. Für Menschen über 60 gibt es an der Uni ein eigenes Programm.",
+            "Am Anfang war alles neu: der Computer, die E-Mails, die vielen Räume. Aber ihre jungen Kolleginnen und Kollegen haben ihr geholfen. Jetzt lernt sie manchmal mit ihnen in der Bibliothek, und nach den Vorlesungen trinken sie oft zusammen Kaffee.",
+            "Prüfungen muss sie nicht machen, aber sie möchte es trotzdem versuchen. „Ich habe Zeit, und ich bin neugierig“, sagt sie. „Das ist das Wichtigste.“"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "Maria Steiner",
+          "options": {
+            "a": "ist Professorin an der Universität Graz.",
+            "b": "studiert seit einem Jahr Geschichte.",
+            "c": "sitzt im Hörsaal in der ersten Reihe."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Seit einem Jahr studiert sie Geschichte"
+            }
+          ],
+          "explanation": "Örnek: Maria Steiner bir yıldır Graz Üniversitesi'nde tarih okuyor: b. a bir tuzak: Bazı öğrenciler önce onu profesör sanıyor, ama değil. c yanlış: Üçüncü sırada oturuyor."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Als junges Mädchen",
+          "options": {
+            "a": "wollte sie nicht studieren.",
+            "b": "hatte ihre Familie zu wenig Geld für ein Studium.",
+            "c": "hat sie an der Uni gearbeitet."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "ihre Eltern hatten nicht genug Geld"
+            }
+          ],
+          "explanation": "Gençken okumak istiyordu, ama ailesinin yeterli parası yoktu ve 15 yaşında bir dükkânda çalışmak zorunda kaldı: b. a bunun tersi."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Die Idee mit dem Studium",
+          "options": {
+            "a": "hatte ihr Enkel.",
+            "b": "hatte ihre Tochter.",
+            "c": "hatte eine Kollegin aus dem Geschäft."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Mein Enkel hat zu mir gesagt"
+            }
+          ],
+          "explanation": "Üniversite fikri torunundan geldi („Mein Enkel“: torunum): a. Kızı ya da iş arkadaşı metinde bu fikri vermiyor."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "Am Anfang",
+          "options": {
+            "a": "wollte sie mit dem Studium wieder aufhören.",
+            "b": "hatte sie keinen Computer.",
+            "c": "haben ihr junge Studierende geholfen."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Aber ihre jungen Kolleginnen und Kollegen haben ihr geholfen"
+            }
+          ],
+          "explanation": "Başta her şey yeniydi, ama genç arkadaşları ona yardım etti: c. b yanlış: Bilgisayar yeniydi, ama bilgisayarı olmadığı yazmıyor."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "Nach den Vorlesungen",
+          "options": {
+            "a": "fährt sie sofort nach Hause.",
+            "b": "arbeitet sie in der Bibliothek.",
+            "c": "trinkt sie oft mit den anderen Kaffee."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "nach den Vorlesungen trinken sie oft zusammen Kaffee"
+            }
+          ],
+          "explanation": "Derslerden sonra arkadaşlarıyla sık sık kahve içiyor: c. b bir tuzak: Kütüphanede bazen ders çalışıyor, orada çalışmıyor (iş yapmıyor)."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Frau Steiner",
+          "options": {
+            "a": "möchte Prüfungen machen, obwohl sie nicht muss.",
+            "b": "muss viele Prüfungen machen.",
+            "c": "hat keine Zeit für Prüfungen."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Prüfungen muss sie nicht machen, aber sie möchte es trotzdem versuchen"
+            }
+          ],
+          "explanation": "Sınava girmek zorunda değil, ama yine de denemek istiyor („trotzdem“: yine de): a. c yanlış: Kendisi „Ich habe Zeit“ diyor."
+        }
+      ]
+    }
+  ]
+}

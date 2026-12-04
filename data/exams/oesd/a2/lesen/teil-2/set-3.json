@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-3",
+  "title": "Der Hund, der allein Bus fährt",
+  "minutes": 15,
+  "sharedMinutes": 30,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A oder B oder C) markieren. Für jede Aufgabe (1 – 5) gibt es nur eine richtige Lösung (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Der Hund, der allein Bus fährt",
+          "byline": "[aus einer deutschen Zeitung]",
+          "paragraphs": [
+            "Jeden Morgen um halb acht steht an der Haltestelle „Blücherplatz“ in Kiel ein großer schwarzer Hund. Er heißt Bruno und wartet auf den Bus der Linie 11. Wenn der Bus kommt, steigt er ein, legt sich unter einen Sitz und fährt vier Stationen bis zum Stadtpark.",
+            "Bruno gehört der Familie Petersen. Früher ist er immer mit Herrn Petersen in den Park gefahren. Aber im letzten Frühling hat Herr Petersen eine neue Arbeit bekommen und hat am Morgen keine Zeit mehr. Eines Tages war die Tür offen, und Bruno ist allein zur Haltestelle gelaufen.",
+            "Die Busfahrer kennen Bruno inzwischen gut. „Er ist der ruhigste Fahrgast im ganzen Bus“, sagt Fahrerin Silke Brandt und lacht. Eine Fahrkarte hat er nicht – aber das stört niemanden. Viele Fahrgäste machen Fotos von ihm, und einige bringen ihm sogar kleine Geschenke mit.",
+            "Im Park spielt Bruno zwei Stunden mit anderen Hunden. Dann fährt er mit dem Bus wieder nach Hause. Frau Petersen hatte am Anfang große Angst. Jetzt trägt Bruno ein Halsband mit einem kleinen GPS-Gerät, und sie kann auf dem Handy sehen, wo er gerade ist."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "Bruno",
+          "options": {
+            "a": "fährt jeden Abend mit dem Bus.",
+            "b": "wartet an der Haltestelle auf Herrn Petersen.",
+            "c": "fährt jeden Morgen mit dem Bus zum Stadtpark."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "fährt vier Stationen bis zum Stadtpark"
+            }
+          ],
+          "explanation": "Örnek: Bruno her sabah yedi buçukta otobüse biniyor ve dört durak gidip şehir parkına varıyor: c. a yanlış: Akşam değil, sabah. b yanlış: Otobüsü bekliyor, Bay Petersen'i değil."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Bruno fährt allein,",
+          "options": {
+            "a": "weil Herr Petersen am Morgen keine Zeit mehr hat.",
+            "b": "weil die Familie in eine andere Stadt gezogen ist.",
+            "c": "weil Herr Petersen krank ist."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "hat am Morgen keine Zeit mehr"
+            }
+          ],
+          "explanation": "Bay Petersen yeni bir işe başladı ve sabahları artık zamanı yok: a. Taşınma ya da hastalık metinde yok."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Die Busfahrerin sagt,",
+          "options": {
+            "a": "dass Bruno oft laut ist.",
+            "b": "dass Bruno eine Fahrkarte braucht.",
+            "c": "dass Bruno sehr ruhig ist."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Er ist der ruhigste Fahrgast im ganzen Bus"
+            }
+          ],
+          "explanation": "Şoför Bruno'nun otobüsteki en sakin yolcu olduğunu söylüyor („der ruhigste“: en sakin): c. b yanlış: Bileti yok, ama bu kimseyi rahatsız etmiyor."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "Einige Fahrgäste",
+          "options": {
+            "a": "haben Angst vor Bruno.",
+            "b": "bringen Bruno Geschenke mit.",
+            "c": "fahren mit Bruno in den Park."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "einige bringen ihm sogar kleine Geschenke mit"
+            }
+          ],
+          "explanation": "Bazı yolcular Bruno'ya küçük hediyeler getiriyor: b. a yanlış: Korkan kişi başta Bayan Petersen'di, yolcular değil."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "Im Park",
+          "options": {
+            "a": "spielt Bruno mit anderen Hunden.",
+            "b": "wartet Frau Petersen auf Bruno.",
+            "c": "bleibt Bruno den ganzen Tag."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Im Park spielt Bruno zwei Stunden mit anderen Hunden"
+            }
+          ],
+          "explanation": "Parkta Bruno iki saat diğer köpeklerle oynuyor: a. c yanlış: Bütün gün değil, iki saat kalıyor, sonra otobüsle eve dönüyor."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Frau Petersen",
+          "options": {
+            "a": "hat immer noch große Angst.",
+            "b": "fährt jetzt jeden Morgen mit.",
+            "c": "kann auf dem Handy sehen, wo Bruno ist."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "sie kann auf dem Handy sehen, wo er gerade ist"
+            }
+          ],
+          "explanation": "Bruno'nun tasmasında GPS var; Bayan Petersen onun nerede olduğunu cep telefonunda görebiliyor: c. a yanlış: Korku „am Anfang“, yani başlangıçtaydı."
+        }
+      ]
+    }
+  ]
+}

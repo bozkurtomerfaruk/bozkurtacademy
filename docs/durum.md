@@ -2,12 +2,12 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
-## 2026-12-04 · ÖSD A2 Lesen: pilot (dal `claude/oesd-a2-lesen`, PR açık, birleştirilmedi)
+## 2026-12-04 · ÖSD A2 Lesen: 10 set (dal `claude/oesd-a2-lesen`, #175)
 
-**Format (onaylı):** Lesen 30 dk, Aufgabe 1 başlık eşleştirme (A–K, 5 kısa gazete metni), Aufgabe 2 gazete makalesi A/B/C (örnek + 5); 25 puan, geçme 5. Plan: her Aufgabe'de 5 set; set 5 Avusturya'da (Salzburger Land). Aynı başlığın tekrar seçilmesi için not yok.
-- **Pilotlar:** A1 „Eis, Bahn und Küche“ (buz pateni pisti, tren yerine otobüs, yemek kursu, yetişkinler için paten kursu, bilet gişesi kapanıyor; doğru: C F B K E); A2 „Der Briefträger, der Gedichte schreibt“ (Zillertal, 208 kelime; doğru: örnek a, 1b 2c 3a 4c 5b).
-- **Sözlükte olmayan isimler (pilot):** Berufstätige, Briefträger, Eislaufen, Eislaufkurs, Eislaufplatz, Fahrkartenschalter, Fahrplan, Gedicht, Gemeinde, Gemeindeamt, Kochkurs, Schlittschuh, Stadtpark, Volkshaus, Volksschule, Zugverbindung (sınav setleri kelime listesi göstermez; sözlüğe eklenmedi).
-- **Kod:** `js/exam-task.js` Lesen'de `sharedMinutes` notu; `check-exams` ÖSD A2 Lesen kuralları; A2 kartı açıldı. Test `tests/exams/oesd-a2.mjs`. Sürümler: exam-task.js v15, examsData.js v36.
+**Format (onaylı):** Lesen 30 dk, Aufgabe 1 başlık eşleştirme (A–K, 5 kısa gazete metni), Aufgabe 2 gazete makalesi A/B/C (örnek + 5); 25 puan, geçme 5. Aynı başlığın tekrar seçilmesi için not yok (öğretmen kararı). Pilotlar onaylı; „auswendig lernen“ ve „erschienen“ kalıyor; yeni isimler sözlüğe eklenmiyor (öğretmen kararı).
+- **Aufgabe 1:** Eis, Bahn und Küche (C F B K E); Berge, Tanz und Nachbarn (D B G I F); Feste, Müll und Ferien (K C E A G); Musik, Hunde und Sport (G B E H D); Markt, Sprachen und Schnee (E I A C G). Metinler 39–51 kelime, AT/DE/CH kaynak satırlı; her sette üç konu grubu (2/2/1) ve konuya yakın çeldiriciler.
+- **Aufgabe 2:** Der Briefträger, der Gedichte schreibt (Zillertal); Ein Dorf rettet sein Gasthaus (Steiermark); Der Hund, der allein Bus fährt (Kiel); Mit 83 an der Uni (Graz); Die Bergbäuerin und ihr Käse (Salzburger Lungau, öğretmen isteği: Avusturya). 181–202 kelime; doğru harfler setten sete karışık (abcacb, bcabba, cacbac, bbacca, acbabc; örnek dahil).
+- **Kod:** `js/exam-task.js` Lesen'de `sharedMinutes` notu; `check-exams` ÖSD A2 Lesen kuralları; A2 kartı açıldı. Test `tests/exams/oesd-a2.mjs`; `oesd.mjs` ziyaretçi kontrolü #174'teki kapı kuralına göre. Sürümler: exam-task.js v15, examsData.js v36.
 
 ## 2026-12-03 · ÖSD C1 Schreiben: 11 set (dal `claude/oesd-c1-schreiben`, birleştirildi (#171))
 

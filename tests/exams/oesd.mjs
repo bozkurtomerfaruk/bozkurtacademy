@@ -1,4 +1,4 @@
-// ÖSD card: B1 leads to the Goethe B1 sets (same joint exam), the other levels are "Yakında".
+// ÖSD card: B1 leads to the Goethe B1 sets (same joint exam), A1 is "Yakında".
 // Old or typed ÖSD B1 addresses open the matching Goethe B1 address. Mobile overflow and dark mode.
 // Run like the other exam tests (static server on port 8765): node tests/exams/oesd.mjs
 import { createRequire } from 'module';
@@ -19,15 +19,15 @@ page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
 await page.goto(B + '#exams'); await page.waitForTimeout(900);
 const card = page.locator('a.exam-card[href="#exams/oesd"]');
 ok(await card.count() === 1, 'ÖSD card is a link');
-ok((await card.locator('.exam-chip').allTextContents()).join(',') === 'B1,B2,C1', 'ÖSD card shows only the open levels (B1, B2, C1)');
+ok((await card.locator('.exam-chip').allTextContents()).join(',') === 'A2,B1,B2,C1', 'ÖSD card shows only the open levels (A2, B1, B2, C1)');
 ok(await page.locator('.exam-card.is-soon').count() === 0, 'no exam card is "Yakında" any more');
 
-// Step 2: five level cards, four of them "Yakında", B1 links to Goethe B1.
+// Step 2: five level cards, A1 "Yakında", B1 links to Goethe B1.
 await card.click(); await page.waitForTimeout(700);
 ok(hash(page) === 'exams/oesd', 'level step of ÖSD');
 ok(await page.locator('.exam-level-card').count() === 5, 'five ÖSD levels');
 const soon = page.locator('.exam-level-card.is-soon');
-ok(await soon.count() === 2, 'A1 and A2 are "Yakında"');
+ok(await soon.count() === 1, 'A1 is "Yakında"');
 ok(await soon.locator('a').count() === 0 && (await soon.first().getAttribute('aria-disabled')) === 'true', 'soon cards are not links');
 ok((await soon.first().textContent()).includes('Yakında'), 'soon card shows "Yakında"');
 const b1 = page.locator('a.exam-level-card[href="#exams/goethe/b1"]');
@@ -43,7 +43,7 @@ for (const [from, to] of [
   ['oesd/b1', 'exams/goethe/b1'],
   ['oesd/b1/lesen', 'exams/goethe/b1/lesen'],
   ['oesd/b1/lesen/1/set-2', 'exams/goethe/b1/lesen/1/set-2'],
-  ['oesd/a2', 'exams/oesd'],
+  ['oesd/a1', 'exams/oesd'],
   ['oesd/a1/lesen', 'exams/oesd']
 ]) {
   await page.goto(B + '#exams/' + from); await page.waitForTimeout(900);
@@ -73,17 +73,17 @@ for (const scheme of ['light', 'dark']) {
   await mctx.close();
 }
 
-// The student gate stays closed for visitors (the other checks run with the gate open, see lib.mjs):
-// a redirected ÖSD B1 set address leads to the page for visitors, the level step stays open.
+// The student gate stays closed for visitors (the other checks run with the gate open, see lib.mjs): since the gate covers
+// every address under #exams, the ÖSD level step and a ÖSD B1 set address both lead to the page for visitors and keep the
+// typed address in "devam" (after signing in, the app redirects ÖSD B1 to Goethe B1 as above).
 const raw = await require(process.env.PW || 'playwright').chromium.launch();
 const vctx = await raw.newContext();
 const v = await vctx.newPage();
-await v.goto(B + '#exams/oesd'); await v.waitForTimeout(900);
-ok(await v.locator('.exam-level-card').count() === 5, 'visitor: ÖSD levels are visible');
-await v.goto(B + '#exams/oesd/b1/lesen/1/set-1'); await v.waitForTimeout(1200);
-const at = new URL(v.url());
-// After signing in the student comes back to the Goethe B1 set (the address is already redirected).
-ok(at.pathname === '/almanca-alistirmalari/' && at.searchParams.get('devam') === '#exams/goethe/b1/lesen/1/set-1',`visitor: ÖSD B1 set → page for visitors (${at.pathname}${at.search})`);
+for (const address of ['#exams/oesd', '#exams/oesd/b1/lesen/1/set-1']) {
+  await v.goto(B + address); await v.waitForTimeout(1200);
+  const at = new URL(v.url());
+  ok(at.pathname === '/almanca-alistirmalari/' && at.searchParams.get('devam') === address, `visitor: ${address} → page for visitors (${at.pathname}${at.search})`);
+}
 await raw.close();
 
 console.log('screenshots', shotDir);

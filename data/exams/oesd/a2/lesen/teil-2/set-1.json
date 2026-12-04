@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-1",
+  "title": "Der Briefträger, der Gedichte schreibt",
+  "minutes": 15,
+  "sharedMinutes": 30,
+  "instructions": "Lesen Sie zuerst den folgenden Text und lösen Sie dann die 5 Aufgaben, indem Sie die richtige Antwort (A oder B oder C) markieren. Für jede Aufgabe (1 – 5) gibt es nur eine richtige Lösung (siehe Beispiel).",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "artikel",
+          "title": "Der Briefträger, der Gedichte schreibt",
+          "byline": "[aus einer österreichischen Zeitung]",
+          "paragraphs": [
+            "Jeden Morgen um sieben Uhr fährt Markus Hofer mit seinem gelben Auto los. Seit 22 Jahren bringt der 48-Jährige Briefe und Pakete in drei kleine Dörfer im Tiroler Zillertal. Unterwegs hält er oft für ein kurzes Gespräch an. Viele Menschen dort kennen ihn gut – und seit einigen Jahren auch seine Gedichte.",
+            "Angefangen hat alles im Winter vor sechs Jahren. Eine ältere Frau im Dorf war krank und konnte nicht mehr aus dem Haus gehen. „Sie hat oft am Fenster auf mich gewartet, aber meistens hatte ich nur Rechnungen für sie“, erzählt Hofer. Deshalb hat er ihr ein kleines Gedicht geschrieben und es zu ihrer Post gelegt. Die Frau hat sich sehr gefreut.",
+            "Bald haben auch andere Leute im Dorf nach Gedichten gefragt. Heute schreibt Hofer jede Woche ein neues Gedicht über das Wetter, die Berge oder die Menschen im Tal. Am Montag hängt er es im Gemeindeamt auf. Die Kinder in der Volksschule lernen manche Gedichte sogar auswendig.",
+            "Im letzten Herbst ist ein kleines Buch mit 50 Gedichten erschienen. Das Geld aus dem Verkauf bekommt die Feuerwehr im Dorf. Hofer möchte aber weiter Briefträger bleiben: „Beim Autofahren habe ich die besten Ideen.“ Ein zweites Buch mit Gedichten für Kinder ist schon geplant."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 0,
+          "example": true,
+          "type": "abc",
+          "prompt": "Markus Hofer",
+          "options": {
+            "a": "arbeitet seit 22 Jahren als Briefträger.",
+            "b": "wohnt seit 22 Jahren im Zillertal.",
+            "c": "fährt jeden Morgen mit dem Fahrrad zur Arbeit."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Seit 22 Jahren bringt der 48-Jährige Briefe und Pakete"
+            }
+          ],
+          "explanation": "Örnek: Metinde „Seit 22 Jahren bringt … Briefe und Pakete“ yazıyor: 22 yıldır mektup ve paket getiriyor, yani postacı (a). b yanlış: 22 yıl orada yaşadığı değil, çalıştığı süre. c yanlış: Sarı bir arabayla gidiyor."
+        },
+        {
+          "number": 1,
+          "type": "abc",
+          "prompt": "Das erste Gedicht hat Herr Hofer geschrieben,",
+          "options": {
+            "a": "weil er im Winter wenig Arbeit hatte.",
+            "b": "weil eine kranke Frau meistens nur Rechnungen bekommen hat.",
+            "c": "weil eine Frau ihn um ein Gedicht gebeten hat."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "aber meistens hatte ich nur Rechnungen für sie"
+            }
+          ],
+          "explanation": "Hasta kadın pencerede postacıyı bekliyordu, ama ona hep sadece fatura (Rechnungen) geliyordu. „Deshalb“ (bu yüzden) ona bir şiir yazdı: b. c yanlış: Kadın şiir istemedi; başka insanlar ancak sonra şiir istedi („Bald haben auch andere Leute … gefragt“)."
+        },
+        {
+          "number": 2,
+          "type": "abc",
+          "prompt": "Heute",
+          "options": {
+            "a": "schreibt Herr Hofer jeden Tag ein Gedicht.",
+            "b": "schickt Herr Hofer seine Gedichte mit der Post.",
+            "c": "kann man jede Woche ein neues Gedicht im Gemeindeamt lesen."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Am Montag hängt er es im Gemeindeamt auf"
+            }
+          ],
+          "explanation": "Her hafta yeni bir şiir yazıyor ve pazartesi günü belediyeye (Gemeindeamt) asıyor: c. a yanlış: Her gün değil, her hafta („jede Woche“)."
+        },
+        {
+          "number": 3,
+          "type": "abc",
+          "prompt": "In der Volksschule",
+          "options": {
+            "a": "lernen Kinder manche Gedichte auswendig.",
+            "b": "schreiben die Kinder Gedichte für Herrn Hofer.",
+            "c": "liest Herr Hofer jeden Montag Gedichte vor."
+          },
+          "answer": "a",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Die Kinder in der Volksschule lernen manche Gedichte sogar auswendig"
+            }
+          ],
+          "explanation": "İlkokuldaki (Volksschule) çocuklar bazı şiirleri ezberliyor („auswendig lernen“: ezberlemek): a. c yanlış: Pazartesi şiir okumuyor, şiiri belediyeye asıyor."
+        },
+        {
+          "number": 4,
+          "type": "abc",
+          "prompt": "Mit dem Geld aus dem Buch",
+          "options": {
+            "a": "kauft Herr Hofer ein neues Auto.",
+            "b": "bezahlt die Gemeinde die Volksschule.",
+            "c": "bekommt die Feuerwehr Hilfe."
+          },
+          "answer": "c",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Das Geld aus dem Verkauf bekommt die Feuerwehr im Dorf"
+            }
+          ],
+          "explanation": "Kitabın satışından gelen parayı köydeki itfaiye (Feuerwehr) alıyor: c. a ve b metinde yok."
+        },
+        {
+          "number": 5,
+          "type": "abc",
+          "prompt": "Herr Hofer",
+          "options": {
+            "a": "möchte bald nur noch Gedichte schreiben.",
+            "b": "möchte weiter als Briefträger arbeiten.",
+            "c": "hat am Schreibtisch die besten Ideen."
+          },
+          "answer": "b",
+          "evidence": [
+            {
+              "text": "artikel",
+              "quote": "Hofer möchte aber weiter Briefträger bleiben"
+            }
+          ],
+          "explanation": "„Hofer möchte aber weiter Briefträger bleiben“: Postacılığa devam etmek istiyor (b). a bunun tersi. c yanlış: En iyi fikirler araba sürerken geliyor („Beim Autofahren“)."
+        }
+      ]
+    }
+  ]
+}

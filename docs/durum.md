@@ -2,7 +2,14 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
-## 2026-12-03 · ÖSD C1 Schreiben: 11 set (dal `claude/oesd-c1-schreiben`, PR açık, birleştirilmedi)
+## 2026-12-04 · ÖSD A2 Lesen: pilot (dal `claude/oesd-a2-lesen`, PR açık, birleştirilmedi)
+
+**Format (onaylı):** Lesen 30 dk, Aufgabe 1 başlık eşleştirme (A–K, 5 kısa gazete metni), Aufgabe 2 gazete makalesi A/B/C (örnek + 5); 25 puan, geçme 5. Plan: her Aufgabe'de 5 set; set 5 Avusturya'da (Salzburger Land). Aynı başlığın tekrar seçilmesi için not yok.
+- **Pilotlar:** A1 „Eis, Bahn und Küche“ (buz pateni pisti, tren yerine otobüs, yemek kursu, yetişkinler için paten kursu, bilet gişesi kapanıyor; doğru: C F B K E); A2 „Der Briefträger, der Gedichte schreibt“ (Zillertal, 208 kelime; doğru: örnek a, 1b 2c 3a 4c 5b).
+- **Sözlükte olmayan isimler (pilot):** Berufstätige, Briefträger, Eislaufen, Eislaufkurs, Eislaufplatz, Fahrkartenschalter, Fahrplan, Gedicht, Gemeinde, Gemeindeamt, Kochkurs, Schlittschuh, Stadtpark, Volkshaus, Volksschule, Zugverbindung (sınav setleri kelime listesi göstermez; sözlüğe eklenmedi).
+- **Kod:** `js/exam-task.js` Lesen'de `sharedMinutes` notu; `check-exams` ÖSD A2 Lesen kuralları; A2 kartı açıldı. Test `tests/exams/oesd-a2.mjs`. Sürümler: exam-task.js v15, examsData.js v36.
+
+## 2026-12-03 · ÖSD C1 Schreiben: 11 set (dal `claude/oesd-c1-schreiben`, birleştirildi (#171))
 
 **Durum:** Pilotlar onaylı. Aufgabe 1: 5 set, Aufgabe 2: 6 set (Thema A 2, B 2, C 2). Yapay zekâ denemesi yapıldı (2026-12-04, öğretmen onayıyla): 9/12 hata bulundu, 0 beklenmeyen madde; eşik (%75, en çok 1 yanlış alarm) karşılandı.
 - **Aufgabe 1 set 2–5:** Der Platz in der Kinderkrippe (süre ve hatırlatma), Mein Vortrag auf der Tagung (geç gönderilen özet), Die Gruppenreise nach Salzburg (kapora, iptal), Mein Platz im Abendkurs (kaçırılan seviye testi). Örnek cevaplar 155–165 kelime; talepler setten sete farklı.

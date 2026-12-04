@@ -262,12 +262,14 @@
   }
 
   // Short notes for the learner under the instructions (interface language): the ÖSD spelling rule for typed gaps,
-  // and "reuseLabels" when one heading may fit more than one text (ÖSD B2 Aufgabe 2).
+  // "reuseLabels" when one heading may fit more than one text (ÖSD B2 Aufgabe 2) and the shared official time.
   function notesHtml(set) {
     const notes = [];
     if (questionsOf(set).some(({ question }) => isFill(question))) notes.push(t('taskFillHint'), t('taskFillTolerance'));
     if (set.groups.some(group => group.layout === 'margin' && group.questions.some(isFill))) notes.push(t('taskFillPunctuation'));
     if (set.reuseLabels) notes.push(t('taskReuseLabels'));
+    // sharedMinutes (ÖSD A2 Lesen): the official 30 minutes cover both Aufgaben; the set shows its own estimate.
+    if (set.sharedMinutes) notes.push(fill('wtSharedAufgaben', { n: set.sharedMinutes }));
     return notes.length ? `<ul class="task-notes">${notes.map(note => `<li>${esc(note)}</li>`).join('')}</ul>` : '';
   }
 

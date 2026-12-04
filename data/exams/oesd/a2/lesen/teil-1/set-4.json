@@ -1,0 +1,197 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-4",
+  "title": "Musik, Hunde und Sport",
+  "minutes": 15,
+  "sharedMinutes": 30,
+  "instructions": "Lesen Sie die 10 Überschriften und die 5 Texte. Suchen Sie dann zu jedem Text (1 – 5) die passende Überschrift (A – K). Pro Text gibt es nur eine richtige Lösung.",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "text-1",
+          "title": "Text 1",
+          "byline": "[aus einer österreichischen Zeitung]",
+          "paragraphs": [
+            "Jeden Donnerstag im Juli und August spielen junge Bands im Stadtpark von Klagenfurt. Die Konzerte beginnen um 19 Uhr und kosten nichts. Man kann eine Decke mitbringen und auf der Wiese sitzen. Bei Regen finden die Konzerte im Saal der Musikschule statt."
+          ]
+        },
+        {
+          "id": "text-2",
+          "title": "Text 2",
+          "byline": "[aus einer deutschen Zeitung]",
+          "paragraphs": [
+            "Hundebesitzer in Münster müssen ab März vorsichtig sein: In allen Parks der Stadt müssen Hunde dann an der Leine gehen. Nur auf drei großen Hundewiesen dürfen sie frei laufen. Wer sich nicht an die Regel hält, muss bis zu 100 Euro bezahlen. Die Stadt will so Kinder und Radfahrer schützen."
+          ]
+        },
+        {
+          "id": "text-3",
+          "title": "Text 3",
+          "byline": "[aus einer Schweizer Zeitung]",
+          "paragraphs": [
+            "Ein neues Fitnessstudio in Basel ist Tag und Nacht geöffnet. Mitglieder können also auch nachts um drei Uhr trainieren. Am Tag helfen Trainerinnen und Trainer bei den Übungen, in der Nacht kommt man mit einer Karte hinein. Ein Monat kostet 49 Franken."
+          ]
+        },
+        {
+          "id": "text-4",
+          "title": "Text 4",
+          "byline": "[aus einer deutschen Tageszeitung]",
+          "paragraphs": [
+            "Viele ältere Menschen möchten einen Hund, können aber nicht mehr jeden Tag lange spazieren gehen. In Bremen gibt es deshalb ein neues Projekt: Studentinnen und Studenten gehen mit den Hunden spazieren und bekommen dafür ein wenig Geld. So haben alle etwas davon – auch die Hunde."
+          ]
+        },
+        {
+          "id": "text-5",
+          "title": "Text 5",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Die Musikschule in Wels sucht neue Mitglieder für ihr Jugendorchester. Wer zwischen 10 und 18 Jahre alt ist und schon ein Instrument spielt, kann sich bis Ende September melden. Das Orchester probt jeden Freitag und gibt im Dezember ein großes Konzert."
+          ]
+        },
+        {
+          "id": "h-a",
+          "label": "A",
+          "paragraphs": [
+            "Konzert wegen Regen abgesagt"
+          ]
+        },
+        {
+          "id": "h-b",
+          "label": "B",
+          "paragraphs": [
+            "Hunde im Park nur noch an der Leine"
+          ]
+        },
+        {
+          "id": "h-c",
+          "label": "C",
+          "paragraphs": [
+            "Neue Hundeschule in der Stadt"
+          ]
+        },
+        {
+          "id": "h-d",
+          "label": "D",
+          "paragraphs": [
+            "Jugendorchester sucht junge Musiker"
+          ]
+        },
+        {
+          "id": "h-e",
+          "label": "E",
+          "paragraphs": [
+            "Trainieren, wann man will"
+          ]
+        },
+        {
+          "id": "h-f",
+          "label": "F",
+          "paragraphs": [
+            "Sport im Park: Kurse für Senioren"
+          ]
+        },
+        {
+          "id": "h-g",
+          "label": "G",
+          "paragraphs": [
+            "Kostenlose Konzerte im Park"
+          ]
+        },
+        {
+          "id": "h-h",
+          "label": "H",
+          "paragraphs": [
+            "Studenten helfen älteren Menschen mit ihren Hunden"
+          ]
+        },
+        {
+          "id": "h-i",
+          "label": "I",
+          "paragraphs": [
+            "Fitnessstudio schließt im Sommer"
+          ]
+        },
+        {
+          "id": "h-k",
+          "label": "K",
+          "paragraphs": [
+            "Musikunterricht wird billiger"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Text 1",
+          "answer": "G",
+          "evidence": [
+            {
+              "text": "text-1",
+              "quote": "Die Konzerte beginnen um 19 Uhr und kosten nichts"
+            }
+          ],
+          "explanation": "Yazın parkta ücretsiz konserler var („kosten nichts“): G. A bir tuzak: Metinde yağmur geçiyor, ama konser iptal edilmiyor, sadece müzik okulunun salonuna taşınıyor."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Text 2",
+          "answer": "B",
+          "evidence": [
+            {
+              "text": "text-2",
+              "quote": "In allen Parks der Stadt müssen Hunde dann an der Leine gehen"
+            }
+          ],
+          "explanation": "Mart'tan itibaren parklarda köpekler tasmalı gezmek zorunda: B. C yanlış: Köpek okulu metinde yok."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Text 3",
+          "answer": "E",
+          "evidence": [
+            {
+              "text": "text-3",
+              "quote": "Ein neues Fitnessstudio in Basel ist Tag und Nacht geöffnet"
+            }
+          ],
+          "explanation": "Spor salonu gece gündüz açık; gece üçte bile antrenman yapılabiliyor, yani insan istediği zaman çalışabiliyor: E. I bunun tersi."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Text 4",
+          "answer": "H",
+          "evidence": [
+            {
+              "text": "text-4",
+              "quote": "Studentinnen und Studenten gehen mit den Hunden spazieren"
+            }
+          ],
+          "explanation": "Öğrenciler yaşlı insanların köpeklerini gezdiriyor: H. F yanlış: Yaşlılar için spor kursu yok."
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Text 5",
+          "answer": "D",
+          "evidence": [
+            {
+              "text": "text-5",
+              "quote": "sucht neue Mitglieder für ihr Jugendorchester"
+            }
+          ],
+          "explanation": "Müzik okulu gençlik orkestrası için 10–18 yaş arası yeni üyeler arıyor: D. K yanlış: Ders ücretlerinden söz edilmiyor."
+        }
+      ]
+    }
+  ]
+}

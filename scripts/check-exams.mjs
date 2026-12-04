@@ -518,6 +518,21 @@ for (const exam of data.exams) for (const level of exam.levels || []) for (const
       if (!set.instructions) fail('"instructions" missing');
       if (set.reuseLabels !== undefined && set.reuseLabels !== true) fail('"reuseLabels" must be true or left out');
       if (!Array.isArray(set.groups) || !set.groups.length) { fail('"groups" missing'); continue; }
+      // ÖSD Zertifikat A2 Lesen (Modellsatz ZA2): 30 minutes for both Aufgaben (sharedMinutes 30). Aufgabe 1: 10 headings A–K,
+      // 5 short newspaper texts with a source line, no example, no reuse note; Aufgabe 2: one article, example + 5 A/B/C.
+      if (set.exam === 'oesd' && set.level === 'a2' && section.id === 'lesen') {
+        const group = set.groups[0] || {}, qs = group.questions || [];
+        if (set.groups.length !== 1 || set.sharedMinutes !== 30 || set.reuseLabels) fail('ÖSD A2 Lesen: one group, "sharedMinutes": 30, no "reuseLabels"');
+        if (set.teil === 1) {
+          const heads = (group.texts || []).filter(t => t.label).map(t => t.label).join('');
+          const texts = (group.texts || []).filter(t => !t.label);
+          if (heads !== 'ABCDEFGHIK' || texts.length !== 5 || qs.length !== 5 || !qs.every(q => q.type === 'zuordnung' && !q.example)) fail('ÖSD A2 Aufgabe 1: headings A–K (no J), 5 texts, 5 matching questions without example');
+          if (!texts.every(t => /^\[aus einer .+\]$/.test(t.byline || ''))) fail('ÖSD A2 Aufgabe 1: every text needs a source line "[aus einer … Zeitung]"');
+          if (new Set(qs.map(q => q.answer)).size !== 5) fail('ÖSD A2 Aufgabe 1: five different headings are correct');
+        } else if (set.teil === 2) {
+          if ((group.texts || []).length !== 1 || qs.length !== 6 || !qs[0]?.example || !qs.every(q => q.type === 'abc' && Object.keys(q.options || {}).join('') === 'abc')) fail('ÖSD A2 Aufgabe 2: one article, example + 5 A/B/C questions');
+        }
+      }
 
       const numbers = [];
       const answers = {};

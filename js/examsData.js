@@ -1284,7 +1284,48 @@ window.BA_EXAMS = {
       },
       levels: [
         { id: 'a1', officialName: 'ÖSD Zertifikat A1', comingSoon: true, sections: [] },
-        { id: 'a2', officialName: 'ÖSD Zertifikat A2', comingSoon: true, sections: [] },
+        {
+          // ÖSD Zertifikat A2 (Modellsatz ZA2, Durchführungsbestimmungen 10/2023): Lesen 30 min for both Aufgaben, 10 items
+          // (Aufgabe 1: 3 points each = 15, Aufgabe 2: 2 points each = 10; 25 points, pass 5); Hören 3, Schreiben 1, Sprechen 2.
+          id: 'a2',
+          officialName: 'ÖSD Zertifikat A2',
+          sections: [
+            { id: 'hoeren', teile: [
+              { title: null, exercises: [] }, // Aufgabe 1
+              { title: null, exercises: [] }, // Aufgabe 2
+              { title: null, exercises: [] }, // Aufgabe 3
+            ] },
+            { id: 'lesen', teile: [
+              {
+                title: { tr: 'Kısa gazete metinleri · başlık eşleştirme', de: 'Kurze Zeitungstexte · Überschriften zuordnen', en: 'Short newspaper texts · matching headings' },
+                exercises: [
+                  { set: 'set-1', title: 'Eis, Bahn und Küche' },
+                  { set: 'set-2', title: 'Berge, Tanz und Nachbarn' },
+                  { set: 'set-3', title: 'Feste, Müll und Ferien' },
+                  { set: 'set-4', title: 'Musik, Hunde und Sport' },
+                  { set: 'set-5', title: 'Markt, Sprachen und Schnee' }
+                ]
+              }, // Aufgabe 1
+              {
+                title: { tr: 'Gazete makalesi · A/B/C', de: 'Zeitungsartikel · A/B/C', en: 'Newspaper article · A/B/C' },
+                exercises: [
+                  { set: 'set-1', title: 'Der Briefträger, der Gedichte schreibt' },
+                  { set: 'set-2', title: 'Ein Dorf rettet sein Gasthaus' },
+                  { set: 'set-3', title: 'Der Hund, der allein Bus fährt' },
+                  { set: 'set-4', title: 'Mit 83 an der Uni' },
+                  { set: 'set-5', title: 'Die Bergbäuerin und ihr Käse' }
+                ]
+              }, // Aufgabe 2
+            ] },
+            { id: 'schreiben', teile: [
+              { title: null, exercises: [] }, // Schreibaufgabe
+            ] },
+            { id: 'sprechen', teile: [
+              { title: null, exercises: [] }, // Aufgabe 1
+              { title: null, exercises: [] }, // Aufgabe 2
+            ] },
+          ]
+        },
         {
           id: 'b1',
           officialName: 'ÖSD Zertifikat B1',

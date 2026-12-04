@@ -1,0 +1,197 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-1",
+  "title": "Eis, Bahn und Küche",
+  "minutes": 15,
+  "sharedMinutes": 30,
+  "instructions": "Lesen Sie die 10 Überschriften und die 5 Texte. Suchen Sie dann zu jedem Text (1 – 5) die passende Überschrift (A – K). Pro Text gibt es nur eine richtige Lösung.",
+  "groups": [
+    {
+      "layout": "gaps",
+      "none": false,
+      "texts": [
+        {
+          "id": "text-1",
+          "title": "Text 1",
+          "byline": "[aus einer österreichischen Zeitung]",
+          "paragraphs": [
+            "Ab Samstag ist der Eislaufplatz im Stadtpark wieder offen. Man kann jeden Tag von 10 bis 21 Uhr eislaufen. Wer keine Schlittschuhe hat, kann an der Kasse welche ausleihen. Kinder unter sechs Jahren zahlen nichts. Am Wochenende gibt es außerdem Musik und warmen Tee."
+          ]
+        },
+        {
+          "id": "text-2",
+          "title": "Text 2",
+          "byline": "[aus einer deutschen Tageszeitung]",
+          "paragraphs": [
+            "Zwischen Freiburg und Offenburg fahren vom 3. bis 16. März keine Züge, denn die Bahn baut neue Gleise. In dieser Zeit fahren Busse vom Bahnhof ab. Die Fahrt dauert dann etwa 30 Minuten länger. Die neuen Fahrpläne finden Sie im Internet und an allen Bahnhöfen."
+          ]
+        },
+        {
+          "id": "text-3",
+          "title": "Text 3",
+          "byline": "[aus einer österreichischen Tageszeitung]",
+          "paragraphs": [
+            "Gesund essen, aber wenig Zeit? Im Volkshaus beginnt im Februar ein Kochkurs für Berufstätige. An vier Abenden lernen die Teilnehmenden einfache Gerichte mit Gemüse, die in 20 Minuten fertig sind. Der Kurs kostet 60 Euro. Anmeldung bis 25. Jänner unter Telefon 0732 44 18 20."
+          ]
+        },
+        {
+          "id": "text-4",
+          "title": "Text 4",
+          "byline": "[aus einer Schweizer Zeitung]",
+          "paragraphs": [
+            "Eislaufen lernen – das ist nur etwas für Kinder? Nicht in Bern: Hier gibt es jetzt einen Kurs für Erwachsene, die noch nie auf dem Eis waren. Die Gruppen sind klein, und die Trainerinnen haben viel Geduld. Der Kurs ist jeden Dienstag von 19 bis 20 Uhr."
+          ]
+        },
+        {
+          "id": "text-5",
+          "title": "Text 5",
+          "byline": "[aus einer deutschen Zeitung]",
+          "paragraphs": [
+            "Am Bahnhof in Rheinfeld schließt Ende Juni der Fahrkartenschalter. Tickets gibt es dann nur noch am Automaten oder im Internet. Wer Hilfe braucht, kann dienstags und donnerstags von 9 bis 12 Uhr mit einer Mitarbeiterin der Bahn sprechen. Sie erklärt auch, wie der Automat funktioniert."
+          ]
+        },
+        {
+          "id": "h-a",
+          "label": "A",
+          "paragraphs": [
+            "Eislaufkurs für Kinder"
+          ]
+        },
+        {
+          "id": "h-b",
+          "label": "B",
+          "paragraphs": [
+            "Schnell und gesund kochen nach der Arbeit"
+          ]
+        },
+        {
+          "id": "h-c",
+          "label": "C",
+          "paragraphs": [
+            "Der Eislaufplatz im Park ist wieder offen"
+          ]
+        },
+        {
+          "id": "h-d",
+          "label": "D",
+          "paragraphs": [
+            "Neue Zugverbindung nach Wien"
+          ]
+        },
+        {
+          "id": "h-e",
+          "label": "E",
+          "paragraphs": [
+            "Fahrkarten bald nur noch am Automaten"
+          ]
+        },
+        {
+          "id": "h-f",
+          "label": "F",
+          "paragraphs": [
+            "Mit dem Bus statt mit dem Zug"
+          ]
+        },
+        {
+          "id": "h-g",
+          "label": "G",
+          "paragraphs": [
+            "Gemüse aus dem eigenen Garten"
+          ]
+        },
+        {
+          "id": "h-h",
+          "label": "H",
+          "paragraphs": [
+            "Am Wochenende billiger Zug fahren"
+          ]
+        },
+        {
+          "id": "h-i",
+          "label": "I",
+          "paragraphs": [
+            "Kinder kochen für ihre Eltern"
+          ]
+        },
+        {
+          "id": "h-k",
+          "label": "K",
+          "paragraphs": [
+            "Eislaufen lernen – auch mit 40 oder 50"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "zuordnung",
+          "prompt": "Text 1",
+          "answer": "C",
+          "evidence": [
+            {
+              "text": "text-1",
+              "quote": "ist der Eislaufplatz im Stadtpark wieder offen"
+            }
+          ],
+          "explanation": "Metin, parktaki buz pateni pistinin cumartesiden itibaren yeniden açıldığını anlatıyor: „wieder offen“. Bu C. A bir tuzak: Metinde çocuklar geçiyor (altı yaş altı ücretsiz), ama kurs yok."
+        },
+        {
+          "number": 2,
+          "type": "zuordnung",
+          "prompt": "Text 2",
+          "answer": "F",
+          "evidence": [
+            {
+              "text": "text-2",
+              "quote": "In dieser Zeit fahren Busse vom Bahnhof ab"
+            }
+          ],
+          "explanation": "İki hafta boyunca tren yok, onun yerine otobüs var: „fahren Busse“. Bu F („Bus statt Zug“). D yanlış: Yeni bir hat değil, yol çalışması var; metinde Viyana da geçmiyor."
+        },
+        {
+          "number": 3,
+          "type": "zuordnung",
+          "prompt": "Text 3",
+          "answer": "B",
+          "evidence": [
+            {
+              "text": "text-3",
+              "quote": "einfache Gerichte mit Gemüse, die in 20 Minuten fertig sind"
+            }
+          ],
+          "explanation": "Kurs, çalışanlar (Berufstätige) için: 20 dakikada hazır olan sebzeli yemekler. Yani işten sonra hızlı ve sağlıklı yemek: B. I yanlış: Kurs çocuklar için değil. G yanlış: Sebze bahçesinden söz edilmiyor."
+        },
+        {
+          "number": 4,
+          "type": "zuordnung",
+          "prompt": "Text 4",
+          "answer": "K",
+          "evidence": [
+            {
+              "text": "text-4",
+              "quote": "einen Kurs für Erwachsene, die noch nie auf dem Eis waren"
+            }
+          ],
+          "explanation": "Bern'de daha önce hiç buzda durmamış yetişkinler için bir kurs var: „für Erwachsene“. Bu K. A bir tuzak: Metin „nur etwas für Kinder?“ diye soruyor, ama cevabı „hayır“."
+        },
+        {
+          "number": 5,
+          "type": "zuordnung",
+          "prompt": "Text 5",
+          "answer": "E",
+          "evidence": [
+            {
+              "text": "text-5",
+              "quote": "Tickets gibt es dann nur noch am Automaten oder im Internet"
+            }
+          ],
+          "explanation": "Gişe (Fahrkartenschalter) Haziran sonunda kapanıyor; biletler artık yalnızca otomattan ya da internetten alınabilecek: E. H yanlış: Metinde ucuz bilet ya da hafta sonu yok."
+        }
+      ]
+    }
+  ]
+}

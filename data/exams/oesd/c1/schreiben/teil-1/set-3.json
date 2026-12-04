@@ -1,0 +1,124 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "schreiben",
+  "teil": 1,
+  "minutes": 45,
+  "kind": "writing",
+  "sharedMinutes": 90,
+  "sharedWith": "aufgaben",
+  "register": "Sie",
+  "textType": "email-formal",
+  "points": [],
+  "task": "Formulieren Sie nun ein formal angemessenes Antwortschreiben, in dem Sie auf alle notierten Punkte auf höfliche und formelle Weise eingehen.",
+  "words": {
+    "target": 180,
+    "min": 150,
+    "max": 200,
+    "recommended": true
+  },
+  "set": "set-3",
+  "title": "Mein Vortrag auf der Tagung",
+  "situation": "Situation: Sie wollten auf einer Fachtagung einen Vortrag halten und erhalten nun ein E-Mail des Organisationsteams. Als Vorbereitung für die Antwort haben Sie sich schnell ein paar Notizen gemacht.",
+  "mail": {
+    "from": "Dr. Thomas Reiter, Organisationsteam „Tagung Stadtentwicklung 2027“",
+    "subject": "Ihr Vortrag auf der Tagung",
+    "text": "Sehr geehrte/-r …,\n\nvielen Dank für Ihr Interesse an einem Vortrag im Rahmen unserer Tagung „Stadtentwicklung 2027“ im Mai in Graz.\n\nWie in der Ausschreibung angegeben, mussten alle Kurzfassungen der Vorträge bis 15. Jänner eingereicht werden. Ihre Kurzfassung ist erst am 22. Jänner bei uns eingegangen.\n\nAus Fairness gegenüber den anderen Einreichenden konnten wir Ihren Beitrag daher leider nicht mehr berücksichtigen. Das Programm ist inzwischen vollständig und wurde bereits veröffentlicht.\n\nSelbstverständlich sind Sie herzlich eingeladen, als Gast an der Tagung teilzunehmen. Für Mitglieder unseres Vereins gilt eine ermäßigte Teilnahmegebühr.\n\nMit freundlichen Grüßen\nDr. Thomas Reiter",
+    "notes": [
+      "Fehler bei der Frist – zugegeben!",
+      "Ausschreibung: „bis Ende Jänner“ auf der Website!",
+      "Fairness? Andere Tagungen akzeptieren Nachträge",
+      "Programm veröffentlicht – aber Lücke am Freitagnachmittag?",
+      "Nur als Gast? Mein Projekt passt genau zum Thema!",
+      "Ermäßigung egal – will meine Ergebnisse präsentieren!"
+    ]
+  },
+  "emailHead": {
+    "to": "t.reiter@tagung-stadtentwicklung.at",
+    "subject": "AW: Ihr Vortrag auf der Tagung"
+  },
+  "instructions": "Übernehmen Sie die Vorgaben nicht wortwörtlich, sondern verwenden Sie eigene, situationsangemessene Formulierungen. Es geht vor allem darum, trotz der verspäteten Einreichung doch noch einen Vortrag auf der Tagung halten zu dürfen. Beachten Sie dabei die textsortenspezifischen Anforderungen eines formellen Schreibens (Anrede, Schlussformeln, Höflichkeitsformen).",
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Altı notun hepsine değindim: geç gönderdiğimi kabul ettim, sitede „Ende Jänner“ yazıyordu, başka konferanslar sonradan gönderimi kabul ediyor, cuma öğleden sonra programda boşluk var, projem konuya tam uyuyor, indirim değil sunum istiyorum."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Notları kopyalamadım, kendi cümlelerimle yazdım („Ausschreibung: bis Ende Jänner!“ değil: „Allerdings war auf Ihrer Website „bis Ende Jänner“ als Frist angegeben.“). Kendi hatamı kabul ettim ve asıl isteğimi net olarak söyledim."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: resmî bir kelime sınırı yok; sitede önerilen 150–200 kelime. Bu Aufgabe'de en az 7 puan gerekiyor (toplam Schreiben'de en az 15)."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Resmî iş mektubu: baştan sona Sie/Ihr, kişiye hitap, resmî kapanış. Kararlı ama nazik; suçlayıcı ya da duygusal ifadeler yok."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Teşekkür ve özür → itiraz → çözüm → neden acil → rica ve kapanış. Bağlantılar: Zunächst …, Umso …, Zudem …, Da …, Ich wäre Ihnen daher dankbar, wenn …"
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Akademik ve resmî kelimeler: die Kurzfassung einreichen, die Ausschreibung, berücksichtigen, die Ergebnisse präsentieren, eine Programmlücke, Rücksprache halten."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Konjunktiv II (Ich wäre Ihnen dankbar, wenn …; Könnten Sie … prüfen?), Passiv (wurde … veröffentlicht), dolaylı aktarma (es hieß, die Frist sei …), „Jänner“ (Avusturya)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Entschuldigung",
+      "items": [
+        {
+          "de": "Ich bedauere sehr, dass meine Kurzfassung erst nach Ablauf der Frist eingegangen ist.",
+          "tr": "Özetimin süre dolduktan sonra ulaşmasından çok üzgünüm."
+        }
+      ]
+    },
+    {
+      "group": "Widersprechen",
+      "items": [
+        {
+          "de": "Allerdings war auf Ihrer Website „bis Ende Jänner“ angegeben.",
+          "tr": "Ancak sitenizde „Ocak sonuna kadar“ yazıyordu."
+        },
+        {
+          "de": "Bei vergleichbaren Tagungen ist es üblich, …",
+          "tr": "Benzer konferanslarda … olağandır."
+        }
+      ]
+    },
+    {
+      "group": "Vorschlag",
+      "items": [
+        {
+          "de": "Wie ich dem Programm entnehme, ist am Freitagnachmittag noch ein Zeitfenster frei.",
+          "tr": "Programdan anladığım kadarıyla cuma öğleden sonra hâlâ boş bir zaman dilimi var."
+        }
+      ]
+    },
+    {
+      "group": "Anliegen",
+      "items": [
+        {
+          "de": "Ich wäre Ihnen sehr dankbar, wenn Sie meinen Beitrag noch einmal prüfen könnten.",
+          "tr": "Katkımı bir kez daha değerlendirirseniz çok minnettar olurum."
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Sehr geehrter Herr Dr. Reiter,\n\nvielen Dank für Ihre Nachricht. Ich bedauere sehr, dass meine Kurzfassung erst nach Ablauf der Frist bei Ihnen eingegangen ist, und übernehme dafür die volle Verantwortung.\n\nZu meiner Entlastung möchte ich jedoch anmerken, dass auf Ihrer Website „bis Ende Jänner“ als Einreichfrist angegeben war. Zudem ist es bei vergleichbaren Tagungen durchaus üblich, verspätete Einreichungen in Ausnahmefällen zu berücksichtigen.\n\nWie ich dem veröffentlichten Programm entnehme, scheint am Freitagnachmittag noch ein Zeitfenster frei zu sein. Mein Forschungsprojekt zur Umgestaltung von Parkplätzen in Grünflächen passt genau zum Schwerpunkt der Tagung, weshalb mir eine Präsentation der Ergebnisse besonders am Herzen liegt.\n\nIhr Angebot, als Gast teilzunehmen, nehme ich dankend zur Kenntnis; an einer Ermäßigung bin ich allerdings weniger interessiert als an der Möglichkeit, meine Arbeit vorzustellen.\n\nIch wäre Ihnen daher sehr dankbar, wenn Sie meinen Beitrag noch einmal prüfen könnten. Für Rückfragen stehe ich Ihnen jederzeit zur Verfügung.\n\nMit freundlichen Grüßen\nDr. Elena Popescu",
+    "notes": [
+      "Altı not işlendi; hata kabul ediliyor („übernehme dafür die volle Verantwortung“).",
+      "Kendini savunma kibar bir kalıpla: „Zu meiner Entlastung möchte ich jedoch anmerken …“.",
+      "Somut bir öneri: programdaki cuma öğleden sonra boşluğu.",
+      "Bu sette talep: katkının yeniden değerlendirilmesi; misafir katılım ve indirim kibarca geri çevriliyor.",
+      "„Herr Dr. Reiter“, „Jänner“: Avusturya'da yaygın resmî kullanım."
+    ]
+  }
+}

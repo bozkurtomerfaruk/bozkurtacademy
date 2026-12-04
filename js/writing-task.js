@@ -74,11 +74,14 @@
   }
 
   // Gelen e-posta (telc B1 vb.): gönderen, konu ve metin; öğrenci buna cevap yazar.
+  // notes (ÖSD C1 Aufgabe 1): the candidate's quick notes on the e-mail (➩ …); the answer takes up all of them.
   function mailHtml(mail) {
     if (!mail) return '';
+    const notes = mail.notes?.length ? `<div class="wt-ad-notes"><p class="wt-ad-notes-title">Ihre Notizen:</p><ul class="wt-mail-notes">${mail.notes.map(note => `<li>${esc(note)}</li>`).join('')}</ul></div>` : '';
     return `<figure class="wt-post wt-mail">
       <p class="wt-post-site">${esc(t('wtMailFrom'))}: ${esc(mail.from)}${mail.subject ? ` · ${esc(t('wtMailSubject'))}: ${esc(mail.subject)}` : ''}</p>
       <blockquote><p>${esc(mail.text)}</p></blockquote>
+      ${notes}
     </figure>`;
   }
 
@@ -109,11 +112,14 @@
   }
 
   // Okuma metni (TestDaF dijital Aufgabe 2): başlık ve paragraflar; öğrenci metin ve grafikten bir soruya göre özet yazar.
+  // ÖSD C1 Aufgabe 2 Thema B (kısa gazete makalesi) ve Thema C (Lesen'deki makalenin tamamı): alt başlık (byline) ve ara
+  // başlıklar ({ heading }) de olabilir. readingFirst (Thema B): makale resmî modeldeki gibi durum cümlesinin hemen altında.
   function readingHtml(reading) {
     if (!reading) return '';
     return `<figure class="wt-post wt-reading">
       <p class="wt-ad-title">${esc(reading.title)}</p>
-      ${reading.paragraphs.map(paragraph => `<p>${esc(paragraph)}</p>`).join('')}
+      ${reading.byline ? `<p class="wt-reading-byline">${esc(reading.byline)}</p>` : ''}
+      ${reading.paragraphs.map(paragraph => typeof paragraph === 'object' ? `<p class="wt-reading-heading">${esc(paragraph.heading)}</p>` : `<p>${esc(paragraph)}</p>`).join('')}
     </figure>`;
   }
 
@@ -202,13 +208,13 @@
     const charts = set.charts || (set.chart ? [set.chart] : []);
     return `<div class="wt-task" lang="de">
       <p>${esc(set.situation)}</p>
-      ${postHtml(set.post)}${mailHtml(set.mail)}${adHtml(set.ad)}${set.quotesFirst ? quotesHtml(set.quotes) : ''}
+      ${postHtml(set.post)}${mailHtml(set.mail)}${adHtml(set.ad)}${set.quotesFirst ? quotesHtml(set.quotes) : ''}${set.readingFirst ? readingHtml(set.reading) : ''}
       ${context}<p><strong>${esc(set.task)}</strong></p>
       ${points}${set.quotesFirst ? '' : `${set.quotesLead ? `<p>${esc(set.quotesLead)}</p>` : ''}${quotesHtml(set.quotes)}`}${emailHeadHtml(set.emailHead)}
       ${set.instructions ? `<p class="wt-instructions">${esc(set.instructions)}</p>` : ''}
       ${timingHtml(set.timing)}
-      ${set.reading || charts.length ? `<div class="wt-material">${readingHtml(set.reading)}${charts.map(chartHtml).join('')}</div>` : ''}
-    </div>${pick}${set.examChoice ? `<p class="wt-muted wt-choice" data-wt-choice>${esc(t(set.examChoice === 'thema' ? 'wtExamChoiceThema' : 'wtExamChoice'))}</p>` : ''}${set.sharedMinutes ? `<p class="wt-muted wt-choice" data-wt-shared>${esc(fill(set.sharedWith === 'lesen' ? 'wtSharedLesen' : set.sharedWith === 'aufgaben' ? 'wtSharedAufgaben' : 'wtSharedMinutes', { n: set.sharedMinutes }))}${set.anyOrder ? ` ${esc(t('wtAnyOrder'))}` : ''}</p>` : ''}`;
+      ${(set.reading && !set.readingFirst) || charts.length ? `<div class="wt-material">${set.readingFirst ? '' : readingHtml(set.reading)}${charts.map(chartHtml).join('')}</div>` : ''}
+    </div>${pick}${set.examChoice ? `<p class="wt-muted wt-choice" data-wt-choice>${esc(t(set.examChoice === 'thema' ? 'wtExamChoiceThema' : set.examChoice === 'thema3' ? 'wtExamChoiceThema3' : 'wtExamChoice'))}</p>` : ''}${set.sharedMinutes ? `<p class="wt-muted wt-choice" data-wt-shared>${esc(fill(set.sharedWith === 'lesen' ? 'wtSharedLesen' : set.sharedWith === 'aufgaben' ? 'wtSharedAufgaben' : 'wtSharedMinutes', { n: set.sharedMinutes }))}${set.anyOrder ? ` ${esc(t('wtAnyOrder'))}` : ''}</p>` : ''}`;
   }
 
   // Metin alanındaki ipucu, metin türüne göre (data: textType).

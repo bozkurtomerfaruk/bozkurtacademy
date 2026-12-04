@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "c1",
+  "section": "schreiben",
+  "minutes": 45,
+  "kind": "writing",
+  "sharedMinutes": 90,
+  "sharedWith": "aufgaben",
+  "teil": 2,
+  "set": "set-6",
+  "title": "Das Handwerk im Aufwind",
+  "register": "neutral",
+  "textType": "essay",
+  "examChoice": "thema3",
+  "situation": "Thema C · Situation: Sie haben in einer Zeitung den Text „Goldener Boden“ gelesen. (Es handelt sich dabei um den Text, den Sie bereits im Subtest Lesen bearbeitet haben. Sie finden ihn unten noch einmal.)",
+  "reading": {
+    "source": "oesd/c1/lesen/teil-1/set-4",
+    "title": "Goldener Boden",
+    "byline": "Warum das Handwerk wieder an Ansehen gewinnt · [aus einer österreichischen Tageszeitung]",
+    "paragraphs": [
+      "„Handwerk hat goldenen Boden“ – lange Zeit klang dieses alte Sprichwort für viele junge Menschen eher nach einer Durchhalteparole als nach einer Verheißung. Wer die Matura in der Tasche hatte, studierte; eine Lehre galt als Notlösung für jene, die es an der Schule schwer hatten. Doch dieses Bild beginnt sich zu wandeln. Immer mehr Betriebe berichten von Bewerberinnen und Bewerbern, die nach einem abgebrochenen Studium oder einigen Jahren im Büro bewusst einen handwerklichen Beruf ergreifen.",
+      {
+        "heading": "Etwas mit den Händen schaffen"
+      },
+      "Die Gründe für diesen Wandel sind vielfältig. Viele Quereinsteiger nennen den Wunsch, am Ende eines Arbeitstags ein sichtbares Ergebnis vor sich zu haben. „Im Büro habe ich Präsentationen erstellt, die nach zwei Wochen niemand mehr angeschaut hat“, erzählt die 31-jährige Lena Huber, die nach einem Wirtschaftsstudium eine Tischlerlehre in Salzburg begonnen hat. „Jetzt baue ich einen Tisch, an dem eine Familie vielleicht dreißig Jahre lang isst.“",
+      "Hinzu kommen handfeste wirtschaftliche Argumente. Weil in vielen Gewerken seit Jahren Fachkräfte fehlen, sind die Auftragsbücher voll und die Verdienstmöglichkeiten gestiegen. Meisterinnen und Meister, die sich selbstständig machen, können heute oft mehr verdienen als Akademiker in vergleichbarem Alter. Zudem lassen sich viele handwerkliche Tätigkeiten weder ins Ausland verlagern noch durch Software ersetzen – ein Umstand, der in Zeiten rascher technologischer Veränderungen an Gewicht gewinnt.",
+      {
+        "heading": "Alte Vorurteile, neue Herausforderungen"
+      },
+      "Dennoch kämpft das Handwerk weiterhin mit Imageproblemen. Eltern raten ihren Kindern nach wie vor häufig zu einer akademischen Laufbahn, und auch in vielen Schulen wird die Lehre eher als zweite Wahl dargestellt. „Wir müssen viel früher ansetzen“, fordert der Innungsmeister Franz Leitner. „Wenn Jugendliche schon in der Unterstufe einmal einen Tag in einer Werkstatt verbringen, sehen sie, wie anspruchsvoll und abwechslungsreich unsere Berufe sind.“",
+      "Gleichzeitig verändert sich das Handwerk selbst. Digitale Werkzeuge halten Einzug: Tischlereien arbeiten mit computergesteuerten Fräsen, Installateure planen Heizsysteme am Tablet, und Malerbetriebe präsentieren ihren Kunden Farbentwürfe in virtueller Realität. Wer heute eine Lehre beginnt, braucht daher nicht nur handwerkliches Geschick, sondern auch technisches Verständnis. Das macht die Ausbildung anspruchsvoller – aber gerade für technikaffine junge Menschen auch attraktiver.",
+      {
+        "heading": "Fehlende Nachfolger"
+      },
+      "Ein besonderes Problem stellt die Betriebsnachfolge dar. In den kommenden zehn Jahren erreichen zahlreiche Inhaberinnen und Inhaber das Pensionsalter, ohne dass jemand bereitsteht, ihren Betrieb zu übernehmen. Manche Gemeinden fürchten bereits, dass bald kein Elektriker oder Bäcker mehr im Ort zu finden sein wird.",
+      "Um gegenzusteuern, haben mehrere Bundesländer Programme ins Leben gerufen, die Übergeberinnen und Übernehmer zusammenbringen. Junge Meisterinnen und Meister erhalten dort Beratung zu Finanzierung und Rechtsfragen, ältere Inhaber Unterstützung bei der Bewertung ihres Betriebs. Erste Erfahrungen sind ermutigend, doch der Bedarf übersteigt das Angebot bei Weitem.",
+      "Lena Huber hat ihre Entscheidung jedenfalls nicht bereut. Auf die Frage, ob sie ihr Studium heute als verlorene Zeit betrachte, schüttelt sie den Kopf: „Ohne das Studium hätte ich nie gewusst, was mir wirklich fehlt. Und wenn ich irgendwann eine eigene Werkstatt führe, kommt mir das betriebswirtschaftliche Wissen sicher zugute.“"
+    ]
+  },
+  "task": "Verfassen Sie nun für ein Seminar einen schriftlichen Kommentar zu diesem Text. Schreiben Sie mindestens 250 Wörter und gehen Sie dabei auf folgende Punkte ein:",
+  "points": [
+    "Fassen Sie die relevanten Informationen des Artikels zusammen.",
+    "Erläutern Sie: Wie ist Ihre Meinung zu diesen Informationen?",
+    "Erläutern Sie: Welches Ansehen haben handwerkliche Berufe in Ihrem Land?",
+    "Erläutern Sie: Welche Rolle sollten Lehre und Studium Ihrer Meinung nach spielen bzw. wie haben Sie selbst Ihren Ausbildungsweg gewählt?"
+  ],
+  "instructions": "Berücksichtigen Sie dabei auch den Aufbau des Textes (Einführung in das Thema, Aufbau einer Argumentation, Schlussfolgerung). Übernehmen Sie die Vorgaben nicht wortwörtlich, sondern verwenden Sie eigene, situationsangemessene Formulierungen.",
+  "words": {
+    "target": 280,
+    "min": 250,
+    "max": 350,
+    "atLeast": true,
+    "zeroBelow": 170
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört maddenin hepsine değindim: makalenin özeti (değişen imaj, nedenler, sorunlar), bilgiler hakkında görüşüm, ülkemde zanaatın itibarı, çıraklık/üniversite hakkında görüşüm ve kendi eğitim yolum."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Uzun makalenin her ayrıntısını anlatmadım; ana düşünceleri seçtim ve kendi kelimelerimle yazdım. Görüşümü makaledeki somut bir argümanla gerekçelendirdim."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: en az 250 kelime (sitede 250–350). 249–230 kelime −1, 229–210 −2, 209–190 −3, 189–170 −4 puan; 170'in altında görev değerlendirilmez. Bu Aufgabe'de en az 7 puan gerekiyor."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Seminer için bir Kommentar: makaleye atıf (Der Artikel beschreibt …, Als Gründe nennt der Text …), açık görüş; okuyucuya hitap yok."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Giriş → özet → değerlendirme → kendi ülke → kendi deneyim ve sonuç. Bağlantılar: lange Zeit … doch inzwischen, zugleich, besonders überzeugend, gleichzeitig, rückblickend, so …"
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Eğitim ve meslek dili: als Notlösung gelten, greifbare Ergebnisse, der Fachkräftemangel, Vorurteile abbauen, ein geringes Ansehen genießen, gleichwertige Alternativen, nach den eigenen Neigungen."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Konjunktiv II (wünschte, hätte … gezeigt, könnte … werden), sich lassen + Infinitiv (sich kaum automatisieren lassen), Passiv (wird deutlich), dass-cümleleri dizisi, ohne … zu."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Einleitung",
+      "items": [
+        {
+          "de": "Der Artikel „…“ beschreibt, wie sich … verändert.",
+          "tr": "„…“ makalesi …'in nasıl değiştiğini anlatıyor."
+        }
+      ]
+    },
+    {
+      "group": "Zusammenfassen",
+      "items": [
+        {
+          "de": "Als Gründe nennt der Text …",
+          "tr": "Metin neden olarak …'i sayıyor."
+        },
+        {
+          "de": "Zugleich wird deutlich, dass …",
+          "tr": "Aynı zamanda … olduğu anlaşılıyor."
+        }
+      ]
+    },
+    {
+      "group": "Bewerten",
+      "items": [
+        {
+          "de": "Die Entwicklung, die der Artikel schildert, begrüße ich ausdrücklich.",
+          "tr": "Makalenin anlattığı gelişmeyi açıkça memnuniyetle karşılıyorum."
+        },
+        {
+          "de": "Besonders überzeugend finde ich das Argument, dass …",
+          "tr": "Özellikle … argümanını ikna edici buluyorum."
+        }
+      ]
+    },
+    {
+      "group": "Eigene Erfahrung",
+      "items": [
+        {
+          "de": "Rückblickend wünschte ich, man hätte mir … gezeigt.",
+          "tr": "Geriye dönüp bakınca, keşke bana … gösterilseydi."
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Der Artikel „Goldener Boden“ beschreibt, wie sich das Ansehen handwerklicher Berufe in Österreich allmählich verändert.\n\nLange Zeit galt eine Lehre als Notlösung für schwächere Schülerinnen und Schüler, doch inzwischen entscheiden sich immer mehr Menschen ganz bewusst für das Handwerk, darunter auch Studienabbrecher und ehemalige Büroangestellte. Als Gründe nennt der Text den Wunsch nach greifbaren Ergebnissen, gute Verdienstmöglichkeiten infolge des Fachkräftemangels sowie die Tatsache, dass sich viele dieser Tätigkeiten kaum automatisieren lassen. Zugleich wird deutlich, dass Vorurteile bei Eltern und in Schulen fortbestehen, dass die Arbeit durch digitale Technik anspruchsvoller wird und dass zahlreichen Betrieben Nachfolger fehlen.\n\nDie Entwicklung, die der Artikel schildert, begrüße ich ausdrücklich. Besonders überzeugend finde ich das Argument, dass handwerkliche Arbeit nicht ohne Weiteres durch Software ersetzt werden kann – ein Aspekt, der bei der Berufswahl künftig noch wichtiger werden dürfte. Auch die Forderung, Jugendlichen schon früh Einblicke in Werkstätten zu ermöglichen, halte ich für sinnvoll, denn Vorurteile lassen sich am besten durch eigene Erfahrungen abbauen. Dass viele Betriebe keine Nachfolger finden, halte ich hingegen für ein ernstes Problem, dem die Politik mehr Aufmerksamkeit schenken sollte.\n\nIn der Türkei genießt das Handwerk leider nach wie vor ein geringes Ansehen. Ein Handwerksberuf gilt dort häufig als Zeichen dafür, in der Schule gescheitert zu sein. Viele Familien setzen alles daran, dass ihre Kinder die Universität besuchen, obwohl zahlreiche Absolventen anschließend keine passende Stelle finden. Gleichzeitig suchen Betriebe händeringend nach qualifizierten Fachkräften.\n\nIch selbst habe nach der Schule studiert, ohne andere Wege ernsthaft in Betracht zu ziehen. Rückblickend wünschte ich, man hätte mir auch die Möglichkeiten einer Lehre gezeigt. Meiner Meinung nach sollten Lehre und Studium als gleichwertige Alternativen gelten, zwischen denen junge Menschen nach ihren eigenen Neigungen wählen. Das alte Sprichwort vom goldenen Boden könnte so wieder zu einem echten Versprechen werden.",
+    "conclusion": "dafür",
+    "notes": [
+      "Sonuç bu sette: makaledeki gelişme tamamen destekleniyor (dafür): çıraklık ve üniversite eşit değerde olmalı.",
+      "Dört madde sırayla: özet (değişim, nedenler, sorunlar), görüş, kendi ülke, kendi eğitim yolu.",
+      "Değerlendirme makaledeki somut bir argümana dayanıyor (zanaat yazılımla kolayca değiştirilemez).",
+      "Makalenin tam metni görev sayfasında; sınavda da Lesen metni Schreiben kâğıdında yeniden veriliyor."
+    ]
+  }
+}

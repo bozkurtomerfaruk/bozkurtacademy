@@ -38,6 +38,8 @@ const SENTENCE_START = new Set(('Der Die Das Den Dem Des Ein Eine Einen Einem Ei
   'Bis Durch Gegen Ohne Während Diese Dieser Dieses Jede Jeder Jedes Sein Seine Ihre Unser Unsere Besonders Immer Schon Noch Dort Hier So').split(' '));
 // telc C1 model answers reach different conclusions (teacher's decision): at least two for, two against, one conditional.
 const telcC1Stances = [];
+// ÖSD C1 Aufgabe 2 model answers reach different conclusions (teacher's decision): no conclusion used more than twice.
+const oesdC1Conclusions = [];
 // TestDaF digital Aufgabe 1 model answers too (teacher's decision): at least two for, two against, one conditional.
 const testdafStances = [];
 // Paper TestDaF (teacher's decision): 3 tasks with two statements, 2 with one opinion; conclusions 2 for, 2 against, 1 conditional.
@@ -73,7 +75,10 @@ function checkWriting(set, fail) {
   if (set.instructions !== undefined && !text(set.instructions)) fail('"instructions" must be text when present');
   // examChoice: in the real exam the candidate picks one of two tasks (DTZ: Aufgabe A or B); the page says so.
   // "thema" (telc C1 Hochschule): one of two topics (Thema 1 oder Thema 2); the note also says the quotations are optional.
-  if (set.examChoice !== undefined && set.examChoice !== true && set.examChoice !== 'thema') fail('"examChoice" must be true or "thema" when present');
+  // "thema3" (ÖSD C1 Aufgabe 2): one of three topics (Thema A, B or C).
+  if (set.examChoice !== undefined && set.examChoice !== true && set.examChoice !== 'thema' && set.examChoice !== 'thema3') fail('"examChoice" must be true, "thema" or "thema3" when present');
+  // mail.notes (ÖSD C1 Aufgabe 1): the candidate's notes on the received e-mail.
+  if (set.mail?.notes !== undefined && !(Array.isArray(set.mail.notes) && set.mail.notes.length >= 3 && set.mail.notes.every(text))) fail('"mail.notes" must list at least three notes');
   // quotes (telc C1 Hochschule): two quotations for orientation, shown under the task.
   // Paper TestDaF: one opinion (Modellsatz 03) or two statements (Modelltest 02); telc C1 checks for exactly two.
   if (set.quotes !== undefined && !(Array.isArray(set.quotes) && set.quotes.length >= 1 && set.quotes.every(q => text(q) && /^„[^„“]+“$/.test(q)))) fail('"quotes" must list quotations in „…“');
@@ -82,7 +87,11 @@ function checkWriting(set, fail) {
   if (set.timing !== undefined && !(Array.isArray(set.timing) && set.timing.length && set.timing.every(text))) fail('"timing" must be a list of lines');
   if (set.charts !== undefined) { if (!(Array.isArray(set.charts) && set.charts.length) || set.chart !== undefined) fail('"charts" must be a non-empty list (and not together with "chart")'); else set.charts.forEach(chart => checkChart(chart, fail)); }
   // reading (TestDaF digital Aufgabe 2): { title, paragraphs: [text, …] }, shown beside the chart.
-  if (set.reading !== undefined && !(set.textType === 'summary' && text(set.reading?.title) && Array.isArray(set.reading.paragraphs) && set.reading.paragraphs.length >= 2 && set.reading.paragraphs.every(text))) fail('"reading" needs title and at least two paragraphs (only for textType summary)');
+  // ÖSD C1 Aufgabe 2 (textType essay): Thema B's newspaper article or, for Thema C, the whole Lesen article ("source": its set
+  // address, e.g. "oesd/c1/lesen/teil-1/set-1"; byline and { heading } paragraphs as there). Checked against the Lesen file below.
+  const readingType = set.textType === 'summary' || (set.exam === 'oesd' && set.level === 'c1' && set.textType === 'essay');
+  const paragraphOk = p => text(p) || (set.exam === 'oesd' && text(p?.heading) && Object.keys(p).length === 1);
+  if (set.reading !== undefined && !(readingType && text(set.reading?.title) && Array.isArray(set.reading.paragraphs) && set.reading.paragraphs.length >= 2 && set.reading.paragraphs.every(paragraphOk) && text(set.reading.paragraphs[0]))) fail('"reading" needs title and at least two paragraphs (only for textType summary, or essay in ÖSD C1)');
   if (set.chart !== undefined) checkChart(set.chart, fail);
   // words.veryShort: below this many words the counter warns that B1 can hardly be reached (DTZ: 40, g.a.s.t. FAQ).
   if (set.words?.veryShort !== undefined && !(Number.isInteger(set.words.veryShort) && set.words.veryShort > 0 && set.words.veryShort < set.words.min)) fail('"words.veryShort" must be a positive integer below "words.min"');
@@ -187,6 +196,48 @@ function checkWriting(set, fail) {
       for (const [criterion, start] of [['aufgabe', 'Aufgabe (A): '], ['aufbau', 'Angemessenheit (K): '], ['aufbau', 'Textaufbau (T): '], ['sprache', 'Lexik (L): '], ['sprache', 'Formale Richtigkeit (F): ']]) {
         if (!list.some(item => item?.criterion === criterion && String(item.tr || '').startsWith(start))) fail(`ÖSD B2 checklist needs a ${criterion} item "${start}…"`);
       }
+    }
+  }
+  // ÖSD Zertifikat C1 (Modellsatz 2026/08, Auswertungsbogen Vers. 3.0, Mustertexte 2024): Schreiben 90 minutes for both
+  // Aufgaben (site: 45 + 45); pass: at least 7 points in each Aufgabe and 15 in total. Aufgabe 1: formal reply to a received
+  // e-mail with the candidate's notes, no official word count (site: recommended 150–200). Aufgabe 2: one of three topics
+  // (A statistics, B newspaper article, C comment on the Lesen text), at least 250 words, under 170 = n. b.
+  if (set.exam === 'oesd' && set.level === 'c1') {
+    const O = { 1: 'email-formal', 2: null }[set.teil];
+    if (O === undefined) fail('ÖSD C1 Schreiben has Aufgabe 1 and 2 only');
+    if (set.minutes !== 45 || set.sharedMinutes !== 90 || set.sharedWith !== 'aufgaben') fail('ÖSD C1 needs minutes 45, sharedMinutes 90 and sharedWith "aufgaben"');
+    if (set.teil === 1) {
+      if (set.textType !== 'email-formal' || !(set.mail?.notes?.length >= 3) || !set.emailHead) fail('ÖSD C1 Aufgabe 1 needs textType "email-formal", the received "mail" with "notes" and "emailHead"');
+      if (set.words?.target !== 180 || set.words?.min !== 150 || set.words?.max !== 200 || set.words?.recommended !== true) fail('ÖSD C1 Aufgabe 1 needs recommended words 150–200 (target 180)');
+      if (!/auf alle notierten Punkte/.test(set.task || '') || !/nicht wortwörtlich/.test(set.instructions || '')) fail('ÖSD C1 Aufgabe 1 task and instructions need "auf alle notierten Punkte" and "nicht wortwörtlich"');
+    }
+    if (set.teil === 2) {
+      if (set.examChoice !== 'thema3' || set.points?.length !== 4) fail('ÖSD C1 Aufgabe 2 needs "examChoice": "thema3" and four points');
+      if (!['grafik', 'essay'].includes(set.textType)) fail('ÖSD C1 Aufgabe 2 is a written report on statistics (grafik) or a statement/comment (essay)');
+      if (set.words?.min !== 250 || set.words?.target !== 280 || set.words?.max !== 350 || set.words?.atLeast !== true || set.words?.zeroBelow !== 170) fail('ÖSD C1 Aufgabe 2 needs at least 250 words (target 280, max 350), "atLeast" and "zeroBelow": 170');
+      if (!/mindestens 250 Wörter/.test(set.task || '') || !/nicht wortwörtlich/.test(set.instructions || '')) fail('ÖSD C1 Aufgabe 2 needs "mindestens 250 Wörter" and "nicht wortwörtlich"');
+      // Thema A: statistics (grafik, chart); Thema B: statement on a newspaper article (essay, reading); Thema C: comment on the
+      // Lesen article (essay, reading with "source", its full text on the task page as in the official model).
+      const theme = (String(set.situation || '').match(/^Thema ([ABC]) · Situation: /) || [])[1];
+      if (!theme) fail('ÖSD C1 Aufgabe 2 situation starts with "Thema A · Situation: ", "Thema B · …" or "Thema C · …"');
+      if (theme === 'A' && (set.textType !== 'grafik' || !set.chart || set.reading)) fail('ÖSD C1 Thema A needs textType "grafik", a chart and no reading text');
+      if (theme === 'B' && (set.textType !== 'essay' || !set.reading || set.reading.source || set.chart || set.readingFirst !== true)) fail('ÖSD C1 Thema B needs textType "essay", a newspaper article in "reading" with "readingFirst": true (no source, no chart)');
+      if (theme === 'C') {
+        const source = set.reading?.source;
+        if (set.textType !== 'essay' || set.chart || set.readingFirst || !/^oesd\/c1\/lesen\/teil-1\/set-\d+$/.test(source || '')) fail('ÖSD C1 Thema C needs textType "essay" and the Lesen Aufgabe 1 article in "reading" with "source"');
+        else {
+          const file = `data/exams/${source}.json`;
+          const article = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')).groups?.[0]?.texts?.[0] : null;
+          if (!article || article.title !== set.reading.title || article.byline !== set.reading.byline || JSON.stringify(article.paragraphs) !== JSON.stringify(set.reading.paragraphs)) fail(`ÖSD C1 Thema C reading must be the full Lesen article of ${source} (title, byline, paragraphs unchanged)`);
+          if (!String(set.situation).includes(`„${set.reading.title}“`) || !/im Subtest Lesen/.test(set.situation)) fail('ÖSD C1 Thema C situation names the article and says it was read in the Subtest Lesen');
+        }
+      }
+      if (set.model?.stance !== undefined || !set.model?.conclusion) fail('ÖSD C1 Aufgabe 2 model needs "conclusion" (dafür, dagegen, bedingt, positiv, kritisch)');
+      else oesdC1Conclusions.push(set.model.conclusion);
+    }
+    const list = Array.isArray(set.checklist) ? set.checklist : [];
+    for (const [criterion, start] of [['aufgabe', 'Aufgabe (A): '], ['aufbau', 'Angemessenheit (K): '], ['aufbau', 'Textaufbau (T): '], ['sprache', 'Lexik (L): '], ['sprache', 'Formale Richtigkeit (F): ']]) {
+      if (!list.some(item => item?.criterion === criterion && String(item.tr || '').startsWith(start))) fail(`ÖSD C1 checklist needs a ${criterion} item "${start}…"`);
     }
   }
   // anyOrder: in the exam the candidate may start with either task (Goethe B2); the page says so.
@@ -575,6 +626,10 @@ for (const exam of data.exams) for (const level of exam.levels || []) for (const
   });
 }
 
+if (oesdC1Conclusions.length) {
+  const many = [...new Set(oesdC1Conclusions)].filter(c => oesdC1Conclusions.filter(x => x === c).length > 2);
+  if (many.length || oesdC1Conclusions.some(c => !['dafür', 'dagegen', 'bedingt', 'positiv', 'kritisch'].includes(c))) errors.push(`ÖSD C1 Aufgabe 2 conclusions: at most two sets each of dafür, dagegen, bedingt, positiv, kritisch (found ${oesdC1Conclusions.join(', ')})`);
+}
 if (telcC1Stances.length) {
   const count = stance => telcC1Stances.filter(s => s === stance).length;
   if (count('dafür') < 2 || count('dagegen') < 2 || count('bedingt') < 1) errors.push(`telc C1 model answers: need at least 2 dafür, 2 dagegen and 1 bedingt (found ${telcC1Stances.join(', ')})`);

@@ -119,6 +119,8 @@
 #page-exams .wt-material{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px;align-items:start}
 #page-exams .wt-reading,#page-exams .wt-chart{box-shadow:inset 0 0 0 2px var(--ba-line);min-width:0}
 #page-exams .wt-reading p:not(.wt-ad-title){margin:0;color:var(--ba-ink);line-height:1.6}
+#page-exams .wt-reading p.wt-reading-byline{color:var(--ba-muted);font-style:italic}
+#page-exams .wt-reading p.wt-reading-heading{font-weight:700;margin-top:6px}
 #page-exams .wt-chart .wt-post-site{margin-top:-4px}
 #page-exams .wt-chart-plot svg{display:block;width:100%;max-width:460px;height:auto;overflow:visible}
 /* .wt-task p alan rengini (açık metin) verir; kâğıt renkli kartlardaki başlık ve alt satır kendi rengini alır. */
@@ -151,5 +153,7 @@
 #page-exams .wt-ad-notes{margin:4px 0 0;padding:10px 14px;border:2px dashed var(--ba-accent);border-radius:var(--ba-radius-small);background:var(--ba-paper-2)}
 #page-exams .wt-post p.wt-ad-notes-title{margin:0 0 4px;color:var(--ba-ink);font-size:var(--ba-small);font-weight:700}
 #page-exams .wt-ad-notes ul{margin:0;padding-left:20px;color:var(--ba-ink);font-style:italic}
+#page-exams .wt-ad-notes ul.wt-mail-notes{list-style:none;padding-left:0}
+#page-exams .wt-ad-notes ul.wt-mail-notes li::before{content:"➩ ";font-style:normal}
 /* .wt-task p gives the field colour (light text); the e-mail head is a paper-coloured card and takes the ink colour. */
 #page-exams .wt-task p.wt-email-head{display:grid;gap:2px;margin:0;padding:10px 14px;border-left:4px solid var(--ba-line-strong);border-radius:0 var(--ba-radius-small) var(--ba-radius-small) 0;background:var(--ba-paper);color:var(--ba-ink);font-size:var(--ba-small);overflow-wrap:anywhere}

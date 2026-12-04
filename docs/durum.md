@@ -4,11 +4,12 @@
 
 ## 2026-12-03 · ÖSD C1 Schreiben: 11 set (dal `claude/oesd-c1-schreiben`, PR açık, birleştirilmedi)
 
-**Durum:** Pilotlar onaylı. Aufgabe 1: 5 set, Aufgabe 2: 6 set (Thema A 2, B 2, C 2). Yapay zekâ deneme metinleri eklendi; deneme henüz yapılmadı (öğretmen onayı bekleniyor).
+**Durum:** Pilotlar onaylı. Aufgabe 1: 5 set, Aufgabe 2: 6 set (Thema A 2, B 2, C 2). Yapay zekâ denemesi yapıldı (2026-12-04, öğretmen onayıyla): 9/12 hata bulundu, 0 beklenmeyen madde; eşik (%75, en çok 1 yanlış alarm) karşılandı.
 - **Aufgabe 1 set 2–5:** Der Platz in der Kinderkrippe (süre ve hatırlatma), Mein Vortrag auf der Tagung (geç gönderilen özet), Die Gruppenreise nach Salzburg (kapora, iptal), Mein Platz im Abendkurs (kaçırılan seviye testi). Örnek cevaplar 155–165 kelime; talepler setten sete farklı.
 - **Aufgabe 2 set 2–6:** B „Erste Hilfe: alle fünf Jahre Pflicht?“ (dafür), C „Gerüchte im Netz“ = Lesen A1 set 1 „Flüsterpost im Netz“ (bedingt), A „Warum Beschäftigte die Stelle wechseln“ (kritisch), B „Gratis-Krippe für alle?“ (dagegen), C „Das Handwerk im Aufwind“ = Lesen A1 set 4 „Goldener Boden“ (dafür); set 1 positiv. Örnek cevaplar 278–292 kelime, makaleden 5 kelimelik dizi yok. `model.conclusion`: aynı sonuç en çok iki sette (betik denetler).
 - **Thema B/C görünümü:** Thema B makalesi durum cümlesinin hemen altında (`readingFirst`); Thema C'de Lesen makalesinin tamamı (alt başlık ve ara başlıklarla) görevin altında; `reading.source` ile betik metni Lesen dosyasıyla birebir karşılaştırır.
 - **Yapay zekâ deneme metinleri:** `tests/ai-deneme/oesd-c1-teil1.json` ve `-teil2.json`: 6 metin, 12 hata (dört metinde üçer), 2 hatasız metin (oesdc1-1b: Konjunktiv II, Passiv, das E-Mail, Jänner, heuer, Herr Dr.; oesdc1-2b: Nominalstil, Konjunktiv I, Konjunktiv II yerine geçen biçimler, Passiv, heuer). Tam tur 106 metin (tahmin ~3.700 Neuron, sınır 4.000); yalnız ÖSD C1: `scripts/ai-deneme.mjs oesd-c1-teil1 oesd-c1-teil2`.
+- **Deneme sonucu (2026-12-04, 232 Neuron, 6 çağrı):** Aufgabe 1 5/6, Aufgabe 2 4/6, toplam 9/12, beklenmeyen 0. İki hatasız metinde (oesdc1-1b, oesdc1-2b) hiçbir şey işaretlenmedi: Konjunktiv I/II, Passiv, Nominalstil, das E-Mail, Jänner, heuer ve Herr Dr. yanlış alarm vermedi. Kaçanlar: oesdc1-1a „auf Ihre Warteliste stehen“ (stehen + Dativ), oesdc1-2a „mehr sinnvoll“ (sinnvoller), oesdc1-2c „den 41 Prozent“ (ilgi zamiri das). Talimat ve LEVEL_NOTES değiştirilmedi.
 
 **İlk pilot notu:** Aufgabe 1 set 1 ve Aufgabe 2 set 1 (Thema A).
 

@@ -1,0 +1,163 @@
+{
+  "about": "Yapay zekâ denemesi (ÖSD Zertifikat A2 Schreibaufgabe: arkadaşa cevap e-postası, 4 soru, yaklaşık 50 kelime). Metinler sınavdaki gibi hazır basılı girişten (hitap, teşekkür, „Zu deinen Fragen:“) SONRA başlar; bu yüzden hitapsız ve büyük harfle başlarlar, bu eksik ya da hata sayılmamalı. errors: bulunması gereken hatalı yer (wrong) ve düzeltmede geçmesi gereken parça (fix; liste ise biri yeter); clean: doğru olan, işaretlenmemesi gereken yerler. oesda2-b ve oesda2-e hatasızdır ve yanlış alarm tuzakları içerir (hitapsız başlangıç, Dir büyük harf, Wie wäre es …, nesneyle başlayan cümle, Herzliche Grüße); hiçbir şey işaretlenmemeli. Eşik (öğretmen): hataların en az %75'i bulunmalı, en fazla 1 yanlış alarm. Çalıştırma: scripts/ai-deneme.mjs.",
+  "exam": "oesd",
+  "level": "a2",
+  "teil": 1,
+  "texts": [
+    {
+      "id": "oesda2-a",
+      "set": "set-1",
+      "note": "weil + fiil sonda, es gibt (fiil ikinci sırada), yön bildiren in + Akkusativ",
+      "text": "Ja, ich gehe sehr gern ins Museum, weil ich mag alte Bilder. In meiner Stadt es gibt ein großes Kunstmuseum. Dort kann man auch Bilder von Klimt sehen. Zurzeit arbeite ich viel in einem Restaurant, aber am Sonntag habe ich frei. Dann können wir zusammen in der Ausstellung gehen.\nLiebe Grüße\nAylin",
+      "errors": [
+        {
+          "wrong": "weil ich mag alte Bilder",
+          "fix": [
+            "alte Bilder mag"
+          ]
+        },
+        {
+          "wrong": "In meiner Stadt es gibt",
+          "fix": [
+            "In meiner Stadt gibt es"
+          ]
+        },
+        {
+          "wrong": "in der Ausstellung gehen",
+          "fix": [
+            "in die Ausstellung"
+          ]
+        }
+      ],
+      "clean": [
+        "Ja, ich gehe sehr gern ins Museum",
+        "Dort kann man auch Bilder von Klimt sehen",
+        "Liebe Grüße"
+      ]
+    },
+    {
+      "id": "oesda2-b",
+      "set": "set-4",
+      "note": "hatasız; hitapsız başlangıç, nesneyle başlayan cümle, weil + modal fiil, Wie wäre es, Dir büyük harf, Bis bald",
+      "text": "Vielen Dank für die Einladung, ich komme gern! Meinen Geburtstag feiere ich meistens mit Freunden in einem Restaurant. Auf einer Party esse ich am liebsten Kuchen und Obst. Natürlich bringe ich etwas mit, vielleicht einen Salat. Ich komme gegen acht Uhr, weil ich vorher noch arbeiten muss. Wie wäre es, wenn ich Dir danach beim Aufräumen helfe?\nBis bald\nOmar",
+      "errors": [],
+      "clean": [
+        "Vielen Dank für die Einladung",
+        "Meinen Geburtstag feiere ich meistens",
+        "weil ich vorher noch arbeiten muss",
+        "Wie wäre es, wenn ich Dir danach beim Aufräumen helfe",
+        "Bis bald"
+      ]
+    },
+    {
+      "id": "oesda2-c",
+      "set": "set-6",
+      "note": "mit + Dativ, Perfekt sein (gehen), fiil ikinci sırada",
+      "text": "Gratuliere zum Führerschein! Ich habe noch keinen, aber ich möchte ihn nächstes Jahr machen. Zur Arbeit fahre ich jeden Tag mit die U-Bahn. Am Wochenende besuche ich oft meine Oma. Letzten Sonntag habe ich mit ihr in den Park gegangen. Ein Ausflug an die Donau ist super! Am Samstag ich kann leider nicht, aber am Sonntag habe ich Zeit.\nViele Grüße\nBurak",
+      "errors": [
+        {
+          "wrong": "mit die U-Bahn",
+          "fix": [
+            "mit der U-Bahn"
+          ]
+        },
+        {
+          "wrong": "habe ich mit ihr in den Park gegangen",
+          "fix": [
+            "bin ich"
+          ]
+        },
+        {
+          "wrong": "Am Samstag ich kann leider nicht",
+          "fix": [
+            "Am Samstag kann ich"
+          ]
+        }
+      ],
+      "clean": [
+        "Gratuliere zum Führerschein!",
+        "Ich habe noch keinen",
+        "Viele Grüße"
+      ]
+    },
+    {
+      "id": "oesda2-d",
+      "set": "set-7",
+      "note": "artikel (die Sprachschule), ayrılabilen fiil, dass + fiil sonda; Jänner Avusturya, doğru",
+      "text": "Mir geht es gut, danke! Ich lerne Deutsch in einem Sprachschule und am Abend arbeite ich in einem Hotel. Ich aufstehe jeden Tag um sieben Uhr. Am Vormittag habe ich Kurs, am Nachmittag lerne ich zu Hause. Ich glaube, dass dein Kuchen ist wirklich gut. Im Jänner habe ich Urlaub, dann komme ich in dein Café.\nLiebe Grüße\nMaria",
+      "errors": [
+        {
+          "wrong": "in einem Sprachschule",
+          "fix": [
+            "einer Sprachschule"
+          ]
+        },
+        {
+          "wrong": "Ich aufstehe",
+          "fix": [
+            "stehe",
+            "auf"
+          ]
+        },
+        {
+          "wrong": "dass dein Kuchen ist wirklich gut",
+          "fix": [
+            "wirklich gut ist"
+          ]
+        }
+      ],
+      "clean": [
+        "Mir geht es gut, danke!",
+        "Im Jänner habe ich Urlaub",
+        "dann komme ich in dein Café"
+      ]
+    },
+    {
+      "id": "oesda2-e",
+      "set": "set-9",
+      "note": "hatasız; hitapsız başlangıç, Perfekt, Akkusativ (den Herbst), weil + fiil sonda, dann + fiil, Herzliche Grüße",
+      "text": "Bei uns ist das Wetter noch nicht so schön. Gestern hat es den ganzen Tag geregnet und heute ist es sehr windig. Am liebsten mag ich den Herbst, weil die Bäume dann so bunt sind. Draußen gehe ich gern joggen oder ich fahre mit dem Fahrrad an den Fluss. Hast du nächsten Samstag Zeit? Dann können wir zusammen spazieren gehen.\nHerzliche Grüße\nLeyla",
+      "errors": [],
+      "clean": [
+        "Bei uns ist das Wetter noch nicht so schön",
+        "Gestern hat es den ganzen Tag geregnet",
+        "weil die Bäume dann so bunt sind",
+        "Dann können wir zusammen spazieren gehen",
+        "Herzliche Grüße"
+      ]
+    },
+    {
+      "id": "oesda2-f",
+      "set": "set-10",
+      "note": "Perfekt sein (gewesen), mit + Dativ, zu + Dativ (iyelik eki)",
+      "text": "Toll, dass du jetzt Theater spielst! Ich habe noch nie im Theater gewesen, aber ich gehe oft ins Kino. Mein Hobby ist Musik: Jeden Freitag spiele ich Gitarre mit meinen Freund. Natürlich komme ich am 22. Februar zu deine Vorstellung! Am liebsten esse ich Pizza mit Pilzen.\nViel Glück und liebe Grüße\nArda",
+      "errors": [
+        {
+          "wrong": "Ich habe noch nie im Theater gewesen",
+          "fix": [
+            "bin noch nie",
+            "war noch nie"
+          ]
+        },
+        {
+          "wrong": "mit meinen Freund",
+          "fix": [
+            "mit meinem Freund"
+          ]
+        },
+        {
+          "wrong": "zu deine Vorstellung",
+          "fix": [
+            "deiner Vorstellung",
+            "eurer Vorstellung"
+          ]
+        }
+      ],
+      "clean": [
+        "Toll, dass du jetzt Theater spielst!",
+        "Jeden Freitag spiele ich Gitarre",
+        "Viel Glück und liebe Grüße"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-7",
+  "title": "Julias neues Café",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "du",
+  "textType": "email-informal",
+  "situation": "Sie bekommen von Ihrer Freundin Julia folgendes E-Mail:",
+  "mail": {
+    "from": "julia.moser@beispiel.at",
+    "subject": "Neue Arbeit",
+    "text": "Liebe/Lieber …,\nwie geht es dir? Ich habe seit zwei Wochen eine neue Arbeit! Ich arbeite jetzt in einem kleinen Café in der Altstadt von Salzburg. Die Arbeit macht mir viel Spaß, aber ich muss jeden Tag schon um sechs Uhr aufstehen.\nUnd du? Arbeitest du oder lernst du?\nMein Tag ist jetzt ganz anders: Am Nachmittag bin ich schon zu Hause und gehe oft spazieren. Wie sieht dein Tag aus?\nUnser Kuchen ist der beste in der Stadt, das sagen alle Gäste! Wann kommst du in mein Café?\nLiebe Grüße\nJulia"
+  },
+  "task": "Schreiben Sie ein E-Mail an Julia. Beantworten Sie alle Fragen:",
+  "points": [
+    "Wie geht es dir?",
+    "Arbeitest du oder lernst du?",
+    "Wie sieht dein Tag aus?",
+    "Wann kommst du in mein Café?"
+  ],
+  "emailHead": {
+    "to": "julia.moser@beispiel.at",
+    "subject": "AW: Neue Arbeit"
+  },
+  "instructions": "Schreiben Sie circa 50 Wörter.\nSchreiben Sie einen Gruß am Ende.",
+  "replyStart": "Liebe Julia,\ndanke für dein E-Mail. Ich habe mich sehr darüber gefreut.\nZu deinen Fragen:",
+  "words": {
+    "target": 50,
+    "min": 40,
+    "max": 70,
+    "zeroBelow": 26,
+    "penalty": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört soruyu da cevapladım: nasılım, çalışıyor muyum ya da öğreniyor muyum, günüm nasıl geçiyor, kafeye ne zaman geliyorum."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Günümü yalnızca „gut“ diye geçmedim; en az üç zaman ifadesiyle anlattım. Julia'yı tebrik ettim."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 50 kelime. Hazır giriş sayılmaz. 40 kelimenin altında 1–3 puan düşer, 26'nın altında görev 0 puan alır; çok uzun yazmak ek puan getirmez."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Julia'ya baştan sona du ile yazdım (dein Café); yeni işine gönderme yaptım. Sonda bir selam ve adım var."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Zaman ifadeleri sırayla geliyor (am Vormittag, am Nachmittag, am Abend); und, dann ile bağladım ve farklı başladım."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): İş ve gün kelimeleri: arbeiten, lernen, der Kurs, die Hausaufgaben, der Urlaub, aufstehen."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Fiil ikinci sırada (Am Abend gehe ich …), ayrılabilen fiil doğru (Mein Tag fängt … an / beginnt); isimler büyük harfle."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Gratulieren",
+      "items": [
+        {
+          "de": "Gratuliere zur neuen Arbeit!",
+          "tr": "Yeni işin hayırlı olsun!"
+        },
+        {
+          "de": "Das klingt toll!",
+          "tr": "Kulağa harika geliyor!"
+        }
+      ]
+    },
+    {
+      "group": "Arbeit und Schule",
+      "items": [
+        {
+          "de": "Ich lerne zurzeit … / Ich arbeite als … in …",
+          "tr": "Şu sıralar … öğreniyorum / … olarak …'de çalışıyorum."
+        },
+        {
+          "de": "Ich gehe noch zur Schule.",
+          "tr": "Hâlâ okula gidiyorum."
+        }
+      ]
+    },
+    {
+      "group": "Den Tag beschreiben",
+      "items": [
+        {
+          "de": "Mein Tag beginnt um … Uhr.",
+          "tr": "Günüm saat …'de başlıyor."
+        },
+        {
+          "de": "Am Vormittag … , am Nachmittag …",
+          "tr": "Öğleden önce …, öğleden sonra …"
+        },
+        {
+          "de": "Am Abend gehe ich oft …",
+          "tr": "Akşamları sık sık …'e giderim."
+        }
+      ]
+    },
+    {
+      "group": "Am Ende",
+      "items": [
+        {
+          "de": "Bis bald und liebe Grüße",
+          "tr": "Görüşmek üzere, sevgiler"
+        },
+        {
+          "de": "Viele Grüße / Liebe Grüße + dein Name",
+          "tr": "Selamlar + adın (selamdan sonra virgül yok)"
+        },
+        {
+          "de": "Ich freue mich schon!",
+          "tr": "Şimdiden seviniyorum!"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Mir geht es sehr gut, danke! Gratuliere zur neuen Arbeit! Ich lerne zurzeit Deutsch und arbeite am Wochenende in einem Supermarkt. Mein Tag beginnt um sieben Uhr. Am Vormittag habe ich Kurs, am Nachmittag mache ich Hausaufgaben. Am Abend gehe ich oft joggen. In dein Café komme ich gern im Juli, dann habe ich Urlaub.\nLiebe Grüße\nDeniz",
+    "notes": [
+      "İlk soruyu kısa cevapladım ve hemen Julia'nın yeni işini tebrik ettim.",
+      "„Arbeitest du oder lernst du?“ sorusuna ikisini birlikte cevapladım: Ich lerne … und arbeite am Wochenende …",
+      "„Wie sieht dein Tag aus?“ için günü zaman sırasıyla anlattım: um sieben Uhr, am Vormittag, am Nachmittag, am Abend.",
+      "Son cümlede fiil ikinci sırada: „In dein Café komme ich gern im Juli“; dann'dan sonra da fiil hemen gelir (dann habe ich Urlaub)."
+    ]
+  }
+}

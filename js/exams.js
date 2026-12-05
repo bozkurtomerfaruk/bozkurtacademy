@@ -97,7 +97,8 @@
   const isFormat = exam => exam?.levelStep === 'format';
   const isAufgabe = exam => exam?.partLabel === 'aufgabe';
   const partKey = (exam, teilKey, aufgabeKey) => isAufgabe(exam) ? aufgabeKey : teilKey;
-  const partName = (exam, n) => `${isAufgabe(exam) ? 'Aufgabe' : 'Teil'} ${n}`;
+  // A part may carry its own German name (ÖSD A2 Schreiben: the single task is called "Schreibaufgabe").
+  const partName = (exam, n, section) => section?.teile?.[n - 1]?.label || `${isAufgabe(exam) ? 'Aufgabe' : 'Teil'} ${n}`;
 
   function partCount(exam, n) {
     const key = n === 1 ? partKey(exam, 'examTeilCountOne', 'examAufgabeCountOne') : partKey(exam, 'examTeilCountMany', 'examAufgabeCountMany');
@@ -131,7 +132,7 @@
       {
         label: t(partKey(exam, 'examStepTeil', 'examStepAufgabe')),
         // With a set open, the step shows "Teil 1 · title" and links back to the list of Teile.
-        value: route.set ? `${partName(exam, route.teil)} · ${setTitle(route.set, route.section.teile[route.teil - 1].exercises.indexOf(route.set))}` : '',
+        value: route.set ? `${partName(exam, route.teil, route.section)} · ${setTitle(route.set, route.section.teile[route.teil - 1].exercises.indexOf(route.set))}` : '',
         href: route.set ? routeHash({ ...route, teil: null, set: null }) : null
       }
     ];
@@ -270,7 +271,7 @@
     const translation = loc(info.translation);
     const name = translation && translation !== info.name ? `${info.name} (${translation})` : info.name;
     const cards = section.teile.map((teil, index) => {
-      const label = partName(exam, index + 1);
+      const label = partName(exam, index + 1, section);
       const title = loc(teil.title);
       const exercises = (teil.exercises || []).filter(item => item && (item.href || item.set));
       const body = exercises.length
@@ -302,7 +303,7 @@
       const set = sets[from];
       if (set) {
         const index = section.teile[n - 1].exercises.indexOf(set);
-        return { next: { href: routeHash({ ...route, teil: n, set }), label: `${partName(exam, n)} · ${setTitle(set, index)}` } };
+        return { next: { href: routeHash({ ...route, teil: n, set }), label: `${partName(exam, n, section)} · ${setTitle(set, index)}` } };
       }
     }
     return { finished: { sections: routeHash({ ...route, section: null, teil: null, set: null }), teile: routeHash({ ...route, teil: null, set: null }), teileLabel: partKey(exam, 'taskBackToTeile', 'taskBackToAufgaben') } };
@@ -313,7 +314,7 @@
     const { exam, level, section } = route;
     const info = data.sections[section.id] || { name: section.id, translation: '' };
     const index = section.teile[route.teil - 1].exercises.indexOf(route.set);
-    return heading(`${partName(exam, route.teil)} · ${setTitle(route.set, index)}`,
+    return heading(`${partName(exam, route.teil, section)} · ${setTitle(route.set, index)}`,
       `${examTitle(exam, level)} · ${info.name}`, routeHash({ ...route, teil: null, set: null }))
       + `<div class="exam-task" id="examTask"></div>`;
   }

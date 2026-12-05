@@ -30,7 +30,8 @@
    `levelStep: 'format'` (TestDaF) turns the level step into a format step; such a level entry carries its
    own code, name, description and optional tag instead of using `levels` below.
    `levelRange: 'B2–C1'` is shown on the exam card instead of the list of levels.
-   `partLabel: 'aufgabe'` names the parts "Aufgabe 1, 2 …"; without it they are "Teil 1, 2 …". */
+   `partLabel: 'aufgabe'` names the parts "Aufgabe 1, 2 …"; without it they are "Teil 1, 2 …".
+   A part with `label: 'Schreibaufgabe'` (ÖSD A2: a single writing task) uses that German name instead. */
 window.BA_EXAMS = {
   // Level badges shared by all exams. difficulty is 1–5 stars.
   levels: {
@@ -1319,10 +1320,19 @@ window.BA_EXAMS = {
             ] },
             { id: 'schreiben', teile: [
               {
+                label: 'Schreibaufgabe',
                 title: { tr: 'Arkadaşa e-posta cevabı · 4 soru', de: 'Antwort-E-Mail an einen Freund · 4 Fragen', en: 'Reply e-mail to a friend · 4 questions' },
                 exercises: [
                   { set: 'set-1', title: 'Ein Sonntag im Museum' },
-                  { set: 'set-4', title: 'Tobias wird 30' }
+                  { set: 'set-2', title: 'Spieleabend bei Jonas' },
+                  { set: 'set-3', title: 'Zurück aus dem Schnee' },
+                  { set: 'set-4', title: 'Tobias wird 30' },
+                  { set: 'set-5', title: 'Blumen auf dem Balkon' },
+                  { set: 'set-6', title: 'Endlich den Führerschein' },
+                  { set: 'set-7', title: 'Julias neues Café' },
+                  { set: 'set-8', title: 'Prüfung bestanden' },
+                  { set: 'set-9', title: 'Endlich Frühling' },
+                  { set: 'set-10', title: 'Florian spielt Theater' }
                 ]
               }, // Schreibaufgabe
             ] },

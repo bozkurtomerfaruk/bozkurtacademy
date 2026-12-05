@@ -1,0 +1,140 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-3",
+  "title": "Zurück aus dem Schnee",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "du",
+  "textType": "email-informal",
+  "situation": "Sie bekommen von Ihrer Freundin Sabine folgendes E-Mail:",
+  "mail": {
+    "from": "sabine.koller@beispiel.at",
+    "subject": "Winterurlaub",
+    "text": "Liebe/Lieber …,\nwie geht es dir? Ich bin gerade aus Schladming zurück. Ich war eine Woche mit meinen Eltern dort und wir sind jeden Tag Ski gefahren. Am Ende war ich sehr müde, aber glücklich!\nMachst du Sport? Welchen?\nIch finde den Winter wunderbar, besonders wenn es schneit. Was machst du gern im Winter?\nBald gibt es in der Stadt wieder den Christkindlmarkt. Dort möchte ich mit dir einen Punsch trinken. Wann gehen wir zusammen auf den Christkindlmarkt?\nBis bald\nSabine"
+  },
+  "task": "Schreiben Sie ein E-Mail an Sabine. Beantworten Sie alle Fragen:",
+  "points": [
+    "Wie geht es dir?",
+    "Machst du Sport? Welchen?",
+    "Was machst du gern im Winter?",
+    "Wann gehen wir zusammen auf den Christkindlmarkt?"
+  ],
+  "emailHead": {
+    "to": "sabine.koller@beispiel.at",
+    "subject": "AW: Winterurlaub"
+  },
+  "instructions": "Schreiben Sie circa 50 Wörter.\nSchreiben Sie einen Gruß am Ende.",
+  "replyStart": "Liebe Sabine,\ndanke für dein E-Mail. Ich habe mich sehr darüber gefreut.\nZu deinen Fragen:",
+  "words": {
+    "target": 50,
+    "min": 40,
+    "max": 70,
+    "zeroBelow": 26,
+    "penalty": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört maddeyi de cevapladım: nasılım, spor yapıyor muyum ve hangisini, kışın ne yapıyorum, Christkindlmarkt'a ne zaman gidiyoruz."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Her cevaba küçük bir ayrıntı ekledim (haftada kaç kez, nerede, hangi gün ve saat)."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 50 kelime. Hazır giriş sayılmaz. 40 kelimenin altında 1–3 puan düşer, 26'nın altında görev 0 puan alır; çok uzun yazmak ek puan getirmez."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Sabine'ye baştan sona du ile yazdım; tatiline ve Christkindlmarkt'a gönderme yaptım. Sonda bir selam ve adım var."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Cevaplar soruların sırasıyla geliyor; aber, und, leider ile bağladım ve cümlelere farklı başladım (Zurzeit …, Im Winter …, Auf den Christkindlmarkt …)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Kış ve spor kelimeleri: schwimmen gehen, Ski fahren, der Tee, der Punsch, zweimal pro Woche."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Fiil ikinci sırada (Im Winter trinke ich …, Zweimal pro Woche gehe ich …); können + mastar sonda (Skifahren kann ich nicht)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Wie geht es dir?",
+      "items": [
+        {
+          "de": "Mir geht es gut, danke!",
+          "tr": "İyiyim, teşekkürler!"
+        },
+        {
+          "de": "Es geht so, ich habe gerade viel Stress.",
+          "tr": "Şöyle böyle, şu sıralar çok stresliyim."
+        }
+      ]
+    },
+    {
+      "group": "Über Sport sprechen",
+      "items": [
+        {
+          "de": "Ja, ich mache Sport: Ich gehe … schwimmen / joggen.",
+          "tr": "Evet, spor yapıyorum: … yüzmeye / koşmaya gidiyorum."
+        },
+        {
+          "de": "Zweimal pro Woche …",
+          "tr": "Haftada iki kez …"
+        },
+        {
+          "de": "Leider mache ich keinen Sport.",
+          "tr": "Maalesef spor yapmıyorum."
+        }
+      ]
+    },
+    {
+      "group": "Einen Termin vorschlagen",
+      "items": [
+        {
+          "de": "Wie wäre es mit Samstag um 17 Uhr?",
+          "tr": "Cumartesi saat 17'ye ne dersin?"
+        },
+        {
+          "de": "Ich komme gern mit!",
+          "tr": "Seve seve gelirim!"
+        }
+      ]
+    },
+    {
+      "group": "Am Ende",
+      "items": [
+        {
+          "de": "Bis bald und liebe Grüße",
+          "tr": "Görüşmek üzere, sevgiler"
+        },
+        {
+          "de": "Viele Grüße / Liebe Grüße + dein Name",
+          "tr": "Selamlar + adın (selamdan sonra virgül yok)"
+        },
+        {
+          "de": "Ich freue mich schon!",
+          "tr": "Şimdiden seviniyorum!"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Mir geht es gut, danke! Zurzeit habe ich aber viel Arbeit. Ja, ich mache Sport: Zweimal pro Woche gehe ich schwimmen. Skifahren kann ich leider nicht. Im Winter trinke ich gern Tee und sehe zu Hause Filme. Auf den Christkindlmarkt komme ich gern mit! Wie wäre es mit Samstag um 17 Uhr?\nLiebe Grüße\nElif",
+    "notes": [
+      "İlk soru kısa bir soru ama cevabı yine tam cümle ve küçük bir ek bilgiyle verdim: Mir geht es gut, danke! Zurzeit …",
+      "„Machst du Sport? Welchen?“ iki soru gibi görünür ama bir maddedir; ikisini birlikte cevapladım (Ja, … zweimal pro Woche gehe ich schwimmen).",
+      "Kayak yapamadığımı söylemek de bir cevaptır; olumsuz cevap da puan alır, yeter ki tam cümle olsun.",
+      "Son soruya somut bir gün ve saat önerdim: Wie wäre es mit Samstag um 17 Uhr?"
+    ]
+  }
+}

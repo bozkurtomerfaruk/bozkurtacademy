@@ -1,0 +1,140 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-10",
+  "title": "Florian spielt Theater",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "du",
+  "textType": "email-informal",
+  "situation": "Sie bekommen von Ihrem Freund Florian folgendes E-Mail:",
+  "mail": {
+    "from": "florian.gruber@beispiel.at",
+    "subject": "Theater",
+    "text": "Liebe/Lieber …,\nseit September spiele ich in einer Theatergruppe in Eisenstadt. Wir sind zwölf Leute und treffen uns jeden Dienstag. Am Anfang war ich sehr nervös, aber jetzt macht es mir großen Spaß.\nWarst du schon einmal im Theater? Hast du auch ein Hobby?\nAm 22. Februar spielen wir zum ersten Mal vor Publikum. Ich spiele einen alten Bäcker! Kommst du zu unserer Vorstellung?\nDanach gehen wir alle zusammen essen. Was isst du am liebsten?\nBis bald\nFlorian"
+  },
+  "task": "Schreiben Sie ein E-Mail an Florian. Beantworten Sie alle Fragen:",
+  "points": [
+    "Warst du schon einmal im Theater?",
+    "Hast du auch ein Hobby?",
+    "Kommst du zu unserer Vorstellung?",
+    "Was isst du am liebsten?"
+  ],
+  "emailHead": {
+    "to": "florian.gruber@beispiel.at",
+    "subject": "AW: Theater"
+  },
+  "instructions": "Schreiben Sie circa 50 Wörter.\nSchreiben Sie einen Gruß am Ende.",
+  "replyStart": "Lieber Florian,\ndanke für dein E-Mail. Ich habe mich sehr darüber gefreut.\nZu deinen Fragen:",
+  "words": {
+    "target": 50,
+    "min": 40,
+    "max": 70,
+    "zeroBelow": 26,
+    "penalty": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört soruyu da cevapladım: hiç tiyatroya gittim mi, hobim var mı, oyuna geliyor muyum, en çok ne yemeyi seviyorum."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Cevaplara ayrıntı ekledim (kiminle gittim, oyun nasıldı, hobimi ne zaman yapıyorum)."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 50 kelime. Hazır giriş sayılmaz. 40 kelimenin altında 1–3 puan düşer, 26'nın altında görev 0 puan alır; çok uzun yazmak ek puan getirmez."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Florian'a baştan sona du ile yazdım; „eure Vorstellung“ ile onun grubuna gönderme yaptım. Sonda bir dilek, selam ve adım var."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Cevaplar soruların sırasıyla geliyor; cümlelere farklı başladım (Mein Hobby …, Natürlich …, Am liebsten …)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Konuya uygun kelimeler: das Theater, das Stück, die Vorstellung, das Hobby, fotografieren, Viel Glück!"
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Geçmiş zaman doğru (Ich war …, Das Stück war …), iyelik doğru (eure Vorstellung), fiil ikinci sırada (Natürlich komme ich …)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Reagieren",
+      "items": [
+        {
+          "de": "Toll, dass du jetzt … machst!",
+          "tr": "Artık … yapman harika!"
+        },
+        {
+          "de": "Viel Glück für die Vorstellung!",
+          "tr": "Oyunda bol şans!"
+        }
+      ]
+    },
+    {
+      "group": "Erfahrungen und Hobbys",
+      "items": [
+        {
+          "de": "Ich war erst einmal / noch nie im Theater.",
+          "tr": "Tiyatroya sadece bir kez gittim / hiç gitmedim."
+        },
+        {
+          "de": "Mein Hobby ist …",
+          "tr": "Hobim …"
+        },
+        {
+          "de": "Am Wochenende … ich oft …",
+          "tr": "Hafta sonları sık sık … yaparım."
+        }
+      ]
+    },
+    {
+      "group": "Zusagen",
+      "items": [
+        {
+          "de": "Natürlich komme ich zu eurer Vorstellung!",
+          "tr": "Tabii ki oyununuza geliyorum!"
+        },
+        {
+          "de": "Am liebsten esse ich …",
+          "tr": "En çok … yemeyi severim."
+        }
+      ]
+    },
+    {
+      "group": "Am Ende",
+      "items": [
+        {
+          "de": "Bis bald und liebe Grüße",
+          "tr": "Görüşmek üzere, sevgiler"
+        },
+        {
+          "de": "Viele Grüße / Liebe Grüße + dein Name",
+          "tr": "Selamlar + adın (selamdan sonra virgül yok)"
+        },
+        {
+          "de": "Ich freue mich schon!",
+          "tr": "Şimdiden seviniyorum!"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Toll, dass du jetzt Theater spielst! Ich war erst einmal im Theater, mit meiner Schulklasse. Das Stück war lustig. Mein Hobby ist Fotografieren, am Wochenende mache ich oft Fotos in der Natur. Natürlich komme ich am 22. Februar zu eurer Vorstellung! Am liebsten esse ich Pasta mit Gemüse.\nViel Glück und liebe Grüße\nElif",
+    "notes": [
+      "Önce Florian'ın yeni hobisine kısa bir tepki verdim, sonra dört soruyu e-postadaki sırayla cevapladım.",
+      "Geçmiş zaman: „Warst du …?“ sorusuna „Ich war erst einmal im Theater“ diye aynı fiille (sein, Präteritum) cevap verdim.",
+      "„unsere Vorstellung“ Florian'ın sözü; ben „eure Vorstellung“ yazdım, çünkü o benim değil, onların oyunu.",
+      "Sonda bir dilek (Viel Glück) ve selam var; oyun öncesi arkadaşa yazılan e-postaya uygun."
+    ]
+  }
+}

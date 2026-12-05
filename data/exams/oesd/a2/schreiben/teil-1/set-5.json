@@ -1,0 +1,136 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-5",
+  "title": "Blumen auf dem Balkon",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "du",
+  "textType": "email-informal",
+  "situation": "Sie bekommen von Ihrer Freundin Anna folgendes E-Mail:",
+  "mail": {
+    "from": "anna.reiter@beispiel.at",
+    "subject": "Mein Balkon",
+    "text": "Liebe/Lieber …,\nendlich ist es warm! Am Wochenende habe ich auf meinem Balkon in Graz viele Blumen gepflanzt: rote, gelbe und blaue. Jetzt sitze ich jeden Morgen draußen und trinke dort meinen Kaffee.\nHast du einen Balkon oder einen Garten? Welche Blumen magst du?\nBei mir gibt es sonst nicht viel Neues. Was gibt es bei dir Neues?\nDu musst unbedingt kommen und meinen Balkon sehen! Wann besuchst du mich?\nViele Grüße\nAnna"
+  },
+  "task": "Schreiben Sie ein E-Mail an Anna. Beantworten Sie alle Fragen:",
+  "points": [
+    "Hast du einen Balkon oder einen Garten?",
+    "Welche Blumen magst du?",
+    "Was gibt es bei dir Neues?",
+    "Wann besuchst du mich?"
+  ],
+  "emailHead": {
+    "to": "anna.reiter@beispiel.at",
+    "subject": "AW: Mein Balkon"
+  },
+  "instructions": "Schreiben Sie circa 50 Wörter.\nSchreiben Sie einen Gruß am Ende.",
+  "replyStart": "Liebe Anna,\ndanke für dein E-Mail. Ich habe mich sehr darüber gefreut.\nZu deinen Fragen:",
+  "words": {
+    "target": 50,
+    "min": 40,
+    "max": 70,
+    "zeroBelow": 26,
+    "penalty": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört soruyu da cevapladım: balkonum ya da bahçem var mı, hangi çiçekleri seviyorum, bende ne yenilik var, Anna'yı ne zaman ziyaret ediyorum."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Her cevaba bir ayrıntı ekledim (balkonda ne var, neden o çiçekleri seviyorum, hangi gün geliyorum)."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 50 kelime. Hazır giriş sayılmaz. 40 kelimenin altında 1–3 puan düşer, 26'nın altında görev 0 puan alır; çok uzun yazmak ek puan getirmez."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Anna'ya baştan sona du ile yazdım (dich, dein Balkon); e-postasına gönderme yaptım. Sonda bir selam ve adım var."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Cevaplar soruların sırasıyla geliyor; aber, weil ile bağladım ve farklı başladım (Dort …, Am liebsten …, Bei mir …)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Konuya uygun kelimeler: der Balkon, der Garten, die Blume, die Pflanze, die Neuigkeit, besuchen."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Akkusativ doğru (einen Balkon, keinen Garten), weil'den sonra fiil sonda; isimler büyük harfle."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Über die Wohnung sprechen",
+      "items": [
+        {
+          "de": "Ich habe einen kleinen Balkon / keinen Garten.",
+          "tr": "Küçük bir balkonum var / bahçem yok."
+        },
+        {
+          "de": "Dort stehen …",
+          "tr": "Orada … duruyor."
+        }
+      ]
+    },
+    {
+      "group": "Vorlieben nennen",
+      "items": [
+        {
+          "de": "Am liebsten mag ich …, weil …",
+          "tr": "En çok …'i severim, çünkü …"
+        },
+        {
+          "de": "… gefallen mir besonders gut.",
+          "tr": "… özellikle hoşuma gidiyor."
+        }
+      ]
+    },
+    {
+      "group": "Neuigkeiten erzählen",
+      "items": [
+        {
+          "de": "Bei mir gibt es eine Neuigkeit: …",
+          "tr": "Bende bir yenilik var: …"
+        },
+        {
+          "de": "Ich besuche dich gern am …",
+          "tr": "Seni …'de seve seve ziyaret ederim."
+        }
+      ]
+    },
+    {
+      "group": "Am Ende",
+      "items": [
+        {
+          "de": "Bis bald und liebe Grüße",
+          "tr": "Görüşmek üzere, sevgiler"
+        },
+        {
+          "de": "Viele Grüße / Liebe Grüße + dein Name",
+          "tr": "Selamlar + adın (selamdan sonra virgül yok)"
+        },
+        {
+          "de": "Ich freue mich schon!",
+          "tr": "Şimdiden seviniyorum!"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Dein Balkon klingt wirklich schön! Ich habe leider keinen Garten, aber einen kleinen Balkon. Dort stehen zwei Tomatenpflanzen. Am liebsten mag ich Sonnenblumen, weil sie so fröhlich aussehen. Bei mir gibt es eine Neuigkeit: Ich habe eine neue Arbeit in einem Hotel. Ich besuche dich gern am Sonntag, dem 18. Mai. Ist das gut?\nBis bald\nCan",
+    "notes": [
+      "Önce Anna'nın balkonuna kısa bir tepki verdim, sonra dört soruyu sırayla cevapladım.",
+      "„Hast du einen Balkon oder einen Garten?“ sorusuna ikisini de cevapladım: keinen Garten, aber einen kleinen Balkon (Akkusativ: einen).",
+      "„Was gibt es bei dir Neues?“ için somut bir haber yazdım (yeni iş); „Nichts.“ yazmak bu soruyu cevapsız bırakır.",
+      "weil'den sonra fiil sonda: weil sie so fröhlich aussehen (ayrılabilen fiil sonda birleşir)."
+    ]
+  }
+}

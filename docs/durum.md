@@ -2,12 +2,12 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
-## 2026-12-05 · ÖSD A2 Schreiben: pilotlar (dal `claude/oesd-a2-schreiben`)
+## 2026-12-05 · ÖSD A2 Schreiben: 10 set (dal `claude/oesd-a2-schreiben`)
 
-**Plan (onaylı):** tek Schreibaufgabe, arkadaşa e-posta cevabı (4 soru + selam, ~50 kelime, 30 dk, 15 puan); 10 set; `replyStart` sabit ve kelime sayısına girmiyor (öğretmen kararı). Konu değişiklikleri: Kochkurs → Museum (set 1), Flohmarkt → yeni konu (set 10), set 3'te eislaufen yerine başka kış etkinliği; „Wie geht es dir?“ en çok iki sette.
-- **Pilotlar:** set 1 „Ein Sonntag im Museum“ (Nina, Wien), set 4 „Tobias wird 30“ (Klagenfurt). Örnek cevaplar 59 ve 62 kelime (hazır giriş hariç).
-- **Kod:** `js/writing-task.js` `replyStart` ve `words.penalty`; `check-exams` ÖSD A2 Schreiben kuralları; test `tests/exams/oesd-a2-schreiben.mjs`. Sürümler: app.js v67, writing-task.js v16, writing-task.css v14, examsData.js v37.
-- **Sırada:** öğretmen onayından sonra kalan 8 set, `LEVEL_NOTES['ÖSD A2 ·']` (hazır giriş yapay zekâya gitmiyor: hitap eksik sayılmamalı) ve 6 örnek metin; deneme yalnızca onayla.
+**Plan (onaylı):** tek Schreibaufgabe, arkadaşa e-posta cevabı (4 soru + selam, ~50 kelime, 30 dk, 15 puan); 10 set; `replyStart` sabit ve kelime sayısına girmiyor; görev adı „Schreibaufgabe“ (öğretmen kararları). Konu değişiklikleri: Kochkurs → Museum, Flohmarkt → Theatergruppe, Konzert → Spieleabend (ÖSD A2 Lesen S4 konser haberiyle aynı sınavda tekrar), Kino → Führerschein (Goethe Lesen „Kinoabend im Dorf“), Wetter/Schnee → Frühling (set 3 ile çakışma); set 3'te eislaufen yerine Christkindlmarkt. Geburtstag kalıyor (Goethe A2'de de var; öğretmen kararı). „Wie geht es dir?“ sadece set 3 ve 7'de.
+- **Setler:** 1 Ein Sonntag im Museum (Nina, Wien) · 2 Spieleabend bei Jonas (Wels) · 3 Zurück aus dem Schnee (Sabine, Schladming) · 4 Tobias wird 30 (Klagenfurt) · 5 Blumen auf dem Balkon (Anna, Graz) · 6 Endlich den Führerschein (Markus, St. Pölten) · 7 Julias neues Café (Salzburg) · 8 Prüfung bestanden (David, Linz) · 9 Endlich Frühling (Eva, Bregenz) · 10 Florian spielt Theater (Eisenstadt). Örnek cevaplar 54–62 kelime (hazır giriş hariç).
+- **Kod:** `js/writing-task.js` `replyStart` ve `words.penalty`; `js/exams.js` Teil düzeyinde `label` („Schreibaufgabe“); `check-exams` ÖSD A2 Schreiben kuralları; test `tests/exams/oesd-a2-schreiben.mjs`. Sürümler: app.js v67, writing-task.js v16, writing-task.css v14, examsData.js v37, exams.js v11.
+- **Yapay zekâ:** `LEVEL_NOTES['ÖSD A2 ·']` (hazır basılı hitap ve teşekkür eksik sayılmaz, ilk kelimenin büyük harfi hata değil; Goethe A2 satırındaki A2 kuralları burada tekrar; PROMPT değişmedi). Örnek metinler `tests/ai-deneme/oesd-a2.json`: 6 metin, 12 hata, 2 hatasız (oesda2-b, oesda2-e). Deneme öğretmen onayını bekliyor.
 
 ## 2026-12-04 · ÖSD A2 Lesen: 10 set (dal `claude/oesd-a2-lesen`, #175)
 

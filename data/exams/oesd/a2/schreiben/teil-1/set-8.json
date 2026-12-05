@@ -1,0 +1,140 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-8",
+  "title": "Prüfung bestanden",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "du",
+  "textType": "email-informal",
+  "situation": "Sie bekommen von Ihrem Freund David folgendes E-Mail:",
+  "mail": {
+    "from": "david.berger@beispiel.at",
+    "subject": "Meine Prüfung",
+    "text": "Liebe/Lieber …,\nstell dir vor, ich habe meine Englischprüfung bestanden! Ich habe ein halbes Jahr lang jeden Abend gelernt. Jetzt bin ich so froh, dass alles vorbei ist. Am Samstag feiere ich mit meiner Familie in Linz.\nDu lernst doch Deutsch, oder? Lernst du noch Deutsch?\nIch habe am besten mit Liedern und Filmen gelernt. Wie lernst du am liebsten?\nJetzt habe ich endlich wieder Zeit für meine Hobbys. Was machst du in deiner Freizeit?\nWir können uns bald treffen. Wann passt es dir?\nViele Grüße\nDavid"
+  },
+  "task": "Schreiben Sie ein E-Mail an David. Beantworten Sie alle Fragen:",
+  "points": [
+    "Lernst du noch Deutsch?",
+    "Wie lernst du am liebsten?",
+    "Was machst du in deiner Freizeit?",
+    "Wann passt es dir?"
+  ],
+  "emailHead": {
+    "to": "david.berger@beispiel.at",
+    "subject": "AW: Meine Prüfung"
+  },
+  "instructions": "Schreiben Sie circa 50 Wörter.\nSchreiben Sie einen Gruß am Ende.",
+  "replyStart": "Lieber David,\ndanke für dein E-Mail. Ich habe mich sehr darüber gefreut.\nZu deinen Fragen:",
+  "words": {
+    "target": 50,
+    "min": 40,
+    "max": 70,
+    "zeroBelow": 26,
+    "penalty": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört soruyu da cevapladım: hâlâ Almanca öğreniyor muyum, en çok nasıl öğreniyorum, boş zamanımda ne yapıyorum, ne zaman uygunum."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): David'i tebrik ettim ve cevaplara ayrıntı ekledim (haftada kaç kez, neden o yöntem)."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 50 kelime. Hazır giriş sayılmaz. 40 kelimenin altında 1–3 puan düşer, 26'nın altında görev 0 puan alır; çok uzun yazmak ek puan getirmez."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): David'e baştan sona du ile yazdım; sınavına gönderme yaptım. Sonda bir selam ve adım var."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Cevaplar soruların sırasıyla geliyor; weil, oder ile bağladım ve farklı başladım (Am liebsten …, In meiner Freizeit …, Nächsten Freitag …)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Öğrenme kelimeleri: der Kurs, die App, die Prüfung, bestehen, die Freizeit, sich treffen."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): weil'den sonra fiil sonda (weil ich sie überall benutzen kann); fiil ikinci sırada (In meiner Freizeit spiele ich …)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Gratulieren",
+      "items": [
+        {
+          "de": "Herzlichen Glückwunsch!",
+          "tr": "Tebrikler!"
+        },
+        {
+          "de": "Das hast du toll gemacht.",
+          "tr": "Harika iş çıkardın."
+        }
+      ]
+    },
+    {
+      "group": "Über das Lernen sprechen",
+      "items": [
+        {
+          "de": "Ich besuche zweimal pro Woche einen Kurs.",
+          "tr": "Haftada iki kez bir kursa gidiyorum."
+        },
+        {
+          "de": "Am liebsten lerne ich mit …, weil …",
+          "tr": "En çok … ile öğreniyorum, çünkü …"
+        },
+        {
+          "de": "Ich lerne neue Wörter mit Karten.",
+          "tr": "Yeni kelimeleri kartlarla öğreniyorum."
+        }
+      ]
+    },
+    {
+      "group": "Einen Termin finden",
+      "items": [
+        {
+          "de": "Nächsten Freitag passt es mir gut.",
+          "tr": "Gelecek cuma bana uyar."
+        },
+        {
+          "de": "Und dir?",
+          "tr": "Ya sana?"
+        }
+      ]
+    },
+    {
+      "group": "Am Ende",
+      "items": [
+        {
+          "de": "Bis bald und liebe Grüße",
+          "tr": "Görüşmek üzere, sevgiler"
+        },
+        {
+          "de": "Viele Grüße / Liebe Grüße + dein Name",
+          "tr": "Selamlar + adın (selamdan sonra virgül yok)"
+        },
+        {
+          "de": "Ich freue mich schon!",
+          "tr": "Şimdiden seviniyorum!"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Herzlichen Glückwunsch! Das hast du toll gemacht. Ja, ich lerne noch Deutsch. Ich besuche zweimal pro Woche einen Kurs. Am liebsten lerne ich mit einer App, weil ich sie überall benutzen kann. In meiner Freizeit spiele ich Fußball oder treffe Freunde. Nächsten Freitag nach dem Kurs passt es mir gut. Und dir?\nViele Grüße\nSelin",
+    "notes": [
+      "Önce David'i tebrik ettim; sonra dört soruyu sırayla cevapladım.",
+      "Öğrenme yöntemine bir gerekçe ekledim: weil ich sie überall benutzen kann (modal fiil + mastar, çekimli fiil en sonda).",
+      "Boş zaman cevabında iki etkinlik var ve oder ile bağlandı.",
+      "„Wann passt es dir?“ sorusuna somut bir zaman verdim ve geri sordum: Und dir?"
+    ]
+  }
+}

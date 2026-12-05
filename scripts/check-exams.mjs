@@ -193,7 +193,9 @@ function checkWriting(set, fail) {
     if (set.points?.length !== 4) fail('ÖSD A2 needs exactly four questions in "points"');
     for (const q of set.points || []) {
       if (!/\?$/.test(q)) fail(`ÖSD A2 point is not a question: ${q}`);
-      if (!String(set.mail?.text || '').includes(q)) fail(`ÖSD A2 question must appear word for word in the e-mail: ${q}`);
+      // after the salutation the e-mail goes on in lower case ("wie geht es dir?"), the question list starts with a capital.
+      const mailText = String(set.mail?.text || '');
+      if (!mailText.includes(q) && !mailText.includes(q.charAt(0).toLowerCase() + q.slice(1))) fail(`ÖSD A2 question must appear word for word in the e-mail: ${q}`);
     }
     if (set.emailHead?.to !== set.mail?.from || set.emailHead?.subject !== `AW: ${set.mail?.subject}`) fail('ÖSD A2 "emailHead" needs to = mail.from and subject "AW: <mail.subject>"');
     const name = String(set.mail?.text || '').trim().split('\n').pop().trim();

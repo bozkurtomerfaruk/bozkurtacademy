@@ -1,0 +1,150 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-3",
+  "title": "Hund, Nachhilfe und Handy",
+  "minutes": 8,
+  "sharedMinutes": 25,
+  "sharedParts": 3,
+  "instructions": "Sie suchen verschiedene Dinge in der Zeitung. Finden Sie zu jeder Situation (A – E) die passende Anzeige (Nr. 1 – 6). Achtung: Eine Anzeige ist zu viel.",
+  "groups": [
+    {
+      "layout": "ads",
+      "none": false,
+      "texts": [
+        {
+          "id": "ad-1",
+          "label": "1",
+          "title": "Handy kaputt?",
+          "paragraphs": [
+            "Display kaputt, Akku leer? Wir reparieren Ihr Handy in einer Stunde.",
+            "Handy-Doktor, Bahnhofstraße 3, 3100 St. Pölten · Mo–Sa 9–19 Uhr"
+          ]
+        },
+        {
+          "id": "ad-2",
+          "label": "2",
+          "title": "Hundesitterin",
+          "paragraphs": [
+            "Sie fahren in den Urlaub oder arbeiten lange? Ich gehe mit Ihrem Hund spazieren und passe auf ihn auf – auch mehrere Tage.",
+            "Lisa (19), Wien-Favoriten · Tel. 0699 / 140 52 77"
+          ]
+        },
+        {
+          "id": "ad-3",
+          "label": "3",
+          "title": "Ferienjob im Juli und August",
+          "paragraphs": [
+            "Die Eisdiele Venezia in Bregenz sucht junge Leute für den Sommer.",
+            "4 Stunden am Tag · Sie sprechen Deutsch und ein bisschen Englisch.",
+            "Kommen Sie einfach vorbei: Seestraße 8"
+          ]
+        },
+        {
+          "id": "ad-4",
+          "label": "4",
+          "title": "Mathe? Kein Problem!",
+          "paragraphs": [
+            "Lehrerin gibt Nachhilfe in Mathematik für Schülerinnen und Schüler von 10 bis 16 Jahren.",
+            "Auch online · 20 Franken pro Stunde",
+            "Luzern, Tel. 041 / 220 63 18"
+          ]
+        },
+        {
+          "id": "ad-5",
+          "label": "5",
+          "title": "Tierhandlung Pfote",
+          "paragraphs": [
+            "Futter für Hunde und Katzen, Spielzeug für Ihr Tier",
+            "Für Kinder: Bücher über Tiere",
+            "Montag bis Freitag 9–18 Uhr, Griesgasse 10, Graz"
+          ]
+        },
+        {
+          "id": "ad-6",
+          "label": "6",
+          "title": "Kinderflohmarkt",
+          "paragraphs": [
+            "Gebrauchte Kinderkleidung, Schuhe und Spielsachen – alles sehr billig!",
+            "Samstag, 10 bis 14 Uhr, Turnhalle der Volksschule in Hall"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "label": "A",
+          "type": "zuordnung",
+          "prompt": "Sie fahren eine Woche weg. Ihr Hund kann nicht mitkommen.",
+          "answer": "2",
+          "evidence": [
+            {
+              "text": "ad-2",
+              "quote": "Ich gehe mit Ihrem Hund spazieren und passe auf ihn auf"
+            }
+          ],
+          "explanation": "Bir haftalığına gidiyorsun ve köpeğin seninle gelemiyor. 2 numarada biri köpeğine bakıyor: „Ich gehe mit Ihrem Hund spazieren und passe auf ihn auf – auch mehrere Tage.“ (Köpeğinizi gezdiririm ve ona bakarım, birkaç gün de olur.) 5 numarada da „Hunde“ geçiyor ama orası köpek maması ve oyuncak satan bir dükkân."
+        },
+        {
+          "number": 2,
+          "label": "B",
+          "type": "zuordnung",
+          "prompt": "Ihr Sohn hat in Mathematik schlechte Noten. Er braucht Hilfe.",
+          "answer": "4",
+          "evidence": [
+            {
+              "text": "ad-4",
+              "quote": "Lehrerin gibt Nachhilfe in Mathematik"
+            }
+          ],
+          "explanation": "Oğlunun matematik notları kötü, yardıma ihtiyacı var. 4 numaralı ilan: „Lehrerin gibt Nachhilfe in Mathematik“ (öğretmen matematikten özel ders veriyor), 10–16 yaş arası öğrenciler için."
+        },
+        {
+          "number": 3,
+          "label": "C",
+          "type": "zuordnung",
+          "prompt": "Ihre Kinder brauchen Kleidung für den Winter. Sie möchten nicht viel Geld ausgeben.",
+          "answer": "6",
+          "evidence": [
+            {
+              "text": "ad-6",
+              "quote": "Gebrauchte Kinderkleidung, Schuhe und Spielsachen – alles sehr billig!"
+            }
+          ],
+          "explanation": "Çocuklarına kışlık giysi lazım ama çok para harcamak istemiyorsun. 6 numara bir çocuk bit pazarı: „Gebrauchte Kinderkleidung … – alles sehr billig!“ (kullanılmış çocuk giysileri, hepsi çok ucuz). 5 numarada çocuklar için sadece kitap var."
+        },
+        {
+          "number": 4,
+          "label": "D",
+          "type": "zuordnung",
+          "prompt": "Ihr Handy ist auf den Boden gefallen. Jetzt funktioniert es nicht mehr.",
+          "answer": "1",
+          "evidence": [
+            {
+              "text": "ad-1",
+              "quote": "Wir reparieren Ihr Handy in einer Stunde."
+            }
+          ],
+          "explanation": "Telefonun yere düştü ve artık çalışmıyor. 1 numaralı ilan telefon tamiri yapıyor: „Wir reparieren Ihr Handy in einer Stunde.“ (Telefonunuzu bir saatte tamir ediyoruz.)"
+        },
+        {
+          "number": 5,
+          "label": "E",
+          "type": "zuordnung",
+          "prompt": "Sie sind Schülerin und haben im Sommer Ferien. Sie möchten Geld verdienen.",
+          "answer": "3",
+          "evidence": [
+            {
+              "text": "ad-3",
+              "quote": "Die Eisdiele Venezia in Bregenz sucht junge Leute für den Sommer."
+            }
+          ],
+          "explanation": "Öğrencisin, yazın tatildesin ve para kazanmak istiyorsun. 3 numara bir yaz işi (Ferienjob): „Die Eisdiele Venezia … sucht junge Leute für den Sommer.“ (Dondurmacı yaz için gençler arıyor.) 2 numarada Lisa iş veriyor değil, kendi hizmetini sunuyor."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-4",
+  "title": "Möbel, Turnen und Blumen",
+  "minutes": 8,
+  "sharedMinutes": 25,
+  "sharedParts": 3,
+  "instructions": "Sie suchen verschiedene Dinge in der Zeitung. Finden Sie zu jeder Situation (A – E) die passende Anzeige (Nr. 1 – 6). Achtung: Eine Anzeige ist zu viel.",
+  "groups": [
+    {
+      "layout": "ads",
+      "none": false,
+      "texts": [
+        {
+          "id": "ad-1",
+          "label": "1",
+          "title": "Autowerkstatt Moser",
+          "paragraphs": [
+            "Ihr Auto fährt nicht mehr? Wir reparieren alle Autos – schnell und gut.",
+            "Mo–Fr 7–18 Uhr · Industriestraße 22, 4600 Wels · Tel. 07242 / 51 30"
+          ]
+        },
+        {
+          "id": "ad-2",
+          "label": "2",
+          "title": "Gartenmarkt Grün",
+          "paragraphs": [
+            "Pflanzen für Garten und Balkon, Blumenerde und Blumentöpfe",
+            "Neue Gartenmöbel aus Holz – diese Woche 20 % billiger!",
+            "Großer Parkplatz für Autos direkt vor dem Markt"
+          ]
+        },
+        {
+          "id": "ad-3",
+          "label": "3",
+          "title": "Kinderturnen",
+          "paragraphs": [
+            "Für Kinder von 3 bis 6 Jahren: spielen, laufen, springen",
+            "Jeden Freitag um 16 Uhr, Turnhalle des Sportvereins in Feldkirch",
+            "Die erste Stunde ist gratis!"
+          ]
+        },
+        {
+          "id": "ad-4",
+          "label": "4",
+          "title": "Blumen Rosalie",
+          "paragraphs": [
+            "Schöne Blumen für jeden Tag",
+            "Wir bringen Ihre Blumen auch zu Ihrer Familie oder zu Ihren Freunden – in ganz Wien.",
+            "Bestellen Sie im Internet: www.blumen-rosalie.at"
+          ]
+        },
+        {
+          "id": "ad-5",
+          "label": "5",
+          "title": "Wäscheservice Blitz",
+          "paragraphs": [
+            "Wir waschen und bügeln Ihre Hemden, Hosen und Bettwäsche.",
+            "Am nächsten Tag ist alles fertig.",
+            "Langstrasse 50, 8004 Zürich"
+          ]
+        },
+        {
+          "id": "ad-6",
+          "label": "6",
+          "title": "Alles muss weg!",
+          "paragraphs": [
+            "Wir ziehen nach Deutschland und verkaufen billig: Sofa, Schrank, Tisch mit 4 Stühlen und Bett.",
+            "Familie Novak, Salzburg · Tel. 0681 / 205 44 19"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "label": "A",
+          "type": "zuordnung",
+          "prompt": "Sie haben eine neue Wohnung. Sie suchen billige Möbel, gern auch gebraucht.",
+          "answer": "6",
+          "evidence": [
+            {
+              "text": "ad-6",
+              "quote": "Wir ziehen nach Deutschland und verkaufen billig: Sofa, Schrank, Tisch mit 4 Stühlen und Bett."
+            }
+          ],
+          "explanation": "Yeni bir dairen var; ucuz, ikinci el de olabilen mobilya arıyorsun. 6 numarada bir aile taşınıyor ve eşyalarını ucuza satıyor: „verkaufen billig: Sofa, Schrank, Tisch mit 4 Stühlen und Bett“. 2 numaradaki „Gartenmöbel“ ise yeni bahçe mobilyası; ev için kullanılmış mobilya değil."
+        },
+        {
+          "number": 2,
+          "label": "B",
+          "type": "zuordnung",
+          "prompt": "Ihre Tochter ist vier Jahre alt. Sie soll Sport machen.",
+          "answer": "3",
+          "evidence": [
+            {
+              "text": "ad-3",
+              "quote": "Für Kinder von 3 bis 6 Jahren: spielen, laufen, springen"
+            }
+          ],
+          "explanation": "Kızın dört yaşında ve spor yapmasını istiyorsun. 3 numara çocuk jimnastiği (Kinderturnen): „Für Kinder von 3 bis 6 Jahren“. Dört yaş bu aralıkta."
+        },
+        {
+          "number": 3,
+          "label": "C",
+          "type": "zuordnung",
+          "prompt": "Sie haben keine Waschmaschine. Ihre Hemden sind schmutzig.",
+          "answer": "5",
+          "evidence": [
+            {
+              "text": "ad-5",
+              "quote": "Wir waschen und bügeln Ihre Hemden, Hosen und Bettwäsche."
+            }
+          ],
+          "explanation": "Çamaşır makinen yok ve gömleklerin kirli. 5 numaralı ilan: „Wir waschen und bügeln Ihre Hemden …“ (gömleklerinizi yıkıyor ve ütülüyoruz). Ertesi gün hepsi hazır."
+        },
+        {
+          "number": 4,
+          "label": "D",
+          "type": "zuordnung",
+          "prompt": "Ihr Auto ist kaputt.",
+          "answer": "1",
+          "evidence": [
+            {
+              "text": "ad-1",
+              "quote": "Wir reparieren alle Autos – schnell und gut."
+            }
+          ],
+          "explanation": "Araban bozuk. 1 numara bir oto tamircisi (Autowerkstatt): „Wir reparieren alle Autos“ (bütün arabaları tamir ediyoruz). 2 numarada da „Autos“ kelimesi var, ama orada sadece otopark var, tamir yok."
+        },
+        {
+          "number": 5,
+          "label": "E",
+          "type": "zuordnung",
+          "prompt": "Ihre Mutter wohnt in Wien und hat Geburtstag. Sie möchten ihr Blumen schicken.",
+          "answer": "4",
+          "evidence": [
+            {
+              "text": "ad-4",
+              "quote": "Wir bringen Ihre Blumen auch zu Ihrer Familie oder zu Ihren Freunden – in ganz Wien."
+            }
+          ],
+          "explanation": "Annen Viyana'da oturuyor ve doğum günü; ona çiçek göndermek istiyorsun. 4 numaralı çiçekçi çiçekleri götürüyor: „Wir bringen Ihre Blumen auch zu Ihrer Familie … – in ganz Wien.“ 2 numarada „Blumenerde“ ve „Blumentöpfe“ (çiçek toprağı ve saksı) var, ama orası çiçek göndermiyor."
+        }
+      ]
+    }
+  ]
+}

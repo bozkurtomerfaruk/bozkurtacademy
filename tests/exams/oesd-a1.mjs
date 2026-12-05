@@ -115,17 +115,17 @@ for (const theme of ['light', 'dark']) {
   }
   await c.close();
 }
-const dark = await browser.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 2 });
-await dark.addInitScript(() => { try { localStorage.setItem('ba-theme', 'dark') } catch (_) {} });
-const dp = await dark.newPage();
-await dp.goto(`${B}#exams/oesd/a1/lesen/3/set-1`); await dp.waitForTimeout(900);
-await dp.locator('.task-pics').screenshot({ path: shot('oesd-a1-bilder-1280-dark.png') });
-await dark.close();
-const light = await browser.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 2 });
-const lp = await light.newPage();
-await lp.goto(`${B}#exams/oesd/a1/lesen/3/set-1`); await lp.waitForTimeout(900);
-await lp.locator('.task-pics').screenshot({ path: shot('oesd-a1-bilder-1280-light.png') });
-await light.close();
+for (const theme of ['light', 'dark']) {
+  const c = await browser.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 2 });
+  await c.addInitScript(t => { try { localStorage.setItem('ba-theme', t) } catch (_) {} }, theme);
+  const p = await c.newPage(); p.on('pageerror', e => errors.push(e.message));
+  for (let s = 1; s <= sets('a1', 3); s++) {
+    await p.goto('about:blank'); await p.goto(`${B}#exams/oesd/a1/lesen/3/set-${s}`); await p.waitForTimeout(900);
+    ok(await p.locator('.task-pic svg *').count() > 6 * 3, `Aufgabe 3 set ${s} ${theme}: pictures drawn`);
+    await p.locator('.task-pics').screenshot({ path: shot(`oesd-a1-bilder-set${s}-1280-${theme}.png`) });
+  }
+  await c.close();
+}
 
 console.log('screenshots', shotDir);
 await browser.close();

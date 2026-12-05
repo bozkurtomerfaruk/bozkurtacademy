@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-3",
+  "title": "Sommerfest, Nachtbus und Babysitter",
+  "minutes": 8,
+  "sharedMinutes": 25,
+  "sharedParts": 3,
+  "instructions": "Sie lesen drei Anzeigen. Dazu gibt es je 2 Fragen. Antworten Sie mit JA oder NEIN.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-fest",
+          "title": "Sommerfest im Rapoldipark",
+          "paragraphs": [
+            "Samstag, 28. Juni, ab 15 Uhr · Musik, Spiele für Kinder und Essen aus vielen Ländern",
+            "Der Eintritt ist frei!",
+            "Bei Regen feiern wir in der Turnhalle der Schule am Park. · Innsbruck"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "ja-nein",
+          "prompt": "Muss man für das Fest bezahlen?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-fest",
+              "quote": "Der Eintritt ist frei!"
+            }
+          ],
+          "explanation": "Hayır. „Der Eintritt ist frei!“ yazıyor: Giriş ücretsiz."
+        },
+        {
+          "number": 2,
+          "type": "ja-nein",
+          "prompt": "Gibt es das Fest auch bei schlechtem Wetter?",
+          "answer": "ja",
+          "evidence": [
+            {
+              "text": "ad-fest",
+              "quote": "Bei Regen feiern wir in der Turnhalle"
+            }
+          ],
+          "explanation": "Evet. Yağmur yağarsa şenlik spor salonunda yapılıyor: „Bei Regen feiern wir in der Turnhalle der Schule am Park.“ Yani kötü havada da şenlik var."
+        }
+      ]
+    },
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-nacht",
+          "title": "Nachtbus – sicher nach Hause",
+          "paragraphs": [
+            "Freitag und Samstag: von 1 Uhr bis 4 Uhr alle 30 Minuten ab Bellevue",
+            "Ein Ticket kostet 5 Franken. Sie kaufen es am Automaten.",
+            "Verkehrsbetriebe Zürich · www.nachtbus-zh.ch"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 3,
+          "type": "ja-nein",
+          "prompt": "Fährt der Nachtbus auch am Samstag?",
+          "answer": "ja",
+          "evidence": [
+            {
+              "text": "ad-nacht",
+              "quote": "Freitag und Samstag"
+            }
+          ],
+          "explanation": "Evet. Gece otobüsü cuma ve cumartesi çalışıyor: „Freitag und Samstag“."
+        },
+        {
+          "number": 4,
+          "type": "ja-nein",
+          "prompt": "Fährt um 2 Uhr in der Nacht ein Bus?",
+          "answer": "ja",
+          "evidence": [
+            {
+              "text": "ad-nacht",
+              "quote": "von 1 Uhr bis 4 Uhr alle 30 Minuten"
+            }
+          ],
+          "explanation": "Evet. Otobüs saat 1 ile 4 arasında her 30 dakikada bir kalkıyor: „von 1 Uhr bis 4 Uhr alle 30 Minuten“. Saat 2 bu aralıkta."
+        }
+      ]
+    },
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-baby",
+          "title": "Babysitter gesucht!",
+          "paragraphs": [
+            "Wir, Familie Weber aus München-Schwabing, suchen eine nette Person für unsere Zwillinge (3 Jahre).",
+            "Dienstag und Donnerstag, 14 bis 18 Uhr",
+            "Sie sprechen Deutsch und haben Erfahrung mit kleinen Kindern? Schreiben Sie an: weber.familie@mail.de"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 5,
+          "type": "ja-nein",
+          "prompt": "Sucht die Familie jemanden für den Abend?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-baby",
+              "quote": "Dienstag und Donnerstag, 14 bis 18 Uhr"
+            }
+          ],
+          "explanation": "Hayır. Aile birini öğleden sonra için arıyor: „Dienstag und Donnerstag, 14 bis 18 Uhr“. Akşam saatleri yok."
+        },
+        {
+          "number": 6,
+          "type": "ja-nein",
+          "prompt": "Soll man eine E-Mail schreiben?",
+          "answer": "ja",
+          "evidence": [
+            {
+              "text": "ad-baby",
+              "quote": "Schreiben Sie an: weber.familie@mail.de"
+            }
+          ],
+          "explanation": "Evet. İlanın sonunda bir e-posta adresi var: „Schreiben Sie an: weber.familie@mail.de“. Telefon numarası yok."
+        }
+      ]
+    }
+  ]
+}

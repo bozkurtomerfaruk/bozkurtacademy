@@ -1302,21 +1302,33 @@ window.BA_EXAMS = {
                 official: { max: 10, steps: [[5, 10], [4, 8], [3, 6], [2, 4], [1, 2], [0, 0]] },
                 title: { tr: 'Durumlar ve ilanlar · eşleştirme', de: 'Situationen und Anzeigen · zuordnen', en: 'Situations and ads · matching' },
                 exercises: [
-                  { set: 'set-1', title: 'Umzug, Kinder und Kurse' }
+                  { set: 'set-1', title: 'Umzug, Kinder und Kurse' },
+                  { set: 'set-2', title: 'Geschenk, Computer und Tanzen' },
+                  { set: 'set-3', title: 'Hund, Nachhilfe und Handy' },
+                  { set: 'set-4', title: 'Möbel, Turnen und Blumen' },
+                  { set: 'set-5', title: 'Konzert, Gitarre und Flughafen' }
                 ]
               }, // Aufgabe 1
               {
                 official: { max: 10, steps: [[6, 10], [5, 8], [4, 6], [3, 4], [2, 2], [0, 0]] },
                 title: { tr: 'Üç ilan · JA / NEIN', de: 'Drei Anzeigen · JA / NEIN', en: 'Three ads · JA / NEIN' },
                 exercises: [
-                  { set: 'set-1', title: 'Bus, Malkurs und Zimmer' }
+                  { set: 'set-1', title: 'Bus, Malkurs und Zimmer' },
+                  { set: 'set-2', title: 'Stadtführung, Fahrräder und Erste Hilfe' },
+                  { set: 'set-3', title: 'Sommerfest, Nachtbus und Babysitter' },
+                  { set: 'set-4', title: 'Feuerwehr, Seilbahn und Möbel' },
+                  { set: 'set-5', title: 'Tierarzt, Fußball und Handys' }
                 ]
               }, // Aufgabe 2
               {
                 official: { max: 10, steps: [[5, 10], [4, 8], [3, 6], [2, 4], [1, 2], [0, 0]] },
                 title: { tr: 'Kısa metinler ve resimler · eşleştirme', de: 'Kurze Texte und Bilder · zuordnen', en: 'Short texts and pictures · matching' },
                 exercises: [
-                  { set: 'set-1', title: 'Am Bahnhof' }
+                  { set: 'set-1', title: 'Am Bahnhof' },
+                  { set: 'set-2', title: 'Im Sportzentrum' },
+                  { set: 'set-3', title: 'In der Sprachschule' },
+                  { set: 'set-4', title: 'Im Park und im Wald' },
+                  { set: 'set-5', title: 'Im Supermarkt' }
                 ]
               }, // Aufgabe 3
             ] },

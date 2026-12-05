@@ -1,0 +1,165 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "lesen",
+  "teil": 3,
+  "set": "set-4",
+  "title": "Im Park und im Wald",
+  "minutes": 8,
+  "sharedMinutes": 25,
+  "sharedParts": 3,
+  "instructions": "Sie lesen 5 kurze Texte (Text A – E). Zu jedem Text gibt es ein Bild (Bild 1 – 6). Welches Bild passt zu welchem Text? Achtung: Ein Bild ist zu viel.",
+  "groups": [
+    {
+      "layout": "ads",
+      "none": false,
+      "texts": [
+        {
+          "id": "sign-a",
+          "label": "A",
+          "title": "Achtung, Waldbrand!",
+          "paragraphs": [
+            "Im Wald bitte kein Feuer machen und nicht rauchen."
+          ]
+        },
+        {
+          "id": "sign-b",
+          "label": "B",
+          "title": "Radweg",
+          "paragraphs": [
+            "Dieser Weg ist nur für Fahrräder. Zu Fuß gehen Sie bitte auf dem Weg links."
+          ]
+        },
+        {
+          "id": "sign-c",
+          "label": "C",
+          "title": "Sauberer Park",
+          "paragraphs": [
+            "Bitte werfen Sie Ihren Müll in den Mülleimer. Danke!"
+          ]
+        },
+        {
+          "id": "sign-d",
+          "label": "D",
+          "title": "Grillplatz",
+          "paragraphs": [
+            "Hier dürfen Sie grillen: von April bis Oktober, 10 bis 22 Uhr."
+          ]
+        },
+        {
+          "id": "sign-e",
+          "label": "E",
+          "title": "Spielplatz",
+          "paragraphs": [
+            "Nur für Kinder bis 12 Jahre. Hunde dürfen nicht auf den Spielplatz."
+          ]
+        }
+      ],
+      "pictures": [
+        {
+          "label": "1",
+          "alt": "Ein Grill mit zwei Würstchen",
+          "svg": "<path d=\"M50 70 L50 90 M36 66 L26 90 M64 66 L74 90\" fill=\"none\" stroke=\"#1f2a37\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M16 46 h68 a34 26 0 0 1 -68 0 Z\" fill=\"#1f2a37\"/><line x1=\"12\" y1=\"45\" x2=\"88\" y2=\"45\" stroke=\"#8a96a3\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"24\" y=\"33\" width=\"24\" height=\"9\" rx=\"4.5\" fill=\"#b5532c\" stroke=\"#1f2a37\" stroke-width=\"2\"/><rect x=\"52\" y=\"33\" width=\"24\" height=\"9\" rx=\"4.5\" fill=\"#b5532c\" stroke=\"#1f2a37\" stroke-width=\"2\"/>"
+        },
+        {
+          "label": "2",
+          "alt": "Ein Mülleimer",
+          "svg": "<rect x=\"42\" y=\"12\" width=\"16\" height=\"8\" rx=\"2\" fill=\"#2e7d32\" stroke=\"#1f2a37\" stroke-width=\"3\"/><rect x=\"22\" y=\"19\" width=\"56\" height=\"9\" rx=\"2\" fill=\"#2e7d32\" stroke=\"#1f2a37\" stroke-width=\"3\"/><path d=\"M27 30 h46 l-5 58 h-36 Z\" fill=\"#2e7d32\" stroke=\"#1f2a37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M41 38 l1 42 M59 38 l-1 42\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "label": "3",
+          "alt": "Eine Schaukel auf einem Spielplatz",
+          "svg": "<path d=\"M12 90 L28 14 L44 90 M56 90 L72 14 L88 90 M24 14 H76\" fill=\"none\" stroke=\"#1f2a37\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M42 14 V64 M58 14 V64\" stroke=\"#1f2a37\" stroke-width=\"3\"/><rect x=\"38\" y=\"62\" width=\"24\" height=\"6\" rx=\"2\" fill=\"#c62828\" stroke=\"#1f2a37\" stroke-width=\"2\"/>"
+        },
+        {
+          "label": "4",
+          "alt": "Ein Feuer, rot durchgestrichen",
+          "svg": "<path d=\"M50 16 q24 22 18 44 q-4 16 -18 18 q-15 -2 -18 -16 q-3 -15 9 -26 q0 11 7 13 q-3 -17 2 -33 Z\" fill=\"#f28c28\" stroke=\"#1f2a37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 52 q8 8 5 16 q-2 5 -5 5 q-5 0 -6 -6 q0 -8 6 -15 Z\" fill=\"#e0a800\"/><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"7\"/><line x1=\"22\" y1=\"22\" x2=\"78\" y2=\"78\" stroke=\"#c62828\" stroke-width=\"7\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "label": "5",
+          "alt": "Eine Parkbank",
+          "svg": "<rect x=\"12\" y=\"28\" width=\"76\" height=\"8\" rx=\"2\" fill=\"#a0673f\" stroke=\"#1f2a37\" stroke-width=\"3\"/><rect x=\"12\" y=\"40\" width=\"76\" height=\"8\" rx=\"2\" fill=\"#a0673f\" stroke=\"#1f2a37\" stroke-width=\"3\"/><rect x=\"10\" y=\"54\" width=\"80\" height=\"9\" rx=\"2\" fill=\"#a0673f\" stroke=\"#1f2a37\" stroke-width=\"3\"/><path d=\"M20 63 v22 M80 63 v22 M20 36 v18 M80 36 v18\" stroke=\"#1f2a37\" stroke-width=\"5\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "label": "6",
+          "alt": "Ein blaues Schild mit einem Fahrrad",
+          "svg": "<circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"#1d5fa8\" stroke=\"#1f2a37\" stroke-width=\"3\"/><g transform=\"translate(50 50) scale(0.64) translate(-50 -54)\"><circle cx=\"27\" cy=\"64\" r=\"15\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\"/><circle cx=\"73\" cy=\"64\" r=\"15\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\"/><path d=\"M27 64 L44 64 L60 42 L38 42 Z M44 64 L35 32 M28 32 h14 M60 42 L73 64 M60 42 L56 30 h10\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>"
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "label": "A",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text A?",
+          "answer": "4",
+          "evidence": [
+            {
+              "text": "sign-a",
+              "quote": "Im Wald bitte kein Feuer machen und nicht rauchen."
+            }
+          ],
+          "explanation": "Text A ormanda ateşi yasaklıyor: „Im Wald bitte kein Feuer machen und nicht rauchen.“ (Ormanda lütfen ateş yakmayın ve sigara içmeyin.) Bild 4'te üstü kırmızı çizili bir ateş var."
+        },
+        {
+          "number": 2,
+          "label": "B",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text B?",
+          "answer": "6",
+          "evidence": [
+            {
+              "text": "sign-b",
+              "quote": "Dieser Weg ist nur für Fahrräder."
+            }
+          ],
+          "explanation": "Text B bisiklet yolu (Radweg): „Dieser Weg ist nur für Fahrräder.“ (Bu yol sadece bisikletler için.) Bild 6 içinde bisiklet olan mavi yuvarlak bir tabela; bisiklet yolu işareti."
+        },
+        {
+          "number": 3,
+          "label": "C",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text C?",
+          "answer": "2",
+          "evidence": [
+            {
+              "text": "sign-c",
+              "quote": "Bitte werfen Sie Ihren Müll in den Mülleimer."
+            }
+          ],
+          "explanation": "Text C çöpü çöp kutusuna atmayı söylüyor: „Bitte werfen Sie Ihren Müll in den Mülleimer.“ Bild 2 bir çöp kutusu (Mülleimer)."
+        },
+        {
+          "number": 4,
+          "label": "D",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text D?",
+          "answer": "1",
+          "evidence": [
+            {
+              "text": "sign-d",
+              "quote": "Hier dürfen Sie grillen"
+            }
+          ],
+          "explanation": "Text D mangal yeri (Grillplatz): „Hier dürfen Sie grillen“ (burada mangal yapabilirsiniz). Bild 1 üstünde iki sosis olan bir mangal. Bild 5'teki bank hiçbir metinde yok."
+        },
+        {
+          "number": 5,
+          "label": "E",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text E?",
+          "answer": "3",
+          "evidence": [
+            {
+              "text": "sign-e",
+              "quote": "Nur für Kinder bis 12 Jahre."
+            }
+          ],
+          "explanation": "Text E oyun parkı (Spielplatz): „Nur für Kinder bis 12 Jahre.“ Bild 3 bir salıncak; oyun parkında olur."
+        }
+      ]
+    }
+  ]
+}

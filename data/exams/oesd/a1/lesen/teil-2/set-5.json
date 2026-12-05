@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-5",
+  "title": "Tierarzt, Fußball und Handys",
+  "minutes": 8,
+  "sharedMinutes": 25,
+  "sharedParts": 3,
+  "instructions": "Sie lesen drei Anzeigen. Dazu gibt es je 2 Fragen. Antworten Sie mit JA oder NEIN.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-tier",
+          "title": "Tierarztpraxis Dr. Huber – Urlaub",
+          "paragraphs": [
+            "Unsere Praxis ist vom 4. bis 18. August geschlossen.",
+            "In dieser Zeit hilft Ihnen Dr. Sandra Kofler, Bahnhofstraße 11, Wels.",
+            "Ab 19. August sind wir wieder für Sie da."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "ja-nein",
+          "prompt": "Ist die Praxis am 10. August offen?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-tier",
+              "quote": "vom 4. bis 18. August geschlossen"
+            }
+          ],
+          "explanation": "Hayır. Muayenehane 4–18 Ağustos arası kapalı: „vom 4. bis 18. August geschlossen“. 10 Ağustos bu tarihlerin arasında."
+        },
+        {
+          "number": 2,
+          "type": "ja-nein",
+          "prompt": "Kann man in dieser Zeit zu einer anderen Tierärztin gehen?",
+          "answer": "ja",
+          "evidence": [
+            {
+              "text": "ad-tier",
+              "quote": "In dieser Zeit hilft Ihnen Dr. Sandra Kofler"
+            }
+          ],
+          "explanation": "Evet. „In dieser Zeit hilft Ihnen Dr. Sandra Kofler“ yazıyor: Tatil sırasında başka bir veteriner, Dr. Kofler yardım ediyor."
+        }
+      ]
+    },
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-fussball",
+          "title": "Fußballcamp für Kinder",
+          "paragraphs": [
+            "Für Mädchen und Buben von 7 bis 12 Jahren",
+            "21. bis 25. Juli, jeden Tag 9 bis 15 Uhr, Sportplatz Salzburg-Lehen",
+            "Preis: 120 Euro mit Mittagessen. Bitte Sportschuhe mitbringen!"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 3,
+          "type": "ja-nein",
+          "prompt": "Können auch Mädchen mitmachen?",
+          "answer": "ja",
+          "evidence": [
+            {
+              "text": "ad-fussball",
+              "quote": "Für Mädchen und Buben"
+            }
+          ],
+          "explanation": "Evet. Kamp „Für Mädchen und Buben“, yani kızlar ve erkekler için. („Buben“ Avusturya'da „Jungen“ demek.)"
+        },
+        {
+          "number": 4,
+          "type": "ja-nein",
+          "prompt": "Dauert das Camp zwei Wochen?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-fussball",
+              "quote": "21. bis 25. Juli"
+            }
+          ],
+          "explanation": "Hayır. Kamp 21–25 Temmuz arası: „21. bis 25. Juli“. Bu sadece beş gün, iki hafta değil."
+        }
+      ]
+    },
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-handy",
+          "title": "Nur diese Woche bei Handywelt!",
+          "paragraphs": [
+            "Alle Handyhüllen 50 % billiger · neue Handys ab 99 Euro – nur bis Samstag!",
+            "Geöffnet: Mo–Fr 9–19 Uhr, Sa 9–17 Uhr",
+            "Museumstraße 2, 6020 Innsbruck"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 5,
+          "type": "ja-nein",
+          "prompt": "Ist das Geschäft am Sonntag offen?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-handy",
+              "quote": "Mo–Fr 9–19 Uhr, Sa 9–17 Uhr"
+            }
+          ],
+          "explanation": "Hayır. Açılış saatleri sadece pazartesiden cumartesiye: „Mo–Fr 9–19 Uhr, Sa 9–17 Uhr“. Pazar (Sonntag) yok."
+        },
+        {
+          "number": 6,
+          "type": "ja-nein",
+          "prompt": "Gibt es die billigen Handys auch nächsten Monat?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-handy",
+              "quote": "nur bis Samstag!"
+            }
+          ],
+          "explanation": "Hayır. Kampanya sadece bu hafta: „Nur diese Woche“ ve „nur bis Samstag!“ (sadece cumartesiye kadar). Gelecek ay ucuz telefon yok."
+        }
+      ]
+    }
+  ]
+}

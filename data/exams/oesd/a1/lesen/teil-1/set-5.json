@@ -1,0 +1,150 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-5",
+  "title": "Konzert, Gitarre und Flughafen",
+  "minutes": 8,
+  "sharedMinutes": 25,
+  "sharedParts": 3,
+  "instructions": "Sie suchen verschiedene Dinge in der Zeitung. Finden Sie zu jeder Situation (A – E) die passende Anzeige (Nr. 1 – 6). Achtung: Eine Anzeige ist zu viel.",
+  "groups": [
+    {
+      "layout": "ads",
+      "none": false,
+      "texts": [
+        {
+          "id": "ad-1",
+          "label": "1",
+          "title": "Kartenbüro Ticket-Eck",
+          "paragraphs": [
+            "Karten für Konzerte, Theater und Fußball",
+            "Mo–Sa 10–19 Uhr · Getreidegasse 5, 5020 Salzburg · auch online: www.ticket-eck.at"
+          ]
+        },
+        {
+          "id": "ad-2",
+          "label": "2",
+          "title": "Koffer kaputt?",
+          "paragraphs": [
+            "Wir reparieren Koffer, Taschen und Schuhe – oft schon am nächsten Tag.",
+            "Schuhmacher Petrović, Hauptplatz 9, 9500 Villach"
+          ]
+        },
+        {
+          "id": "ad-3",
+          "label": "3",
+          "title": "Foto Schnell",
+          "paragraphs": [
+            "Fotos vom Handy auf Papier: 10 Fotos nur 2 Euro",
+            "Ihre Fotos sind in 30 Minuten fertig.",
+            "Murgasse 4, 8010 Graz"
+          ]
+        },
+        {
+          "id": "ad-4",
+          "label": "4",
+          "title": "Flughafentaxi",
+          "paragraphs": [
+            "Wir fahren Sie zum Flughafen Wien – Tag und Nacht, auch um 4 Uhr morgens.",
+            "Ein Auto für 4 Personen: 39 Euro",
+            "Tel. 01 / 409 71 00"
+          ]
+        },
+        {
+          "id": "ad-5",
+          "label": "5",
+          "title": "Gitarrenunterricht",
+          "paragraphs": [
+            "Musikstudent gibt Gitarrenstunden für Anfängerinnen und Anfänger.",
+            "Ich komme zu Ihnen nach Hause · 30 Franken pro Stunde",
+            "Basel, Tel. 061 / 317 50 26"
+          ]
+        },
+        {
+          "id": "ad-6",
+          "label": "6",
+          "title": "Reisebüro Sonne",
+          "paragraphs": [
+            "Flüge und Hotels am Meer · ab Flughafen Graz: ein Wochenende in Rom ab 199 Euro",
+            "Fotos von Ihrer Reise? Machen Sie bei unserem Fotowettbewerb mit!"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "label": "A",
+          "type": "zuordnung",
+          "prompt": "Ihre Lieblingsband spielt im Mai in Salzburg. Sie brauchen noch eine Karte.",
+          "answer": "1",
+          "evidence": [
+            {
+              "text": "ad-1",
+              "quote": "Karten für Konzerte, Theater und Fußball"
+            }
+          ],
+          "explanation": "En sevdiğin grup mayısta Salzburg'da çalıyor ve biletin yok. 1 numaralı bilet bürosu: „Karten für Konzerte, Theater und Fußball“ (konser, tiyatro ve futbol biletleri), adresi de Salzburg."
+        },
+        {
+          "number": 2,
+          "label": "B",
+          "type": "zuordnung",
+          "prompt": "Sie möchten Gitarre spielen lernen.",
+          "answer": "5",
+          "evidence": [
+            {
+              "text": "ad-5",
+              "quote": "Musikstudent gibt Gitarrenstunden für Anfängerinnen und Anfänger."
+            }
+          ],
+          "explanation": "Gitar çalmayı öğrenmek istiyorsun. 5 numarada bir müzik öğrencisi gitar dersi veriyor: „Musikstudent gibt Gitarrenstunden für Anfängerinnen und Anfänger.“ (yeni başlayanlara gitar dersi)."
+        },
+        {
+          "number": 3,
+          "label": "C",
+          "type": "zuordnung",
+          "prompt": "Ihre Oma hat kein Handy. Sie möchten ihr Fotos auf Papier schenken.",
+          "answer": "3",
+          "evidence": [
+            {
+              "text": "ad-3",
+              "quote": "Fotos vom Handy auf Papier: 10 Fotos nur 2 Euro"
+            }
+          ],
+          "explanation": "Ninenin telefonu yok; ona kâğıda basılmış fotoğraflar hediye etmek istiyorsun. 3 numara: „Fotos vom Handy auf Papier“ (telefondaki fotoğrafları kâğıda basıyoruz). 6 numarada „Fotowettbewerb“ (fotoğraf yarışması) var; orada fotoğraf basılmıyor."
+        },
+        {
+          "number": 4,
+          "label": "D",
+          "type": "zuordnung",
+          "prompt": "Ihr Koffer ist kaputt. Sie fahren nächste Woche in den Urlaub.",
+          "answer": "2",
+          "evidence": [
+            {
+              "text": "ad-2",
+              "quote": "Wir reparieren Koffer, Taschen und Schuhe"
+            }
+          ],
+          "explanation": "Bavulun bozuk ve gelecek hafta tatile gidiyorsun. 2 numaralı ilan: „Wir reparieren Koffer, Taschen und Schuhe“ (bavul, çanta ve ayakkabı tamir ediyoruz), çoğu zaman ertesi gün hazır."
+        },
+        {
+          "number": 5,
+          "label": "E",
+          "type": "zuordnung",
+          "prompt": "Ihr Flugzeug fliegt morgen um 6 Uhr. Am Morgen fährt noch kein Bus zum Flughafen.",
+          "answer": "4",
+          "evidence": [
+            {
+              "text": "ad-4",
+              "quote": "Wir fahren Sie zum Flughafen Wien – Tag und Nacht, auch um 4 Uhr morgens."
+            }
+          ],
+          "explanation": "Uçağın yarın saat 6'da kalkıyor ve sabah erkenden otobüs yok. 4 numara havalimanı taksisi: „Wir fahren Sie zum Flughafen … auch um 4 Uhr morgens.“ (Sizi havalimanına götürüyoruz, sabah 4'te de.) 6 numarada da „Flughafen“ geçiyor ama orası uçuş ve otel satıyor, havalimanına götürmüyor."
+        }
+      ]
+    }
+  ]
+}

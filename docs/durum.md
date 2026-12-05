@@ -2,6 +2,12 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
+## 2026-12-05 · ÖSD A1 Lesen: pilotlar (dal `claude/oesd-a1-lesen`)
+
+**Plan (onaylı):** Lesen 25 dk, üç Aufgabe (durum–ilan eşleştirme 5/6, üç ilan × 2 JA/NEIN, kısa metin–resim eşleştirme 5/6), 30 puan, geçme 6; her Aufgabe için 5 set; Aufgabe 3 sade SVG piktogramlar, açık/koyu temada okunur, Almanca alt metinli; sonuçta resmî puan satırı ve Lesen geçme sınırı (diğer ÖSD Lesen setlerinde de); tekrar seçme notu yok (öğretmen kararları).
+- **Pilotlar:** Aufgabe 1 „Umzug, Kinder und Kurse“ (cevaplar A3 B6 C1 D5 E2, fazla ilan 4 Trafik), Aufgabe 2 „Bus, Malkurs und Zimmer“ (nein ja ja nein nein ja), Aufgabe 3 „Am Bahnhof“ (A5 B2 C1 D4 E6, fazla resim 3 Kaffeetasse).
+- **Kod:** `js/exam-task.js` resimli seçenekler (`pictures`), soru `label` rozeti, `sharedParts`, resmî puan satırı; `js/exams.js` `officialFor`; `js/examsData.js` ÖSD A1 açıldı, A1/A2/B2/C1 Lesen'e `official` ve `officialPass`; `check-exams` ÖSD A1 Lesen, resim ve resmî tablo kuralları. Test `tests/exams/oesd-a1.mjs`; `oesd.mjs` ve `oesd-b2.mjs` A1'in açılmasına göre. Sürümler: app.js v68, exam-task.js v16, exam-task.css v11, exams.js v12, examsData.js v38.
+
 ## 2026-12-05 · ÖSD A2 Schreiben: 10 set (dal `claude/oesd-a2-schreiben`)
 
 **Plan (onaylı):** tek Schreibaufgabe, arkadaşa e-posta cevabı (4 soru + selam, ~50 kelime, 30 dk, 15 puan); 10 set; `replyStart` sabit ve kelime sayısına girmiyor; görev adı „Schreibaufgabe“ (öğretmen kararları). Konu değişiklikleri: Kochkurs → Museum, Flohmarkt → Theatergruppe, Konzert → Spieleabend (ÖSD A2 Lesen S4 konser haberiyle aynı sınavda tekrar), Kino → Führerschein (Goethe Lesen „Kinoabend im Dorf“), Wetter/Schnee → Frühling (set 3 ile çakışma); set 3'te eislaufen yerine Christkindlmarkt. Geburtstag kalıyor (Goethe A2'de de var; öğretmen kararı). „Wie geht es dir?“ sadece set 3 ve 7'de.

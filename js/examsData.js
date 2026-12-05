@@ -31,7 +31,9 @@
    own code, name, description and optional tag instead of using `levels` below.
    `levelRange: 'B2–C1'` is shown on the exam card instead of the list of levels.
    `partLabel: 'aufgabe'` names the parts "Aufgabe 1, 2 …"; without it they are "Teil 1, 2 …".
-   A part with `label: 'Schreibaufgabe'` (ÖSD A2: a single writing task) uses that German name instead. */
+   A part with `label: 'Schreibaufgabe'` (ÖSD A2: a single writing task) uses that German name instead.
+   `official: { max, steps: [[min right answers, points] …] }` on a part and `officialPass: { min, max }` on a section
+   (ÖSD Lesen): the result shows the points of the official conversion table and the pass mark of the subtest. */
 window.BA_EXAMS = {
   // Level badges shared by all exams. difficulty is 1–5 stars.
   levels: {
@@ -1284,7 +1286,51 @@ window.BA_EXAMS = {
         en: 'The Austrian German Language Diploma exams. ÖSD B1 is the same exam as Goethe B1; more levels are being added step by step.'
       },
       levels: [
-        { id: 'a1', officialName: 'ÖSD Zertifikat A1', comingSoon: true, sections: [] },
+        {
+          // ÖSD Zertifikat A1 (Modellsatz ZA1 2026/08, Durchführungsbestimmungen 10/2023, Gesamtbogen 3.0): Lesen 25 min for three
+          // Aufgaben, 16 items, 30 points (10 each by the conversion table), pass 6; Hören 3, Schreiben 2, Sprechen 3 Aufgaben.
+          id: 'a1',
+          officialName: 'ÖSD Zertifikat A1',
+          sections: [
+            { id: 'hoeren', teile: [
+              { title: null, exercises: [] }, // Aufgabe 1
+              { title: null, exercises: [] }, // Aufgabe 2
+              { title: null, exercises: [] }, // Aufgabe 3
+            ] },
+            { id: 'lesen', officialPass: { min: 6, max: 30 }, teile: [
+              {
+                official: { max: 10, steps: [[5, 10], [4, 8], [3, 6], [2, 4], [1, 2], [0, 0]] },
+                title: { tr: 'Durumlar ve ilanlar · eşleştirme', de: 'Situationen und Anzeigen · zuordnen', en: 'Situations and ads · matching' },
+                exercises: [
+                  { set: 'set-1', title: 'Umzug, Kinder und Kurse' }
+                ]
+              }, // Aufgabe 1
+              {
+                official: { max: 10, steps: [[6, 10], [5, 8], [4, 6], [3, 4], [2, 2], [0, 0]] },
+                title: { tr: 'Üç ilan · JA / NEIN', de: 'Drei Anzeigen · JA / NEIN', en: 'Three ads · JA / NEIN' },
+                exercises: [
+                  { set: 'set-1', title: 'Bus, Malkurs und Zimmer' }
+                ]
+              }, // Aufgabe 2
+              {
+                official: { max: 10, steps: [[5, 10], [4, 8], [3, 6], [2, 4], [1, 2], [0, 0]] },
+                title: { tr: 'Kısa metinler ve resimler · eşleştirme', de: 'Kurze Texte und Bilder · zuordnen', en: 'Short texts and pictures · matching' },
+                exercises: [
+                  { set: 'set-1', title: 'Am Bahnhof' }
+                ]
+              }, // Aufgabe 3
+            ] },
+            { id: 'schreiben', teile: [
+              { title: null, exercises: [] }, // Aufgabe 1
+              { title: null, exercises: [] }, // Aufgabe 2
+            ] },
+            { id: 'sprechen', teile: [
+              { title: null, exercises: [] }, // Aufgabe 1
+              { title: null, exercises: [] }, // Aufgabe 2
+              { title: null, exercises: [] }, // Aufgabe 3
+            ] },
+          ]
+        },
         {
           // ÖSD Zertifikat A2 (Modellsatz ZA2, Durchführungsbestimmungen 10/2023): Lesen 30 min for both Aufgaben, 10 items
           // (Aufgabe 1: 3 points each = 15, Aufgabe 2: 2 points each = 10; 25 points, pass 5); Hören 3, Schreiben 1, Sprechen 2.
@@ -1296,8 +1342,9 @@ window.BA_EXAMS = {
               { title: null, exercises: [] }, // Aufgabe 2
               { title: null, exercises: [] }, // Aufgabe 3
             ] },
-            { id: 'lesen', teile: [
+            { id: 'lesen', officialPass: { min: 5, max: 25 }, teile: [
               {
+                official: { max: 15, steps: [[5, 15], [4, 12], [3, 9], [2, 6], [1, 3], [0, 0]] },
                 title: { tr: 'Kısa gazete metinleri · başlık eşleştirme', de: 'Kurze Zeitungstexte · Überschriften zuordnen', en: 'Short newspaper texts · matching headings' },
                 exercises: [
                   { set: 'set-1', title: 'Eis, Bahn und Küche' },
@@ -1308,6 +1355,7 @@ window.BA_EXAMS = {
                 ]
               }, // Aufgabe 1
               {
+                official: { max: 10, steps: [[5, 10], [4, 8], [3, 6], [2, 4], [1, 2], [0, 0]] },
                 title: { tr: 'Gazete makalesi · A/B/C', de: 'Zeitungsartikel · A/B/C', en: 'Newspaper article · A/B/C' },
                 exercises: [
                   { set: 'set-1', title: 'Der Briefträger, der Gedichte schreibt' },
@@ -1368,8 +1416,9 @@ window.BA_EXAMS = {
               { title: null, exercises: [] }, // Aufgabe 1
               { title: null, exercises: [] }, // Aufgabe 2
             ] },
-            { id: 'lesen', teile: [
+            { id: 'lesen', officialPass: { min: 10, max: 20 }, teile: [
               {
+                official: { max: 5, steps: [[5, 5], [4, 4], [3, 3], [2, 2], [1, 1], [0, 0]] },
                 title: { tr: 'Gazete makalesi · A/B/C', de: 'Zeitungsartikel · A/B/C', en: 'Newspaper article · A/B/C' },
                 exercises: [
                   { set: 'set-1', title: 'Würfeln statt Wischen' },
@@ -1380,6 +1429,7 @@ window.BA_EXAMS = {
                 ]
               }, // Aufgabe 1
               {
+                official: { max: 5, steps: [[5, 5], [4, 4], [3, 3], [2, 2], [1, 1], [0, 0]] },
                 title: { tr: 'Kısa metinler · başlık eşleştirme', de: 'Kurze Texte · Überschriften zuordnen', en: 'Short texts · matching headings' },
                 exercises: [
                   { set: 'set-1', title: 'Meldungen aus dem Alltag' },
@@ -1390,6 +1440,7 @@ window.BA_EXAMS = {
                 ]
               }, // Aufgabe 2
               {
+                official: { max: 5, steps: [[18, 5], [15, 4], [11, 3], [7, 2], [4, 1], [0, 0]] },
                 title: { tr: 'Kenarı kesik metin · kelime parçası yazma', de: 'Abgeschnittener Text · Wortteile ergänzen', en: 'Cut-off text · completing word parts' },
                 exercises: [
                   { set: 'set-1', title: 'Ohren statt Augen' },
@@ -1400,6 +1451,7 @@ window.BA_EXAMS = {
                 ]
               }, // Aufgabe 3
               {
+                official: { max: 5, steps: [[9, 5], [7, 4], [5, 3], [3, 2], [1, 1], [0, 0]] },
                 title: { tr: 'Boşluklu mektup · tek kelime yazma', de: 'Brief mit Lücken · ein Wort ergänzen', en: 'Letter with gaps · one word per gap' },
                 exercises: [
                   { set: 'set-1', title: 'Arbeiten im Stiegenhaus' },
@@ -1449,8 +1501,9 @@ window.BA_EXAMS = {
               { title: null, exercises: [] }, // Aufgabe 1
               { title: null, exercises: [] }, // Aufgabe 2
             ] },
-            { id: 'lesen', teile: [
+            { id: 'lesen', officialPass: { min: 10, max: 20 }, teile: [
               {
+                official: { max: 5, steps: [[5, 5], [4, 4], [3, 3], [2, 2], [1, 1], [0, 0]] },
                 title: { tr: 'Uzun makale · A/B/C', de: 'Langer Artikel · A/B/C', en: 'Long article · A/B/C' },
                 exercises: [
                   { set: 'set-1', title: 'Flüsterpost im Netz' },
@@ -1461,6 +1514,7 @@ window.BA_EXAMS = {
                 ]
               }, // Aufgabe 1
               {
+                official: { max: 5, steps: [[5, 5], [4, 4], [3, 3], [2, 2], [1, 1], [0, 0]] },
                 title: { tr: 'Uzman metinleri · başlık eşleştirme', de: 'Fachtexte · Überschriften zuordnen', en: 'Specialist texts · matching headings' },
                 exercises: [
                   { set: 'set-1', title: 'Gesundheitsvorsorge' },
@@ -1471,6 +1525,7 @@ window.BA_EXAMS = {
                 ]
               }, // Aufgabe 2
               {
+                official: { max: 5, steps: [[5, 5], [4, 4], [3, 3], [2, 2], [1, 1], [0, 0]] },
                 title: { tr: 'Paragraf yerleştirme · 7 paragraftan 5', de: 'Abschnitte einfügen · 5 aus 7', en: 'Inserting paragraphs · 5 of 7' },
                 exercises: [
                   { set: 'set-1', title: 'Das Auge isst mit' },
@@ -1481,6 +1536,7 @@ window.BA_EXAMS = {
                 ]
               }, // Aufgabe 3
               {
+                official: { max: 5, steps: [[15, 5], [12, 4], [9, 3], [6, 2], [3, 1], [0, 0]] },
                 title: { tr: 'Reklam metninde boşluk · tek kelime yazma', de: 'Werbetext mit Lücken · ein Wort ergänzen', en: 'Advertising text with gaps · one word per gap' },
                 exercises: [
                   { set: 'set-1', title: 'Kaffee mit Charakter' },

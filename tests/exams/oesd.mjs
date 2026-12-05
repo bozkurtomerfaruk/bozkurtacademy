@@ -1,4 +1,4 @@
-// ÖSD card: B1 leads to the Goethe B1 sets (same joint exam), A1 is "Yakında".
+// ÖSD card: B1 leads to the Goethe B1 sets (same joint exam); every other level (A1, A2, B2, C1) is open.
 // Old or typed ÖSD B1 addresses open the matching Goethe B1 address. Mobile overflow and dark mode.
 // Run like the other exam tests (static server on port 8765): node tests/exams/oesd.mjs
 import { createRequire } from 'module';
@@ -19,17 +19,15 @@ page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
 await page.goto(B + '#exams'); await page.waitForTimeout(900);
 const card = page.locator('a.exam-card[href="#exams/oesd"]');
 ok(await card.count() === 1, 'ÖSD card is a link');
-ok((await card.locator('.exam-chip').allTextContents()).join(',') === 'A2,B1,B2,C1', 'ÖSD card shows only the open levels (A2, B1, B2, C1)');
+ok((await card.locator('.exam-chip').allTextContents()).join(',') === 'A1,A2,B1,B2,C1', 'ÖSD card shows all five levels');
 ok(await page.locator('.exam-card.is-soon').count() === 0, 'no exam card is "Yakında" any more');
 
-// Step 2: five level cards, A1 "Yakında", B1 links to Goethe B1.
+// Step 2: five level cards, none "Yakında", B1 links to Goethe B1.
 await card.click(); await page.waitForTimeout(700);
 ok(hash(page) === 'exams/oesd', 'level step of ÖSD');
 ok(await page.locator('.exam-level-card').count() === 5, 'five ÖSD levels');
-const soon = page.locator('.exam-level-card.is-soon');
-ok(await soon.count() === 1, 'A1 is "Yakında"');
-ok(await soon.locator('a').count() === 0 && (await soon.first().getAttribute('aria-disabled')) === 'true', 'soon cards are not links');
-ok((await soon.first().textContent()).includes('Yakında'), 'soon card shows "Yakında"');
+ok(await page.locator('.exam-level-card.is-soon').count() === 0, 'no level is "Yakında" any more');
+ok(await page.locator('a.exam-level-card[href="#exams/oesd/a1"]').count() === 1, 'A1 is a link');
 const b1 = page.locator('a.exam-level-card[href="#exams/goethe/b1"]');
 ok(await b1.count() === 1, 'B1 card links to #exams/goethe/b1');
 ok((await b1.textContent()).includes('Goethe-Zertifikat B1 ile aynı ortak sınav'), 'B1 card explains the joint exam');
@@ -38,18 +36,17 @@ await page.screenshot({ path: shot('oesd-levels-1280.png'), fullPage: true });
 await b1.click(); await page.waitForTimeout(700);
 ok(hash(page) === 'exams/goethe/b1', 'click opens the Goethe B1 sections');
 
-// Typed addresses: ÖSD B1 (with section and set) → Goethe B1; a "Yakında" level → ÖSD level step.
+// Typed addresses: ÖSD B1 (with section and set) → Goethe B1; A1 addresses stay on ÖSD.
 for (const [from, to] of [
   ['oesd/b1', 'exams/goethe/b1'],
   ['oesd/b1/lesen', 'exams/goethe/b1/lesen'],
   ['oesd/b1/lesen/1/set-2', 'exams/goethe/b1/lesen/1/set-2'],
-  ['oesd/a1', 'exams/oesd'],
-  ['oesd/a1/lesen', 'exams/oesd']
+  ['oesd/a1', 'exams/oesd/a1'],
+  ['oesd/a1/lesen', 'exams/oesd/a1/lesen']
 ]) {
   await page.goto(B + '#exams/' + from); await page.waitForTimeout(900);
   ok(hash(page) === to, `#exams/${from} → #${to}`);
 }
-ok(await page.locator('.exam-level-card').count() === 5, 'soon level address shows the ÖSD levels');
 const set = page.locator('[data-task-check]');
 await page.goto(B + '#exams/oesd/b1/lesen/1/set-1'); await page.waitForTimeout(900);
 ok(await set.count() === 1, 'redirected set address opens the Goethe B1 set');
@@ -58,7 +55,7 @@ ok(await set.count() === 1, 'redirected set address opens the Goethe B1 set');
 await page.goto(B + '#exams/oesd'); await page.waitForTimeout(700);
 await page.click('.lang button[data-lang="de"]'); await page.waitForTimeout(700);
 const de = await b1.textContent();
-ok(de.includes('Zu den Goethe-B1-Sets') && (await page.locator('.exam-level-card.is-soon').first().textContent()).includes('Demnächst'), 'German texts');
+ok(de.includes('Zu den Goethe-B1-Sets'), 'German texts');
 await page.click('.lang button[data-lang="tr"]'); await page.waitForTimeout(500);
 
 // Phone width, light and dark.

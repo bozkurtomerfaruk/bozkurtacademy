@@ -8,7 +8,7 @@
   const fill = (key, values) => t(key).replace(/\{(\w+)\}/g, (_, name) => values[name] ?? '');
   const lang = () => window.BA?.lang || 'tr';
   const esc = value => window.baHtml.escapeHtml(value); // ortak kaçışlayıcı: js/html.js
-  // html-safe-names: mark() paragraphs status solution evidence outcome badge prompt note locked options result navActions() also notesHtml() fillResultHtml() fillHtml()
+  // html-safe-names: mark() paragraphs status solution evidence outcome badge prompt note locked options result navActions() also notesHtml() fillResultHtml() fillHtml() picturesHtml(group) officialHtml(path, correct)
 
   // Answer words stay German in every interface language, as on the exam paper.
   const FIXED_OPTIONS = {
@@ -21,6 +21,8 @@
   const files = {};   // path -> Promise of the set
   const states = {};  // path -> { answers: {number: value}, checked }
   const navs = {};    // path -> what comes after this set, from js/exams.js: { next: {href, label} } or { finished: {sections, teile} }
+  // path -> the official points of this part, from js/examsData.js (ÖSD Lesen): { max, steps: [[min correct, points] …], pass: { min, max }, section }
+  const officials = {};
 
   function load(path) {
     files[path] ||= fetch(path, { cache: 'no-store' })
@@ -55,6 +57,8 @@
     if (question.type === 'abc' || multi(question)) return Object.entries(question.options).map(([value, label]) => ({ value, label }));
     // reihenfolge: the position numbers a paragraph can take (TestDaF digital Aufgabe 2).
     if (question.type === 'reihenfolge') return question.options.map(value => ({ value: String(value), label: String(value) }));
+    // pictures (ÖSD A1 Aufgabe 3): the options are the pictures (Bild 1–6), not the texts.
+    if (group.pictures) return group.pictures.map(picture => ({ value: picture.label, label: `Bild ${picture.label}` }));
     // zuordnung: every labelled text of the group (ads a–j, sentences a–h) plus the "no text fits" option
     // (group.none: 0 by default, X at A2, false when there is none, e.g. Goethe B2)
     const options = group.texts.filter(text => text.label).map(text => ({ value: text.label, label: text.label }));
@@ -71,6 +75,8 @@
     if (question.type === 'reihenfolge') return `Position ${value}`;
     if (question.type === 'zuordnung') {
       if (group.none !== false && value === noneOf(group)) return `${value.toUpperCase()} (${t('taskNoMatch')})`;
+      const picture = group.pictures?.find(item => item.label === value);
+      if (picture) return `Bild ${value} – ${picture.alt}`;
       const text = group.texts.find(item => item.label === value);
       // Short texts without a title (sentences for a gap, headings) are shown in full.
       const short = !text?.title && text?.paragraphs?.length === 1 && typeof text.paragraphs[0] === 'string' && text.paragraphs[0].length <= 160 ? text.paragraphs[0] : '';
@@ -169,7 +175,7 @@
     const locked = question.example || done ? ' disabled' : '';
     const badge = question.example
       ? `<span class="task-q-no is-example">${esc(t('taskExample'))}</span>`
-      : `<span class="task-q-no">${esc(number)}</span>`;
+      : `<span class="task-q-no">${esc(question.label || number)}</span>`;
     const prompt = question.prompt ? `<span class="task-q-prompt" lang="de">${esc(question.prompt)}</span>` : '';
     const note = question.example ? `<p class="task-example-note">${esc(t('taskExampleNote'))}</p>` : '';
     const result = done || question.example ? resultHtml(question, group, given) : '';
@@ -208,9 +214,19 @@
     </fieldset>`;
   }
 
+  // Pictures to choose from (ÖSD A1 Aufgabe 3): simple pictograms drawn as SVG in the set file. Only the allowed SVG
+  // elements stay (js/html.js → sanitizeSvg); each picture has a short German description for screen readers.
+  function picturesHtml(group) {
+    if (!group.pictures) return '';
+    return `<ul class="task-pics" role="list" aria-label="${esc(t('taskPicturesLabel'))}">${group.pictures.map(picture => `<li class="task-pic">
+      <span class="task-text-label" aria-hidden="true">${esc(picture.label)}</span>
+      <svg viewBox="0 0 100 100" role="img" aria-label="${esc(`Bild ${picture.label}: ${picture.alt}`)}" focusable="false">${window.baHtml.sanitizeSvg(picture.svg)}</svg>
+    </li>`).join('')}</ul>`;
+  }
+
   function groupHtml(group, state) {
     return `<section class="task-group task-group--${esc(group.layout || 'article')}">
-      <div class="task-texts" lang="de" aria-label="${esc(t('taskTextsLabel'))}">${group.texts.map(text => textHtml(text, group, state)).join('')}</div>
+      <div class="task-texts" lang="de" aria-label="${esc(t('taskTextsLabel'))}">${group.texts.map(text => textHtml(text, group, state)).join('')}${picturesHtml(group)}</div>
       <div class="task-questions" aria-label="${esc(t('taskQuestionsLabel'))}">
         ${group.question ? `<p class="task-stem" lang="de">${esc(group.question)}</p>` : ''}
         ${group.questions.map(question => questionHtml(question, group, state)).join('')}
@@ -220,11 +236,21 @@
 
   const correctOf = (set, state) => scored(set).reduce((sum, { question }) => sum + points(question, state.answers[String(question.number)]), 0);
 
+  // The official points for this many right answers (ÖSD conversion table) and the pass mark of the whole subtest.
+  function officialHtml(path, correct) {
+    const official = officials[path];
+    const step = official?.steps?.find(([min]) => correct >= min);
+    if (!step) return '';
+    const pass = official.pass ? ` ${fill('taskOfficialPass', { section: official.section, min: official.pass.min, max: official.pass.max })}` : '';
+    return `<p class="task-official" data-task-official>${esc(fill('taskOfficial', { points: step[1], max: official.max }))}${esc(pass)}</p>`;
+  }
+
   function summaryHtml(set, state, path) {
     if (!state.checked) return '';
     const correct = correctOf(set, state);
     return `<div class="task-summary" tabindex="-1">
       <p class="task-score">${esc(fill('taskScore', { correct, total: total(set) }))}</p>
+      ${officialHtml(path, correct)}
       <p>${esc(t('taskResultHint'))}</p>
       ${navs[path]?.finished ? `<p class="task-finished">${esc(t('taskFinished'))}</p>` : ''}
       ${navs[path]?.next ? `<p class="task-summary-next"><a class="ba-link" href="${esc(navs[path].next.href)}">${esc(fill('taskNextShort', { name: navs[path].next.label }))} <span aria-hidden="true">→</span></a></p>` : ''}
@@ -269,7 +295,8 @@
     if (set.groups.some(group => group.layout === 'margin' && group.questions.some(isFill))) notes.push(t('taskFillPunctuation'));
     if (set.reuseLabels) notes.push(t('taskReuseLabels'));
     // sharedMinutes (ÖSD A2 Lesen): the official 30 minutes cover both Aufgaben; the set shows its own estimate.
-    if (set.sharedMinutes) notes.push(fill('wtSharedAufgaben', { n: set.sharedMinutes }));
+    // sharedParts (ÖSD A1 Lesen): the shared time covers three Aufgaben.
+    if (set.sharedMinutes) notes.push(set.sharedParts ? fill('taskSharedParts', { n: set.sharedMinutes, k: set.sharedParts }) : fill('wtSharedAufgaben', { n: set.sharedMinutes }));
     return notes.length ? `<ul class="task-notes">${notes.map(note => `<li>${esc(note)}</li>`).join('')}</ul>` : '';
   }
 
@@ -378,9 +405,10 @@
   }
 
   // preserve: keep the answers (used when only the interface language changed).
-  function render(container, { path, preserve = false, nav = null } = {}) {
+  function render(container, { path, preserve = false, nav = null, official = null } = {}) {
     container.dataset.taskPath = path;
     if (nav) navs[path] = nav; else delete navs[path];
+    if (official) officials[path] = official; else delete officials[path];
     if (!preserve || !states[path]) states[path] = { answers: {}, checked: false };
     container.innerHTML = `<p class="task-status" role="status">${esc(t('taskLoading'))}</p>`;
     return load(path).then(set => {

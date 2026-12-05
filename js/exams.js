@@ -309,6 +309,14 @@
     return { finished: { sections: routeHash({ ...route, section: null, teil: null, set: null }), teile: routeHash({ ...route, teil: null, set: null }), teileLabel: partKey(exam, 'taskBackToTeile', 'taskBackToAufgaben') } };
   }
 
+  /* The official points of a part (ÖSD Lesen): the conversion table of the part (teil.official) and the pass mark of
+     the whole subtest (section.officialPass); js/exam-task.js shows them under the score. */
+  function officialFor(route) {
+    const official = route.section?.teile?.[route.teil - 1]?.official;
+    if (!official) return null;
+    return { ...official, pass: route.section.officialPass || null, section: data.sections[route.section.id]?.name || route.section.id };
+  }
+
   /* One exam set: the heading from here, the task itself from js/exam-task.js */
   function renderTask(route) {
     const { exam, level, section } = route;
@@ -349,7 +357,7 @@
     // Öğrenci kapısı (js/student-gate.js): set dosyası yalnızca onaylı öğrenciye ve öğretmene indirilir; diğerleri tanıtım sayfasına gider.
     if (route.set) {
       const task = root.querySelector('#examTask');
-      const options = { path: setPath(route), preserve: sameRoute, nav: nextStep(route) };
+      const options = { path: setPath(route), preserve: sameRoute, nav: nextStep(route), official: officialFor(route) };
       const open = window.BA_GATE?.ensure ? window.BA_GATE.ensure(routeHash(route)) : Promise.resolve(false);
       open.then(ok => { if (ok && task.isConnected) player?.render(task, options); });
     }

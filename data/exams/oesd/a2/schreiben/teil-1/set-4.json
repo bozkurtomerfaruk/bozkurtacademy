@@ -1,0 +1,144 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-4",
+  "title": "Tobias wird 30",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "du",
+  "textType": "email-informal",
+  "situation": "Sie bekommen von Ihrem Freund Tobias folgendes E-Mail:",
+  "mail": {
+    "from": "tobias.wallner@beispiel.at",
+    "subject": "Mein Geburtstag",
+    "text": "Liebe/Lieber …,\nstell dir vor, im März werde ich schon 30! Das möchte ich natürlich mit meinen Freunden feiern. Am Samstag, dem 14. März, mache ich eine Party in meiner Wohnung in Klagenfurt. Ich lade auch dich herzlich ein!\nIch feiere meinen Geburtstag sonst immer nur mit meiner Familie. Wie feierst du deinen Geburtstag?\nIch möchte für alle etwas Gutes vorbereiten. Was isst du gern auf einer Party?\nIch habe noch eine Bitte: Kannst du etwas mitbringen? Vielleicht Getränke, einen Salat oder gute Musik?\nDie Party beginnt um 19 Uhr. Wann kommst du?\nBis bald\nTobias"
+  },
+  "task": "Schreiben Sie ein E-Mail an Tobias. Beantworten Sie alle Fragen:",
+  "points": [
+    "Wie feierst du deinen Geburtstag?",
+    "Was isst du gern auf einer Party?",
+    "Kannst du etwas mitbringen?",
+    "Wann kommst du?"
+  ],
+  "emailHead": {
+    "to": "tobias.wallner@beispiel.at",
+    "subject": "AW: Mein Geburtstag"
+  },
+  "instructions": "Schreiben Sie circa 50 Wörter.\nSchreiben Sie einen Gruß am Ende.",
+  "replyStart": "Lieber Tobias,\ndanke für dein E-Mail. Ich habe mich sehr darüber gefreut.\nZu deinen Fragen:",
+  "words": {
+    "target": 50,
+    "min": 40,
+    "max": 70,
+    "zeroBelow": 26,
+    "penalty": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört soruyu da cevapladım: doğum günümü nasıl kutluyorum, partide ne yemeyi seviyorum, ne getiriyorum, saat kaçta geliyorum."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Davete teşekkür ettim ve gelip gelemeyeceğimi açıkça yazdım; soruları kopyalamak yerine kendi cümlelerimle cevap verdim."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 50 kelime. Hazır giriş sayılmaz. 40 kelimenin altında 1–3 puan düşer, 26'nın altında görev 0 puan alır; çok uzun yazmak ek puan getirmez."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Tobias'a baştan sona du ile yazdım (dir, dein, deine Party); e-postasına gönderme yaptım (Party, Samstag, 19 Uhr). Sonda bir selam ve adım var."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Teşekkür, cevaplar ve kapanış mantıklı bir sırada; cümleleri und, aber, deshalb ile bağladım ve farklı başladım (Meinen Geburtstag …, Auf einer Party …, Am Samstag …)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Konuya uygun kelimeler: die Einladung, feiern, mitbringen, der Kuchen, der Salat, die Getränke, um halb acht."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Cümlenin başında başka bir öğe varsa fiil ikinci sırada (Am Samstag arbeite ich …, deshalb komme ich …); isimler büyük harfle."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Auf die Einladung reagieren",
+      "items": [
+        {
+          "de": "Vielen Dank für die Einladung!",
+          "tr": "Davet için çok teşekkürler!"
+        },
+        {
+          "de": "Ich komme sehr gern.",
+          "tr": "Seve seve gelirim."
+        },
+        {
+          "de": "Leider kann ich erst später kommen, weil …",
+          "tr": "Maalesef ancak daha geç gelebilirim, çünkü …"
+        }
+      ]
+    },
+    {
+      "group": "Auf Fragen antworten",
+      "items": [
+        {
+          "de": "Meinen Geburtstag feiere ich meistens mit …",
+          "tr": "Doğum günümü genelde … ile kutlarım."
+        },
+        {
+          "de": "Auf einer Party esse ich gern …",
+          "tr": "Partide … yemeyi severim."
+        },
+        {
+          "de": "Natürlich bringe ich … mit.",
+          "tr": "Tabii ki … getiririm."
+        }
+      ]
+    },
+    {
+      "group": "Eine Uhrzeit nennen",
+      "items": [
+        {
+          "de": "Ich komme um halb acht / gegen 20 Uhr.",
+          "tr": "Yedi buçukta / saat 20 gibi gelirim."
+        },
+        {
+          "de": "Ist das okay?",
+          "tr": "Olur mu?"
+        }
+      ]
+    },
+    {
+      "group": "Am Ende",
+      "items": [
+        {
+          "de": "Bis bald und liebe Grüße",
+          "tr": "Görüşmek üzere, sevgiler"
+        },
+        {
+          "de": "Viele Grüße / Liebe Grüße + dein Name",
+          "tr": "Selamlar + adın (selamdan sonra virgül yok)"
+        },
+        {
+          "de": "Ich freue mich schon!",
+          "tr": "Şimdiden seviniyorum!"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Vielen Dank für die Einladung, ich komme sehr gern! Meinen Geburtstag feiere ich meistens mit meiner Familie und einem großen Schokoladenkuchen. Auf einer Party esse ich gern Pizza und Salat. Natürlich bringe ich etwas mit: einen Nudelsalat und Musik. Am Samstag arbeite ich bis 18 Uhr, deshalb komme ich erst um halb acht. Ist das okay?\nBis bald und liebe Grüße\nDeniz",
+    "notes": [
+      "Önce davete teşekkür ettim ve geleceğimi söyledim; sonra dört soruyu e-postadaki sırayla cevapladım.",
+      "Her cevap tam bir cümle: „Was isst du gern?“ sorusuna sadece „Pizza.“ değil, „Auf einer Party esse ich gern Pizza und Salat.“",
+      "Ek bilgi (çikolatalı pasta, neden geç geldiğim) cevabı zenginleştirir; ÖSD'de Aufgabe ölçütünde +1 puan getirebilir.",
+      "deshalb'dan sonra fiil hemen gelir: „deshalb komme ich erst um halb acht“. Sonda soru (Ist das okay?), selam ve ad var."
+    ]
+  }
+}

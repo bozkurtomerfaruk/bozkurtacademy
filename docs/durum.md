@@ -2,6 +2,13 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
+## 2026-12-05 · ÖSD A2 Schreiben: pilotlar (dal `claude/oesd-a2-schreiben`)
+
+**Plan (onaylı):** tek Schreibaufgabe, arkadaşa e-posta cevabı (4 soru + selam, ~50 kelime, 30 dk, 15 puan); 10 set; `replyStart` sabit ve kelime sayısına girmiyor (öğretmen kararı). Konu değişiklikleri: Kochkurs → Museum (set 1), Flohmarkt → yeni konu (set 10), set 3'te eislaufen yerine başka kış etkinliği; „Wie geht es dir?“ en çok iki sette.
+- **Pilotlar:** set 1 „Ein Sonntag im Museum“ (Nina, Wien), set 4 „Tobias wird 30“ (Klagenfurt). Örnek cevaplar 59 ve 62 kelime (hazır giriş hariç).
+- **Kod:** `js/writing-task.js` `replyStart` ve `words.penalty`; `check-exams` ÖSD A2 Schreiben kuralları; test `tests/exams/oesd-a2-schreiben.mjs`. Sürümler: app.js v67, writing-task.js v16, writing-task.css v14, examsData.js v37.
+- **Sırada:** öğretmen onayından sonra kalan 8 set, `LEVEL_NOTES['ÖSD A2 ·']` (hazır giriş yapay zekâya gitmiyor: hitap eksik sayılmamalı) ve 6 örnek metin; deneme yalnızca onayla.
+
 ## 2026-12-04 · ÖSD A2 Lesen: 10 set (dal `claude/oesd-a2-lesen`, #175)
 
 **Format (onaylı):** Lesen 30 dk, Aufgabe 1 başlık eşleştirme (A–K, 5 kısa gazete metni), Aufgabe 2 gazete makalesi A/B/C (örnek + 5); 25 puan, geçme 5. Aynı başlığın tekrar seçilmesi için not yok (öğretmen kararı). Pilotlar onaylı; „auswendig lernen“ ve „erschienen“ kalıyor; yeni isimler sözlüğe eklenmiyor (öğretmen kararı).

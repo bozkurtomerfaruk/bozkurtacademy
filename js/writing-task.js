@@ -53,6 +53,8 @@
     const { min, max, veryShort, zeroBelow, atLeast } = set.words;
     // Goethe A2: resmî ölçütlere göre bu sayının altındaki metin (istenen uzunluğun yarısı) 0 puan alır.
     if (zeroBelow && n > 0 && n < zeroBelow) return { cls: 'is-short is-very-short', key: 'wtCountZero' };
+    // words.penalty (ÖSD A2): below {min} words the exam deducts 1–3 points for length (Auswertungsbogen, Textlänge).
+    if (set.words.penalty && n > 0 && n < min) return { cls: 'is-short is-very-short', key: 'wtCountPenalty' };
     // DTZ: 40 kelimenin altındaki metinde Korrektheit ve Wortschatz B1 sayılamıyor (g.a.s.t. SSS).
     if (veryShort && n > 0 && n < veryShort) return { cls: 'is-short is-very-short', key: 'wtCountVeryShort' };
     // words.atLeast (telc B2): "mindestens {min} Wörter" resmî alt sınırdır; altındaki metin için ayrı uyarı.
@@ -103,6 +105,13 @@
   function emailHeadHtml(head) {
     if (!head) return '';
     return `<p class="wt-email-head"><span>An: ${esc(head.to)}</span><span>Betreff: ${esc(head.subject)}</span></p>`;
+  }
+
+  // replyStart (ÖSD A2): the opening printed on answer sheet 2 (salutation, thanks, "Zu deinen Fragen:").
+  // It is shown above the text box, before the student's text and before the model answer; it never counts as words.
+  function replyStartHtml(set, label = true) {
+    if (!set.replyStart) return '';
+    return `<div class="wt-reply-start" data-wt-reply-start>${label ? `<p class="wt-muted">${esc(t('wtReplyStart'))}</p>` : ''}<p lang="de">${esc(set.replyStart)}</p></div>`;
   }
 
   // Alıntılar (telc C1 Hochschule): görüşe yön veren iki Zitat; kullanmak zorunlu değil, başka yönler de yazılabilir.
@@ -255,8 +264,9 @@
     return `<div class="wt-grid">
       <section class="wt-card wt-editor" aria-labelledby="wtTextLabel">
         <h3 id="wtTextLabel"><label for="wtText">${esc(t('wtYourText'))}</label></h3>
+        ${replyStartHtml(set)}
         <textarea id="wtText" lang="de" spellcheck="false" autocomplete="off" autocapitalize="sentences" maxlength="${MAX_CHARS}"
-          aria-describedby="wtCount wtCountState" placeholder="${esc((set.subjectLine ? 'Betreff: …\n' : '') + (PLACEHOLDERS[set.textType] || (set.register === 'du' ? 'Liebe …, / Lieber …,' : 'Sehr geehrte …,')))}">${esc(state.text)}</textarea>
+          aria-describedby="wtCount wtCountState" placeholder="${esc(set.replyStart ? '…' : (set.subjectLine ? 'Betreff: …\n' : '') + (PLACEHOLDERS[set.textType] || (set.register === 'du' ? 'Liebe …, / Lieber …,' : 'Sehr geehrte …,')))}">${esc(state.text)}</textarea>
         <p class="wt-counter"><span id="wtCount" data-wt-count>${esc(fill('wtWords', { n }))}</span>
           <span class="wt-pill ${esc(c.cls)}" id="wtCountState" aria-live="polite" data-wt-state>${esc(fill(c.key, { min: set.words.min, max: set.words.max, target: set.words.target, short: set.words.veryShort, zero: set.words.zeroBelow }))}</span></p>
         <p class="wt-error" role="alert" data-wt-error hidden></p>
@@ -297,7 +307,7 @@
       <div class="wt-cols${state.feedback ? ' wt-stack' : ''}">
         <section class="wt-card" aria-labelledby="wtMineTitle">
           <h3 id="wtMineTitle">${esc(fill('wtMine', { n: countWords(state.text) }))}</h3>
-          <div class="wt-text" lang="de" data-wt-mine${state.feedback ? ' hidden' : ''}>${esc(state.text)}</div>
+          ${state.feedback ? '' : replyStartHtml(set, false)}<div class="wt-text" lang="de" data-wt-mine${state.feedback ? ' hidden' : ''}>${esc(state.text)}</div>
           <div data-wt-ai></div>
         </section>
         ${state.pending ? `<section class="wt-card" aria-labelledby="wtModelTitle" data-wt-model-later>
@@ -305,7 +315,7 @@
           <p class="wt-muted">${esc(t('wtModelLater'))}</p>
         </section>` : `<section class="wt-card" aria-labelledby="wtModelTitle" data-wt-model>
           <h3 id="wtModelTitle">${esc(fill('wtModel', { n: countWords(set.model.text) }))}</h3>
-          <div class="wt-text" lang="de">${esc(set.model.text)}</div>
+          ${replyStartHtml(set, false)}<div class="wt-text" lang="de">${esc(set.model.text)}</div>
           <ul class="wt-notes">${notes}</ul>
           <p class="wt-muted">${esc(t('wtModelNote'))}</p>
         </section>`}

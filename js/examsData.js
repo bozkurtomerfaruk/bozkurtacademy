@@ -1318,7 +1318,13 @@ window.BA_EXAMS = {
               }, // Aufgabe 2
             ] },
             { id: 'schreiben', teile: [
-              { title: null, exercises: [] }, // Schreibaufgabe
+              {
+                title: { tr: 'Arkadaşa e-posta cevabı · 4 soru', de: 'Antwort-E-Mail an einen Freund · 4 Fragen', en: 'Reply e-mail to a friend · 4 questions' },
+                exercises: [
+                  { set: 'set-1', title: 'Ein Sonntag im Museum' },
+                  { set: 'set-4', title: 'Tobias wird 30' }
+                ]
+              }, // Schreibaufgabe
             ] },
             { id: 'sprechen', teile: [
               { title: null, exercises: [] }, // Aufgabe 1

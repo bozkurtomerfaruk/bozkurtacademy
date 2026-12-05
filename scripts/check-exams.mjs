@@ -99,6 +99,10 @@ function checkWriting(set, fail) {
   if (set.words?.zeroBelow !== undefined && !(Number.isInteger(set.words.zeroBelow) && set.words.zeroBelow > 0 && set.words.zeroBelow < set.words.min)) fail('"words.zeroBelow" must be a positive integer below "words.min"');
   // sharedMinutes: the official time covers several Teile together (Goethe A2: 30 minutes for both); the page says so.
   if (set.sharedMinutes !== undefined && !(Number.isInteger(set.sharedMinutes) && set.sharedMinutes > set.minutes)) fail('"sharedMinutes" must be an integer above "minutes"');
+  // replyStart: the opening printed on the answer sheet (ÖSD A2 Blatt 2); shown above the text box, never counted as words.
+  if (set.replyStart !== undefined && !(typeof set.replyStart === 'string' && set.replyStart.trim())) fail('"replyStart" must be a non-empty string');
+  // words.penalty: below "words.min" the exam deducts points for length (ÖSD A2: 39–36 −1, 35–31 −2, 30–26 −3); the counter says so.
+  if (set.words?.penalty !== undefined && set.words.penalty !== true) fail('"words.penalty" must be true when present');
   // Goethe A2 (Modellsatz and Übungssatz 01): Teil 1 SMS to a friend (du), 20–30 words; Teil 2 semi-formal e-mail (Sie), 30–40 words;
   // three content points each, 30 minutes for both parts, under half the minimum = 0 points.
   if (set.exam === 'goethe' && set.level === 'a2') {
@@ -176,6 +180,32 @@ function checkWriting(set, fail) {
   // (site: 45 + 45 with the shared-time note). Aufgabe 1: formal complaint e-mail reacting to an advert with the candidate's notes,
   // ~120 words. Aufgabe 2: opinion on three statements (A) or three headlines (B), one of the two chosen, four points, ~120 words,
   // under half the word count = n. b. Criteria: Aufgabe (A), Angemessenheit (K), Textaufbau (T), Lexik (L), Formale Richtigkeit (F).
+  // ÖSD A2 (Modellsatz, Auswertungsbogen Vers. 4.0): one Schreibaufgabe, 30 minutes, 15 points (pass 3). An informal e-mail from a
+  // friend with four questions; the reply answers all of them in about 50 words and ends with a greeting. Answer sheet 2 prints the
+  // head ("AW: …") and the opening up to "Zu deinen Fragen:". Length: 40+ no deduction, 39–26 −1 to −3, under 26 n. b.
+  // Criteria: Aufgabe (A, +1 to −2), Angemessenheit (K, 0–2), Textaufbau (T, 0–2), Lexik (L, 0–5), Formale Richtigkeit (F, 0–5).
+  if (set.exam === 'oesd' && set.level === 'a2') {
+    if (set.teil !== 1) fail('ÖSD A2 Schreiben has one Schreibaufgabe (teil 1)');
+    if (set.textType !== 'email-informal' || set.register !== 'du' || set.minutes !== 30 || set.sharedMinutes !== undefined) fail('ÖSD A2 needs textType "email-informal", register "du", minutes 30 and no sharedMinutes');
+    const w = set.words || {};
+    if (w.target !== 50 || w.min !== 40 || w.max !== 70 || w.zeroBelow !== 26 || w.penalty !== true) fail('ÖSD A2 needs words 40–70 (target 50), zeroBelow 26 and "penalty"');
+    if (!set.mail?.from || !set.mail?.subject || !set.mail?.text) fail('ÖSD A2 needs the friend\'s e-mail ("mail" with from, subject, text)');
+    if (set.points?.length !== 4) fail('ÖSD A2 needs exactly four questions in "points"');
+    for (const q of set.points || []) {
+      if (!/\?$/.test(q)) fail(`ÖSD A2 point is not a question: ${q}`);
+      if (!String(set.mail?.text || '').includes(q)) fail(`ÖSD A2 question must appear word for word in the e-mail: ${q}`);
+    }
+    if (set.emailHead?.to !== set.mail?.from || set.emailHead?.subject !== `AW: ${set.mail?.subject}`) fail('ÖSD A2 "emailHead" needs to = mail.from and subject "AW: <mail.subject>"');
+    const name = String(set.mail?.text || '').trim().split('\n').pop().trim();
+    if (!new RegExp(`^Liebe[r]? ${name},\ndanke für dein E-Mail\\. .+\nZu deinen Fragen:$`).test(set.replyStart || '')) fail(`ÖSD A2 "replyStart" must greet ${name}, thank for the e-mail and end with "Zu deinen Fragen:"`);
+    if (!/Beantworten Sie alle Fragen:$/.test(set.task || '')) fail('ÖSD A2 task must end with "Beantworten Sie alle Fragen:"');
+    if (!/circa 50 Wörter/.test(set.instructions || '') || !/Gruß am Ende/.test(set.instructions || '')) fail('ÖSD A2 instructions need "circa 50 Wörter" and "Gruß am Ende"');
+    if (/^Liebe/.test(String(set.model?.text || '').trim())) fail('ÖSD A2 model answer starts after the printed opening (no salutation)');
+    const list = Array.isArray(set.checklist) ? set.checklist : [];
+    for (const [criterion, start] of [['aufgabe', 'Aufgabe (A): '], ['aufbau', 'Angemessenheit (K): '], ['aufbau', 'Textaufbau (T): '], ['sprache', 'Lexik (L): '], ['sprache', 'Formale Richtigkeit (F): ']]) {
+      if (!list.some(item => item?.criterion === criterion && String(item.tr || '').startsWith(start))) fail(`ÖSD A2 checklist needs a ${criterion} item "${start}…"`);
+    }
+  }
   if (set.exam === 'oesd' && set.level === 'b2') {
     const O = { 1: { textType: 'email-formal' }, 2: { textType: 'meinung' } }[set.teil];
     if (!O) fail('ÖSD B2 Schreiben has Aufgabe 1 and 2 only');

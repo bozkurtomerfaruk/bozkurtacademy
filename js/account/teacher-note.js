@@ -8,7 +8,7 @@
 //  - Öğrenci aynı belgeyi ders-notlarim.html'de canlı ve salt okunur görür.
 import { db, fs } from './firebase.js';
 import { $, berlinParts, h, loadCatalogLevels, loadProfile, todayKey, toDate } from './common.js';
-import { buildTopicIndex, topicsFromText } from './homework-assistant.js?v=4';
+import { buildTopicIndex, topicsFromText } from './homework-assistant.js?v=5';
 import { requireTeacher } from './teacher-common.js';
 import { createAutosave } from './autosave.js?v=1';
 import { COLOR_NAMES, MAX_BYTES, NOTE_COLORS, NOTE_HIGHLIGHTS, cleanTitle, defaultTitle, noteBytes, parseContent, safeUrl, sizeLevel } from './note-format.js?v=1';

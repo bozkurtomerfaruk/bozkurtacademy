@@ -99,6 +99,9 @@ a.odev-chip:hover{border-color:var(--ba-line-strong)}
 .odev-exam-pick{display:flex;gap:8px;align-items:center;min-width:0}
 .odev-exam-select{flex:1 1 auto;min-width:0;max-width:100%}
 .odev-exam-last{margin:0}
+.odev-ex-group{display:grid;gap:2px}
+.odev-ex-group+.odev-ex-group{margin-top:6px;padding-top:6px;border-top:2px solid var(--ba-paper-2)}
+.odev-ex-group-title{margin:0;padding:4px;font-size:var(--ba-small);font-weight:700;color:var(--ba-ink)}
 .odev-suggest-count{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:var(--ba-small)}
 .odev-suggest-count label{font-weight:600}
 .odev-suggest-count select{width:auto;min-width:72px}

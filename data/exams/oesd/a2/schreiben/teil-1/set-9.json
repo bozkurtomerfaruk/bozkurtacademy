@@ -1,0 +1,136 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-9",
+  "title": "Endlich Frühling",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "du",
+  "textType": "email-informal",
+  "situation": "Sie bekommen von Ihrer Freundin Eva folgendes E-Mail:",
+  "mail": {
+    "from": "eva.fink@beispiel.at",
+    "subject": "Frühling",
+    "text": "Liebe/Lieber …,\nendlich ist der Winter vorbei! Hier in Bregenz scheint seit einer Woche die Sonne und es ist schon 18 Grad warm. Im Park blühen die ersten Bäume. Ich bin so gern draußen!\nWie ist das Wetter bei dir? Welche Jahreszeit magst du am liebsten?\nIch gehe jetzt jeden Abend nach der Arbeit eine Stunde spazieren. Was machst du gern draußen?\nEs wäre schön, dich bald wiederzusehen. Wann gehen wir zusammen spazieren?\nHerzliche Grüße\nEva"
+  },
+  "task": "Schreiben Sie ein E-Mail an Eva. Beantworten Sie alle Fragen:",
+  "points": [
+    "Wie ist das Wetter bei dir?",
+    "Welche Jahreszeit magst du am liebsten?",
+    "Was machst du gern draußen?",
+    "Wann gehen wir zusammen spazieren?"
+  ],
+  "emailHead": {
+    "to": "eva.fink@beispiel.at",
+    "subject": "AW: Frühling"
+  },
+  "instructions": "Schreiben Sie circa 50 Wörter.\nSchreiben Sie einen Gruß am Ende.",
+  "replyStart": "Liebe Eva,\ndanke für dein E-Mail. Ich habe mich sehr darüber gefreut.\nZu deinen Fragen:",
+  "words": {
+    "target": 50,
+    "min": 40,
+    "max": 70,
+    "zeroBelow": 26,
+    "penalty": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört soruyu da cevapladım: benim orada hava nasıl, en sevdiğim mevsim hangisi, dışarıda ne yapmayı seviyorum, ne zaman yürüyüşe çıkıyoruz."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Her cevaba bir ayrıntı ekledim (kaç gündür yağmur yağıyor, neden o mevsim, kiminle ne oynuyorum)."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 50 kelime. Hazır giriş sayılmaz. 40 kelimenin altında 1–3 puan düşer, 26'nın altında görev 0 puan alır; çok uzun yazmak ek puan getirmez."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Eva'ya baştan sona du ile yazdım; onun Bregenz'deki havasına karşılık kendi havamı yazdım. Sonda bir selam ve adım var."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Cevaplar soruların sırasıyla geliyor; und, weil, oder, dann ile bağladım ve farklı başladım (Hier …, Am liebsten …, Draußen …)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Hava ve mevsim kelimeleri: das Wetter, es regnet, die Sonne scheint, kalt, warm, der Sommer, der Frühling, Rad fahren."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Akkusativ (den Sommer), weil'den sonra fiil sonda, dann'dan sonra fiil hemen gelir (Dann können wir …)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Über das Wetter sprechen",
+      "items": [
+        {
+          "de": "Hier scheint die Sonne / regnet es.",
+          "tr": "Burada güneş parlıyor / yağmur yağıyor."
+        },
+        {
+          "de": "Es ist noch kalt / schon warm.",
+          "tr": "Hava hâlâ soğuk / şimdiden sıcak."
+        }
+      ]
+    },
+    {
+      "group": "Vorlieben nennen",
+      "items": [
+        {
+          "de": "Am liebsten mag ich den Sommer / den Frühling, weil …",
+          "tr": "En çok yazı / ilkbaharı severim, çünkü …"
+        },
+        {
+          "de": "Draußen fahre ich gern Rad.",
+          "tr": "Dışarıda bisiklete binmeyi severim."
+        }
+      ]
+    },
+    {
+      "group": "Etwas vorschlagen",
+      "items": [
+        {
+          "de": "Hast du am … Zeit?",
+          "tr": "…'de vaktin var mı?"
+        },
+        {
+          "de": "Dann können wir zusammen … gehen.",
+          "tr": "O zaman birlikte …'e gidebiliriz."
+        }
+      ]
+    },
+    {
+      "group": "Am Ende",
+      "items": [
+        {
+          "de": "Bis bald und liebe Grüße",
+          "tr": "Görüşmek üzere, sevgiler"
+        },
+        {
+          "de": "Viele Grüße / Liebe Grüße + dein Name",
+          "tr": "Selamlar + adın (selamdan sonra virgül yok)"
+        },
+        {
+          "de": "Ich freue mich schon!",
+          "tr": "Şimdiden seviniyorum!"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Hier ist das Wetter leider nicht so schön. Es regnet schon seit drei Tagen und es ist noch kalt. Am liebsten mag ich den Sommer, weil ich dann im Meer schwimmen kann. Draußen fahre ich gern Rad oder ich spiele mit meinem Bruder Basketball. Hast du am Samstagnachmittag Zeit? Dann können wir zusammen spazieren gehen.\nBis bald\nCan",
+    "notes": [
+      "Hava durumunu iki bilgiyle anlattım: Es regnet … und es ist noch kalt. „Es“ ile kurulan hava cümleleri A2'de çok işe yarar.",
+      "Mevsim cevabında Akkusativ var (den Sommer) ve gerekçe weil ile verildi; modal fiil kann en sonda.",
+      "Dışarıda yaptığım iki etkinliği oder ile bağladım.",
+      "Son soruya soru ve öneriyle cevap verdim: Hast du am Samstagnachmittag Zeit? Dann können wir …"
+    ]
+  }
+}

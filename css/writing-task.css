@@ -96,6 +96,9 @@
   #page-exams .ft-row:not(.ft-blank) .ft-value{grid-column:1}
 }
 #page-exams .wt-mail blockquote p{white-space:pre-line}
+#page-exams .wt-reply-start{margin:0 0 10px}
+#page-exams .wt-reply-start p{margin:0 0 4px}
+#page-exams .wt-reply-start p[lang="de"]{white-space:pre-line;padding:10px 14px;border-left:4px solid var(--ba-line-strong);border-radius:0 var(--ba-radius-small) var(--ba-radius-small) 0;background:var(--ba-paper-2);color:var(--ba-ink);line-height:1.6;overflow-wrap:anywhere}
 /* telc A2 Teil 2: dört anahtar kelime (Stichpunkte), üçü seçilir. */
 #page-exams .wt-points.is-keywords{padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 #page-exams .wt-points.is-keywords li{padding:6px 14px;border-radius:999px;background:var(--ba-paper);color:var(--ba-ink);box-shadow:inset 0 0 0 2px var(--ba-line-strong);font-weight:600}

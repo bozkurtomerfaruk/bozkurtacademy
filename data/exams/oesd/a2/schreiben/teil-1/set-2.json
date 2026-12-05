@@ -1,0 +1,140 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-2",
+  "title": "Spieleabend bei Jonas",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "du",
+  "textType": "email-informal",
+  "situation": "Sie bekommen von Ihrem Freund Jonas folgendes E-Mail:",
+  "mail": {
+    "from": "jonas.huber@beispiel.at",
+    "subject": "Spieleabend",
+    "text": "Liebe/Lieber …,\nich habe eine neue Idee: Ab jetzt mache ich jeden Monat einen Spieleabend in meiner Wohnung in Wels. Letzten Freitag waren schon sechs Leute da. Wir haben Karten gespielt, viel gelacht und erst um Mitternacht aufgehört.\nSpielst du gern Spiele? Welches Spiel magst du am liebsten?\nIch sitze sonst am Abend oft nur vor dem Fernseher. Was machst du am Abend gern?\nDer nächste Spieleabend ist am 7. November. Ich würde mich sehr freuen, wenn du auch kommst. Kommst du?\nLiebe Grüße\nJonas"
+  },
+  "task": "Schreiben Sie ein E-Mail an Jonas. Beantworten Sie alle Fragen:",
+  "points": [
+    "Spielst du gern Spiele?",
+    "Welches Spiel magst du am liebsten?",
+    "Was machst du am Abend gern?",
+    "Kommst du?"
+  ],
+  "emailHead": {
+    "to": "jonas.huber@beispiel.at",
+    "subject": "AW: Spieleabend"
+  },
+  "instructions": "Schreiben Sie circa 50 Wörter.\nSchreiben Sie einen Gruß am Ende.",
+  "replyStart": "Lieber Jonas,\ndanke für dein E-Mail. Ich habe mich sehr darüber gefreut.\nZu deinen Fragen:",
+  "words": {
+    "target": 50,
+    "min": 40,
+    "max": 70,
+    "zeroBelow": 26,
+    "penalty": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört soruyu da cevapladım: oyun oynamayı seviyor muyum, en sevdiğim oyun hangisi, akşamları ne yapıyorum, 7 Kasım'a geliyor muyum."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Son soruya yalnızca „Ja.“ yazmadım; tarihi tekrar ettim ve bir öneri ya da soru ekledim."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 50 kelime. Hazır giriş sayılmaz. 40 kelimenin altında 1–3 puan düşer, 26'nın altında görev 0 puan alır; çok uzun yazmak ek puan getirmez."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Jonas'a baştan sona du ile yazdım (dir, dein, deine Wohnung); onun fikrine tepki verdim. Sonda bir selam ve adım var."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Cevaplar soruların sırasıyla geliyor; cümleleri und, oder, weil, also ile bağladım ve farklı başladım (Am liebsten …, Am Abend …)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Konuya uygun kelimeler: das Spiel, spielen, die Karten, lustig, am liebsten, mitbringen."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Fiil ikinci sırada (Am Abend koche ich …), weil'den sonra fiil sonda; isimler büyük harfle (Spiel, Abend, Buch)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Auf eine Idee reagieren",
+      "items": [
+        {
+          "de": "Was für eine schöne Idee!",
+          "tr": "Ne güzel bir fikir!"
+        },
+        {
+          "de": "Das klingt super!",
+          "tr": "Harika görünüyor!"
+        }
+      ]
+    },
+    {
+      "group": "Vorlieben nennen",
+      "items": [
+        {
+          "de": "Ich spiele sehr gern …",
+          "tr": "… oynamayı çok severim."
+        },
+        {
+          "de": "Am liebsten mag ich …, weil …",
+          "tr": "En çok …'i severim, çünkü …"
+        },
+        {
+          "de": "Ehrlich gesagt spiele ich nicht so gern.",
+          "tr": "Açıkçası oyun oynamayı pek sevmem."
+        }
+      ]
+    },
+    {
+      "group": "Zusagen",
+      "items": [
+        {
+          "de": "Am … habe ich Zeit, also komme ich gern.",
+          "tr": "…'de vaktim var, o yüzden seve seve gelirim."
+        },
+        {
+          "de": "Soll ich etwas mitbringen?",
+          "tr": "Bir şey getireyim mi?"
+        }
+      ]
+    },
+    {
+      "group": "Am Ende",
+      "items": [
+        {
+          "de": "Bis bald und liebe Grüße",
+          "tr": "Görüşmek üzere, sevgiler"
+        },
+        {
+          "de": "Viele Grüße / Liebe Grüße + dein Name",
+          "tr": "Selamlar + adın (selamdan sonra virgül yok)"
+        },
+        {
+          "de": "Ich freue mich schon!",
+          "tr": "Şimdiden seviniyorum!"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Was für eine schöne Idee! Ja, ich spiele sehr gern, vor allem mit Freunden. Am liebsten mag ich Uno, weil es schnell geht und lustig ist. Am Abend koche ich gern oder ich lese ein Buch. Am 7. November habe ich Zeit, also komme ich gern. Soll ich ein Spiel mitbringen?\nViele Grüße\nSelin",
+    "notes": [
+      "Önce Jonas'ın fikrine kısa bir tepki verdim (Was für eine schöne Idee!), sonra dört soruyu sırayla cevapladım.",
+      "„Welches Spiel magst du am liebsten?“ sorusuna yalnızca oyunun adını değil, nedenini de yazdım: weil es schnell geht.",
+      "Son soru evet/hayır sorusu; cevabı tarihle birlikte verdim ve geri bir soru sordum (Soll ich ein Spiel mitbringen?).",
+      "Bağlaçlar: weil (fiil sonda), oder, also. „Am liebsten mag ich …“ ve „Am Abend koche ich …“ cümlelerinde fiil ikinci sırada."
+    ]
+  }
+}

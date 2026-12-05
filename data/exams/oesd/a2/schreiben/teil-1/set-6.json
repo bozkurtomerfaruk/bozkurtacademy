@@ -1,0 +1,140 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a2",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-6",
+  "title": "Endlich den Führerschein",
+  "minutes": 30,
+  "kind": "writing",
+  "register": "du",
+  "textType": "email-informal",
+  "situation": "Sie bekommen von Ihrem Freund Markus folgendes E-Mail:",
+  "mail": {
+    "from": "markus.pichler@beispiel.at",
+    "subject": "Führerschein",
+    "text": "Liebe/Lieber …,\nich habe tolle Neuigkeiten: Gestern habe ich die Prüfung bestanden und jetzt habe ich endlich den Führerschein! Ich habe drei Monate lang geübt. Meine Eltern leihen mir am Wochenende ihr Auto.\nHast du einen Führerschein? Wie kommst du zur Arbeit oder in die Schule?\nIch fahre bis jetzt immer mit dem Zug von St. Pölten nach Wien. Was machst du am Wochenende?\nIch möchte gern mit dir einen Ausflug an die Donau machen. Wann hast du Zeit?\nLiebe Grüße\nMarkus"
+  },
+  "task": "Schreiben Sie ein E-Mail an Markus. Beantworten Sie alle Fragen:",
+  "points": [
+    "Hast du einen Führerschein?",
+    "Wie kommst du zur Arbeit oder in die Schule?",
+    "Was machst du am Wochenende?",
+    "Wann hast du Zeit?"
+  ],
+  "emailHead": {
+    "to": "markus.pichler@beispiel.at",
+    "subject": "AW: Führerschein"
+  },
+  "instructions": "Schreiben Sie circa 50 Wörter.\nSchreiben Sie einen Gruß am Ende.",
+  "replyStart": "Lieber Markus,\ndanke für dein E-Mail. Ich habe mich sehr darüber gefreut.\nZu deinen Fragen:",
+  "words": {
+    "target": 50,
+    "min": 40,
+    "max": 70,
+    "zeroBelow": 26,
+    "penalty": true
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Dört soruyu da cevapladım: ehliyetim var mı, işe ya da okula nasıl gidiyorum, hafta sonu ne yapıyorum, ne zaman vaktim var."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Markus'u tebrik ettim ve geziye fikrime göre tepki verdim; soruları kopyalamadım."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 50 kelime. Hazır giriş sayılmaz. 40 kelimenin altında 1–3 puan düşer, 26'nın altında görev 0 puan alır; çok uzun yazmak ek puan getirmez."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Markus'a baştan sona du ile yazdım; onun haberine ve Donau gezisine gönderme yaptım. Sonda bir selam ve adım var."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Cevaplar soruların sırasıyla geliyor; aber, und ile bağladım ve farklı başladım (Zur Arbeit …, Am Wochenende …, Am Sonntag …)."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Ulaşım kelimeleri: der Führerschein, mit dem Bus / Zug / Fahrrad, zu Fuß, dauern, der Ausflug."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): mit + Dativ (mit dem Bus), zu + Dativ (zur Arbeit = zu der Arbeit); fiil ikinci sırada (Zur Arbeit fahre ich …)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Gratulieren",
+      "items": [
+        {
+          "de": "Herzlichen Glückwunsch zum Führerschein!",
+          "tr": "Ehliyetin hayırlı olsun! / Tebrikler!"
+        },
+        {
+          "de": "Super, das freut mich für dich!",
+          "tr": "Harika, senin adına sevindim!"
+        }
+      ]
+    },
+    {
+      "group": "Über den Weg sprechen",
+      "items": [
+        {
+          "de": "Ich fahre mit dem Bus / mit der U-Bahn zur Arbeit.",
+          "tr": "İşe otobüsle / metroyla gidiyorum."
+        },
+        {
+          "de": "Ich gehe zu Fuß in die Schule.",
+          "tr": "Okula yürüyerek gidiyorum."
+        },
+        {
+          "de": "Das dauert … Minuten.",
+          "tr": "Bu … dakika sürüyor."
+        }
+      ]
+    },
+    {
+      "group": "Zeit nennen",
+      "items": [
+        {
+          "de": "Am Sonntag habe ich Zeit.",
+          "tr": "Pazar günü vaktim var."
+        },
+        {
+          "de": "Am Samstag kann ich leider nicht.",
+          "tr": "Cumartesi maalesef olmaz."
+        }
+      ]
+    },
+    {
+      "group": "Am Ende",
+      "items": [
+        {
+          "de": "Bis bald und liebe Grüße",
+          "tr": "Görüşmek üzere, sevgiler"
+        },
+        {
+          "de": "Viele Grüße / Liebe Grüße + dein Name",
+          "tr": "Selamlar + adın (selamdan sonra virgül yok)"
+        },
+        {
+          "de": "Ich freue mich schon!",
+          "tr": "Şimdiden seviniyorum!"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Herzlichen Glückwunsch zum Führerschein! Ich habe noch keinen, aber ich möchte ihn nächstes Jahr machen. Zur Arbeit fahre ich jeden Tag mit dem Bus, das dauert zwanzig Minuten. Am Wochenende schlafe ich lange und treffe meine Freunde. Ein Ausflug an die Donau ist eine tolle Idee! Am Sonntag habe ich Zeit.\nViele Grüße\nMert",
+    "notes": [
+      "Önce Markus'u tebrik ettim (Herzlichen Glückwunsch zum Führerschein!); arkadaş e-postasında bu küçük tepki K ölçütüne iyi gelir.",
+      "„Hast du einen Führerschein?“ sorusuna olumsuz cevap verdim ve bir plan ekledim: noch keinen, aber … nächstes Jahr.",
+      "Ulaşım cevabında araç ve süre var: mit dem Bus (mit + Dativ), das dauert zwanzig Minuten.",
+      "Son soruya bir gün verdim; „Wann hast du Zeit?“ sorusu bir zaman ister."
+    ]
+  }
+}

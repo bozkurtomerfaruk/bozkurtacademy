@@ -299,6 +299,14 @@ describe('Schreiben Worker', () => {
     assert.doesNotMatch(PROMPT, /ÖSD|Avusturya/);
   });
 
+  test('ÖSD A2 notu sadece ÖSD A2 görevlerinde; hazır basılı hitap ve teşekkür eksik sayılmaz', () => {
+    const a2 = userMessage({ name: 'ÖSD A2 · Teil 1 · Ein Sonntag im Museum', type: TEXT_TYPES['email-informal'] }, 'Ja, ich gehe gern ins Museum.');
+    assert.match(a2, /^Görev: ÖSD A2 · Teil 1 · Ein Sonntag im Museum\nMetin türü: Gayriresmî e-posta .+\nSeviye notu \(A2\): .+hitap ve teşekkür hazır basılı, eksik sayma.+büyük harfle başlamasını hata sayma.+weil\/dass\/wenn.+değerlendirme\.\nMetin:\nJa, ich gehe gern ins Museum\.$/);
+    for (const name of ['Goethe A2 · Teil 1 · X', 'ÖSD B2 · Teil 1 · X', 'telc A2 · Teil 2 · X']) assert.doesNotMatch(userMessage({ name, type: null }, 'x'), /Seviye notu \(A2\)/, name);
+    assert.doesNotMatch(userMessage({ name: 'ÖSD A2 · Teil 1 · X', type: null }, 'x'), /Seviye notu \(B2\)/);
+    assert.doesNotMatch(PROMPT, /ÖSD|hazır basılı/);
+  });
+
   test('C1 notu genel talimatta değil, sadece Goethe C1 görevlerinin kullanıcı mesajında; doğru ileri yapıları korur', () => {
     assert.doesNotMatch(PROMPT, /C1/);
     const c1 = userMessage({ name: 'Goethe C1 · Teil 1 · Tempolimit auf Autobahnen?', type: TEXT_TYPES.forum }, 'Kaum ein Thema …');

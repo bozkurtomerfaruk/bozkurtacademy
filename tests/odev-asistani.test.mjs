@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { examHistory, examItemState, examOrder, examTargets, examTrack, nextExamItem } from '../js/account/homework-assistant.js';
+import { examGroups, examHistory, examItemState, examOrder, examTargets, examTrack, nextExamItem } from '../js/account/homework-assistant.js';
 import { buildTopicIndex, nextExercises, normalize, searchTopics, studentHistory, topicProgress } from '../js/account/homework-assistant.js';
 
 const read = (p) => JSON.parse(fs.readFileSync(new URL(`../${p}`, import.meta.url), 'utf8'));
@@ -51,19 +51,29 @@ test('sıradaki paketler: konunun tamamı verildiyse öneri yok; birden çok ö�
   assert.deepEqual(nextExercises(perfekt, [], { count: 2 }).map((e) => e.id), [ids[0], ids[1]]);
 });
 
-// Hedef sınav: sıradaki Lesen seti ve Schreiben görevi (sıra: önce bütün Teil'ler aynı setten).
+// Hedef sınav: sıradaki Lesen seti ve Schreiben görevi (sıra: Teil Teil, önce Teil 1'in setleri).
 
 const lesen = (teil, set) => ({ id: `goethe-b1-lesen-${teil}-set-${set}`, exam: 'goethe', level: 'b1', section: 'lesen', teil, set: `set-${set}` });
 const task = (teil, set) => ({ id: `goethe-b1-${teil}-set-${set}`, exam: 'goethe', level: 'b1', teil, set: `set-${set}` });
 const SETS = [lesen(2, 1), lesen(1, 2), lesen(1, 1), lesen(3, 1), lesen(2, 2), lesen(3, 2), lesen(1, 10), { ...lesen(1, 1), id: 'telc-b1-lesen-1-set-1', exam: 'telc' }];
 const TASKS = [task(1, 1), task(2, 1), task(1, 2), task(2, 2)];
 
-test('sınav sırası: önce bütün Teil\'ler aynı setten; set-10 set-2\'den sonra', () => {
-  assert.deepEqual(examOrder(SETS.slice(0, 7)).map((s) => `${s.teil}/${s.set}`), ['1/set-1', '2/set-1', '3/set-1', '1/set-2', '2/set-2', '3/set-2', '1/set-10']);
+test('sınav sırası: Teil Teil (Teil 1\'in setleri, sonra Teil 2 …); set-10 set-2\'den sonra', () => {
+  assert.deepEqual(examOrder(SETS.slice(0, 7)).map((s) => `${s.teil}/${s.set}`), ['1/set-1', '1/set-2', '1/set-10', '2/set-1', '2/set-2', '3/set-1', '3/set-2']);
   const track = examTrack({ exam: 'goethe', level: 'b1' }, { sets: SETS, tasks: TASKS });
   assert.equal(track.lesen.length, 7);
-  assert.deepEqual(track.schreiben.map((t) => t.id), ['goethe-b1-1-set-1', 'goethe-b1-2-set-1', 'goethe-b1-1-set-2', 'goethe-b1-2-set-2']);
+  assert.deepEqual(track.schreiben.map((t) => t.id), ['goethe-b1-1-set-1', 'goethe-b1-1-set-2', 'goethe-b1-2-set-1', 'goethe-b1-2-set-2']);
   assert.deepEqual(examTrack(null, { sets: SETS }), { lesen: [], schreiben: [] });
+});
+
+test('liste grupları: Teil 1 altında Set 1, 2, 10; sonra Teil 2, Teil 3; sınavlar ve bölümler ayrı', () => {
+  const groups = examGroups(SETS);
+  assert.deepEqual(groups.map((g) => `${g.exam}/${g.teil}:${g.items.map((x) => x.set.replace('set-', '')).join(',')}`),
+    ['goethe/1:1,2,10', 'goethe/2:1,2', 'goethe/3:1,2', 'telc/1:1']);
+  const hoeren = { ...lesen(1, 1), id: 'goethe-b1-hoeren-1-set-1', section: 'hoeren' };
+  assert.deepEqual(examGroups([lesen(2, 1), hoeren, lesen(1, 1)]).map((g) => `${g.section}/${g.teil}`), ['lesen/1', 'lesen/2', 'hoeren/1']);
+  assert.deepEqual(examGroups(TASKS).map((g) => `${g.teil}:${g.items.length}`), ['1:2', '2:2']);
+  assert.deepEqual(examGroups([]), []);
 });
 
 test('sıradaki: verilen, çözülen ve yazılan atlanır; "son verilen" en yeni tarihli', () => {
@@ -78,13 +88,16 @@ test('sıradaki: verilen, çözülen ve yazılan atlanır; "son verilen" en yeni
   );
   const track = examTrack({ exam: 'goethe', level: 'b1' }, { sets: SETS, tasks: TASKS });
   const l = nextExamItem(track.lesen, history);
+  // Teil 1: set-1 verildi → set-2 sıradaki (Teil 2'ye geçmeden önce Teil 1'in verilmemiş setleri).
   assert.equal(l.next.id, 'goethe-b1-lesen-1-set-2');
   assert.equal(l.last.item.id, 'goethe-b1-lesen-3-set-1');
   assert.equal(l.last.at.toISOString().slice(0, 10), '2026-11-12');
   const s = nextExamItem(track.schreiben, history);
   assert.equal(s.next.id, 'goethe-b1-1-set-2');
+  // Teil 1'in bütün setleri verildi ya da formda → Teil 2'nin ilk verilmemiş seti (2/set-1 çözüldü → 2/set-2).
+  assert.equal(nextExamItem(track.lesen, history, new Set(['goethe-b1-lesen-1-set-2', 'goethe-b1-lesen-1-set-10'])).next.id, 'goethe-b1-lesen-2-set-2');
   assert.equal(examItemState(history, 'goethe-b1-2-set-1'), 'solved');
-  assert.equal(nextExamItem(track.lesen, history, new Set(['goethe-b1-lesen-1-set-2'])).next.id, 'goethe-b1-lesen-2-set-2');
+  assert.equal(nextExamItem(track.lesen, history, new Set(['goethe-b1-lesen-1-set-2'])).next.id, 'goethe-b1-lesen-1-set-10');
   assert.equal(nextExamItem(track.lesen, examHistory()).last, null);
 });
 

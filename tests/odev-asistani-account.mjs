@@ -273,8 +273,33 @@ await shot(t, 'profil-hedef-sinav-1440');
 await t.goto(`${BASE}/ogretmen-odev.html?ogrenci=ogrenci1`); await t.waitForSelector('#assignForm:not([hidden])', { timeout: 15000 });
 await t.waitForSelector('#aExam-ogrenci1-lesen', { timeout: 15000 });
 ok((await t.textContent('.odev-exam-item strong')) === 'Deniz Kaya · Goethe B1', 'formda hedef sınav kartı');
-ok((await t.inputValue('#aExam-ogrenci1-lesen')) === 'goethe-b1-lesen-3-set-1', 'Lesen: çözülen T1S1 ve verilen T2S1 atlanıyor → T3S1');
-ok((await t.inputValue('#aExam-ogrenci1-schreiben')) === 'goethe-b1-2-set-1', 'Schreiben: yazılan T1S1 atlanıyor → T2S1');
+ok((await t.inputValue('#aExam-ogrenci1-lesen')) === 'goethe-b1-lesen-1-set-2', 'Lesen: çözülen T1S1 atlanıyor, Teil Teil → T1S2');
+ok((await t.inputValue('#aExam-ogrenci1-schreiben')) === 'goethe-b1-1-set-2', 'Schreiben: yazılan T1S1 atlanıyor, Teil Teil → T1S2');
+{
+  // Liste Teil'e göre gruplu ve sıralı: optgroup "Teil 1" altında Set 1–5, sonra "Teil 2" …; işaretler kalıyor.
+  const groups = await t.$$eval('#aExam-ogrenci1-lesen optgroup', (gs) => gs.map((g) => ({ label: g.label, options: [...g.children].map((o) => o.textContent) })));
+  ok(groups.map((g) => g.label).join(',') === 'Teil 1,Teil 2,Teil 3,Teil 4,Teil 5', `Lesen grupları sıralı (${groups.map((g) => g.label)})`);
+  ok(groups.every((g) => g.options.map((o) => o.split(' · ')[0]).join(',') === 'Set 1,Set 2,Set 3,Set 4,Set 5'), 'her Teil altında Set 1–5 sıralı');
+  ok(groups[0].options[0].endsWith('(çözüldü)') && groups[1].options[0].endsWith('(verildi)'), 'listede "çözüldü"/"verildi" işaretleri');
+  const wGroups = await t.$$eval('#aExam-ogrenci1-schreiben optgroup', (gs) => gs.map((g) => [g.label, [...g.children].map((o) => o.textContent.split(' · ')[0])]));
+  ok(wGroups.length > 1 && wGroups.every(([label, sets], i) => label === `Teil ${i + 1}` && sets.every((x, j) => x === `Set ${j + 1}`)), 'Schreiben listesi de Teil\'e göre gruplu ve sıralı');
+}
+// Formdaki "Sınav setleri" listesi: "Goethe B1 · Lesen · Teil 1" başlığı altında Set 1, Set 2 …
+await t.selectOption('#aLevel', 'B1');
+await t.selectOption('#aTopic', 'sinav');
+await t.waitForSelector('#aExerciseList .odev-ex-group');
+{
+  const titles = await t.$$eval('#aExerciseList .odev-ex-group-title', (ps) => ps.map((p) => p.textContent));
+  const goethe = titles.filter((x) => x.startsWith('Goethe B1 · Lesen'));
+  ok(goethe.join('|') === [1, 2, 3, 4, 5].map((n) => `Goethe B1 · Lesen · Teil ${n}`).join('|'), `sınav setleri listesi Teil'e göre gruplu (${goethe.join('|')})`);
+  const sets = await t.$$eval('#aExerciseList .odev-ex-group', (gs) => gs.filter((g) => g.getAttribute('aria-label') === 'Goethe B1 · Lesen · Teil 2')
+    .flatMap((g) => [...g.querySelectorAll('.acc-check > span')].map((x) => x.textContent.split(' · ')[0])));
+  ok(sets.join(',') === 'Set 1,Set 2,Set 3,Set 4,Set 5', `Teil 2 altında Set 1–5 (${sets})`);
+}
+await t.selectOption('#aTopic', 'schreiben');
+await t.waitForFunction(() => document.querySelector('#aExerciseList .odev-ex-group-title')?.textContent.includes('Teil'));
+ok((await t.$$eval('#aExerciseList .odev-ex-group-title', (ps) => ps.map((p) => p.textContent))).filter((x) => x.startsWith('Goethe B1')).join('|')
+  .startsWith('Goethe B1 · Teil 1|Goethe B1 · Teil 2'), 'Schreiben listesi de Teil\'e göre gruplu');
 const lastTexts = await t.locator('.odev-exam-last').allTextContents();
 const GIVEN_LABEL = new Intl.DateTimeFormat('tr-TR', { timeZone: 'Europe/Berlin', day: '2-digit', month: 'short', year: 'numeric' }).format(GIVEN);
 ok(lastTexts[0].startsWith('Son verilen: Goethe B1 · Lesen · Teil 2') && lastTexts[0].includes(`(${GIVEN_LABEL})`), `"Son verilen" Lesen T2S1 ve tarihi (${lastTexts[0]})`);
@@ -292,9 +317,9 @@ await t.fill('#aTitle', 'Sınav ödevi');
 await t.click('#aSubmit'); await t.waitForURL(/durum=verildi/, { timeout: 15000 });
 const given = (await listDocs('users/ogrenci1/assignments')).map(plain).find((a) => a.title === 'Sınav ödevi');
 const givenEx = given?.exercises?.values?.map((v) => `${v.mapValue.fields.topic.stringValue}:${v.mapValue.fields.exercise.stringValue}:${v.mapValue.fields.level.stringValue}`) || [];
-ok(givenEx.includes('sinav:goethe-b1-lesen-5-set-2:B1') && givenEx.includes('schreiben:goethe-b1-2-set-1:B1'), 'ödevde sınav seti ve Schreiben görevi');
+ok(givenEx.includes('sinav:goethe-b1-lesen-5-set-2:B1') && givenEx.includes('schreiben:goethe-b1-1-set-2:B1'), 'ödevde sınav seti ve Schreiben görevi');
 await t.goto(`${BASE}/ogretmen-odev.html?ogrenci=ogrenci1`); await t.waitForSelector('#aExam-ogrenci1-schreiben', { timeout: 15000 });
-ok((await t.inputValue('#aExam-ogrenci1-schreiben')) === 'goethe-b1-3-set-1', 'verilen T2S1 sonra atlanıyor → Schreiben T3S1');
+ok((await t.inputValue('#aExam-ogrenci1-schreiben')) === 'goethe-b1-1-set-3', 'verilen T1S2 sonra atlanıyor → Schreiben T1S3');
 ok((await t.locator('.odev-exam-last').first().textContent()).startsWith('Son verilen: Goethe B1 · Lesen · Teil 5'), '"Son verilen" en yeni ödevden');
 await t.uncheck('input[name="student"][value="ogrenci1"]');
 await t.check('input[name="student"][value="ogrenci3"]');

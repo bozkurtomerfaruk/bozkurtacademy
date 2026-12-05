@@ -15,8 +15,8 @@ import * as drive from './drive.js?v=3';
 import { mailConfigured, notifyHomework, rememberResult } from './homework-mail.js?v=1';
 import { createAssignments, fmtDate, isEnabled, listStudents, loadAssignmentGroups, requireTeacher, updateAssignmentGroup } from './teacher-common.js';
 import {
-  buildTopicIndex, examHistory, libraryFor, examItemState, examTargets, examTrack, exerciseState, nextExamItem, nextExercises, searchTopics, studentHistory, topicProgress
-} from './homework-assistant.js?v=4';
+  buildTopicIndex, examGroups, examHistory, libraryFor, examItemState, examTargets, examTrack, exerciseState, nextExamItem, nextExercises, searchTopics, studentHistory, topicProgress
+} from './homework-assistant.js?v=5';
 import { approveDraft, getDraft, saveDraft } from './homework-drafts.js?v=2';
 import { libraryUrl, loadLibrary, shareItems, unsharedIn } from './library.js?v=1';
 
@@ -71,7 +71,10 @@ async function renderExercises(){
   const box = $('aExerciseList');
   const legend = box.querySelector('legend');
   const token = ++exercisesToken;
-  const exercises = topic ? await loadTopicExercises(level, topic) : [];
+  const exam = topic === SINAV || topic === WRITING;
+  const exercises = !topic ? [] : exam
+    ? (await (topic === SINAV ? examSets() : writingTasks()).catch(() => [])).filter((x) => x.catalogLevels.includes(level))
+    : await loadTopicExercises(level, topic);
   if(token !== exercisesToken) return;
   const topicTitle = $('aTopic').selectedOptions[0]?.textContent || topic;
   const whole = wholeTopicAllowed(topic) && hasTopic(level, topic);
@@ -79,20 +82,26 @@ async function renderExercises(){
   $('aWhole').checked = whole;
   $('aWholeCount').textContent = `(${exercises.length} paket)`;
   box.disabled = whole;
-  box.replaceChildren(legend, ...(exercises.length
-    ? exercises.map((ex) => {
-      const item = { level, topic, exercise: ex.id, label: `${level} · ${topicTitle} · ${localize(ex.title, 'tr')}` };
-      const input = h('input', { type: 'checkbox', checked: whole || chosen.some((c) => key(c) === key(item)) });
-      input.addEventListener('change', () => {
-        const at = chosen.findIndex((c) => key(c) === key(item));
-        if(input.checked && at < 0) chosen.push(item);
-        if(!input.checked && at >= 0) chosen.splice(at, 1);
-        renderChosen();
-        renderSuggest();
-      });
-      return h('label', { class: 'acc-check' }, input, h('span', {}, localize(ex.title, 'tr'), stateBadge(level, topic, ex.id)));
-    })
-    : [h('p', { class: 'acc-hint' }, 'Bu konuda alıştırma yok.')]));
+  const checkbox = (ex, text = localize(ex.title, 'tr')) => {
+    const item = { level, topic, exercise: ex.id, label: `${level} · ${topicTitle} · ${localize(ex.title, 'tr')}` };
+    const input = h('input', { type: 'checkbox', checked: whole || chosen.some((c) => key(c) === key(item)) });
+    input.addEventListener('change', () => {
+      const at = chosen.findIndex((c) => key(c) === key(item));
+      if(input.checked && at < 0) chosen.push(item);
+      if(!input.checked && at >= 0) chosen.splice(at, 1);
+      renderChosen();
+      renderSuggest();
+    });
+    return h('label', { class: 'acc-check' }, input, h('span', {}, text, stateBadge(level, topic, ex.id)));
+  };
+  // Sınav setleri ve Schreiben görevleri: "Goethe B1 · Lesen · Teil 1" başlığı altında Set 1, Set 2 …, sonra Teil 2 …
+  const groupOf = (g) => {
+    const label = g.items[0].title.split(' · ').slice(0, -1).join(' · ');
+    return h('div', { class: 'odev-ex-group', role: 'group', 'aria-label': label },
+      h('p', { class: 'odev-ex-group-title' }, label), ...g.items.map((ex) => checkbox(ex, examSetName(ex))));
+  };
+  box.replaceChildren(legend, ...(!exercises.length ? [h('p', { class: 'acc-hint' }, 'Bu konuda alıştırma yok.')]
+    : exam ? examGroups(exercises).map(groupOf) : exercises.map((ex) => checkbox(ex))));
   renderTopicLibrary();
 }
 
@@ -247,8 +256,9 @@ const EXAM_PARTS = [
 ];
 const STATE_TEXT = { solved: 'çözüldü', assigned: 'verildi' };
 
-// "Teil 2 · Set 1 · Neue Wohnung"
-const examItemName = (x) => `Teil ${x.teil} · ${x.set.replace('set-', 'Set ')} · ${x.title.split(' · ').pop()}`;
+// "Set 1 · Neue Wohnung" (grup başlığı: "Teil 2"); examItemName: "Teil 2 · Set 1 · Neue Wohnung"
+const examSetName = (x) => `${x.set.replace('set-', 'Set ')} · ${x.title.split(' · ').pop()}`;
+const examItemName = (x) => `Teil ${x.teil} · ${examSetName(x)}`;
 
 function addExamItem(part, item){
   if(chosen.some((c) => c.topic === part.topic && c.exercise === item.id)) return;
@@ -262,10 +272,11 @@ function examPartRow(student, track, history, part){
   const inForm = new Set(chosen.filter((c) => c.topic === part.topic).map((c) => c.exercise));
   const { next, last } = nextExamItem(items, history, inForm);
   const id = `aExam-${student.id}-${part.key}`;
-  const select = h('select', { id, class: 'odev-exam-select' }, items.map((x) => {
+  // Teil'e göre gruplu: "Teil 1" altında Set 1, Set 2 …, sonra "Teil 2" …
+  const select = h('select', { id, class: 'odev-exam-select' }, examGroups(items).map((g) => h('optgroup', { label: `Teil ${g.teil}` }, g.items.map((x) => {
     const state = inForm.has(x.id) ? 'ödevde' : STATE_TEXT[examItemState(history, x.id)];
-    return h('option', { value: x.id, selected: x.id === next?.id }, `${examItemName(x)}${state ? ` (${state})` : ''}`);
-  }));
+    return h('option', { value: x.id, selected: x.id === next?.id }, `${examSetName(x)}${state ? ` (${state})` : ''}`);
+  }))));
   const add = h('button', { class: 'btn ghost odev-suggest-add', type: 'button', 'aria-label': `${part.label}: seçileni ekle (${student.name})` }, 'Ekle');
   add.addEventListener('click', () => {
     const item = items.find((x) => x.id === select.value);

@@ -141,9 +141,29 @@ export function topicProgress(topic, history){
 // Set numarası: "set-3" → 3.
 const setNumber = (set) => Number(/(\d+)$/.exec(set || '')?.[1]) || 0;
 
-// Sıra (a): önce bütün Teil'ler aynı setten (T1S1 → T2S1 → … → T1S2 …).
+// Sıra: Teil Teil (T1S1 → T1S2 → … → T2S1 …). Liste de öneri de bu sırada: önerilen, sıradaki verilmemiş öğe.
 export function examOrder(items){
-  return [...items].sort((a, b) => setNumber(a.set) - setNumber(b.set) || a.teil - b.teil);
+  return [...items].sort((a, b) => a.teil - b.teil || setNumber(a.set) - setNumber(b.set));
+}
+
+// Sınav setlerini ve Schreiben görevlerini gruplar: aynı sınav, seviye, bölüm ve Teil bir grup; gruplar sınavların ilk
+// geçtiği sırada, her sınavın içinde Teil 1, Teil 2 …, her grubun içinde Set 1, Set 2 … (set-10 set-2'den sonra).
+// Dönüş: [{ key, exam, level, section, teil, items }] (öğe sırası korunur, yalnızca yeniden dizilir).
+export function examGroups(items){
+  const first = new Map(); // "sınav|seviye|bölüm" → ilk geçtiği sıra
+  for(const x of items){
+    const k = `${x.exam}|${x.level}|${x.section || ''}`;
+    if(!first.has(k)) first.set(k, first.size);
+  }
+  const rank = (x) => first.get(`${x.exam}|${x.level}|${x.section || ''}`);
+  const sorted = [...items].sort((a, b) => rank(a) - rank(b) || a.teil - b.teil || setNumber(a.set) - setNumber(b.set));
+  const groups = [];
+  for(const x of sorted){
+    const key = `${x.exam}|${x.level}|${x.section || ''}|${x.teil}`;
+    if(groups.at(-1)?.key !== key) groups.push({ key, exam: x.exam, level: x.level, section: x.section, teil: x.teil, items: [] });
+    groups.at(-1).items.push(x);
+  }
+  return groups;
 }
 
 // Hedef sınavın Lesen setleri (examSets çıktısından) ve Schreiben görevleri (writingTasks çıktısından), sırayla.

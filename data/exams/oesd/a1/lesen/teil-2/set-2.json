@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-2",
+  "title": "Stadtführung, Fahrräder und Erste Hilfe",
+  "minutes": 8,
+  "sharedMinutes": 25,
+  "sharedParts": 3,
+  "instructions": "Sie lesen drei Anzeigen. Dazu gibt es je 2 Fragen. Antworten Sie mit JA oder NEIN.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-tour",
+          "title": "Die Altstadt von Salzburg zu Fuß",
+          "paragraphs": [
+            "Jeden Tag um 10 Uhr und um 14 Uhr · Treffpunkt: Mozartplatz",
+            "Die Führung dauert 2 Stunden. Erwachsene: 15 Euro, Kinder bis 12 Jahre: gratis",
+            "Führungen auf Deutsch und Englisch"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "ja-nein",
+          "prompt": "Gibt es am Abend eine Führung?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-tour",
+              "quote": "Jeden Tag um 10 Uhr und um 14 Uhr"
+            }
+          ],
+          "explanation": "Hayır. Turlar her gün saat 10'da ve 14'te: „Jeden Tag um 10 Uhr und um 14 Uhr“. Akşam (Abend) turu yok."
+        },
+        {
+          "number": 2,
+          "type": "ja-nein",
+          "prompt": "Muss ein Kind mit 8 Jahren bezahlen?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-tour",
+              "quote": "Kinder bis 12 Jahre: gratis"
+            }
+          ],
+          "explanation": "Hayır. „Kinder bis 12 Jahre: gratis“ yazıyor: 12 yaşına kadar çocuklar ücretsiz. 8 yaşındaki bir çocuk para ödemez."
+        }
+      ]
+    },
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-rad",
+          "title": "Räder leihen am Donaukanal",
+          "paragraphs": [
+            "1 Stunde: 5 Euro · 1 Tag: 18 Euro",
+            "Bitte bringen Sie einen Ausweis mit.",
+            "Geöffnet von April bis Oktober, täglich 8 bis 20 Uhr · Wien, Schwedenplatz"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 3,
+          "type": "ja-nein",
+          "prompt": "Kann man im Januar ein Fahrrad leihen?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-rad",
+              "quote": "Geöffnet von April bis Oktober"
+            }
+          ],
+          "explanation": "Hayır. Dükkân sadece nisandan ekime kadar açık: „Geöffnet von April bis Oktober“. Ocak (Januar) bu aylardan biri değil."
+        },
+        {
+          "number": 4,
+          "type": "ja-nein",
+          "prompt": "Braucht man einen Ausweis?",
+          "answer": "ja",
+          "evidence": [
+            {
+              "text": "ad-rad",
+              "quote": "Bitte bringen Sie einen Ausweis mit."
+            }
+          ],
+          "explanation": "Evet. İlanda „Bitte bringen Sie einen Ausweis mit.“ yazıyor: Lütfen kimliğinizi getirin."
+        }
+      ]
+    },
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-kurs",
+          "title": "Erste Hilfe – für den Führerschein und für alle",
+          "paragraphs": [
+            "Samstag, 12. April, 9 bis 17 Uhr, Rotes Kreuz Linz",
+            "Der Kurs kostet 60 Euro. Essen und Getränke sind inklusive.",
+            "Anmeldung bis 5. April im Internet"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 5,
+          "type": "ja-nein",
+          "prompt": "Dauert der Kurs nur einen Tag?",
+          "answer": "ja",
+          "evidence": [
+            {
+              "text": "ad-kurs",
+              "quote": "Samstag, 12. April, 9 bis 17 Uhr"
+            }
+          ],
+          "explanation": "Evet. Kurs tek bir gün: „Samstag, 12. April, 9 bis 17 Uhr“ (12 Nisan cumartesi, 9'dan 17'ye)."
+        },
+        {
+          "number": 6,
+          "type": "ja-nein",
+          "prompt": "Muss man das Mittagessen extra bezahlen?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-kurs",
+              "quote": "Essen und Getränke sind inklusive."
+            }
+          ],
+          "explanation": "Hayır. „Essen und Getränke sind inklusive.“ yazıyor: Yemek ve içecekler 60 euronun içinde, ayrıca para ödemezsin."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-1",
+  "title": "Umzug, Kinder und Kurse",
+  "minutes": 8,
+  "sharedMinutes": 25,
+  "sharedParts": 3,
+  "instructions": "Sie suchen verschiedene Dinge in der Zeitung. Finden Sie zu jeder Situation (A – E) die passende Anzeige (Nr. 1 – 6). Achtung: Eine Anzeige ist zu viel.",
+  "groups": [
+    {
+      "layout": "ads",
+      "none": false,
+      "texts": [
+        {
+          "id": "ad-1",
+          "label": "1",
+          "title": "Sprachschule Lingua",
+          "paragraphs": [
+            "Deutsch am Abend: Kurse für Anfängerinnen und Anfänger",
+            "Montag und Mittwoch, 18 bis 20 Uhr · kleine Gruppen (höchstens 10 Personen)",
+            "Mariahilfer Straße 40, 1070 Wien · www.lingua-wien.at"
+          ]
+        },
+        {
+          "id": "ad-2",
+          "label": "2",
+          "title": "Kinderarzt am Wochenende",
+          "paragraphs": [
+            "Ihr Kind ist krank und Ihre Ärztin hat geschlossen? Wir sind für Sie da:",
+            "Samstag und Sonntag, 9 bis 17 Uhr",
+            "Kinderarztpraxis Dr. Lena Berger, Annenstraße 12, 8020 Graz"
+          ]
+        },
+        {
+          "id": "ad-3",
+          "label": "3",
+          "title": "Umzug? Wir helfen!",
+          "paragraphs": [
+            "Zwei starke Männer und ein großes Auto für Ihre Möbel",
+            "In Linz und Umgebung, auch am Samstag · ab 35 Euro pro Stunde",
+            "Umzüge Kral · Tel. 0664 / 231 84 50"
+          ]
+        },
+        {
+          "id": "ad-4",
+          "label": "4",
+          "title": "Trafik Huber",
+          "paragraphs": [
+            "Zeitungen und Zeitschriften aus aller Welt",
+            "Wörterbücher: Deutsch – Englisch, Deutsch – Türkisch · Radkarten für ganz Österreich · Hefte und Bücher für Kinder",
+            "Montag bis Samstag, 6 bis 18 Uhr"
+          ]
+        },
+        {
+          "id": "ad-5",
+          "label": "5",
+          "title": "Velowerkstatt am Rhein",
+          "paragraphs": [
+            "Gebrauchte Fahrräder ab 90 Franken",
+            "Wir reparieren auch Ihr altes Fahrrad – schnell und günstig.",
+            "Rheingasse 7, 4058 Basel · Di–Sa 10–18 Uhr"
+          ]
+        },
+        {
+          "id": "ad-6",
+          "label": "6",
+          "title": "Babysitterin",
+          "paragraphs": [
+            "Studentin (22) sucht Arbeit als Babysitterin. Ich habe am Abend und am Wochenende Zeit und spreche Deutsch und Englisch.",
+            "Anna · Tel. 0176 / 552 89 13"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "label": "A",
+          "type": "zuordnung",
+          "prompt": "Sie ziehen nächsten Monat um. Sie haben kein Auto und brauchen Hilfe.",
+          "answer": "3",
+          "evidence": [
+            {
+              "text": "ad-3",
+              "quote": "Zwei starke Männer und ein großes Auto für Ihre Möbel"
+            }
+          ],
+          "explanation": "Taşınıyorsun (umziehen) ve araban yok. 3 numaralı ilan tam bunu sunuyor: „Zwei starke Männer und ein großes Auto für Ihre Möbel“ (eşyaların için iki güçlü adam ve büyük bir araba). Başlık da „Umzug? Wir helfen!“ (Taşınma mı? Yardım ediyoruz!)."
+        },
+        {
+          "number": 2,
+          "label": "B",
+          "type": "zuordnung",
+          "prompt": "Sie arbeiten am Abend. Sie suchen jemanden für Ihre Kinder.",
+          "answer": "6",
+          "evidence": [
+            {
+              "text": "ad-6",
+              "quote": "Ich habe am Abend und am Wochenende Zeit"
+            }
+          ],
+          "explanation": "Akşamları çalışıyorsun ve çocukların için birini arıyorsun. 6 numaralı ilanda bir öğrenci çocuk bakıcısı (Babysitterin) olarak iş arıyor: „Ich habe am Abend und am Wochenende Zeit“ (akşamları ve hafta sonu vaktim var). 4 numarada da çocuk geçiyor ama orada sadece çocuk kitapları satılıyor."
+        },
+        {
+          "number": 3,
+          "label": "C",
+          "type": "zuordnung",
+          "prompt": "Sie möchten einen Deutschkurs machen. Sie haben nur am Abend Zeit.",
+          "answer": "1",
+          "evidence": [
+            {
+              "text": "ad-1",
+              "quote": "Deutsch am Abend: Kurse für Anfängerinnen und Anfänger"
+            }
+          ],
+          "explanation": "Almanca kursuna gitmek istiyorsun ve sadece akşam vaktin var. 1 numaralı ilan: „Deutsch am Abend: Kurse für Anfängerinnen und Anfänger“ (akşam Almanca, yeni başlayanlar için kurslar), saat 18 ile 20 arası. 4 numarada Almanca sözlük var, ama sözlük bir kurs değil."
+        },
+        {
+          "number": 4,
+          "label": "D",
+          "type": "zuordnung",
+          "prompt": "Ihr Fahrrad ist alt. Sie möchten ein neues Fahrrad kaufen, aber es soll nicht viel kosten.",
+          "answer": "5",
+          "evidence": [
+            {
+              "text": "ad-5",
+              "quote": "Gebrauchte Fahrräder ab 90 Franken"
+            }
+          ],
+          "explanation": "Ucuz bir bisiklet almak istiyorsun. 5 numaralı ilanda ikinci el bisikletler satılıyor: „Gebrauchte Fahrräder ab 90 Franken“ (90 franktan başlayan fiyatlarla kullanılmış bisikletler). 4 numarada „Radkarten“ var; bunlar bisiklet haritası, bisiklet değil."
+        },
+        {
+          "number": 5,
+          "label": "E",
+          "type": "zuordnung",
+          "prompt": "Es ist Sonntag. Ihre Tochter ist krank.",
+          "answer": "2",
+          "evidence": [
+            {
+              "text": "ad-2",
+              "quote": "Samstag und Sonntag, 9 bis 17 Uhr"
+            }
+          ],
+          "explanation": "Bugün pazar ve kızın hasta. 2 numaralı ilan hafta sonu açık bir çocuk doktoru: „Samstag und Sonntag, 9 bis 17 Uhr“. 4 numaralı Trafik pazar günü kapalı (Montag bis Samstag) ve orada doktor yok."
+        }
+      ]
+    }
+  ]
+}

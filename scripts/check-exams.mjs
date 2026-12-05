@@ -21,7 +21,9 @@ const TYPES = {
   reihenfolge: question => (Array.isArray(question.options) ? question.options : []).map(String),
   // ÖSD B2 Aufgabe 3 and 4: a typed word or word part; "answer" is shown as the solution, "accept" lists further right answers.
   luecke: question => [question.answer, ...(Array.isArray(question.accept) ? question.accept : [])],
-  zuordnung: (question, group) => [...group.texts.filter(text => text.label).map(text => text.label), ...(group.none === false ? [] : [group.none || '0'])]
+  // pictures (ÖSD A1 Aufgabe 3): the pictures are the options.
+  zuordnung: (question, group) => group.pictures ? group.pictures.map(picture => picture.label)
+    : [...group.texts.filter(text => text.label).map(text => text.label), ...(group.none === false ? [] : [group.none || '0'])]
 };
 const errors = [];
 const words = value => String(value).replace(/\{\{\d+\}\}/g, ' ').replace(/\{\{[0a-z]=|\}\}/g, ' ').split(/\s+/).filter(Boolean).length;
@@ -566,6 +568,44 @@ for (const exam of data.exams) for (const level of exam.levels || []) for (const
         }
       }
 
+      // pictures (ÖSD A1 Aufgabe 3): Bild 1, 2 … with a short German description and a simple SVG drawing
+      // (only the elements and attributes js/html.js sanitizeSvg keeps; no text, links, scripts or styles).
+      set.groups.forEach((group, g) => {
+        if (group.pictures === undefined) return;
+        const list = Array.isArray(group.pictures) ? group.pictures : [];
+        if (list.length < 2 || list.some((picture, i) => picture?.label !== String(i + 1))) fail(`group ${g + 1}: pictures must be labelled 1, 2, 3 …`);
+        for (const picture of list) {
+          if (!(typeof picture?.alt === 'string' && picture.alt.trim().length >= 6)) fail(`group ${g + 1}: picture ${picture?.label} needs a German "alt" description`);
+          const svg = String(picture?.svg || '');
+          if (!svg.trim()) fail(`group ${g + 1}: picture ${picture?.label} has no "svg"`);
+          for (const [, tag] of svg.matchAll(/<\/?([a-zA-Z]+)/g)) if (!['g', 'path', 'rect', 'circle', 'ellipse', 'line', 'polyline', 'polygon'].includes(tag)) fail(`group ${g + 1}: picture ${picture?.label} uses <${tag}>`);
+          if (/\son\w+\s*=|href|url\(|javascript:|<!|&|style|class=/i.test(svg)) fail(`group ${g + 1}: picture ${picture?.label} contains content that is not allowed`);
+        }
+      });
+      // ÖSD Zertifikat A1 Lesen (Modellsatz ZA1): 25 minutes for three Aufgaben (sharedMinutes 25, sharedParts 3), 16 items, 30 points.
+      // Aufgabe 1: situations A–E, ads 1–6 (one too many); Aufgabe 2: three ads, two JA/NEIN questions each (1–6);
+      // Aufgabe 3: short texts A–E, pictures 1–6 (one too many). No examples, no reuse note.
+      if (set.exam === 'oesd' && set.level === 'a1' && section.id === 'lesen') {
+        const qs = set.groups.flatMap(group => group.questions || []);
+        if (set.sharedMinutes !== 25 || set.sharedParts !== 3 || set.reuseLabels || qs.some(q => q.example)) fail('ÖSD A1 Lesen: "sharedMinutes": 25, "sharedParts": 3, no example, no "reuseLabels"');
+        const letters = qs.map(q => q.label).join('');
+        if (set.teil === 1) {
+          const group = set.groups[0] || {};
+          const ads = (group.texts || []).map(t => t.label).join('');
+          if (set.groups.length !== 1 || ads !== '123456' || qs.length !== 5 || letters !== 'ABCDE' || !qs.every(q => q.type === 'zuordnung') || group.none !== false) fail('ÖSD A1 Aufgabe 1: one group, ads 1–6, situations A–E (zuordnung, "none": false)');
+          if (new Set(qs.map(q => q.answer)).size !== 5) fail('ÖSD A1 Aufgabe 1: five different ads are correct (one ad is left over)');
+        } else if (set.teil === 2) {
+          if (set.groups.length !== 3 || !set.groups.every(group => (group.texts || []).length === 1 && (group.questions || []).length === 2) || !qs.every(q => q.type === 'ja-nein') || letters) fail('ÖSD A1 Aufgabe 2: three ads, two JA/NEIN questions each');
+          const ja = qs.filter(q => q.answer === 'ja').length;
+          if (ja < 2 || ja > 4) fail('ÖSD A1 Aufgabe 2: two to four JA answers');
+        } else if (set.teil === 3) {
+          const group = set.groups[0] || {};
+          const texts = (group.texts || []).map(t => t.label).join('');
+          if (set.groups.length !== 1 || texts !== 'ABCDE' || (group.pictures || []).length !== 6 || qs.length !== 5 || letters !== 'ABCDE' || !qs.every(q => q.type === 'zuordnung')) fail('ÖSD A1 Aufgabe 3: one group, texts A–E, six pictures, five matching questions A–E');
+          if (new Set(qs.map(q => q.answer)).size !== 5) fail('ÖSD A1 Aufgabe 3: five different pictures are correct (one picture is left over)');
+        }
+      }
+
       const numbers = [];
       const answers = {};
       const report = [];
@@ -617,7 +657,9 @@ for (const exam of data.exams) for (const level of exam.levels || []) for (const
           if (!question.example) numbers.push(question.number);
           questions += question.example ? 0 : 1;
           if (!TYPES[question.type]) { fail(`${label}: unknown type ${question.type}`); continue; }
-          if (question.type === 'zuordnung' && group.texts.filter(text => text.label).length < 2) fail(`${where}: zuordnung needs labelled texts to choose from`);
+          if (question.type === 'zuordnung' && !group.pictures && group.texts.filter(text => text.label).length < 2) fail(`${where}: zuordnung needs labelled texts to choose from`);
+          // label: the letter printed on the paper instead of the number (ÖSD A1: Situation A–E, Text A–E).
+          if (question.label !== undefined && !/^[A-Z]$/.test(question.label)) fail(`${label}: "label" must be one capital letter`);
           // a/b/c, or a/b/c/d for four-option gaps (Goethe C1 Teil 1)
           if (question.type === 'abc' && !['a,b,c', 'a,b,c,d'].includes(Object.keys(question.options || {}).join())) fail(`${label}: options must be a, b, c (or a, b, c, d)`);
           if (question.type === 'fehlerauswahl') {
@@ -668,6 +710,16 @@ for (const exam of data.exams) for (const level of exam.levels || []) for (const
       if (examples.length && !['0', '01', '01,02'].includes(exampleNumbers)) fail(`examples must be 0, or "01" and "02" (found ${exampleNumbers})`);
       const real = numbers;
       if (real.some((n, i) => i && n !== real[i - 1] + 1)) fail(`numbers are not consecutive: ${real.join(',')}`);
+      // teil.official (ÖSD Lesen): the official conversion table, highest step first, down to [0, 0]; its first step
+      // cannot need more right answers than the set has, and its points are the maximum.
+      if (teil.official) {
+        const steps = Array.isArray(teil.official.steps) ? teil.official.steps : [];
+        const ok = steps.length >= 2 && steps.every(step => Array.isArray(step) && step.length === 2 && step.every(Number.isInteger))
+          && steps.every((step, i) => !i || (step[0] < steps[i - 1][0] && step[1] < steps[i - 1][1]))
+          && steps[0][1] === teil.official.max && steps.at(-1)[0] === 0 && steps.at(-1)[1] === 0 && steps[0][0] <= real.length;
+        if (!ok) fail(`official points: steps must fall from [≤ ${real.length} right, ${teil.official.max}] to [0, 0]`);
+        if (!(section.officialPass?.min > 0 && section.officialPass.max > section.officialPass.min)) fail('official points need the subtest pass mark ("officialPass" on the section)');
+      }
       console.log(`${path.padEnd(48)} ${String(real.length).padStart(2)} Aufgaben | Lösungen ${Object.entries(answers).sort().map(([k, v]) => `${k}×${v}`).join(' ')} | Wörter ${report.join(' / ')}`);
     }
   });

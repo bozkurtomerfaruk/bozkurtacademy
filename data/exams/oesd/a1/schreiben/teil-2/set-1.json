@@ -12,9 +12,9 @@
   "kind": "writing",
   "register": "du",
   "textType": "email-informal",
-  "situation": "Ihre Freundin Lena wohnt in Graz. Sie macht am Sonntag ein Picknick und Sie bekommen folgendes E-Mail von ihr:",
+  "situation": "Ihre Freundin Lena wohnt in Graz. Lena macht am Sonntag ein Picknick. Sie bekommen folgendes E-Mail von ihr:",
   "mail": {
-    "from": "lena.gruber@beispiel.at",
+    "from": "lena.graz@beispiel.at",
     "subject": "Picknick am Sonntag",
     "text": "Hallo!\nAm Sonntag mache ich ein Picknick im Stadtpark. Kommst du auch? Wir essen zusammen und spielen Karten.\nSchreib mir bitte: Wann kannst du kommen? Was bringst du mit? Kommt dein Bruder auch?\nLiebe Grüße\nLena"
   },
@@ -25,7 +25,7 @@
     "Kommt dein Bruder auch?"
   ],
   "emailHead": {
-    "to": "lena.gruber@beispiel.at",
+    "to": "lena.graz@beispiel.at",
     "subject": "AW: Picknick am Sonntag"
   },
   "instructions": "Schreiben Sie am Ende einen Gruß.",
@@ -61,7 +61,7 @@
     },
     {
       "criterion": "aufbau",
-      "tr": "Angemessenheit (K): Lena'ya du ile yazdım (dir, dein); e-postasına cevap veriyorum (Picknick, Sonntag). Sonda bir selam (Liebe Grüße / Bis Sonntag) ve adım var."
+      "tr": "Angemessenheit (K): Lena adlı arkadaşıma baştan sona du ile yazdım (dir, dich, dein); e-postasına cevap veriyorum. Sonda bir selam (Liebe Grüße / Bis bald) ve adım var."
     },
     {
       "criterion": "aufbau",
@@ -69,11 +69,11 @@
     },
     {
       "criterion": "sprache",
-      "tr": "Lexik (L): Günlük, basit kelimeler kullandım (Uhr, Kuchen, Obst, mein Bruder) ve kelimeler anlaşılır."
+      "tr": "Lexik (L): Günlük, basit kelimeler kullandım (Uhr, Kuchen, Saft, mein Bruder) ve kelimeler anlaşılır."
     },
     {
       "criterion": "sprache",
-      "tr": "Formale Richtigkeit (F): Fiil ikinci sırada (Ich komme um 14 Uhr. Mein Bruder kommt auch.); isimler büyük harfle; fiil çekimleri doğru (ich bringe, er hat)."
+      "tr": "Formale Richtigkeit (F): Fiil ikinci sırada (Am Samstag habe ich Zeit.); ayrılabilen fiilin ön eki sonda (Ich bringe … mit.); isimler büyük harfle; fiil çekimleri doğru (ich komme, du kannst)."
     }
   ],
   "redemittel": [

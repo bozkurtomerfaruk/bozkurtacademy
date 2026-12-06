@@ -1,0 +1,148 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-3",
+  "title": "Sommercamp in Tirol",
+  "minutes": 5,
+  "sharedMinutes": 20,
+  "sharedWith": "aufgaben",
+  "kind": "form",
+  "situation": "Ihr Freund Murat Demir wohnt in Wels. Murat möchte seinen Sohn Ömer im August für eine Woche in ein Sommercamp in Tirol schicken. Ömer ist am 9. Juni 2015 geboren. Er schwimmt sehr gern und spielt gern Theater, aber Fußball mag er nicht. Ömer isst kein Fleisch. Im Camp möchte er mit seinem Freund Paul in einem Zimmer schlafen, nur die zwei. Murat bringt die Kinder mit dem Zug nach Innsbruck. Das Camp kostet 280 Euro, Murat bezahlt bar.",
+  "task": "Helfen Sie Ihrem Freund und füllen Sie das Formular aus.",
+  "form": {
+    "title": "Anmeldung",
+    "subtitle": "Sommercamp Tirol · für Kinder von 8 bis 14 Jahren",
+    "rows": [
+      {
+        "label": "Nachname",
+        "value": "Demir",
+        "example": true
+      },
+      {
+        "label": "Vorname des Kindes",
+        "number": 1,
+        "strict": true,
+        "evidence": [
+          "seinen Sohn Ömer"
+        ],
+        "accept": [
+          "Ömer"
+        ],
+        "explanation": "Vorname des Kindes = çocuğun ön adı. Formu Murat oğlu için dolduruyor: „seinen Sohn Ömer“. Soyadı Demir formda hazır. ÖSD'de ad doğru yazılmalı: büyük/küçük harf önemli değil; Ö yerine resmî yazım „Oemer“ da doğru, ama „Omer“ gibi noktasız yazım ve başka yazım hataları 0 puan."
+      },
+      {
+        "label": "Geburtsdatum",
+        "number": 2,
+        "date": "2015-06-09",
+        "evidence": [
+          "am 9. Juni 2015 geboren"
+        ],
+        "accept": [
+          "9. Juni 2015"
+        ],
+        "explanation": "Geburtsdatum = doğum tarihi. Metinde „am 9. Juni 2015 geboren“. 9. Juni 2015, 9.6.2015, 9.6.15 ya da 09/06/2015 gibi gün, ay ve yılın belli olduğu her yazım doğru; ay ile günün yeri değişirse (6.9.2015) yanlış."
+      },
+      {
+        "label": "Wohnort",
+        "number": 3,
+        "typos": true,
+        "evidence": [
+          "wohnt in Wels"
+        ],
+        "accept": [
+          "Wels"
+        ],
+        "explanation": "Wohnort = oturduğu yer. Metinde „Ihr Freund Murat Demir wohnt in Wels“; Ömer babasıyla oturuyor → Wels. Innsbruck sadece kampa gidilen şehir."
+      },
+      {
+        "label": "Monat",
+        "number": 4,
+        "month": 8,
+        "evidence": [
+          "im August"
+        ],
+        "accept": [
+          "August"
+        ],
+        "explanation": "Monat = ay. Ömer kampa „im August“ (ağustosta) gidiyor. „August“ ya da „Aug.“ doğru; başka bir ay yanlış."
+      },
+      {
+        "label": "Anreise mit",
+        "number": 5,
+        "typos": true,
+        "evidence": [
+          "mit dem Zug"
+        ],
+        "accept": [
+          "Zug",
+          "mit dem Zug",
+          "dem Zug",
+          "Bahn"
+        ],
+        "explanation": "Anreise mit = ne ile geliyorsunuz. „Murat bringt die Kinder mit dem Zug nach Innsbruck.“ → Zug. Tek harflik yazım hatası doğru sayılır."
+      },
+      {
+        "label": "Essen",
+        "number": 6,
+        "evidence": [
+          "Ömer isst kein Fleisch."
+        ],
+        "choices": [
+          "mit Fleisch",
+          "vegetarisch"
+        ],
+        "answer": "vegetarisch",
+        "explanation": "Essen = yemek. Metinde „Ömer isst kein Fleisch.“ (Ömer et yemiyor.) → „vegetarisch“ (vejetaryen). İki kutu işaretlenirse alan 0 puan."
+      },
+      {
+        "label": "Zimmer",
+        "number": 7,
+        "evidence": [
+          "nur die zwei"
+        ],
+        "choices": [
+          "mit 2 Kindern",
+          "mit 4 Kindern"
+        ],
+        "answer": "mit 2 Kindern",
+        "explanation": "Zimmer = oda. Ömer arkadaşı Paul ile aynı odada kalmak istiyor, „nur die zwei“ (sadece ikisi) → „mit 2 Kindern“. İki kutu işaretlenirse alan 0 puan."
+      },
+      {
+        "label": "Aktivitäten",
+        "number": 8,
+        "evidence": [
+          "schwimmt sehr gern",
+          "spielt gern Theater"
+        ],
+        "choices": [
+          "Schwimmen",
+          "Malen",
+          "Fußball",
+          "Theater"
+        ],
+        "multiple": true,
+        "answer": [
+          "Schwimmen",
+          "Theater"
+        ],
+        "explanation": "Aktivitäten = etkinlikler. Ömer „schwimmt sehr gern“ (yüzmeyi çok sever) ve „spielt gern Theater“ (tiyatro oynamayı sever): Schwimmen ve Theater. Her doğru işaret 1 çözüm sayılır; tek bir yanlış işaret varsa bu alan 0 puan alır (resmî ÖSD kuralı). Fußball yanlış: „Fußball mag er nicht.“"
+      },
+      {
+        "label": "Bezahlung",
+        "number": 9,
+        "evidence": [
+          "Murat bezahlt bar."
+        ],
+        "choices": [
+          "bar",
+          "Überweisung"
+        ],
+        "answer": "bar",
+        "explanation": "Bezahlung = ödeme. Metinde „Murat bezahlt bar.“ → „bar“ (nakit). Überweisung = havale. İki kutu işaretlenirse alan 0 puan."
+      }
+    ]
+  }
+}

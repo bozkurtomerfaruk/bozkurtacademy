@@ -555,6 +555,16 @@ function checkForm(set, fail, teil, section) {
     if (blanks.filter(row => row.multiple).length !== 1) fail('ÖSD A1 form needs exactly one multiple-tick field');
     if (blanks.filter(row => row.choices && !row.multiple).length !== 3 || !blanks.filter(row => row.choices && !row.multiple).every(row => row.choices.length === 2)) fail('ÖSD A1 form needs three single-tick fields with two boxes each');
     if (!blanks[0]?.strict || blanks.filter(row => row.strict).length !== 1) fail('ÖSD A1 form: the first field (first name) and only it is "strict"');
+    // Written fields: the name is strict, the birth date a "date", a month a "month", a number exact (digits or number word),
+    // every other written field takes "typos" (official: spelling does not count while the meaning is clear).
+    const isNumber = row => (row.accept || []).some(a => /^\d+$/.test(a));
+    for (const row of blanks.filter(row => !row.choices && !row.strict)) {
+      if (!row.date && !row.month && !isNumber(row) && !row.typos) fail(`ÖSD A1 form field ${row.number} (${row.label}): needs "typos", "date" or "month"`);
+      if (isNumber(row) && row.typos) fail(`ÖSD A1 form field ${row.number} (${row.label}): a number field takes no "typos"`);
+    }
+    if (!blanks.some(row => row.date && /Geburtsdatum/.test(row.label))) fail('ÖSD A1 form needs the birth date as a "date" field');
+    // A sentence starting with "Sie" (they / she) reads like the polite "Sie"; the situation names the person instead.
+    if (/(^|[.!?] )Sie /.test(set.situation || '')) fail('ÖSD A1 form situation: no sentence starting with "Sie" (name the person or "Die Familie")');
   } else if (blanks.length !== 5) fail(`form needs 5 blanks, found ${blanks.length}`);
   if (teil?.official) {
     const steps = Array.isArray(teil.official.steps) ? teil.official.steps : [];
@@ -571,6 +581,11 @@ function checkForm(set, fail, teil, section) {
     if (row.number === undefined) { if (!text(row.value)) fail(`row "${row.label}" needs a value or a number`); continue; }
     const label = `blank ${row.number}`;
     if (row.strict !== undefined && (row.strict !== true || row.choices)) fail(`${label}: "strict" must be true on a written field`);
+    // typos: one wrong letter counts as "right, but spelled …" also in short words (ÖSD: spelling does not count if the meaning
+    // is clear); date: "YYYY-MM-DD", every common way of writing it counts; month: 1–12, its name or abbreviation (accept[0] is shown).
+    if (row.typos !== undefined && (row.typos !== true || row.choices || row.strict || row.date || row.month)) fail(`${label}: "typos" must be true on a plain written field`);
+    if (row.date !== undefined && !(typeof row.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(row.date) && !isNaN(Date.parse(row.date)))) fail(`${label}: "date" must be "YYYY-MM-DD"`);
+    if (row.month !== undefined && !(Number.isInteger(row.month) && row.month >= 1 && row.month <= 12)) fail(`${label}: "month" must be 1–12`);
     if (row.multiple !== undefined) {
       // Multiple ticks: exactly four boxes, two of them right; one wrong tick makes the field 0 (the explanation says so).
       const ok = row.multiple === true && Array.isArray(row.choices) && row.choices.length === 4 && row.choices.every(text) && new Set(row.choices).size === 4

@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "schreiben",
+  "teil": 2,
+  "set": "set-6",
+  "title": "Auf den Bauernmarkt",
+  "minutes": 15,
+  "sharedMinutes": 20,
+  "sharedWith": "aufgaben",
+  "kind": "writing",
+  "register": "du",
+  "textType": "email-informal",
+  "situation": "Ihre Freundin Anna wohnt in Wels. Anna geht am Samstag auf den Bauernmarkt. Sie bekommen folgendes E-Mail von ihr:",
+  "mail": {
+    "from": "anna.wels@beispiel.at",
+    "subject": "Auf den Bauernmarkt",
+    "text": "Hallo!\nAm Samstag gehe ich auf den Bauernmarkt am Stadtplatz. Dort gibt es frisches Obst, Käse und Brot. Kommst du mit?\nSchreib mir bitte: Kommst du am Samstag mit? Um wie viel Uhr kannst du? Was möchtest du kaufen?\nLiebe Grüße\nAnna"
+  },
+  "task": "Antworten Sie Anna. Schreiben Sie circa 30 Wörter. Beantworten Sie alle Fragen:",
+  "points": [
+    "Kommst du am Samstag mit?",
+    "Um wie viel Uhr kannst du?",
+    "Was möchtest du kaufen?"
+  ],
+  "emailHead": {
+    "to": "anna.wels@beispiel.at",
+    "subject": "AW: Auf den Bauernmarkt"
+  },
+  "instructions": "Schreiben Sie am Ende einen Gruß.",
+  "replyStart": "Liebe Anna,\nvielen Dank für dein E-Mail. Hier meine Antworten:",
+  "words": {
+    "target": 30,
+    "min": 25,
+    "max": 45,
+    "zeroBelow": 15,
+    "penalty": [
+      [
+        20,
+        1
+      ],
+      [
+        15,
+        2
+      ]
+    ]
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Üç soruyu da cevapladım: cumartesi geliyor muyum, saat kaçta gelebilirim, ne satın almak istiyorum."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Her soruya en az bir tam cümle yazdım. Bir soru eksik ya da çok kısa kalırsa 1 puan, iki soru eksikse 2 puan düşer; konu dışı metin 0 puan alır."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 30 kelime. Hazır giriş sayılmaz. 24–20 kelimede 1 puan, 19–15 kelimede 2 puan düşer; 15 kelimenin altında görev 0 puan alır."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Anna adlı arkadaşıma baştan sona du ile yazdım (dir, dich, dein); e-postasına cevap veriyorum. Sonda bir selam (Liebe Grüße / Bis bald) ve adım var."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Cevaplar soruların sırasıyla geliyor; cümleleri und, aber, dann gibi basit bağlaçlarla bağladım."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Günlük, basit kelimeler kullandım (Samstag, Uhr, Äpfel, Käse, Eier) ve kelimeler anlaşılır."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Fiil ikinci sırada (Am Samstag habe ich Zeit.); ayrılabilen fiilin ön eki sonda (Ich bringe … mit.); isimler büyük harfle; fiil çekimleri doğru (ich komme, du kannst)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Zusagen",
+      "items": [
+        {
+          "de": "Ja, ich komme gern mit.",
+          "tr": "Evet, seve seve gelirim."
+        }
+      ]
+    },
+    {
+      "group": "Eine Uhrzeit nennen",
+      "items": [
+        {
+          "de": "Ich kann um 9 Uhr.",
+          "tr": "Saat 9'da gelebilirim."
+        },
+        {
+          "de": "Vorher muss ich noch einkaufen / aufräumen.",
+          "tr": "Önce alışveriş / toparlanma yapmam lazım."
+        }
+      ]
+    },
+    {
+      "group": "Einkäufe nennen",
+      "items": [
+        {
+          "de": "Ich möchte Äpfel und Eier kaufen.",
+          "tr": "Elma ve yumurta almak istiyorum."
+        },
+        {
+          "de": "Ich brauche auch frisches Brot.",
+          "tr": "Taze ekmeğe de ihtiyacım var."
+        }
+      ]
+    },
+    {
+      "group": "Am Ende",
+      "items": [
+        {
+          "de": "Bis bald!",
+          "tr": "Yakında görüşürüz!"
+        },
+        {
+          "de": "Liebe Grüße",
+          "tr": "Sevgiler"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Ja, ich komme gern mit! Ich kann um 9 Uhr, um 11 Uhr habe ich einen Deutschkurs. Ich möchte Äpfel, Eier und Käse für meine Familie kaufen.\nBis Samstag und liebe Grüße\nMerve",
+    "notes": [
+      "Her soruya bir cevap: evet geliyorum, saat 9, elma, yumurta ve peynir.",
+      "Saat söylerken „um 9 Uhr“; ikinci saat de neden erken gelmem gerektiğini açıklıyor.",
+      "„Ich möchte … kaufen.“ – möchte ikinci sırada, kaufen sonda.",
+      "Sonda selam ve ad var."
+    ]
+  }
+}

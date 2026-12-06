@@ -1,7 +1,8 @@
 // ÖSD A1 Schreiben: Aufgabe 1 is a form (9 fields, 10 solutions: written fields, single ticks and one field with four boxes of
 // which two are right), Aufgabe 2 a reply to a friend's e-mail (~30 words). Form: the note about 20 minutes for both Aufgaben,
-// full marks = 10/10 and the official 5/5 with the Schreiben pass mark (4/15); the first name is strict (case and ß/ss only,
-// no umlaut spelling); one right tick of two = partial (9/10 → 4/5), a wrong tick makes the field 0; Enter in the last written
+// full marks = 10/10 and the official 5/5 with the Schreiben pass mark (4/15); the first name is strict (case, ß/ss and
+// ä/ae, ö/oe, ü/ue only; without the dots it is wrong); dates in every common form (14.3.85, 14. 3. 1985); one-letter typos in
+// plain written fields and month names (not another month); one right tick of two = partial (9/10 → 4/5), a wrong tick makes the field 0; Enter in the last written
 // field checks the form. E-mail: printed opening above the text box (never counted), counter 15 = 0 points, 24–20 −1, 19–15 −2,
 // 25+ fine; after submitting the model answer. Overflow at 390 px light and dark.
 // Run like the other exam tests (static server on port 8765): node tests/exams/oesd-a1-schreiben.mjs
@@ -85,12 +86,30 @@ for (const [w, theme] of [[1280, 'light'], [390, 'light'], [390, 'dark']]) {
     await page.click('[data-ft-retry]'); await fillForm(page, set, { 1: first.accept[0].toUpperCase() });
     await page.click('[data-ft-check]'); await page.waitForTimeout(400);
     ok((await summary(page)).includes('10 / 10'), `${label}: first name in capitals counts`);
+    // Official spelling of the umlaut (Juergen), a two-digit year with spaces, a typo in the month and in a plain field: all count.
+    const date = set.form.rows.find(r => r.date), month = set.form.rows.find(r => r.month), typo = set.form.rows.find(r => r.typos);
+    const [y, mo, d] = date.date.split('-');
+    const typoed = v => v.slice(0, 1) + (v[1] === 'x' ? 'y' : 'x') + v.slice(2); // one letter replaced
+    const change = { 1: first.accept[0].replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/Ä/g, 'Ae').replace(/Ö/g, 'Oe').replace(/Ü/g, 'Ue'),
+      [date.number]: `${+d}. ${+mo}. ${y.slice(2)}`, [typo.number]: typoed(typo.accept[0]) };
+    if (month) change[month.number] = typoed(month.accept[0]);
+    await page.click('[data-ft-retry]'); await fillForm(page, set, change);
+    await page.click('[data-ft-check]'); await page.waitForTimeout(400);
+    ok((await summary(page)).includes('10 / 10'), `${label}: ${Object.values(change).join(' · ')} all count`);
+    ok(await page.locator(`[data-ft-row="${typo.number}"].is-almost`).count() === 1, `${label}: typo shown as "right, but spelled"`);
   }
   if (w === 1280) {
     const judge = (row, v) => page.evaluate(([row, v]) => window.BAFormTask.judge(row, v).status, [row, v]);
     const strict = { strict: true, accept: ['Weiß'] };
     ok(await judge(strict, 'weiss') === 'right' && await judge(strict, 'WEISS') === 'right', 'strict field: case and ß/ss do not count');
-    ok(await judge({ strict: true, accept: ['Jürgen'] }, 'Juergen') === 'wrong' && await judge({ strict: true, accept: ['Jürgen'] }, 'Jürgn') === 'wrong', 'strict field: no umlaut spelling, no near miss');
+    ok(await judge({ strict: true, accept: ['Jürgen'] }, 'Juergen') === 'right' && await judge({ strict: true, accept: ['Jürgen'] }, 'Jurgen') === 'wrong' && await judge({ strict: true, accept: ['Jürgen'] }, 'Jürgn') === 'wrong', 'strict field: ue counts, no dots or a typo is wrong');
+    const date = { date: '1985-03-14', accept: ['14. März 1985'] };
+    for (const v of ['14.3.85', '14.03.85', '14. 3. 1985', '14/03/1985', '14-3-1985', '14. März 1985', '14. Mär. 85', '14. Maerz 1985']) ok(await judge(date, v) === 'right', `date: ${v} counts`);
+    for (const v of ['3.14.1985', '14.3.1986', '14. Juni 1985', '14.3.']) ok(await judge(date, v) === 'wrong', `date: ${v} is wrong`);
+    const month = { month: 7, accept: ['Juli'] };
+    ok(await judge(month, 'Jul.') === 'right' && await judge(month, 'Jlui') === 'almost' && await judge(month, 'Juni') === 'wrong', 'month: abbreviation counts, a typo counts, another month is wrong');
+    const num = { accept: ['3', 'drei'] };
+    ok(await judge(num, 'drie') === 'wrong' && await judge(num, '4') === 'wrong', 'number field: no typo tolerance');
   }
 
   // ---- Aufgabe 2: e-mail ----

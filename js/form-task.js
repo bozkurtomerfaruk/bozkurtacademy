@@ -4,8 +4,10 @@
 // Kontrol: büyük-küçük harf, fazla boşluk, sondaki noktalama ve ß/ss, ä/ae farkı önemsiz; kabul edilen cevaplardan birine
 // tek harf uzaklıktaki cevap (en az 5 harf, sayıları aynı) "doğru, ama yazımı: …" sayılır. Cevabın dayandığı yer metinde
 // boşluğun numarasıyla işaretlenir.
-// ÖSD A1: "strict" alan (ad) yalnızca büyük-küçük harf ve ß/ss farkını kabul eder, umlaut ve yazım hatası kabul edilmez;
-// "multiple" alan (çok seçimli kutu) her doğru işaret için 1 çözüm sayılır, bir yanlış işaret varsa alan 0 olur
+// ÖSD A1: "strict" alan (ad) yalnızca büyük-küçük harf, ß/ss ve ä/ae, ö/oe, ü/ue farkını kabul eder (Jürgen = Juergen,
+// ama Jurgen yanlış), yazım hatası kabul edilmez; "typos" alanında (ad ve sayı dışındaki yazma alanları) 3 harflik kelimede de
+// tek harflik hata "doğru, ama yazımı: …" sayılır; "date" alanı ("YYYY-MM-DD") gün, ay ve yılı belli olan her yazımı kabul eder
+// (14.3.1985, 14. 3. 85, 14/03/1985, 14. März 1985, 14. Mär. 85); "multiple" alan (çok seçimli kutu) her doğru işaret için 1 çözüm sayılır, bir yanlış işaret varsa alan 0 olur
 // (resmî Lösungsschlüssel). Resmî puan satırı (official) skorun altında gösterilir. Ziyaretçide hiçbir şey gönderilmez; giriş yapmış öğrencide sadece puan kaydedilir (session.js).
 (() => {
   'use strict';
@@ -37,9 +39,41 @@
     return d[a.length][b.length];
   }
 
-  // ÖSD: yalnızca büyük-küçük harf, boşluk, sondaki noktalama ve ß/ss farkı önemsiz; umlaut önemli.
+  // ÖSD ad alanı: büyük-küçük harf, boşluk, sondaki noktalama, ß/ss ve resmî umlaut yazımı (ä/ae, ö/oe, ü/ue) önemsiz;
+  // umlautsuz yazım (Jurgen) ve yazım hatası yanlış.
   const strictFold = value => String(value ?? '').normalize('NFC').toLocaleLowerCase('de').replace(/ß/g, 'ss')
-    .replace(/\s+/g, ' ').trim().replace(/[.,;:!?]+$/, '');
+    .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/\s+/g, ' ').trim().replace(/[.,;:!?]+$/, '');
+
+  // Tarih: "14.3.1985", "14. 3. 85", "14/03/1985", "14-3-85", "14. März 1985", "14. Mär. 85" → [gün, ay, yıl]; iki haneli yıl
+  // yalnızca son iki haneye bakılarak karşılaştırılır.
+  const MONTHS = [['januar', 'jaenner', 'jänner', 'jan', 'jän'], ['februar', 'feber', 'feb'], ['maerz', 'märz', 'mär', 'mrz'], ['april', 'apr'],
+    ['mai'], ['juni', 'jun'], ['juli', 'jul'], ['august', 'aug'], ['september', 'sept', 'sep'], ['oktober', 'okt'], ['november', 'nov'], ['dezember', 'dez']];
+  function parseDate(value) {
+    const v = String(value ?? '').normalize('NFC').toLocaleLowerCase('de').replace(/\s+/g, ' ').trim();
+    let m = v.match(/^(\d{1,2})\s*[./-]\s*(\d{1,2})\s*[./-]\s*(\d{2}|\d{4})\.?$/);
+    if (m) return [+m[1], +m[2], m[3]];
+    m = v.match(/^(\d{1,2})\.?\s*([a-zäöü]+)\.?\s*(\d{2}|\d{4})\.?$/);
+    if (!m) return null;
+    const month = MONTHS.findIndex(names => names.includes(m[2]));
+    return month < 0 ? null : [+m[1], month + 1, m[3]];
+  }
+  // Ay alanı ("month": 1–12): ayın adı ya da yaygın kısaltması doğru; adda tek harflik hata, başka bir ayın adına bu kadar
+  // yakın değilse (Juli → Jlui doğru sayılır, Juni yanlış) "doğru, ama yazımı: …" olur.
+  function judgeMonth(month, value) {
+    const v = fold(value), names = MONTHS.map(list => list.map(fold));
+    if (names[month - 1].includes(v)) return { status: 'right' };
+    const full = names.map(list => list[0]);
+    if (distance(full[month - 1], v) === 1 && full.every((name, i) => i === month - 1 || distance(name, v) > 1)) {
+      return { status: 'almost', spelling: MONTHS[month - 1][0].replace(/^./, c => c.toUpperCase()).replace('Maerz', 'März') };
+    }
+    return { status: 'wrong' };
+  }
+  function sameDate(iso, given) {
+    const d = parseDate(given);
+    if (!d) return false;
+    const [y, mo, da] = iso.split('-');
+    return d[0] === +da && d[1] === +mo && (d[2].length === 4 ? d[2] === y : d[2] === y.slice(2));
+  }
 
   // 'right' | 'almost' (yazım hatası) | 'partial' (çok seçimli kutuda eksik işaret) | 'wrong' | 'empty'; points: alanın çözüm puanı
   function judge(row, given) {
@@ -57,12 +91,14 @@
     if (!value) return { status: 'empty' };
     if (row.choices) return { status: value === row.answer ? 'right' : 'wrong' };
     if (row.strict) return { status: row.accept.some(a => strictFold(a) === strictFold(value)) ? 'right' : 'wrong' };
+    if (row.date) return { status: sameDate(row.date, value) ? 'right' : 'wrong' };
+    if (row.month) return judgeMonth(row.month, value);
     const g = fold(value);
     if (row.accept.some(a => fold(a) === g)) return { status: 'right' };
     // Tek harflik yazım hatası: harfler en az 5, sayılar aynı (Goethestrase 7 → Goethestraße 7; 7 yerine 8 yanlış).
     const digits = value => (value.match(/\d+/g) || []).join(' ');
     const letters = value => value.replace(/[^a-z]/g, '');
-    const near = row.accept.find(a => letters(fold(a)).length >= 5 && digits(fold(a)) === digits(g) && distance(fold(a), g) === 1);
+    const near = row.accept.find(a => letters(fold(a)).length >= (row.typos ? 3 : 5) && digits(fold(a)) === digits(g) && distance(fold(a), g) === 1);
     if (near) return { status: 'almost', spelling: near };
     return { status: 'wrong' };
   }
@@ -252,5 +288,5 @@
     draw(container, set, path);
   }
 
-  window.BAFormTask = { render, judge, fold };
+  window.BAFormTask = { render, judge, fold, parseDate };
 })();

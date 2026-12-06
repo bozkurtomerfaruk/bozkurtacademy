@@ -1289,6 +1289,7 @@ window.BA_EXAMS = {
         {
           // ÖSD Zertifikat A1 (Modellsatz ZA1 2026/08, Durchführungsbestimmungen 10/2023, Gesamtbogen 3.0): Lesen 25 min for three
           // Aufgaben, 16 items, 30 points (10 each by the conversion table), pass 6; Hören 3, Schreiben 2, Sprechen 3 Aufgaben.
+          // Schreiben (Modellsatz SA 2026/08, Auswertungsbogen 6.0): see the schreiben section below.
           id: 'a1',
           officialName: 'ÖSD Zertifikat A1',
           sections: [
@@ -1332,9 +1333,21 @@ window.BA_EXAMS = {
                 ]
               }, // Aufgabe 3
             ] },
-            { id: 'schreiben', teile: [
-              { title: null, exercises: [] }, // Aufgabe 1
-              { title: null, exercises: [] }, // Aufgabe 2
+            // Schreiben 20 min for both Aufgaben, 15 points, pass 4: Aufgabe 1 form (10 solutions → 5 points), Aufgabe 2 reply e-mail (~30 words, 10 points).
+            { id: 'schreiben', officialPass: { min: 4, max: 15 }, teile: [
+              {
+                official: { max: 5, steps: [[10, 5], [8, 4], [6, 3], [4, 2], [2, 1], [0, 0]] },
+                title: { tr: 'Form doldurma', de: 'Formular ausfüllen', en: 'Filling in a form' },
+                exercises: [
+                  { set: 'set-1', title: 'Radverleih am Wörthersee' }
+                ]
+              }, // Aufgabe 1
+              {
+                title: { tr: 'Arkadaşa e-posta · cevap', de: 'E-Mail an eine Freundin / einen Freund · Antwort', en: 'E-mail to a friend · reply' },
+                exercises: [
+                  { set: 'set-1', title: 'Picknick am Sonntag' }
+                ]
+              }, // Aufgabe 2
             ] },
             { id: 'sprechen', teile: [
               { title: null, exercises: [] }, // Aufgabe 1

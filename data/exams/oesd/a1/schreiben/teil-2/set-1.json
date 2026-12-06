@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "schreiben",
+  "teil": 2,
+  "set": "set-1",
+  "title": "Picknick am Sonntag",
+  "minutes": 15,
+  "sharedMinutes": 20,
+  "sharedWith": "aufgaben",
+  "kind": "writing",
+  "register": "du",
+  "textType": "email-informal",
+  "situation": "Ihre Freundin Lena wohnt in Graz. Sie macht am Sonntag ein Picknick und Sie bekommen folgendes E-Mail von ihr:",
+  "mail": {
+    "from": "lena.gruber@beispiel.at",
+    "subject": "Picknick am Sonntag",
+    "text": "Hallo!\nAm Sonntag mache ich ein Picknick im Stadtpark. Kommst du auch? Wir essen zusammen und spielen Karten.\nSchreib mir bitte: Wann kannst du kommen? Was bringst du mit? Kommt dein Bruder auch?\nLiebe Grüße\nLena"
+  },
+  "task": "Antworten Sie Lena. Schreiben Sie circa 30 Wörter. Beantworten Sie alle Fragen:",
+  "points": [
+    "Wann kannst du kommen?",
+    "Was bringst du mit?",
+    "Kommt dein Bruder auch?"
+  ],
+  "emailHead": {
+    "to": "lena.gruber@beispiel.at",
+    "subject": "AW: Picknick am Sonntag"
+  },
+  "instructions": "Schreiben Sie am Ende einen Gruß.",
+  "replyStart": "Liebe Lena,\nvielen Dank für dein E-Mail. Hier meine Antworten zum Picknick:",
+  "words": {
+    "target": 30,
+    "min": 25,
+    "max": 45,
+    "zeroBelow": 15,
+    "penalty": [
+      [
+        20,
+        1
+      ],
+      [
+        15,
+        2
+      ]
+    ]
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Üç soruyu da cevapladım: ne zaman geliyorum (saat ya da gün), ne getiriyorum, kardeşim de geliyor mu."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Her soruya en az bir tam cümle yazdım. Bir soru eksik ya da çok kısa kalırsa 1 puan, iki soru eksikse 2 puan düşer; konu dışı metin 0 puan alır."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 30 kelime. Hazır giriş sayılmaz. 24–20 kelimede 1 puan, 19–15 kelimede 2 puan düşer; 15 kelimenin altında görev 0 puan alır."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Lena'ya du ile yazdım (dir, dein); e-postasına cevap veriyorum (Picknick, Sonntag). Sonda bir selam (Liebe Grüße / Bis Sonntag) ve adım var."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Cevaplar soruların sırasıyla geliyor; cümleleri und, aber, dann gibi basit bağlaçlarla bağladım."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Günlük, basit kelimeler kullandım (Uhr, Kuchen, Obst, mein Bruder) ve kelimeler anlaşılır."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Fiil ikinci sırada (Ich komme um 14 Uhr. Mein Bruder kommt auch.); isimler büyük harfle; fiil çekimleri doğru (ich bringe, er hat)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Zeit nennen",
+      "items": [
+        {
+          "de": "Ich komme um … Uhr.",
+          "tr": "Saat …'de geliyorum."
+        },
+        {
+          "de": "Am Vormittag habe ich keine Zeit, aber am Nachmittag.",
+          "tr": "Öğleden önce vaktim yok, ama öğleden sonra var."
+        }
+      ]
+    },
+    {
+      "group": "Etwas mitbringen",
+      "items": [
+        {
+          "de": "Ich bringe … mit.",
+          "tr": "… getiriyorum."
+        },
+        {
+          "de": "Ich mache einen Kuchen.",
+          "tr": "Bir kek yapıyorum."
+        }
+      ]
+    },
+    {
+      "group": "Über andere schreiben",
+      "items": [
+        {
+          "de": "Mein Bruder kommt auch mit.",
+          "tr": "Kardeşim de geliyor."
+        },
+        {
+          "de": "Leider kann mein Bruder nicht kommen. Er muss arbeiten.",
+          "tr": "Maalesef kardeşim gelemiyor. Çalışması gerekiyor."
+        }
+      ]
+    },
+    {
+      "group": "Am Ende",
+      "items": [
+        {
+          "de": "Bis Sonntag!",
+          "tr": "Pazar görüşürüz!"
+        },
+        {
+          "de": "Liebe Grüße",
+          "tr": "Sevgiler"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Ich komme um 14 Uhr, am Vormittag muss ich arbeiten. Ich bringe einen Apfelkuchen und Saft mit. Mein Bruder kommt leider nicht, er ist krank.\nBis Sonntag und liebe Grüße\nDeniz",
+    "notes": [
+      "Hazır girişten sonra doğrudan cevaplara geçtim; üç sorunun her birine bir cümle var, sıra e-postadakiyle aynı.",
+      "Soruları kopyalamadım: „Was bringst du mit?“ → „Ich bringe … mit.“ (ayrılabilen fiil: mitbringen, „mit“ sonda).",
+      "Küçük ek bilgiler (öğleden önce işim var, kardeşim hasta) cevabı açık ve doğal yapar.",
+      "Sonda selam ve ad var; „Liebe Grüße“dan sonra virgül ya da nokta gelmez."
+    ]
+  }
+}

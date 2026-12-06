@@ -1,0 +1,155 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-1",
+  "title": "Radverleih am Wörthersee",
+  "minutes": 5,
+  "sharedMinutes": 20,
+  "sharedWith": "aufgaben",
+  "kind": "form",
+  "situation": "Ihr Freund Jürgen Haas macht im Juli mit seiner Familie Urlaub in Velden am Wörthersee. Sie fahren mit dem Auto. Jürgen, seine Frau und sein Sohn (12) möchten eine Woche lang Rad fahren, sie brauchen also drei Fahrräder. Die kleine Tochter Mia ist zwei Jahre alt und braucht einen Kindersitz. Die Familie möchte auch ein Schloss für die Räder. Helme haben sie schon. Jürgen ist am 14. März 1985 geboren. Er bezahlt bar.",
+  "task": "Helfen Sie Ihrem Freund und füllen Sie das Formular aus.",
+  "form": {
+    "title": "Reservierung",
+    "subtitle": "Radverleih Velden am Wörthersee · www.rad-velden.at",
+    "rows": [
+      {
+        "label": "Nachname",
+        "value": "Haas",
+        "example": true
+      },
+      {
+        "label": "Vorname",
+        "number": 1,
+        "strict": true,
+        "evidence": [
+          "Ihr Freund Jürgen Haas"
+        ],
+        "explanation": "Vorname = ön ad. Metinde „Ihr Freund Jürgen Haas“: Haas soyadı (formda hazır), ön ad Jürgen. ÖSD'de ad doğru yazılmalı: büyük/küçük harf önemli değil, ama „Jurgen“ ya da „Juergen“ gibi ü'süz yazım 0 puan.",
+        "accept": [
+          "Jürgen"
+        ]
+      },
+      {
+        "label": "Geburtsdatum",
+        "number": 2,
+        "evidence": [
+          "am 14. März 1985 geboren"
+        ],
+        "explanation": "Geburtsdatum = doğum tarihi. Metinde „Jürgen ist am 14. März 1985 geboren“. 14. März 1985, 14.3.1985 ya da 14/03/1985 gibi gün, ay ve yılın belli olduğu her yazım doğru sayılır.",
+        "accept": [
+          "14. März 1985",
+          "14.3.1985",
+          "14.03.1985",
+          "14/3/1985",
+          "14/03/1985",
+          "14-3-1985",
+          "14-03-1985",
+          "14. Mär. 1985",
+          "14. März. 1985"
+        ]
+      },
+      {
+        "label": "Monat",
+        "number": 3,
+        "evidence": [
+          "im Juli"
+        ],
+        "explanation": "Monat = ay. Aile „im Juli“ (temmuzda) tatil yapıyor. „Juli“ ya da kısaltma „Jul.“ doğru; anlam belliyse küçük bir yazım hatası puan kırmaz.",
+        "accept": [
+          "Juli",
+          "Jul.",
+          "im Juli"
+        ]
+      },
+      {
+        "label": "Anzahl der Fahrräder",
+        "number": 4,
+        "evidence": [
+          "sie brauchen also drei Fahrräder"
+        ],
+        "explanation": "Anzahl der Fahrräder = bisiklet sayısı. Jürgen, eşi ve oğlu bisiklete biniyor: „sie brauchen also drei Fahrräder“. Mia iki yaşında, çocuk koltuğunda oturuyor; ona ayrı bisiklet gerekmiyor. Cevap: 3 (drei).",
+        "accept": [
+          "3",
+          "drei"
+        ]
+      },
+      {
+        "label": "Anreise mit",
+        "number": 5,
+        "evidence": [
+          "Sie fahren mit dem Auto."
+        ],
+        "explanation": "Anreise mit = ne ile geliyorsunuz. Metinde „Sie fahren mit dem Auto.“ → Auto. Anlam belliyse küçük bir yazım hatası puan kırmaz.",
+        "accept": [
+          "Auto",
+          "mit dem Auto",
+          "dem Auto",
+          "Pkw"
+        ]
+      },
+      {
+        "label": "Mietdauer",
+        "number": 6,
+        "evidence": [
+          "eine Woche lang"
+        ],
+        "explanation": "Mietdauer = kiralama süresi. Aile „eine Woche lang“ (bir hafta boyunca) bisiklete binmek istiyor; doğru kutu „1 Woche“. İki kutu işaretlenirse alan 0 puan.",
+        "choices": [
+          "1 Tag",
+          "1 Woche"
+        ],
+        "answer": "1 Woche"
+      },
+      {
+        "label": "Helm",
+        "number": 7,
+        "evidence": [
+          "Helme haben sie schon."
+        ],
+        "explanation": "Helm = kask. Metinde „Helme haben sie schon.“ (Kaskları zaten var.) Kask kiralamaları gerekmiyor: „Nein“. İki kutu işaretlenirse alan 0 puan.",
+        "choices": [
+          "Ja",
+          "Nein"
+        ],
+        "answer": "Nein"
+      },
+      {
+        "label": "Extras",
+        "number": 8,
+        "evidence": [
+          "braucht einen Kindersitz",
+          "ein Schloss für die Räder"
+        ],
+        "explanation": "Extras = ek ürünler. Mia için „braucht einen Kindersitz“ (çocuk koltuğu) ve aile „ein Schloss für die Räder“ (bisikletler için kilit) istiyor: Kindersitz ve Schloss. Her doğru işaret 1 çözüm sayılır; sepet (Korb) ya da yağmurluk (Regenjacke) gibi tek bir yanlış işaret varsa bu alan 0 puan alır (resmî ÖSD kuralı).",
+        "choices": [
+          "Kindersitz",
+          "Korb",
+          "Schloss",
+          "Regenjacke"
+        ],
+        "multiple": true,
+        "answer": [
+          "Kindersitz",
+          "Schloss"
+        ]
+      },
+      {
+        "label": "Bezahlung",
+        "number": 9,
+        "evidence": [
+          "Er bezahlt bar."
+        ],
+        "explanation": "Bezahlung = ödeme. Metinde „Er bezahlt bar.“ (Nakit ödüyor.) Doğru kutu „bar“. İki kutu işaretlenirse alan 0 puan.",
+        "choices": [
+          "bar",
+          "Kreditkarte"
+        ],
+        "answer": "bar"
+      }
+    ]
+  }
+}

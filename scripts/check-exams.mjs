@@ -104,7 +104,15 @@ function checkWriting(set, fail) {
   // replyStart: the opening printed on the answer sheet (ÖSD A2 Blatt 2); shown above the text box, never counted as words.
   if (set.replyStart !== undefined && !(typeof set.replyStart === 'string' && set.replyStart.trim())) fail('"replyStart" must be a non-empty string');
   // words.penalty: below "words.min" the exam deducts points for length (ÖSD A2: 39–36 −1, 35–31 −2, 30–26 −3); the counter says so.
-  if (set.words?.penalty !== undefined && set.words.penalty !== true) fail('"words.penalty" must be true when present');
+  // As steps [[from, points] …] (ÖSD A1: [[20, 1], [15, 2]] = 24–20 −1, 19–15 −2) the counter names the exact deduction;
+  // "from" falls below "words.min" and ends at "words.zeroBelow", points rise.
+  const pen = set.words?.penalty;
+  if (pen !== undefined && pen !== true) {
+    const ok = Array.isArray(pen) && pen.length && pen.every(step => Array.isArray(step) && step.length === 2 && step.every(Number.isInteger))
+      && pen.every(([from, points], i) => from < set.words.min && points > 0 && (!i || (from < pen[i - 1][0] && points > pen[i - 1][1])))
+      && pen.at(-1)[0] === set.words.zeroBelow;
+    if (!ok) fail('"words.penalty" must be true or steps [[from, points] …] below "words.min" down to "words.zeroBelow"');
+  }
   // Goethe A2 (Modellsatz and Übungssatz 01): Teil 1 SMS to a friend (du), 20–30 words; Teil 2 semi-formal e-mail (Sie), 30–40 words;
   // three content points each, 30 minutes for both parts, under half the minimum = 0 points.
   if (set.exam === 'goethe' && set.level === 'a2') {
@@ -182,6 +190,34 @@ function checkWriting(set, fail) {
   // (site: 45 + 45 with the shared-time note). Aufgabe 1: formal complaint e-mail reacting to an advert with the candidate's notes,
   // ~120 words. Aufgabe 2: opinion on three statements (A) or three headlines (B), one of the two chosen, four points, ~120 words,
   // under half the word count = n. b. Criteria: Aufgabe (A), Angemessenheit (K), Textaufbau (T), Lexik (L), Formale Richtigkeit (F).
+  // ÖSD A1 (Modellsatz SA 2026/08, Auswertungsbogen Vers. 6.0): Schreiben 20 minutes for both Aufgaben, 15 points (pass 4).
+  // Aufgabe 2: reply to a friend's informal e-mail with three questions, about 30 words, greeting at the end. The answer sheet
+  // prints the opening ("Liebe/Lieber …,\nvielen Dank für dein E-Mail. … :"). Length: 25+ no deduction, 24–20 −1, 19–15 −2,
+  // under 15 n. b. Criteria: Aufgabe (A, 0 to −2), Angemessenheit (K, 0–1), Textaufbau (T, 0–1), Lexik (L, 0–4), Formale Richtigkeit (F, 0–4).
+  if (set.exam === 'oesd' && set.level === 'a1') {
+    if (set.teil !== 2) fail('ÖSD A1 Schreiben: Aufgabe 1 is a form ("kind": "form"), Aufgabe 2 the e-mail');
+    if (set.textType !== 'email-informal' || set.register !== 'du' || set.minutes !== 15 || set.sharedMinutes !== 20 || set.sharedWith !== 'aufgaben') fail('ÖSD A1 Aufgabe 2 needs textType "email-informal", register "du", minutes 15, sharedMinutes 20 and sharedWith "aufgaben"');
+    const w = set.words || {};
+    if (w.target !== 30 || w.min !== 25 || w.max !== 45 || w.zeroBelow !== 15 || JSON.stringify(w.penalty) !== '[[20,1],[15,2]]') fail('ÖSD A1 needs words 25–45 (target 30), zeroBelow 15 and "penalty": [[20, 1], [15, 2]]');
+    if (!set.mail?.from || !set.mail?.subject || !set.mail?.text) fail('ÖSD A1 needs the friend\'s e-mail ("mail" with from, subject, text)');
+    if (set.points?.length !== 3) fail('ÖSD A1 needs exactly three questions in "points"');
+    for (const q of set.points || []) {
+      if (!/\?$/.test(q)) fail(`ÖSD A1 point is not a question: ${q}`);
+      if (!String(set.mail?.text || '').includes(q)) fail(`ÖSD A1 question must appear word for word in the e-mail: ${q}`);
+    }
+    if (set.emailHead?.to !== set.mail?.from || set.emailHead?.subject !== `AW: ${set.mail?.subject}`) fail('ÖSD A1 "emailHead" needs to = mail.from and subject "AW: <mail.subject>"');
+    const name = String(set.mail?.text || '').trim().split('\n').pop().trim();
+    if (!new RegExp(`^Liebe[r]? ${name},\nvielen Dank für dein E-Mail\\. .+:$`).test(set.replyStart || '')) fail(`ÖSD A1 "replyStart" must greet ${name}, thank for the e-mail ("vielen Dank für dein E-Mail.") and end with ":"`);
+    if (set.task !== `Antworten Sie ${name}. Schreiben Sie circa 30 Wörter. Beantworten Sie alle Fragen:`) fail(`ÖSD A1 task: "Antworten Sie ${name}. Schreiben Sie circa 30 Wörter. Beantworten Sie alle Fragen:"`);
+    if (set.instructions !== 'Schreiben Sie am Ende einen Gruß.') fail('ÖSD A1 instructions: "Schreiben Sie am Ende einen Gruß."');
+    const model = String(set.model?.text || '').trim(), n = countWords(model);
+    if (/^Liebe/.test(model)) fail('ÖSD A1 model answer starts after the printed opening (no salutation)');
+    if (n < 28 || n > 40) fail(`ÖSD A1 model answer should have 28–40 words (has ${n})`);
+    const list = Array.isArray(set.checklist) ? set.checklist : [];
+    for (const [criterion, start] of [['aufgabe', 'Aufgabe (A): '], ['aufbau', 'Angemessenheit (K): '], ['aufbau', 'Textaufbau (T): '], ['sprache', 'Lexik (L): '], ['sprache', 'Formale Richtigkeit (F): ']]) {
+      if (!list.some(item => item?.criterion === criterion && String(item.tr || '').startsWith(start))) fail(`ÖSD A1 checklist needs a ${criterion} item "${start}…"`);
+    }
+  }
   // ÖSD A2 (Modellsatz, Auswertungsbogen Vers. 4.0): one Schreibaufgabe, 30 minutes, 15 points (pass 3). An informal e-mail from a
   // friend with four questions; the reply answers all of them in about 50 words and ends with a greeting. Answer sheet 2 prints the
   // head ("AW: …") and the opening up to "Zu deinen Fragen:". Length: 40+ no deduction, 39–26 −1 to −3, under 26 n. b.
@@ -492,7 +528,7 @@ function checkChart(chart, fail) {
 // Form doldurma (kind "form", Goethe A1 Schreiben Teil 1; js/form-task.js): durum metni, görev, form satırları.
 // Boşluklar 1'den başlayıp sırayla numaralı; her biri ya kabul edilen cevaplar (accept) ya da seçenekler + cevap içerir,
 // dayanağı (evidence) durum metninde bir kez geçer ve çakışmaz, Türkçe açıklaması en az 40 karakter.
-function checkForm(set, fail) {
+function checkForm(set, fail, teil, section) {
   const text = value => typeof value === 'string' && value.trim();
   for (const key of ['title', 'situation', 'task']) if (!text(set[key])) fail(`"${key}" missing`);
   // cards (telc A2): documents beside the text, { title, rows: [[label, value], …] }; evidence may be in a card value.
@@ -500,7 +536,7 @@ function checkForm(set, fail) {
   if (!Array.isArray(cards) || !cards.every(card => text(card?.title) && Array.isArray(card.rows) && card.rows.length >= 2
     && card.rows.every(row => Array.isArray(row) && row.length === 2 && row.every(text)))) fail('"cards" must be a list of { title, rows: [[label, value], …] }');
   if (set.sharedMinutes !== undefined && !(Number.isInteger(set.sharedMinutes) && set.sharedMinutes > set.minutes)) fail('"sharedMinutes" must be an integer above "minutes"');
-  if (set.sharedWith !== undefined && !(set.sharedWith === 'lesen' && set.sharedMinutes)) fail('"sharedWith" must be "lesen" and needs "sharedMinutes"');
+  if (set.sharedWith !== undefined && !(['lesen', 'aufgaben'].includes(set.sharedWith) && set.sharedMinutes)) fail('"sharedWith" must be "lesen" or "aufgaben" and needs "sharedMinutes"');
   // telc A2 (Übungstest 1): the details come from a short text and a document (ID card, bank card); Lesen + Schreiben 50 minutes.
   if (set.exam === 'telc' && set.level === 'a2' && (!cards.length || set.sharedMinutes !== 50 || set.sharedWith !== 'lesen')) fail('telc A2 Teil 1 needs "cards", "sharedMinutes": 50 and "sharedWith": "lesen"');
   const sources = [String(set.situation), ...(Array.isArray(cards) ? cards.flatMap(card => (card.rows || []).map(row => String(row?.[1] ?? ''))) : [])];
@@ -508,14 +544,40 @@ function checkForm(set, fail) {
   if (!text(set.form?.title) || rows.length < 5) { fail('"form" needs a title and rows'); return; }
   const blanks = rows.filter(row => row.number !== undefined);
   blanks.forEach((row, i) => { if (row.number !== i + 1) fail(`blank numbers must be 1, 2, 3 …; found ${row.number}`); });
-  if (blanks.length !== 5) fail(`form needs 5 blanks, found ${blanks.length}`);
+  // ÖSD A1 (Modellsatz SA 2026/08): 9 fields with 10 solutions (5 written, 3 single ticks of two boxes, 1 multiple tick of four
+  // boxes with two right), the first written field is the first name (strict: case and ß/ss only); 5 minutes of 20 for both
+  // Aufgaben; 10 solutions → 5 points (teil.official). Elsewhere a form has 5 blanks.
+  const oesdA1 = set.exam === 'oesd' && set.level === 'a1';
+  const solutions = blanks.reduce((sum, row) => sum + (row.multiple ? (row.answer?.length || 0) : 1), 0);
+  if (oesdA1) {
+    if (set.teil !== 1 || set.minutes !== 5 || set.sharedMinutes !== 20 || set.sharedWith !== 'aufgaben') fail('ÖSD A1 form: Aufgabe 1, minutes 5, sharedMinutes 20, sharedWith "aufgaben"');
+    if (blanks.length !== 9 || solutions !== 10) fail(`ÖSD A1 form needs 9 fields with 10 solutions (found ${blanks.length} / ${solutions})`);
+    if (blanks.filter(row => row.multiple).length !== 1) fail('ÖSD A1 form needs exactly one multiple-tick field');
+    if (blanks.filter(row => row.choices && !row.multiple).length !== 3 || !blanks.filter(row => row.choices && !row.multiple).every(row => row.choices.length === 2)) fail('ÖSD A1 form needs three single-tick fields with two boxes each');
+    if (!blanks[0]?.strict || blanks.filter(row => row.strict).length !== 1) fail('ÖSD A1 form: the first field (first name) and only it is "strict"');
+  } else if (blanks.length !== 5) fail(`form needs 5 blanks, found ${blanks.length}`);
+  if (teil?.official) {
+    const steps = Array.isArray(teil.official.steps) ? teil.official.steps : [];
+    const ok = steps.length >= 2 && steps.every(step => Array.isArray(step) && step.length === 2 && step.every(Number.isInteger))
+      && steps.every((step, i) => !i || (step[0] < steps[i - 1][0] && step[1] < steps[i - 1][1]))
+      && steps[0][1] === teil.official.max && steps.at(-1)[0] === 0 && steps.at(-1)[1] === 0 && steps[0][0] === solutions;
+    if (!ok) fail(`official points: steps must fall from [${solutions} solutions, ${teil.official.max}] to [0, 0]`);
+    if (!(section?.officialPass?.min > 0 && section.officialPass.max > section.officialPass.min)) fail('official points need the subtest pass mark ("officialPass" on the section)');
+  }
   if (rows.filter(row => row.example).length !== 1) fail('form needs exactly one example row (0)');
   const spans = [];
   for (const row of rows) {
     if (!text(row.label)) fail('every row needs a label');
     if (row.number === undefined) { if (!text(row.value)) fail(`row "${row.label}" needs a value or a number`); continue; }
     const label = `blank ${row.number}`;
-    if (row.choices) {
+    if (row.strict !== undefined && (row.strict !== true || row.choices)) fail(`${label}: "strict" must be true on a written field`);
+    if (row.multiple !== undefined) {
+      // Multiple ticks: exactly four boxes, two of them right; one wrong tick makes the field 0 (the explanation says so).
+      const ok = row.multiple === true && Array.isArray(row.choices) && row.choices.length === 4 && row.choices.every(text) && new Set(row.choices).size === 4
+        && Array.isArray(row.answer) && row.answer.length === 2 && new Set(row.answer).size === 2 && row.answer.every(a => row.choices.includes(a));
+      if (!ok) fail(`${label}: a multiple-tick field needs exactly 4 "choices" and 2 different right ones in "answer"`);
+      if (!/yanlış/.test(row.explanation || '') || !/0/.test(row.explanation || '')) fail(`${label}: the explanation must state the rule (one wrong tick = 0)`);
+    } else if (row.choices) {
       if (!Array.isArray(row.choices) || row.choices.length < 2 || !row.choices.every(text) || !row.choices.includes(row.answer)) fail(`${label}: "choices" (2+) must include "answer"`);
     } else if (!Array.isArray(row.accept) || !row.accept.length || !row.accept.every(text)) fail(`${label}: "accept" needs at least one answer`);
     if (!Array.isArray(row.evidence) || !row.evidence.length) fail(`${label}: "evidence" missing`);
@@ -548,7 +610,7 @@ for (const exam of data.exams) for (const level of exam.levels || []) for (const
       if (!(set.minutes > 0)) fail('"minutes" must be a positive number');
       // Schreiben (kind "writing"): a task, a word target, a checklist, Redemittel and a model answer; no questions.
       // "instructions" is optional there (Goethe B1 Teil 2 has only the task line).
-      if (section.id === 'schreiben') { if (set.kind === 'form') checkForm(set, fail); else checkWriting(set, fail); writings++; continue; }
+      if (section.id === 'schreiben') { if (set.kind === 'form') checkForm(set, fail, teil, section); else checkWriting(set, fail); writings++; continue; }
       if (!set.instructions) fail('"instructions" missing');
       if (set.reuseLabels !== undefined && set.reuseLabels !== true) fail('"reuseLabels" must be true or left out');
       if (!Array.isArray(set.groups) || !set.groups.length) { fail('"groups" missing'); continue; }

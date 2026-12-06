@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-1",
+  "title": "Bus, Malkurs und Zimmer",
+  "minutes": 8,
+  "sharedMinutes": 25,
+  "sharedParts": 3,
+  "instructions": "Sie lesen drei Anzeigen. Dazu gibt es je 2 Fragen. Antworten Sie mit JA oder NEIN.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-bus",
+          "title": "Kärnten-Ticket für das Wochenende",
+          "paragraphs": [
+            "gültig am Samstag und Sonntag in allen Bussen in Kärnten",
+            "eine Person: 12 Euro · Familie (2 Erwachsene und ihre Kinder): 20 Euro",
+            "Sie kaufen das Ticket im Bus oder im Internet: www.kaernten-bus.at"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "ja-nein",
+          "prompt": "Kann man mit dem Ticket am Montag fahren?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-bus",
+              "quote": "gültig am Samstag und Sonntag"
+            }
+          ],
+          "explanation": "Hayır. Bilet sadece cumartesi ve pazar geçerli: „gültig am Samstag und Sonntag“. Pazartesi (Montag) bu listede yok."
+        },
+        {
+          "number": 2,
+          "type": "ja-nein",
+          "prompt": "Kann man das Ticket im Bus kaufen?",
+          "answer": "ja",
+          "evidence": [
+            {
+              "text": "ad-bus",
+              "quote": "Sie kaufen das Ticket im Bus oder im Internet"
+            }
+          ],
+          "explanation": "Evet. İlanda „Sie kaufen das Ticket im Bus oder im Internet“ yazıyor: Bileti otobüste ya da internette alabilirsin."
+        }
+      ]
+    },
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-mal",
+          "title": "Malen mit Farben!",
+          "paragraphs": [
+            "Malkurs für Kinder von 6 bis 10 Jahren",
+            "jeden Mittwoch, 15 bis 16.30 Uhr, im Jugendzentrum Lend in Graz",
+            "Der Kurs kostet nichts. Bitte bring eine alte Jacke oder ein altes T-Shirt mit!",
+            "Anmeldung: Tel. 0316 / 87 24 45"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 3,
+          "type": "ja-nein",
+          "prompt": "Ist der Kurs am Nachmittag?",
+          "answer": "ja",
+          "evidence": [
+            {
+              "text": "ad-mal",
+              "quote": "jeden Mittwoch, 15 bis 16.30 Uhr"
+            }
+          ],
+          "explanation": "Evet. Kurs her çarşamba saat 15 ile 16.30 arası: „jeden Mittwoch, 15 bis 16.30 Uhr“. Bu saatler öğleden sonra (Nachmittag)."
+        },
+        {
+          "number": 4,
+          "type": "ja-nein",
+          "prompt": "Kann ein Kind mit 12 Jahren mitmachen?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-mal",
+              "quote": "Malkurs für Kinder von 6 bis 10 Jahren"
+            }
+          ],
+          "explanation": "Hayır. Kurs 6 ile 10 yaş arası çocuklar için: „Malkurs für Kinder von 6 bis 10 Jahren“. 12 yaşındaki bir çocuk bu yaş aralığında değil."
+        }
+      ]
+    },
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-zimmer",
+          "title": "Zimmer frei!",
+          "paragraphs": [
+            "Zimmer mit Möbeln (14 m²) in einer WG, nicht weit vom Bahnhof Bern",
+            "frei ab 1. September · Miete: 650 Franken im Monat, Internet inklusive",
+            "Sie möchten das Zimmer sehen? Rufen Sie uns an: Tel. 031 / 552 18 40 (ab 17 Uhr)"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 5,
+          "type": "ja-nein",
+          "prompt": "Muss man für das Internet extra bezahlen?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-zimmer",
+              "quote": "Internet inklusive"
+            }
+          ],
+          "explanation": "Hayır. İlanda „Internet inklusive“ yazıyor: İnternet kiranın (650 frank) içinde. Ayrıca para ödemen gerekmiyor."
+        },
+        {
+          "number": 6,
+          "type": "ja-nein",
+          "prompt": "Kann man am Abend anrufen?",
+          "answer": "ja",
+          "evidence": [
+            {
+              "text": "ad-zimmer",
+              "quote": "(ab 17 Uhr)"
+            }
+          ],
+          "explanation": "Evet. Telefon numarasının yanında „ab 17 Uhr“ yazıyor: Saat 17'den itibaren arayabilirsin. Akşam (Abend) bu saatten sonra geliyor."
+        }
+      ]
+    }
+  ]
+}

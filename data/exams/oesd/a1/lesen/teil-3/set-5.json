@@ -1,0 +1,165 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "lesen",
+  "teil": 3,
+  "set": "set-5",
+  "title": "Im Supermarkt",
+  "minutes": 8,
+  "sharedMinutes": 25,
+  "sharedParts": 3,
+  "instructions": "Sie lesen 5 kurze Texte (Text A – E). Zu jedem Text gibt es ein Bild (Bild 1 – 6). Welches Bild passt zu welchem Text? Achtung: Ein Bild ist zu viel.",
+  "groups": [
+    {
+      "layout": "ads",
+      "none": false,
+      "texts": [
+        {
+          "id": "sign-a",
+          "label": "A",
+          "title": "Kasse 3",
+          "paragraphs": [
+            "Diese Kasse ist geschlossen. Bitte gehen Sie zu Kasse 1 oder 2."
+          ]
+        },
+        {
+          "id": "sign-b",
+          "label": "B",
+          "title": "Einkaufswagen",
+          "paragraphs": [
+            "Bitte bringen Sie den Einkaufswagen nach dem Einkauf hierher zurück."
+          ]
+        },
+        {
+          "id": "sign-c",
+          "label": "C",
+          "title": "Liebe Kundinnen und Kunden!",
+          "paragraphs": [
+            "Bitte kommen Sie nicht mit Eis in das Geschäft. Danke!"
+          ]
+        },
+        {
+          "id": "sign-d",
+          "label": "D",
+          "title": "Leere Flaschen",
+          "paragraphs": [
+            "Hier können Sie leere Flaschen zurückgeben. Ihr Geld bekommen Sie dann an der Kasse."
+          ]
+        },
+        {
+          "id": "sign-e",
+          "label": "E",
+          "title": "Müde?",
+          "paragraphs": [
+            "Hier können Sie sich ein paar Minuten setzen und ausruhen."
+          ]
+        }
+      ],
+      "pictures": [
+        {
+          "label": "1",
+          "alt": "Ein Einkaufswagen",
+          "svg": "<path d=\"M26 32 h62 l-9 32 h-46 Z\" fill=\"#cfe3f7\"/><path d=\"M8 20 h13 l12 44 h46 l9 -32 h-62 M44 34 l2 28 M62 34 l-2 28\" fill=\"none\" stroke=\"#1f2a37\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33 64 l-3 10 h50\" fill=\"none\" stroke=\"#1f2a37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"38\" cy=\"82\" r=\"6\" fill=\"#1f2a37\"/><circle cx=\"74\" cy=\"82\" r=\"6\" fill=\"#1f2a37\"/>"
+        },
+        {
+          "label": "2",
+          "alt": "Eine Kasse mit einem roten Kreuz",
+          "svg": "<rect x=\"12\" y=\"62\" width=\"76\" height=\"24\" rx=\"3\" fill=\"#8a96a3\" stroke=\"#1f2a37\" stroke-width=\"4\"/><path d=\"M22 40 h56 l6 22 h-68 Z\" fill=\"#dbe4ee\" stroke=\"#1f2a37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"38\" cy=\"51\" r=\"3\" fill=\"#1f2a37\"/><circle cx=\"50\" cy=\"51\" r=\"3\" fill=\"#1f2a37\"/><circle cx=\"62\" cy=\"51\" r=\"3\" fill=\"#1f2a37\"/><line x1=\"72\" y1=\"40\" x2=\"72\" y2=\"30\" stroke=\"#1f2a37\" stroke-width=\"3\"/><rect x=\"60\" y=\"14\" width=\"26\" height=\"16\" rx=\"2\" fill=\"#cfe3f7\" stroke=\"#1f2a37\" stroke-width=\"3\"/><circle cx=\"28\" cy=\"24\" r=\"15\" fill=\"#c62828\" stroke=\"#1f2a37\" stroke-width=\"2\"/><path d=\"M21 17 l14 14 M35 17 l-14 14\" stroke=\"#ffffff\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "label": "3",
+          "alt": "Eine Flasche und ein runder Pfeil",
+          "svg": "<g transform=\"translate(-14 0)\"><path d=\"M44 16 h12 v12 q10 6 10 18 v36 q0 6 -6 6 h-20 q-6 0 -6 -6 v-36 q0 -12 10 -18 Z\" fill=\"#2e7d32\" stroke=\"#1f2a37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"38\" y=\"52\" width=\"24\" height=\"14\" rx=\"2\" fill=\"#ffffff\"/></g><path d=\"M66 40 A16 16 0 1 1 70 70\" fill=\"none\" stroke=\"#1d5fa8\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M60 64 L71 72 L74 59 Z\" fill=\"#1d5fa8\" stroke=\"#1d5fa8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+        },
+        {
+          "label": "4",
+          "alt": "Ein Eis, rot durchgestrichen",
+          "svg": "<path d=\"M37 50 h26 l-13 38 Z\" fill=\"#d9a35b\" stroke=\"#1f2a37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"43\" cy=\"44\" r=\"10\" fill=\"#f4a6c0\" stroke=\"#1f2a37\" stroke-width=\"3\"/><circle cx=\"57\" cy=\"44\" r=\"10\" fill=\"#fff3c4\" stroke=\"#1f2a37\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"31\" r=\"10\" fill=\"#8d5a3b\" stroke=\"#1f2a37\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"7\"/><line x1=\"22\" y1=\"22\" x2=\"78\" y2=\"78\" stroke=\"#c62828\" stroke-width=\"7\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "label": "5",
+          "alt": "Ein Stuhl",
+          "svg": "<rect x=\"30\" y=\"12\" width=\"38\" height=\"38\" rx=\"4\" fill=\"#1d5fa8\" stroke=\"#1f2a37\" stroke-width=\"4\"/><rect x=\"26\" y=\"50\" width=\"46\" height=\"9\" rx=\"3\" fill=\"#1d5fa8\" stroke=\"#1f2a37\" stroke-width=\"4\"/><path d=\"M31 59 l-3 30 M67 59 l3 30\" stroke=\"#1f2a37\" stroke-width=\"5\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "label": "6",
+          "alt": "Ein Apfel",
+          "svg": "<path d=\"M50 34 q14 -10 26 2 q10 14 0 34 q-10 18 -26 10 q-16 8 -26 -10 q-10 -20 0 -34 q12 -12 26 -2 Z\" fill=\"#c62828\" stroke=\"#1f2a37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 34 q1 -10 5 -16\" fill=\"none\" stroke=\"#1f2a37\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M55 24 q12 -10 19 -1 q-10 7 -19 1 Z\" fill=\"#2e7d32\" stroke=\"#1f2a37\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "label": "A",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text A?",
+          "answer": "2",
+          "evidence": [
+            {
+              "text": "sign-a",
+              "quote": "Diese Kasse ist geschlossen."
+            }
+          ],
+          "explanation": "Text A'da kasa kapalı: „Diese Kasse ist geschlossen.“ Bild 2'de bir kasa ve kırmızı bir çarpı var: Bu kasa kapalı."
+        },
+        {
+          "number": 2,
+          "label": "B",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text B?",
+          "answer": "1",
+          "evidence": [
+            {
+              "text": "sign-b",
+              "quote": "Bitte bringen Sie den Einkaufswagen nach dem Einkauf hierher zurück."
+            }
+          ],
+          "explanation": "Text B alışveriş arabası hakkında: „Bitte bringen Sie den Einkaufswagen … zurück.“ (Alışveriş arabasını geri getirin.) Bild 1 bir alışveriş arabası (Einkaufswagen)."
+        },
+        {
+          "number": 3,
+          "label": "C",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text C?",
+          "answer": "4",
+          "evidence": [
+            {
+              "text": "sign-c",
+              "quote": "Bitte kommen Sie nicht mit Eis in das Geschäft."
+            }
+          ],
+          "explanation": "Text C dondurmayla girmeyi yasaklıyor: „Bitte kommen Sie nicht mit Eis in das Geschäft.“ Bild 4'te üstü kırmızı çizili bir dondurma var."
+        },
+        {
+          "number": 4,
+          "label": "D",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text D?",
+          "answer": "3",
+          "evidence": [
+            {
+              "text": "sign-d",
+              "quote": "Hier können Sie leere Flaschen zurückgeben."
+            }
+          ],
+          "explanation": "Text D boş şişeleri anlatıyor: „Hier können Sie leere Flaschen zurückgeben.“ (Boş şişeleri burada geri verebilirsiniz.) Bild 3'te bir şişe ve geri dönüşü gösteren yuvarlak bir ok var."
+        },
+        {
+          "number": 5,
+          "label": "E",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text E?",
+          "answer": "5",
+          "evidence": [
+            {
+              "text": "sign-e",
+              "quote": "Hier können Sie sich ein paar Minuten setzen und ausruhen."
+            }
+          ],
+          "explanation": "Text E oturup dinlenmekle ilgili: „Hier können Sie sich ein paar Minuten setzen und ausruhen.“ Bild 5 bir sandalye (Stuhl). Bild 6'daki elma hiçbir metinde yok."
+        }
+      ]
+    }
+  ]
+}

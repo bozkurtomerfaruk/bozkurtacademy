@@ -1,0 +1,165 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "lesen",
+  "teil": 3,
+  "set": "set-1",
+  "title": "Am Bahnhof",
+  "minutes": 8,
+  "sharedMinutes": 25,
+  "sharedParts": 3,
+  "instructions": "Sie lesen 5 kurze Texte (Text A – E). Zu jedem Text gibt es ein Bild (Bild 1 – 6). Welches Bild passt zu welchem Text? Achtung: Ein Bild ist zu viel.",
+  "groups": [
+    {
+      "layout": "ads",
+      "none": false,
+      "texts": [
+        {
+          "id": "sign-a",
+          "label": "A",
+          "title": "Ruhebereich",
+          "paragraphs": [
+            "Liebe Fahrgäste! In diesem Wagen bitte nicht telefonieren. Stellen Sie Ihr Handy bitte auf lautlos. Danke!"
+          ]
+        },
+        {
+          "id": "sign-b",
+          "label": "B",
+          "title": "Mit dem Rad im Zug",
+          "paragraphs": [
+            "Sie reisen mit dem Fahrrad? Bitte stellen Sie Ihr Rad nur in Wagen 5 ab. Dort gibt es Platz für 8 Räder."
+          ]
+        },
+        {
+          "id": "sign-c",
+          "label": "C",
+          "title": "Gepäck sicher abgeben",
+          "paragraphs": [
+            "Schließfächer finden Sie im Untergeschoss, neben dem Aufzug. Ein Tag kostet 4 Euro."
+          ]
+        },
+        {
+          "id": "sign-d",
+          "label": "D",
+          "title": "Hauptbahnhof Linz – Fahrkarten",
+          "paragraphs": [
+            "Der Schalter ist heute geschlossen. Bitte kaufen Sie Ihre Fahrkarte am Automaten. Sie können bar oder mit Karte bezahlen."
+          ]
+        },
+        {
+          "id": "sign-e",
+          "label": "E",
+          "title": "Achtung, Bahnsteig!",
+          "paragraphs": [
+            "Bitte warten Sie hinter der gelben Linie, bis der Zug hält."
+          ]
+        }
+      ],
+      "pictures": [
+        {
+          "label": "1",
+          "alt": "Schließfächer, an einem Fach steckt ein Schlüssel",
+          "svg": "<rect x=\"16\" y=\"12\" width=\"68\" height=\"76\" rx=\"4\" fill=\"#dbe4ee\" stroke=\"#1f2a37\" stroke-width=\"4\"/><line x1=\"50\" y1=\"12\" x2=\"50\" y2=\"88\" stroke=\"#1f2a37\" stroke-width=\"3\"/><line x1=\"16\" y1=\"37\" x2=\"84\" y2=\"37\" stroke=\"#1f2a37\" stroke-width=\"3\"/><line x1=\"16\" y1=\"62\" x2=\"84\" y2=\"62\" stroke=\"#1f2a37\" stroke-width=\"3\"/><circle cx=\"42\" cy=\"25\" r=\"2.5\" fill=\"#1f2a37\"/><circle cx=\"76\" cy=\"25\" r=\"2.5\" fill=\"#1f2a37\"/><circle cx=\"42\" cy=\"50\" r=\"2.5\" fill=\"#1f2a37\"/><circle cx=\"76\" cy=\"50\" r=\"2.5\" fill=\"#1f2a37\"/><circle cx=\"42\" cy=\"75\" r=\"2.5\" fill=\"#1f2a37\"/><circle cx=\"68\" cy=\"75\" r=\"5\" fill=\"none\" stroke=\"#e0a800\" stroke-width=\"3.5\"/><path d=\"M73 75h9m-3 0v4m-4-4v3\" fill=\"none\" stroke=\"#e0a800\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+        },
+        {
+          "label": "2",
+          "alt": "Ein Fahrrad",
+          "svg": "<circle cx=\"27\" cy=\"64\" r=\"15\" fill=\"none\" stroke=\"#1f2a37\" stroke-width=\"5\"/><circle cx=\"73\" cy=\"64\" r=\"15\" fill=\"none\" stroke=\"#1f2a37\" stroke-width=\"5\"/><path d=\"M27 64 L44 64 L60 42 L38 42 Z M44 64 L35 32 M28 32 h14 M60 42 L73 64 M60 42 L56 30 h10\" fill=\"none\" stroke=\"#1d5fa8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+        },
+        {
+          "label": "3",
+          "alt": "Eine Tasse Kaffee",
+          "svg": "<path d=\"M24 42 h44 v16 a22 22 0 0 1 -44 0 Z\" fill=\"#a0673f\" stroke=\"#1f2a37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M68 47 h6 a8 8 0 0 1 0 16 h-8\" fill=\"none\" stroke=\"#1f2a37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"46\" cy=\"84\" rx=\"32\" ry=\"5\" fill=\"#c9ced4\" stroke=\"#1f2a37\" stroke-width=\"3\"/><path d=\"M36 34 q-5 -7 0 -14 M48 34 q-5 -7 0 -14 M60 34 q-5 -7 0 -14\" fill=\"none\" stroke=\"#8a96a3\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+        },
+        {
+          "label": "4",
+          "alt": "Ein Fahrkartenautomat mit einer Fahrkarte",
+          "svg": "<rect x=\"28\" y=\"8\" width=\"44\" height=\"84\" rx=\"5\" fill=\"#1d5fa8\" stroke=\"#1f2a37\" stroke-width=\"4\"/><rect x=\"35\" y=\"16\" width=\"30\" height=\"20\" rx=\"2\" fill=\"#e3f0ff\" stroke=\"#1f2a37\" stroke-width=\"2.5\"/><circle cx=\"40\" cy=\"45\" r=\"3\" fill=\"#ffffff\"/><circle cx=\"50\" cy=\"45\" r=\"3\" fill=\"#ffffff\"/><circle cx=\"60\" cy=\"45\" r=\"3\" fill=\"#ffffff\"/><rect x=\"38\" y=\"56\" width=\"24\" height=\"4\" rx=\"1\" fill=\"#1f2a37\"/><rect x=\"42\" y=\"60\" width=\"16\" height=\"22\" rx=\"1.5\" fill=\"#ffffff\" stroke=\"#1f2a37\" stroke-width=\"2.5\"/><line x1=\"45\" y1=\"67\" x2=\"55\" y2=\"67\" stroke=\"#1f2a37\" stroke-width=\"2\"/><line x1=\"45\" y1=\"73\" x2=\"52\" y2=\"73\" stroke=\"#1f2a37\" stroke-width=\"2\"/>"
+        },
+        {
+          "label": "5",
+          "alt": "Ein Handy, rot durchgestrichen",
+          "svg": "<rect x=\"37\" y=\"22\" width=\"26\" height=\"52\" rx=\"5\" fill=\"#1f2a37\"/><rect x=\"40.5\" y=\"28\" width=\"19\" height=\"36\" rx=\"1.5\" fill=\"#cfe3f7\"/><circle cx=\"50\" cy=\"69\" r=\"2.3\" fill=\"#ffffff\"/><circle cx=\"50\" cy=\"48\" r=\"40\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"7\"/><line x1=\"22\" y1=\"20\" x2=\"78\" y2=\"76\" stroke=\"#c62828\" stroke-width=\"7\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "label": "6",
+          "alt": "Links ein Zug, in der Mitte eine gelbe Linie, rechts wartet eine Person mit Abstand",
+          "svg": "<rect x=\"0\" y=\"86\" width=\"100\" height=\"14\" fill=\"#b8c1ca\"/><path d=\"M12 8 h20 M16 20 l6 -12 l6 12\" fill=\"none\" stroke=\"#1f2a37\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"4\" y=\"20\" width=\"36\" height=\"64\" rx=\"8\" fill=\"#1d5fa8\" stroke=\"#1f2a37\" stroke-width=\"3\"/><rect x=\"10\" y=\"28\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#e3f0ff\"/><circle cx=\"13\" cy=\"70\" r=\"3.5\" fill=\"#ffffff\"/><circle cx=\"31\" cy=\"70\" r=\"3.5\" fill=\"#ffffff\"/><rect x=\"50\" y=\"10\" width=\"7\" height=\"88\" rx=\"2\" fill=\"#e0a800\" stroke=\"#1f2a37\" stroke-width=\"1.5\"/><circle cx=\"84\" cy=\"40\" r=\"7\" fill=\"#1f2a37\"/><path d=\"M84 48 v20 M84 68 l-7 16 M84 68 l7 16 M84 54 l-8 8 M84 54 l8 8\" fill=\"none\" stroke=\"#1f2a37\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "label": "A",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text A?",
+          "answer": "5",
+          "evidence": [
+            {
+              "text": "sign-a",
+              "quote": "In diesem Wagen bitte nicht telefonieren"
+            }
+          ],
+          "explanation": "Text A sessiz vagonla ilgili: „In diesem Wagen bitte nicht telefonieren“ (bu vagonda lütfen telefonla konuşmayın). Bild 5'te üstü kırmızı çizgiyle çizilmiş bir telefon var: Telefon yasak."
+        },
+        {
+          "number": 2,
+          "label": "B",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text B?",
+          "answer": "2",
+          "evidence": [
+            {
+              "text": "sign-b",
+              "quote": "Sie reisen mit dem Fahrrad?"
+            }
+          ],
+          "explanation": "Text B bisikletle yolculuk hakkında: „Sie reisen mit dem Fahrrad?“ ve bisikletler sadece 5. vagona. Bild 2 bir bisiklet (Fahrrad)."
+        },
+        {
+          "number": 3,
+          "label": "C",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text C?",
+          "answer": "1",
+          "evidence": [
+            {
+              "text": "sign-c",
+              "quote": "Schließfächer finden Sie im Untergeschoss"
+            }
+          ],
+          "explanation": "Text C bagaj dolaplarını anlatıyor: „Schließfächer finden Sie im Untergeschoss“ (dolaplar alt katta). Bild 1'de kapaklı dolaplar ve bir anahtar var. Bild 3'teki kahve bu metinle ilgili değil."
+        },
+        {
+          "number": 4,
+          "label": "D",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text D?",
+          "answer": "4",
+          "evidence": [
+            {
+              "text": "sign-d",
+              "quote": "Bitte kaufen Sie Ihre Fahrkarte am Automaten"
+            }
+          ],
+          "explanation": "Text D'de gişe kapalı: „Bitte kaufen Sie Ihre Fahrkarte am Automaten“ (biletinizi lütfen otomattan alın). Bild 4 bir bilet otomatı ve içinden çıkan bilet."
+        },
+        {
+          "number": 5,
+          "label": "E",
+          "type": "zuordnung",
+          "prompt": "Welches Bild passt zu Text E?",
+          "answer": "6",
+          "evidence": [
+            {
+              "text": "sign-e",
+              "quote": "Bitte warten Sie hinter der gelben Linie"
+            }
+          ],
+          "explanation": "Text E perondaki güvenlik kuralı: „Bitte warten Sie hinter der gelben Linie, bis der Zug hält“ (tren durana kadar sarı çizginin arkasında bekleyin). Bild 6'da tren solda, sarı çizgi ortada; kişi sağda, çizgiden uzakta bekliyor."
+        }
+      ]
+    }
+  ]
+}

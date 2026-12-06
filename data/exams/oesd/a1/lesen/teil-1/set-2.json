@@ -1,0 +1,153 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "lesen",
+  "teil": 1,
+  "set": "set-2",
+  "title": "Geschenk, Computer und Tanzen",
+  "minutes": 8,
+  "sharedMinutes": 25,
+  "sharedParts": 3,
+  "instructions": "Sie suchen verschiedene Dinge in der Zeitung. Finden Sie zu jeder Situation (A – E) die passende Anzeige (Nr. 1 – 6). Achtung: Eine Anzeige ist zu viel.",
+  "groups": [
+    {
+      "layout": "ads",
+      "none": false,
+      "texts": [
+        {
+          "id": "ad-1",
+          "label": "1",
+          "title": "Computerhilfe zu Hause",
+          "paragraphs": [
+            "Ihr Computer ist langsam oder das Internet geht nicht? Ich komme zu Ihnen nach Hause und helfe.",
+            "Montag bis Freitag ab 16 Uhr, Samstag den ganzen Tag · 25 Euro pro Stunde",
+            "Jakob Leitner, Salzburg · Tel. 0650 / 418 22 73"
+          ]
+        },
+        {
+          "id": "ad-2",
+          "label": "2",
+          "title": "Zimmer für Studierende",
+          "paragraphs": [
+            "Helles Zimmer (12 m²) in Innsbruck, 10 Minuten zur Universität",
+            "frei ab Oktober · 390 Euro im Monat",
+            "Tel. 0512 / 30 47 81"
+          ]
+        },
+        {
+          "id": "ad-3",
+          "label": "3",
+          "title": "Möbelhaus Wohnwelt",
+          "paragraphs": [
+            "Tische, Betten und Stühle für jedes Zimmer · Computertische ab 59 Euro",
+            "Geschenkgutscheine bekommen Sie an der Kasse.",
+            "Am Samstag: Tanzmusik und Kaffee gratis!"
+          ]
+        },
+        {
+          "id": "ad-4",
+          "label": "4",
+          "title": "Tanzschule Bewegung",
+          "paragraphs": [
+            "Tanzkurs für Paare und Singles: Walzer, Salsa und Tango",
+            "Neuer Kurs ab 3. März, jeden Donnerstag um 19.30 Uhr",
+            "Kardinalplatz 4, 9020 Klagenfurt · www.tanzschule-bewegung.at"
+          ]
+        },
+        {
+          "id": "ad-5",
+          "label": "5",
+          "title": "Buchhandlung Seite 7",
+          "paragraphs": [
+            "Neue Romane, Kochbücher und Kinderbücher",
+            "Wir packen Ihr Geschenk gratis schön ein.",
+            "Marktgasse 21, 3011 Bern · Mo–Sa 9–18.30 Uhr"
+          ]
+        },
+        {
+          "id": "ad-6",
+          "label": "6",
+          "title": "Essen auf Rädern",
+          "paragraphs": [
+            "Keine Zeit zum Kochen? Wir bringen warmes Mittagessen zu Ihnen nach Hause.",
+            "Jeden Tag ein Menü für 9,50 Euro – auch am Wochenende",
+            "Bestellung in Linz: Tel. 0732 / 66 18 90"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "label": "A",
+          "type": "zuordnung",
+          "prompt": "Ihr Freund hat bald Geburtstag. Er liest sehr gern. Sie suchen ein Geschenk.",
+          "answer": "5",
+          "evidence": [
+            {
+              "text": "ad-5",
+              "quote": "Wir packen Ihr Geschenk gratis schön ein."
+            }
+          ],
+          "explanation": "Arkadaşın kitap okumayı seviyor ve ona hediye arıyorsun. 5 numara bir kitapçı (Buchhandlung): romanlar ve kitaplar var, ayrıca „Wir packen Ihr Geschenk gratis schön ein“ (hediyenizi ücretsiz güzelce paketliyoruz). 3 numarada da „Geschenkgutscheine“ (hediye çeki) geçiyor ama orası mobilya mağazası, kitap yok."
+        },
+        {
+          "number": 2,
+          "label": "B",
+          "type": "zuordnung",
+          "prompt": "Ihr Laptop funktioniert nicht richtig. Sie brauchen Hilfe.",
+          "answer": "1",
+          "evidence": [
+            {
+              "text": "ad-1",
+              "quote": "Ich komme zu Ihnen nach Hause und helfe."
+            }
+          ],
+          "explanation": "Dizüstü bilgisayarın (Laptop) düzgün çalışmıyor, yardım lazım. 1 numaralı ilan: „Ihr Computer ist langsam …? Ich komme zu Ihnen nach Hause und helfe.“ (Bilgisayarınız yavaş mı? Evinize gelip yardım ediyorum.) 3 numaradaki „Computertische“ ise bilgisayar masası; masa bilgisayarı tamir etmez."
+        },
+        {
+          "number": 3,
+          "label": "C",
+          "type": "zuordnung",
+          "prompt": "Sie möchten mit Ihrem Mann tanzen lernen.",
+          "answer": "4",
+          "evidence": [
+            {
+              "text": "ad-4",
+              "quote": "Tanzkurs für Paare und Singles"
+            }
+          ],
+          "explanation": "Eşinle dans etmeyi öğrenmek istiyorsun. 4 numara bir dans okulu: „Tanzkurs für Paare und Singles“ (çiftler ve bekârlar için dans kursu). 3 numarada „Tanzmusik“ (dans müziği) var, ama orada kurs yok; sadece cumartesi müzik çalıyor."
+        },
+        {
+          "number": 4,
+          "label": "D",
+          "type": "zuordnung",
+          "prompt": "Ihre Tochter beginnt im Herbst an der Universität. Sie braucht ein Zimmer.",
+          "answer": "2",
+          "evidence": [
+            {
+              "text": "ad-2",
+              "quote": "Helles Zimmer (12 m²) in Innsbruck, 10 Minuten zur Universität"
+            }
+          ],
+          "explanation": "Kızın sonbaharda üniversiteye başlıyor ve bir odaya ihtiyacı var. 2 numara öğrenciler için kiralık oda: „Helles Zimmer … 10 Minuten zur Universität“, „frei ab Oktober“ (ekimden itibaren boş). 3 numarada „für jedes Zimmer“ yazıyor; bu, her oda için mobilya demek, kiralık oda değil."
+        },
+        {
+          "number": 5,
+          "label": "E",
+          "type": "zuordnung",
+          "prompt": "Sie sind krank und können nicht einkaufen und kochen. Sie möchten zu Hause essen.",
+          "answer": "6",
+          "evidence": [
+            {
+              "text": "ad-6",
+              "quote": "Wir bringen warmes Mittagessen zu Ihnen nach Hause."
+            }
+          ],
+          "explanation": "Hastasın, alışveriş yapıp yemek pişiremiyorsun. 6 numaralı ilan yemeği eve getiriyor: „Wir bringen warmes Mittagessen zu Ihnen nach Hause.“ (Sıcak öğle yemeğini evinize getiriyoruz.) Hafta sonu da var."
+        }
+      ]
+    }
+  ]
+}

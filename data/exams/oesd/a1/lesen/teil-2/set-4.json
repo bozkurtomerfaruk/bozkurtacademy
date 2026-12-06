@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "lesen",
+  "teil": 2,
+  "set": "set-4",
+  "title": "Feuerwehr, Seilbahn und Möbel",
+  "minutes": 8,
+  "sharedMinutes": 25,
+  "sharedParts": 3,
+  "instructions": "Sie lesen drei Anzeigen. Dazu gibt es je 2 Fragen. Antworten Sie mit JA oder NEIN.",
+  "groups": [
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-feuer",
+          "title": "Tag der offenen Tür bei der Feuerwehr Klagenfurt",
+          "paragraphs": [
+            "Sonntag, 14. September, 10 bis 16 Uhr",
+            "Kinder dürfen in die Feuerwehrautos steigen. Es gibt Würstel und Getränke.",
+            "Der Eintritt ist frei."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "ja-nein",
+          "prompt": "Dürfen Kinder in die Feuerwehrautos steigen?",
+          "answer": "ja",
+          "evidence": [
+            {
+              "text": "ad-feuer",
+              "quote": "Kinder dürfen in die Feuerwehrautos steigen."
+            }
+          ],
+          "explanation": "Evet. İlanda „Kinder dürfen in die Feuerwehrautos steigen.“ yazıyor: Çocuklar itfaiye arabalarına binebilir."
+        },
+        {
+          "number": 2,
+          "type": "ja-nein",
+          "prompt": "Ist der Tag der offenen Tür am Samstag?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-feuer",
+              "quote": "Sonntag, 14. September"
+            }
+          ],
+          "explanation": "Hayır. Açık gün pazar günü: „Sonntag, 14. September“. Cumartesi (Samstag) değil."
+        }
+      ]
+    },
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-seil",
+          "title": "Mit der Seilbahn auf den Berg",
+          "paragraphs": [
+            "Im Juni fahren Familien billiger! Kinder unter 6 Jahren fahren gratis.",
+            "Die Seilbahn fährt jeden Tag von 8.30 bis 17 Uhr – nicht bei starkem Wind.",
+            "Bergbahn Hochtal, Tirol · Tel. 05356 / 70 22"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 3,
+          "type": "ja-nein",
+          "prompt": "Muss man für ein Kind mit 4 Jahren eine Karte kaufen?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-seil",
+              "quote": "Kinder unter 6 Jahren fahren gratis."
+            }
+          ],
+          "explanation": "Hayır. „Kinder unter 6 Jahren fahren gratis.“ yazıyor: 6 yaşından küçük çocuklar ücretsiz biniyor. 4 yaşındaki çocuk için bilet gerekmez."
+        },
+        {
+          "number": 4,
+          "type": "ja-nein",
+          "prompt": "Fährt die Seilbahn auch am Sonntag?",
+          "answer": "ja",
+          "evidence": [
+            {
+              "text": "ad-seil",
+              "quote": "Die Seilbahn fährt jeden Tag"
+            }
+          ],
+          "explanation": "Evet. Teleferik her gün çalışıyor: „Die Seilbahn fährt jeden Tag“. Her gün pazarı da kapsıyor (sadece çok rüzgârlı havada çalışmıyor)."
+        }
+      ]
+    },
+    {
+      "layout": "article",
+      "texts": [
+        {
+          "id": "ad-moebel",
+          "title": "Zu verschenken",
+          "paragraphs": [
+            "Wir ziehen um und geben einen Schrank, zwei Stühle und ein Kinderbett gratis ab.",
+            "Sie müssen die Möbel selbst abholen – wir haben kein Auto.",
+            "Am Samstag ab 10 Uhr, Feldbergstrasse 30, Basel"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "number": 5,
+          "type": "ja-nein",
+          "prompt": "Kosten die Möbel Geld?",
+          "answer": "nein",
+          "evidence": [
+            {
+              "text": "ad-moebel",
+              "quote": "gratis ab"
+            }
+          ],
+          "explanation": "Hayır. Başlık „Zu verschenken“ (hediye edilecek) ve metinde „gratis“ yazıyor: Mobilyalar ücretsiz."
+        },
+        {
+          "number": 6,
+          "type": "ja-nein",
+          "prompt": "Muss man die Möbel selbst abholen?",
+          "answer": "ja",
+          "evidence": [
+            {
+              "text": "ad-moebel",
+              "quote": "Sie müssen die Möbel selbst abholen"
+            }
+          ],
+          "explanation": "Evet. „Sie müssen die Möbel selbst abholen – wir haben kein Auto.“ yazıyor: Mobilyaları kendin almalısın, ailenin arabası yok."
+        }
+      ]
+    }
+  ]
+}

@@ -54,7 +54,13 @@
     // Goethe A2: resmî ölçütlere göre bu sayının altındaki metin (istenen uzunluğun yarısı) 0 puan alır.
     if (zeroBelow && n > 0 && n < zeroBelow) return { cls: 'is-short is-very-short', key: 'wtCountZero' };
     // words.penalty (ÖSD A2): below {min} words the exam deducts 1–3 points for length (Auswertungsbogen, Textlänge).
-    if (set.words.penalty && n > 0 && n < min) return { cls: 'is-short is-very-short', key: 'wtCountPenalty' };
+    // words.penalty as steps (ÖSD A1): [[from, points] …], e.g. [[20, 1], [15, 2]] = 24–20 words −1, 19–15 words −2.
+    if (Array.isArray(set.words.penalty) && n > 0 && n < min) {
+      const steps = set.words.penalty;
+      const i = steps.findIndex(([from]) => n >= from);
+      if (i >= 0) return { cls: 'is-short is-very-short', key: 'wtCountPenaltyPoints', vars: { hi: i ? steps[i - 1][0] - 1 : min - 1, lo: steps[i][0], points: steps[i][1] } };
+    }
+    if (set.words.penalty === true && n > 0 && n < min) return { cls: 'is-short is-very-short', key: 'wtCountPenalty' };
     // DTZ: 40 kelimenin altındaki metinde Korrektheit ve Wortschatz B1 sayılamıyor (g.a.s.t. SSS).
     if (veryShort && n > 0 && n < veryShort) return { cls: 'is-short is-very-short', key: 'wtCountVeryShort' };
     // words.atLeast (telc B2): "mindestens {min} Wörter" resmî alt sınırdır; altındaki metin için ayrı uyarı.
@@ -268,7 +274,7 @@
         <textarea id="wtText" lang="de" spellcheck="false" autocomplete="off" autocapitalize="sentences" maxlength="${MAX_CHARS}"
           aria-describedby="wtCount wtCountState" placeholder="${esc(set.replyStart ? '…' : (set.subjectLine ? 'Betreff: …\n' : '') + (PLACEHOLDERS[set.textType] || (set.register === 'du' ? 'Liebe …, / Lieber …,' : 'Sehr geehrte …,')))}">${esc(state.text)}</textarea>
         <p class="wt-counter"><span id="wtCount" data-wt-count>${esc(fill('wtWords', { n }))}</span>
-          <span class="wt-pill ${esc(c.cls)}" id="wtCountState" aria-live="polite" data-wt-state>${esc(fill(c.key, { min: set.words.min, max: set.words.max, target: set.words.target, short: set.words.veryShort, zero: set.words.zeroBelow }))}</span></p>
+          <span class="wt-pill ${esc(c.cls)}" id="wtCountState" aria-live="polite" data-wt-state>${esc(fill(c.key, { min: set.words.min, max: set.words.max, target: set.words.target, short: set.words.veryShort, zero: set.words.zeroBelow, ...c.vars }))}</span></p>
         <p class="wt-error" role="alert" data-wt-error hidden></p>
         <p class="wt-muted">${esc(t('wtDraftNote'))}</p>
         <div class="wt-actions"><button class="btn primary" type="button" data-wt-submit>${esc(t('wtSubmit'))}</button></div>
@@ -380,7 +386,7 @@
     const pill = container.querySelector('[data-wt-state]');
     if (count) count.textContent = fill('wtWords', { n });
     if (pill) {
-      const label = fill(c.key, { min: set.words.min, max: set.words.max, target: set.words.target, short: set.words.veryShort, zero: set.words.zeroBelow });
+      const label = fill(c.key, { min: set.words.min, max: set.words.max, target: set.words.target, short: set.words.veryShort, zero: set.words.zeroBelow, ...c.vars });
       pill.className = `wt-pill ${c.cls}`;
       if (pill.textContent !== label) pill.textContent = label; // aria-live: only when the state changes
     }
@@ -460,7 +466,7 @@
   }
 
   // preserve: keep the text and the checks (used when only the interface language changed).
-  function render(container, { path, preserve = false, nav = null } = {}) {
+  function render(container, { path, preserve = false, nav = null, official = null } = {}) {
     container.dataset.taskPath = path;
     mounted = container;
     if (nav) navs[path] = nav; else delete navs[path];
@@ -468,7 +474,7 @@
     return load(path).then(set => {
       if (!container.isConnected || container.dataset.taskPath !== path) return;
       // Form doldurma (Goethe A1 Teil 1) js/form-task.js'te.
-      if (set.kind === 'form') { window.BAFormTask?.render(container, set, { path, preserve, nav }); return; }
+      if (set.kind === 'form') { window.BAFormTask?.render(container, set, { path, preserve, nav, official }); return; }
       if (!preserve || !states[path]) states[path] = { text: readDraft(set), submitted: false, checks: {} };
       draw(container, set, path);
       bind(container);

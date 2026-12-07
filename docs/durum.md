@@ -2,6 +2,18 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
+## 2026-12-06 · ÖSD A1 Schreiben: 15 set (dal `claude/oesd-a1-schreiben`)
+
+**Pilot onayından sonraki düzeltmeler (öğretmen):** form set 1 durumu „Die Familie fährt mit dem Auto.“ (dayanak güncellendi; `check-exams` cümleye „Sie “ ile başlamayı yasaklar). Ad dışındaki yazma alanlarına 1 harflik hata toleransı **eklendi** (açıklamadaki cümle kaldırılmadı): düz alanlar `typos` (en az 3 harf, rakamlar aynı), ay alanları `month` (başka bir aya yakın hata kabul edilmez), sayı alanlarında tolerans yok, ad alanında yok. Ad alanında ä/ö/ü → ae/oe/ue kabul (Juergen doğru, Jurgen yanlış). Tarih alanları `date` ile normalize edilir (iki haneli yıl, boşluklu yazım, ay adı/kısaltması). Sürümler: form-task.js v5, examsData.js v40.
+- **Kalan setler:** Aufgabe 1: „Bibliotheksausweis in Graz“ (Özlem Kaya), „Sommercamp in Tirol“ (Ömer, Murat Demir'in oğlu), „Jahreskarte für den Tierpark“ (Tierpark Linz, Bärbel Wolf), „Verloren in der Straßenbahn“ (Jörg Bauer). Aufgabe 2: „Meine neue Wohnung“, „Ein Tag in Salzburg“, „Baden am See“, „Ein Wochenende mit Bello“, „Auf den Bauernmarkt“, „Ein neues Handy“, „Auf den Christkindlmarkt“, „Kannst du mich abholen?“, „Wandern auf den Schöckl“.
+- **Yapay zekâ:** `LEVEL_NOTES['ÖSD A1 ·']` (basılı açılış eksik sayılmaz, A1 cümleleri süslenmez; fiil yeri, çekim, ayrılabilen fiil, modal + mastar, haben/sein, Akk/Dat, büyük harf; uzunluk ve soru kapsamı değerlendirilmez), `tests/worker.test.mjs`'te test. Deneme metinleri `tests/ai-deneme/oesd-a1-teil2.json` (6 metin, 12 hata, b ve e temiz; eşik ≥ 9/12, en fazla 1 yanlış alarm). **Deneme (2026-12-07, öğretmen onayıyla, gündüz, 6 metin): 12/12 hata bulundu, 1 beklenmeyen (eşik: en az 9/12, en fazla 1 yanlış alarm → geçti). Yanlış alarm: oesda1-a „einen Kuchen und Saft“ → „einen Kuchen und einen Saft“ (sayılamayan isim artikelsiz doğru; metinde `clean` olarak işaretli). Hatasız iki metinde (oesda1-b, oesda1-e) hiçbir şey işaretlenmedi; hitapsız başlangıç ve basılı açılış eksik sayılmadı. Kota: 203 Neuron (6 çağrı, tam tur yok). PROMPT ve LEVEL_NOTES değiştirilmedi.**
+
+### Pilotlar
+
+**Plan (onaylı, değişikliklerle):** Aufgabe 1 form 5 set, Aufgabe 2 e-posta 10 set; çok seçimli alanda tam 4 seçenek, 2 doğru, bir yanlış işaret = alan 0 (açıklamada yazar); ad alanında büyük-küçük harf ve ß/ss kabul, umlaut kabul edilmez; sayaç resmî kesintileri gösterir (24–20 −1, 19–15 −2, 15 altı 0 puan); Aufgabe 1'de resmî puan satırı ve Schreiben geçme sınırı 4/15. Konu değişiklikleri: form set 4 (Konzerthaus) ve e-posta set 6 (Fahrradtour) yerine yeni konular; iki ek e-posta konusu Goethe/telc A1 ve ÖSD A2 ile çakışmayacak.
+- **Pilotlar:** Aufgabe 1 „Radverleih am Wörthersee“ (Jürgen Haas, ad strict; çok seçim Kindersitz + Schloss), Aufgabe 2 „Picknick am Sonntag“ (Lena, üç soru).
+- **Kod:** `js/form-task.js` çok seçimli kutu (`multiple`), `strict` ad alanı, çözüm sayısıyla skor, resmî puan satırı, „9 alan, 10 çözüm“ etiketi; `js/writing-task.js` `penalty` basamakları ve form setine `official` aktarımı; `js/examsData.js` ÖSD A1 Schreiben (`official`, `officialPass`); `check-exams` ÖSD A1 form ve e-posta kuralları. Test `tests/exams/oesd-a1-schreiben.mjs`. Sürümler: app.js v69, form-task.js v4, writing-task.js v17, examsData.js v39.
+
 ## 2026-12-05 · ÖSD A1 Lesen: 15 set (dal `claude/oesd-a1-lesen`)
 
 **Plan (onaylı):** Lesen 25 dk, üç Aufgabe (durum–ilan eşleştirme 5/6, üç ilan × 2 JA/NEIN, kısa metin–resim eşleştirme 5/6), 30 puan, geçme 6; her Aufgabe için 5 set; Aufgabe 3 sade SVG piktogramlar, açık/koyu temada okunur, Almanca alt metinli; sonuçta resmî puan satırı ve Lesen geçme sınırı (diğer ÖSD Lesen setlerinde de); tekrar seçme notu yok (öğretmen kararları).

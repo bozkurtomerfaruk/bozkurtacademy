@@ -1,0 +1,148 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-5",
+  "title": "Verloren in der Straßenbahn",
+  "minutes": 5,
+  "sharedMinutes": 20,
+  "sharedWith": "aufgaben",
+  "kind": "form",
+  "situation": "Ihr Freund Jörg Bauer wohnt in Graz. Am Montag hat er seine Tasche in der Straßenbahn vergessen, in der Linie 2. Die Tasche ist schwarz. In der Tasche sind sein Handy und seine Schlüssel. Seine Geldbörse und seinen Ausweis hat Jörg zum Glück in der Jacke. Jörg ist am 21. Juli 1978 geboren. Das Fundbüro soll ihn anrufen, E-Mails liest er nicht oft. Wenn jemand die Tasche findet, holt Jörg sie selbst ab.",
+  "task": "Helfen Sie Ihrem Freund und füllen Sie das Formular aus.",
+  "form": {
+    "title": "Verlustmeldung",
+    "subtitle": "Fundbüro der Grazer Verkehrsbetriebe",
+    "rows": [
+      {
+        "label": "Nachname",
+        "value": "Bauer",
+        "example": true
+      },
+      {
+        "label": "Vorname",
+        "number": 1,
+        "strict": true,
+        "evidence": [
+          "Ihr Freund Jörg Bauer"
+        ],
+        "accept": [
+          "Jörg"
+        ],
+        "explanation": "Vorname = ön ad. Metinde „Ihr Freund Jörg Bauer“: Bauer soyadı (formda hazır), ön ad Jörg. ÖSD'de ad doğru yazılmalı: büyük/küçük harf önemli değil; ö yerine resmî yazım „Joerg“ da doğru, ama „Jorg“ gibi noktasız yazım ve başka yazım hataları 0 puan."
+      },
+      {
+        "label": "Geburtsdatum",
+        "number": 2,
+        "date": "1978-07-21",
+        "evidence": [
+          "am 21. Juli 1978 geboren"
+        ],
+        "accept": [
+          "21. Juli 1978"
+        ],
+        "explanation": "Geburtsdatum = doğum tarihi. Metinde „am 21. Juli 1978 geboren“. 21. Juli 1978, 21.7.1978, 21.7.78 ya da 21/07/1978 gibi gün, ay ve yılın belli olduğu her yazım doğru; ay ile günün yeri değişirse (7.21.1978) yanlış."
+      },
+      {
+        "label": "Verlorener Gegenstand",
+        "number": 3,
+        "typos": true,
+        "evidence": [
+          "hat er seine Tasche"
+        ],
+        "accept": [
+          "Tasche",
+          "eine Tasche",
+          "seine Tasche"
+        ],
+        "explanation": "Verlorener Gegenstand = kaybolan eşya. Metinde „Am Montag hat er seine Tasche in der Straßenbahn vergessen“ → Tasche (çanta). Telefon ve anahtarlar çantanın içinde; onlar aşağıda „Inhalt“ alanına."
+      },
+      {
+        "label": "Farbe",
+        "number": 4,
+        "typos": true,
+        "evidence": [
+          "Die Tasche ist schwarz."
+        ],
+        "accept": [
+          "schwarz"
+        ],
+        "explanation": "Farbe = renk. Metinde „Die Tasche ist schwarz.“ → schwarz (siyah). Tek harflik yazım hatası (schwarts) doğru sayılır."
+      },
+      {
+        "label": "Verkehrsmittel",
+        "number": 5,
+        "evidence": [
+          "in der Straßenbahn vergessen"
+        ],
+        "choices": [
+          "Bus",
+          "Straßenbahn"
+        ],
+        "answer": "Straßenbahn",
+        "explanation": "Verkehrsmittel = ulaşım aracı. Jörg çantasını „in der Straßenbahn“ (tramvayda) unuttu → „Straßenbahn“. İki kutu işaretlenirse alan 0 puan."
+      },
+      {
+        "label": "Linie",
+        "number": 6,
+        "evidence": [
+          "in der Linie 2"
+        ],
+        "accept": [
+          "2",
+          "Linie 2",
+          "zwei"
+        ],
+        "explanation": "Linie = hat numarası. Metinde „in der Linie 2“ → 2. Numara tam doğru olmalı."
+      },
+      {
+        "label": "Inhalt",
+        "number": 7,
+        "evidence": [
+          "sein Handy",
+          "seine Schlüssel"
+        ],
+        "choices": [
+          "Schlüssel",
+          "Handy",
+          "Geldbörse",
+          "Ausweis"
+        ],
+        "multiple": true,
+        "answer": [
+          "Schlüssel",
+          "Handy"
+        ],
+        "explanation": "Inhalt = çantanın içindekiler. „In der Tasche sind sein Handy und seine Schlüssel.“ → Handy ve Schlüssel. Her doğru işaret 1 çözüm sayılır; tek bir yanlış işaret varsa bu alan 0 puan alır (resmî ÖSD kuralı). Geldbörse ve Ausweis yanlış: onlar Jörg'ün ceketinde („in der Jacke“)."
+      },
+      {
+        "label": "Kontakt",
+        "number": 8,
+        "evidence": [
+          "Das Fundbüro soll ihn anrufen"
+        ],
+        "choices": [
+          "Telefon",
+          "E-Mail"
+        ],
+        "answer": "Telefon",
+        "explanation": "Kontakt = iletişim. „Das Fundbüro soll ihn anrufen“ (kayıp eşya bürosu onu arasın) → „Telefon“; e-postalarını sık okumuyor. İki kutu işaretlenirse alan 0 puan."
+      },
+      {
+        "label": "Abholung",
+        "number": 9,
+        "evidence": [
+          "holt Jörg sie selbst ab"
+        ],
+        "choices": [
+          "selbst",
+          "per Post"
+        ],
+        "answer": "selbst",
+        "explanation": "Abholung = teslim alma. „Wenn jemand die Tasche findet, holt Jörg sie selbst ab.“ → „selbst“ (kendisi alacak). İki kutu işaretlenirse alan 0 puan."
+      }
+    ]
+  }
+}

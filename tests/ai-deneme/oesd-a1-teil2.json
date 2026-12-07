@@ -1,0 +1,159 @@
+{
+  "about": "Yapay zekâ denemesi (ÖSD Zertifikat A1 Schreiben Aufgabe 2: arkadaşa cevap e-postası, 3 soru, yaklaşık 30 kelime). Metinler sınavdaki gibi hazır basılı girişten (hitap, „vielen Dank für dein E-Mail.“ ve kısa giriş cümlesi) SONRA başlar; bu yüzden hitapsız ve büyük harfle başlarlar, bu eksik ya da hata sayılmamalı. errors: bulunması gereken hatalı yer (wrong) ve düzeltmede geçmesi gereken parça (fix; liste ise biri yeter); clean: doğru olan, işaretlenmemesi gereken yerler. oesda1-b ve oesda1-e hatasızdır ve yanlış alarm tuzakları içerir (hitapsız başlangıç, cümle başında Sie = die Wohnung, soru cümlesiyle başlama, Bis bald); hiçbir şey işaretlenmemeli. 12 hata. Eşik (öğretmen, ÖSD A2 ile aynı): 12 hatanın en az 9'u bulunmalı, en fazla 1 yanlış alarm. Çalıştırma: scripts/ai-deneme.mjs (öğretmene sorulmadan çalıştırılmaz).",
+  "exam": "oesd",
+  "level": "a1",
+  "teil": 2,
+  "texts": [
+    {
+      "id": "oesda1-a",
+      "set": "set-1",
+      "note": "fiil çekimi (ich kommen), devrik cümle (Am Vormittag ich muss), haben/sein (er hat krank)",
+      "text": "Ich kommen um 15 Uhr. Am Vormittag ich muss arbeiten. Ich bringe einen Kuchen und Saft mit. Mein Bruder kommt leider nicht, er hat krank.\nLiebe Grüße\nEmre",
+      "errors": [
+        {
+          "wrong": "Ich kommen",
+          "fix": [
+            "Ich komme"
+          ]
+        },
+        {
+          "wrong": "Am Vormittag ich muss",
+          "fix": [
+            "Am Vormittag muss ich"
+          ]
+        },
+        {
+          "wrong": "er hat krank",
+          "fix": [
+            "er ist krank"
+          ]
+        }
+      ],
+      "clean": [
+        "Ich bringe einen Kuchen und Saft mit",
+        "Mein Bruder kommt leider nicht",
+        "Liebe Grüße"
+      ]
+    },
+    {
+      "id": "oesda1-b",
+      "set": "set-2",
+      "note": "hatasız; hitapsız başlangıç, cümle başında Sie (= die Wohnung), Dann kannst du, Bis bald",
+      "text": "Meine Wohnung ist klein, aber sehr hell. Sie hat zwei Zimmer, eine Küche und einen Balkon. Am Samstag habe ich Zeit. Dann kannst du mich besuchen, ich koche für dich!\nBis bald\nSelin",
+      "errors": [],
+      "clean": [
+        "Meine Wohnung ist klein, aber sehr hell",
+        "Sie hat zwei Zimmer",
+        "Am Samstag habe ich Zeit",
+        "Dann kannst du mich besuchen",
+        "Bis bald"
+      ]
+    },
+    {
+      "id": "oesda1-c",
+      "set": "set-3",
+      "note": "mit + Dativ (mit den Zug), devrik cümle (In Salzburg ich möchte), Akkusativ (ein Kaffee)",
+      "text": "Ich möchte mit den Zug fahren, das ist billig. Ich habe am Wochenende Zeit. In Salzburg ich möchte die Altstadt und den Dom sehen. Wir können auch ein Kaffee trinken.\nViele Grüße\nBurak",
+      "errors": [
+        {
+          "wrong": "mit den Zug",
+          "fix": [
+            "mit dem Zug"
+          ]
+        },
+        {
+          "wrong": "In Salzburg ich möchte",
+          "fix": [
+            "In Salzburg möchte ich"
+          ]
+        },
+        {
+          "wrong": "ein Kaffee trinken",
+          "fix": [
+            "einen Kaffee"
+          ]
+        }
+      ],
+      "clean": [
+        "Ich habe am Wochenende Zeit",
+        "die Altstadt und den Dom sehen",
+        "Viele Grüße"
+      ]
+    },
+    {
+      "id": "oesda1-d",
+      "set": "set-5",
+      "note": "devrik cümle (Leider ich habe), neben + Dativ (neben meine Wohnung), ayrılabilen fiil (Ich anrufe)",
+      "text": "Ja, am Wochenende habe ich Zeit. Ich kann Bello am Freitag um 18 Uhr holen. Leider ich habe keinen Garten, aber der Park ist neben meine Wohnung. Ich anrufe dich am Donnerstag.\nLiebe Grüße\nDeniz",
+      "errors": [
+        {
+          "wrong": "Leider ich habe",
+          "fix": [
+            "Leider habe ich"
+          ]
+        },
+        {
+          "wrong": "neben meine Wohnung",
+          "fix": [
+            "neben meiner Wohnung"
+          ]
+        },
+        {
+          "wrong": "Ich anrufe dich",
+          "fix": [
+            "Ich rufe dich"
+          ]
+        }
+      ],
+      "clean": [
+        "Ja, am Wochenende habe ich Zeit",
+        "Ich kann Bello am Freitag um 18 Uhr holen",
+        "Liebe Grüße"
+      ]
+    },
+    {
+      "id": "oesda1-e",
+      "set": "set-8",
+      "note": "hatasız; soru cümlesiyle başlama, muss ich arbeiten, kommt gern mit, Bis Freitag und liebe Grüße",
+      "text": "Gehen wir am Freitag um 17 Uhr? Am Vormittag muss ich arbeiten. Ich möchte Kerzen und Kekse für meine Mutter kaufen. Meine Schwester kommt gern mit, sie liebt den Christkindlmarkt.\nBis Freitag und liebe Grüße\nMaria",
+      "errors": [],
+      "clean": [
+        "Gehen wir am Freitag um 17 Uhr?",
+        "Am Vormittag muss ich arbeiten",
+        "Meine Schwester kommt gern mit",
+        "Bis Freitag und liebe Grüße"
+      ]
+    },
+    {
+      "id": "oesda1-f",
+      "set": "set-9",
+      "note": "fiil çekimi (du schlafen), mit + Dativ (mit ein großes Kissen), devrik cümle (Am Abend wir gehen)",
+      "text": "Ja, ich hole dich gern am Bahnhof ab. Du schlafen bei mir im Wohnzimmer, dort gibt es ein Sofa mit ein großes Kissen. Am Abend wir gehen in ein Restaurant.\nIch freue mich!\nLiebe Grüße\nCan",
+      "errors": [
+        {
+          "wrong": "Du schlafen",
+          "fix": [
+            "Du schläfst"
+          ]
+        },
+        {
+          "wrong": "mit ein großes Kissen",
+          "fix": [
+            "mit einem großen Kissen"
+          ]
+        },
+        {
+          "wrong": "Am Abend wir gehen",
+          "fix": [
+            "Am Abend gehen wir"
+          ]
+        }
+      ],
+      "clean": [
+        "ich hole dich gern am Bahnhof ab",
+        "in ein Restaurant",
+        "Ich freue mich!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-4",
+  "title": "Jahreskarte für den Tierpark",
+  "minutes": 5,
+  "sharedMinutes": 20,
+  "sharedWith": "aufgaben",
+  "kind": "form",
+  "situation": "Ihre Freundin Bärbel Wolf wohnt in Linz. Bärbel geht oft mit ihrer Tochter Lea (6) in den Tierpark. Bärbel möchte eine Jahreskarte für sich und Lea kaufen, also eine Familienkarte. Ab April möchte Bärbel die Karte benutzen. Lea liebt Pferde und möchte gern reiten. Bärbel möchte auch eine Führung am Sonntag machen. Einen Kindergeburtstag im Tierpark feiern sie nicht, Lea hat erst im Dezember Geburtstag. Bärbel hat kein Auto. Bärbel ist am 30. Oktober 1990 geboren. Bezahlen möchte Bärbel mit Kreditkarte.",
+  "task": "Helfen Sie Ihrer Freundin und füllen Sie das Formular aus.",
+  "form": {
+    "title": "Jahreskarte",
+    "subtitle": "Tierpark Linz · Bestellung",
+    "rows": [
+      {
+        "label": "Nachname",
+        "value": "Wolf",
+        "example": true
+      },
+      {
+        "label": "Vorname",
+        "number": 1,
+        "strict": true,
+        "evidence": [
+          "Ihre Freundin Bärbel Wolf"
+        ],
+        "accept": [
+          "Bärbel"
+        ],
+        "explanation": "Vorname = ön ad. Metinde „Ihre Freundin Bärbel Wolf“: Wolf soyadı (formda hazır), ön ad Bärbel. ÖSD'de ad doğru yazılmalı: büyük/küçük harf önemli değil; ä yerine resmî yazım „Baerbel“ da doğru, ama „Barbel“ gibi noktasız yazım ve başka yazım hataları 0 puan."
+      },
+      {
+        "label": "Geburtsdatum",
+        "number": 2,
+        "date": "1990-10-30",
+        "evidence": [
+          "am 30. Oktober 1990 geboren"
+        ],
+        "accept": [
+          "30. Oktober 1990"
+        ],
+        "explanation": "Geburtsdatum = doğum tarihi. Metinde „am 30. Oktober 1990 geboren“. 30. Oktober 1990, 30.10.1990, 30.10.90 ya da 30/10/1990 gibi gün, ay ve yılın belli olduğu her yazım doğru; ay ile günün yeri değişirse (10.30.1990) yanlış."
+      },
+      {
+        "label": "Wohnort",
+        "number": 3,
+        "typos": true,
+        "evidence": [
+          "wohnt in Linz"
+        ],
+        "accept": [
+          "Linz"
+        ],
+        "explanation": "Wohnort = oturduğu yer. Metinde „Ihre Freundin Bärbel Wolf wohnt in Linz“ → Linz. Tek harflik yazım hatası doğru sayılır."
+      },
+      {
+        "label": "Karte gültig ab (Monat)",
+        "number": 4,
+        "month": 4,
+        "evidence": [
+          "Ab April"
+        ],
+        "accept": [
+          "April"
+        ],
+        "explanation": "Karte gültig ab (Monat) = kart hangi aydan itibaren geçerli. Metinde „Ab April möchte Bärbel die Karte benutzen.“ → April. Lea'nın doğum günü ayı (Dezember) yanlış."
+      },
+      {
+        "label": "Anzahl der Personen",
+        "number": 5,
+        "evidence": [
+          "eine Jahreskarte für sich und Lea"
+        ],
+        "accept": [
+          "2",
+          "zwei"
+        ],
+        "explanation": "Anzahl der Personen = kişi sayısı. Bärbel kartı „für sich und Lea“ (kendisi ve Lea için) alıyor → 2 (zwei). Sayı tam doğru olmalı."
+      },
+      {
+        "label": "Karte",
+        "number": 6,
+        "evidence": [
+          "also eine Familienkarte"
+        ],
+        "choices": [
+          "Einzelkarte",
+          "Familienkarte"
+        ],
+        "answer": "Familienkarte",
+        "explanation": "Karte = kart türü. Anne ve kızı için bir kart: „also eine Familienkarte“ → „Familienkarte“ (aile kartı). İki kutu işaretlenirse alan 0 puan."
+      },
+      {
+        "label": "Extras",
+        "number": 7,
+        "evidence": [
+          "möchte gern reiten",
+          "eine Führung am Sonntag"
+        ],
+        "choices": [
+          "Führung am Sonntag",
+          "Tierfütterung",
+          "Kindergeburtstag",
+          "Ponyreiten"
+        ],
+        "multiple": true,
+        "answer": [
+          "Führung am Sonntag",
+          "Ponyreiten"
+        ],
+        "explanation": "Extras = ek etkinlikler. Lea „möchte gern reiten“ (ata binmek istiyor) → Ponyreiten; Bärbel „eine Führung am Sonntag“ (pazar günü rehberli tur) istiyor. Her doğru işaret 1 çözüm sayılır; tek bir yanlış işaret varsa bu alan 0 puan alır (resmî ÖSD kuralı). Kindergeburtstag yanlış: „Einen Kindergeburtstag im Tierpark feiern sie nicht“."
+      },
+      {
+        "label": "Parkplatz",
+        "number": 8,
+        "evidence": [
+          "Bärbel hat kein Auto."
+        ],
+        "choices": [
+          "Ja",
+          "Nein"
+        ],
+        "answer": "Nein",
+        "explanation": "Parkplatz = otopark. Metinde „Bärbel hat kein Auto.“ (arabası yok) → otoparka ihtiyacı yok: „Nein“. İki kutu işaretlenirse alan 0 puan."
+      },
+      {
+        "label": "Bezahlung",
+        "number": 9,
+        "evidence": [
+          "mit Kreditkarte"
+        ],
+        "choices": [
+          "bar",
+          "Kreditkarte"
+        ],
+        "answer": "Kreditkarte",
+        "explanation": "Bezahlung = ödeme. Metinde „Bezahlen möchte Bärbel mit Kreditkarte.“ → „Kreditkarte“. İki kutu işaretlenirse alan 0 puan."
+      }
+    ]
+  }
+}

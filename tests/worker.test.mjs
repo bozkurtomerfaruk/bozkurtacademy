@@ -299,6 +299,13 @@ describe('Schreiben Worker', () => {
     assert.doesNotMatch(PROMPT, /ÖSD|Avusturya/);
   });
 
+  test('ÖSD A1 notu sadece ÖSD A1 görevlerinde; hazır basılı giriş eksik sayılmaz, A1 cümleleri güzelleştirilmez', () => {
+    const a1 = userMessage({ name: 'ÖSD A1 · Teil 2 · Picknick am Sonntag', type: TEXT_TYPES['email-informal'] }, 'Ich komme um 14 Uhr.');
+    assert.match(a1, /^Görev: ÖSD A1 · Teil 2 · Picknick am Sonntag\nMetin türü: Gayriresmî e-posta .+\nSeviye notu \(A1\): .+hitap ve teşekkür hazır basılı, eksik sayma.+güzelleştirme.+Ich bringe … mit.+değerlendirme\.\nMetin:\nIch komme um 14 Uhr\.$/);
+    assert.doesNotMatch(userMessage({ name: 'ÖSD A2 · Teil 1 · X', type: null }, 'x'), /Seviye notu \(A1\)/);
+    assert.doesNotMatch(userMessage({ name: 'Goethe A1 · Teil 2 · X', type: null }, 'x'), /Seviye notu \(A1\)/);
+  });
+
   test('ÖSD A2 notu sadece ÖSD A2 görevlerinde; hazır basılı hitap ve teşekkür eksik sayılmaz', () => {
     const a2 = userMessage({ name: 'ÖSD A2 · Teil 1 · Ein Sonntag im Museum', type: TEXT_TYPES['email-informal'] }, 'Ja, ich gehe gern ins Museum.');
     assert.match(a2, /^Görev: ÖSD A2 · Teil 1 · Ein Sonntag im Museum\nMetin türü: Gayriresmî e-posta .+\nSeviye notu \(A2\): .+hitap ve teşekkür hazır basılı, eksik sayma.+büyük harfle başlamasını hata sayma.+weil\/dass\/wenn.+değerlendirme\.\nMetin:\nJa, ich gehe gern ins Museum\.$/);

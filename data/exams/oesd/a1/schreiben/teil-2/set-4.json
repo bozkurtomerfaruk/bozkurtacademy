@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "schreiben",
+  "teil": 2,
+  "set": "set-4",
+  "title": "Baden am See",
+  "minutes": 15,
+  "sharedMinutes": 20,
+  "sharedWith": "aufgaben",
+  "kind": "writing",
+  "register": "du",
+  "textType": "email-informal",
+  "situation": "Ihre Freundin Marie wohnt in Klagenfurt. Marie möchte mit Ihnen schwimmen gehen. Sie bekommen folgendes E-Mail von ihr:",
+  "mail": {
+    "from": "marie.klagenfurt@beispiel.at",
+    "subject": "Baden am See",
+    "text": "Hallo!\nEs ist so heiß! Ich möchte am Wochenende an den Wörthersee fahren und schwimmen. Kommst du mit?\nSchreib mir bitte: An welchem Tag hast du Zeit? Wo treffen wir uns? Was essen wir?\nLiebe Grüße\nMarie"
+  },
+  "task": "Antworten Sie Marie. Schreiben Sie circa 30 Wörter. Beantworten Sie alle Fragen:",
+  "points": [
+    "An welchem Tag hast du Zeit?",
+    "Wo treffen wir uns?",
+    "Was essen wir?"
+  ],
+  "emailHead": {
+    "to": "marie.klagenfurt@beispiel.at",
+    "subject": "AW: Baden am See"
+  },
+  "instructions": "Schreiben Sie am Ende einen Gruß.",
+  "replyStart": "Liebe Marie,\nvielen Dank für dein E-Mail. Hier meine Antworten:",
+  "words": {
+    "target": 30,
+    "min": 25,
+    "max": 45,
+    "zeroBelow": 15,
+    "penalty": [
+      [
+        20,
+        1
+      ],
+      [
+        15,
+        2
+      ]
+    ]
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Üç soruyu da cevapladım: hangi gün vaktim var, nerede buluşuyoruz, ne yiyoruz."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Her soruya en az bir tam cümle yazdım. Bir soru eksik ya da çok kısa kalırsa 1 puan, iki soru eksikse 2 puan düşer; konu dışı metin 0 puan alır."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 30 kelime. Hazır giriş sayılmaz. 24–20 kelimede 1 puan, 19–15 kelimede 2 puan düşer; 15 kelimenin altında görev 0 puan alır."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Marie adlı arkadaşıma baştan sona du ile yazdım (dir, dich, dein); e-postasına cevap veriyorum. Sonda bir selam (Liebe Grüße / Bis bald) ve adım var."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Cevaplar soruların sırasıyla geliyor; cümleleri und, aber, dann gibi basit bağlaçlarla bağladım."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Günlük, basit kelimeler kullandım (Sonntag, Bahnhof, Brot, Obst, Wasser) ve kelimeler anlaşılır."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Fiil ikinci sırada (Am Samstag habe ich Zeit.); ayrılabilen fiilin ön eki sonda (Ich bringe … mit.); isimler büyük harfle; fiil çekimleri doğru (ich komme, du kannst)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Einen Tag nennen",
+      "items": [
+        {
+          "de": "Am Sonntag habe ich Zeit.",
+          "tr": "Pazar günü vaktim var."
+        },
+        {
+          "de": "Am Samstag muss ich leider arbeiten.",
+          "tr": "Cumartesi maalesef çalışmam gerekiyor."
+        }
+      ]
+    },
+    {
+      "group": "Einen Treffpunkt nennen",
+      "items": [
+        {
+          "de": "Wir treffen uns um 10 Uhr am Bahnhof.",
+          "tr": "Saat 10'da garda buluşalım."
+        },
+        {
+          "de": "Ich warte vor dem Supermarkt.",
+          "tr": "Süpermarketin önünde beklerim."
+        }
+      ]
+    },
+    {
+      "group": "Essen planen",
+      "items": [
+        {
+          "de": "Ich bringe Brot und Obst mit.",
+          "tr": "Ekmek ve meyve getiriyorum."
+        },
+        {
+          "de": "Wir können dort ein Eis essen.",
+          "tr": "Orada dondurma yiyebiliriz."
+        }
+      ]
+    },
+    {
+      "group": "Am Ende",
+      "items": [
+        {
+          "de": "Bis bald!",
+          "tr": "Yakında görüşürüz!"
+        },
+        {
+          "de": "Liebe Grüße",
+          "tr": "Sevgiler"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Am Samstag muss ich arbeiten, aber am Sonntag habe ich Zeit. Wir treffen uns um 10 Uhr am Bahnhof. Ich bringe Brot, Käse und Obst mit. Am Nachmittag essen wir ein Eis.\nLiebe Grüße\nSelin",
+    "notes": [
+      "Gün, buluşma yeri ve yemek: üç sorunun her birine bir cevap var.",
+      "„aber“ ile iki cümleyi bağladım: „Am Samstag muss ich arbeiten, aber am Sonntag habe ich Zeit.“",
+      "Zaman ifadesi (Am Sonntag, Am Nachmittag) başta olunca fiil ikinci sırada kalır.",
+      "Sonda selam ve ad var."
+    ]
+  }
+}

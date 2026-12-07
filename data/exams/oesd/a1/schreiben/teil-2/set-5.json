@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "schreiben",
+  "teil": 2,
+  "set": "set-5",
+  "title": "Ein Wochenende mit Bello",
+  "minutes": 15,
+  "sharedMinutes": 20,
+  "sharedWith": "aufgaben",
+  "kind": "writing",
+  "register": "du",
+  "textType": "email-informal",
+  "situation": "Ihr Freund Felix wohnt in Innsbruck. Felix fährt am Wochenende zu seinen Eltern und braucht Hilfe mit seinem Hund. Sie bekommen folgendes E-Mail von ihm:",
+  "mail": {
+    "from": "felix.innsbruck@beispiel.at",
+    "subject": "Ein Wochenende mit Bello",
+    "text": "Hallo!\nAm Wochenende besuche ich meine Eltern in Wien. Mein Hund Bello kann leider nicht mitkommen. Kannst du ihn nehmen?\nSchreib mir bitte: Hast du am Wochenende Zeit? Wann kannst du Bello holen? Hast du einen Garten?\nLiebe Grüße\nFelix"
+  },
+  "task": "Antworten Sie Felix. Schreiben Sie circa 30 Wörter. Beantworten Sie alle Fragen:",
+  "points": [
+    "Hast du am Wochenende Zeit?",
+    "Wann kannst du Bello holen?",
+    "Hast du einen Garten?"
+  ],
+  "emailHead": {
+    "to": "felix.innsbruck@beispiel.at",
+    "subject": "AW: Ein Wochenende mit Bello"
+  },
+  "instructions": "Schreiben Sie am Ende einen Gruß.",
+  "replyStart": "Lieber Felix,\nvielen Dank für dein E-Mail. Hier meine Antworten:",
+  "words": {
+    "target": 30,
+    "min": 25,
+    "max": 45,
+    "zeroBelow": 15,
+    "penalty": [
+      [
+        20,
+        1
+      ],
+      [
+        15,
+        2
+      ]
+    ]
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Üç soruyu da cevapladım: hafta sonu vaktim var mı, Bello'yu ne zaman alabilirim, bahçem var mı."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Her soruya en az bir tam cümle yazdım. Bir soru eksik ya da çok kısa kalırsa 1 puan, iki soru eksikse 2 puan düşer; konu dışı metin 0 puan alır."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 30 kelime. Hazır giriş sayılmaz. 24–20 kelimede 1 puan, 19–15 kelimede 2 puan düşer; 15 kelimenin altında görev 0 puan alır."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Felix adlı arkadaşıma baştan sona du ile yazdım (dir, dich, dein); e-postasına cevap veriyorum. Sonda bir selam (Liebe Grüße / Bis bald) ve adım var."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Cevaplar soruların sırasıyla geliyor; cümleleri und, aber, dann gibi basit bağlaçlarla bağladım."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Günlük, basit kelimeler kullandım (Wochenende, Freitag, Garten, Park, spazieren gehen) ve kelimeler anlaşılır."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Fiil ikinci sırada (Am Samstag habe ich Zeit.); ayrılabilen fiilin ön eki sonda (Ich bringe … mit.); isimler büyük harfle; fiil çekimleri doğru (ich komme, du kannst)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Zusagen",
+      "items": [
+        {
+          "de": "Ja, am Wochenende habe ich Zeit.",
+          "tr": "Evet, hafta sonu vaktim var."
+        },
+        {
+          "de": "Ich passe gern auf Bello auf.",
+          "tr": "Bello'ya seve seve bakarım."
+        }
+      ]
+    },
+    {
+      "group": "Eine Zeit nennen",
+      "items": [
+        {
+          "de": "Ich kann Bello am Freitag um 18 Uhr holen.",
+          "tr": "Bello'yu cuma saat 18'de alabilirim."
+        }
+      ]
+    },
+    {
+      "group": "Über die Wohnung schreiben",
+      "items": [
+        {
+          "de": "Ich habe keinen Garten, aber ein Park ist ganz nah.",
+          "tr": "Bahçem yok, ama park çok yakın."
+        },
+        {
+          "de": "Wir gehen jeden Tag spazieren.",
+          "tr": "Her gün yürüyüşe çıkarız."
+        }
+      ]
+    },
+    {
+      "group": "Am Ende",
+      "items": [
+        {
+          "de": "Bis bald!",
+          "tr": "Yakında görüşürüz!"
+        },
+        {
+          "de": "Liebe Grüße",
+          "tr": "Sevgiler"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Ja, am Wochenende habe ich Zeit. Ich kann Bello am Freitag um 18 Uhr holen. Ich habe keinen Garten, aber der Park ist ganz nah. Dort gehen wir spazieren.\nLiebe Grüße\nCan",
+    "notes": [
+      "Üç soruya üç cevap: evet vaktim var, cuma 18'de, bahçe yok ama park var.",
+      "„keinen Garten“: haben fiilinden sonra Akkusativ, der Garten → keinen Garten.",
+      "Modal fiil: „Ich kann Bello … holen.“ – kann ikinci sırada, holen sonda.",
+      "Sonda selam ve ad var."
+    ]
+  }
+}

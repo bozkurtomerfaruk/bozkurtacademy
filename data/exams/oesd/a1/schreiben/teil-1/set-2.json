@@ -1,0 +1,146 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "schreiben",
+  "teil": 1,
+  "set": "set-2",
+  "title": "Bibliotheksausweis in Graz",
+  "minutes": 5,
+  "sharedMinutes": 20,
+  "sharedWith": "aufgaben",
+  "kind": "form",
+  "situation": "Ihre Freundin Özlem Kaya wohnt seit Mai in Graz. Özlem möchte einen Ausweis für die Stadtbibliothek. Ihre Adresse ist Annenstraße 15, ihre Muttersprache ist Türkisch. Özlem liest gern Romane und sieht gern Filme. Bücher für Kinder braucht sie nicht. Ein Ausweis für Erwachsene kostet 20 Euro im Jahr. Özlem bezahlt mit Karte. E-Mails von der Bibliothek möchte sie nicht bekommen. Özlem ist am 2. Februar 1996 geboren.",
+  "task": "Helfen Sie Ihrer Freundin und füllen Sie das Formular aus.",
+  "form": {
+    "title": "Anmeldung",
+    "subtitle": "Stadtbibliothek Graz · Bibliotheksausweis",
+    "rows": [
+      {
+        "label": "Nachname",
+        "value": "Kaya",
+        "example": true
+      },
+      {
+        "label": "Vorname",
+        "number": 1,
+        "strict": true,
+        "evidence": [
+          "Ihre Freundin Özlem Kaya"
+        ],
+        "accept": [
+          "Özlem"
+        ],
+        "explanation": "Vorname = ön ad. Metinde „Ihre Freundin Özlem Kaya“: Kaya soyadı (formda hazır), ön ad Özlem. ÖSD'de ad doğru yazılmalı: büyük/küçük harf önemli değil; Ö yerine resmî yazım „Oezlem“ da doğru, ama „Ozlem“ gibi noktasız yazım ve başka yazım hataları 0 puan."
+      },
+      {
+        "label": "Geburtsdatum",
+        "number": 2,
+        "date": "1996-02-02",
+        "evidence": [
+          "am 2. Februar 1996 geboren"
+        ],
+        "accept": [
+          "2. Februar 1996"
+        ],
+        "explanation": "Geburtsdatum = doğum tarihi. Metinde „am 2. Februar 1996 geboren“. 2. Februar 1996, 2.2.1996, 2.2.96 ya da 02/02/1996 gibi gün, ay ve yılın belli olduğu her yazım doğru; başka bir tarih yanlış."
+      },
+      {
+        "label": "Adresse",
+        "number": 3,
+        "typos": true,
+        "evidence": [
+          "Annenstraße 15"
+        ],
+        "accept": [
+          "Annenstraße 15",
+          "Annenstr. 15"
+        ],
+        "explanation": "Adresse = adres. Metinde „Ihre Adresse ist Annenstraße 15“. Sokak adındaki tek harflik yazım hatası doğru sayılır, ama ev numarası (15) tam doğru olmalı."
+      },
+      {
+        "label": "Muttersprache",
+        "number": 4,
+        "typos": true,
+        "evidence": [
+          "ihre Muttersprache ist Türkisch"
+        ],
+        "accept": [
+          "Türkisch"
+        ],
+        "explanation": "Muttersprache = ana dil. Metinde „ihre Muttersprache ist Türkisch“. Tek harflik yazım hatası (Türkich) doğru sayılır."
+      },
+      {
+        "label": "In Graz seit (Monat)",
+        "number": 5,
+        "month": 5,
+        "evidence": [
+          "seit Mai"
+        ],
+        "accept": [
+          "Mai"
+        ],
+        "explanation": "In Graz seit (Monat) = hangi aydan beri Graz'da. Metinde „wohnt seit Mai in Graz“ → Mai. Başka bir ay yanlış."
+      },
+      {
+        "label": "Ausweis",
+        "number": 6,
+        "evidence": [
+          "Ein Ausweis für Erwachsene"
+        ],
+        "choices": [
+          "für Kinder",
+          "für Erwachsene"
+        ],
+        "answer": "für Erwachsene",
+        "explanation": "Ausweis = kart. Özlem yetişkin; metinde „Ein Ausweis für Erwachsene kostet 20 Euro“. Doğru kutu „für Erwachsene“. İki kutu işaretlenirse alan 0 puan."
+      },
+      {
+        "label": "Interessen",
+        "number": 7,
+        "evidence": [
+          "liest gern Romane",
+          "sieht gern Filme"
+        ],
+        "choices": [
+          "Romane",
+          "Kinderbücher",
+          "Filme",
+          "Musik"
+        ],
+        "multiple": true,
+        "answer": [
+          "Romane",
+          "Filme"
+        ],
+        "explanation": "Interessen = ilgi alanları. Özlem „liest gern Romane“ (roman okumayı sever) ve „sieht gern Filme“ (film izlemeyi sever): Romane ve Filme. Her doğru işaret 1 çözüm sayılır; tek bir yanlış işaret varsa bu alan 0 puan alır (resmî ÖSD kuralı). Kinderbücher yanlış: „Bücher für Kinder braucht sie nicht.“"
+      },
+      {
+        "label": "Newsletter per E-Mail",
+        "number": 8,
+        "evidence": [
+          "E-Mails von der Bibliothek möchte sie nicht bekommen."
+        ],
+        "choices": [
+          "Ja",
+          "Nein"
+        ],
+        "answer": "Nein",
+        "explanation": "Newsletter per E-Mail = e-postayla haber bülteni. Metinde „E-Mails von der Bibliothek möchte sie nicht bekommen.“ → „Nein“. İki kutu işaretlenirse alan 0 puan."
+      },
+      {
+        "label": "Bezahlung",
+        "number": 9,
+        "evidence": [
+          "Özlem bezahlt mit Karte."
+        ],
+        "choices": [
+          "bar",
+          "mit Karte"
+        ],
+        "answer": "mit Karte",
+        "explanation": "Bezahlung = ödeme. Metinde „Özlem bezahlt mit Karte.“ → „mit Karte“. İki kutu işaretlenirse alan 0 puan."
+      }
+    ]
+  }
+}

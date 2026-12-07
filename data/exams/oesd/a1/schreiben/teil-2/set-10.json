@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "exam": "oesd",
+  "level": "a1",
+  "section": "schreiben",
+  "teil": 2,
+  "set": "set-10",
+  "title": "Wandern auf den Schöckl",
+  "minutes": 15,
+  "sharedMinutes": 20,
+  "sharedWith": "aufgaben",
+  "kind": "writing",
+  "register": "du",
+  "textType": "email-informal",
+  "situation": "Ihr Freund Lukas wohnt in Graz. Lukas möchte am Sonntag wandern gehen. Sie bekommen folgendes E-Mail von ihm:",
+  "mail": {
+    "from": "lukas.graz@beispiel.at",
+    "subject": "Wandern auf den Schöckl",
+    "text": "Hallo!\nAm Sonntag möchte ich auf den Schöckl wandern. Das Wetter soll schön sein. Kommst du mit?\nSchreib mir bitte: Hast du am Sonntag Zeit? Hast du gute Schuhe? Was nehmen wir zum Essen mit?\nLiebe Grüße\nLukas"
+  },
+  "task": "Antworten Sie Lukas. Schreiben Sie circa 30 Wörter. Beantworten Sie alle Fragen:",
+  "points": [
+    "Hast du am Sonntag Zeit?",
+    "Hast du gute Schuhe?",
+    "Was nehmen wir zum Essen mit?"
+  ],
+  "emailHead": {
+    "to": "lukas.graz@beispiel.at",
+    "subject": "AW: Wandern auf den Schöckl"
+  },
+  "instructions": "Schreiben Sie am Ende einen Gruß.",
+  "replyStart": "Lieber Lukas,\nvielen Dank für dein E-Mail. Hier meine Antworten:",
+  "words": {
+    "target": 30,
+    "min": 25,
+    "max": 45,
+    "zeroBelow": 15,
+    "penalty": [
+      [
+        20,
+        1
+      ],
+      [
+        15,
+        2
+      ]
+    ]
+  },
+  "checklist": [
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Üç soruyu da cevapladım: pazar günü vaktim var mı, iyi ayakkabılarım var mı, yemek için ne götürüyoruz."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Aufgabe (A): Her soruya en az bir tam cümle yazdım. Bir soru eksik ya da çok kısa kalırsa 1 puan, iki soru eksikse 2 puan düşer; konu dışı metin 0 puan alır."
+    },
+    {
+      "criterion": "aufgabe",
+      "tr": "Uzunluk: yaklaşık 30 kelime. Hazır giriş sayılmaz. 24–20 kelimede 1 puan, 19–15 kelimede 2 puan düşer; 15 kelimenin altında görev 0 puan alır."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Angemessenheit (K): Lukas adlı arkadaşıma baştan sona du ile yazdım (dir, dich, dein); e-postasına cevap veriyorum. Sonda bir selam (Liebe Grüße / Bis bald) ve adım var."
+    },
+    {
+      "criterion": "aufbau",
+      "tr": "Textaufbau (T): Cevaplar soruların sırasıyla geliyor; cümleleri und, aber, dann gibi basit bağlaçlarla bağladım."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Lexik (L): Günlük, basit kelimeler kullandım (Sonntag, Schuhe, Wanderschuhe, Brot, Wasser) ve kelimeler anlaşılır."
+    },
+    {
+      "criterion": "sprache",
+      "tr": "Formale Richtigkeit (F): Fiil ikinci sırada (Am Samstag habe ich Zeit.); ayrılabilen fiilin ön eki sonda (Ich bringe … mit.); isimler büyük harfle; fiil çekimleri doğru (ich komme, du kannst)."
+    }
+  ],
+  "redemittel": [
+    {
+      "group": "Zusagen",
+      "items": [
+        {
+          "de": "Ja, am Sonntag habe ich Zeit.",
+          "tr": "Evet, pazar günü vaktim var."
+        }
+      ]
+    },
+    {
+      "group": "Über Schuhe schreiben",
+      "items": [
+        {
+          "de": "Ich habe gute Wanderschuhe.",
+          "tr": "İyi yürüyüş ayakkabılarım var."
+        },
+        {
+          "de": "Ich habe nur Sportschuhe.",
+          "tr": "Sadece spor ayakkabılarım var."
+        }
+      ]
+    },
+    {
+      "group": "Essen planen",
+      "items": [
+        {
+          "de": "Ich nehme Brot, Käse und Wasser mit.",
+          "tr": "Ekmek, peynir ve su götürürüm."
+        },
+        {
+          "de": "Oben können wir etwas essen.",
+          "tr": "Yukarıda bir şeyler yiyebiliriz."
+        }
+      ]
+    },
+    {
+      "group": "Am Ende",
+      "items": [
+        {
+          "de": "Bis bald!",
+          "tr": "Yakında görüşürüz!"
+        },
+        {
+          "de": "Liebe Grüße",
+          "tr": "Sevgiler"
+        }
+      ]
+    }
+  ],
+  "model": {
+    "text": "Ja, am Sonntag habe ich Zeit. Ich habe keine Wanderschuhe, aber meine Sportschuhe sind gut. Ich nehme Brot, Äpfel und Wasser mit.\nBis Sonntag und liebe Grüße\nElif",
+    "notes": [
+      "Her soruya bir cevap: pazar vaktim var, spor ayakkabılarım iyi, ekmek, elma ve su götürüyorum.",
+      "„keine Wanderschuhe“: çoğul isimle olumsuzluk „keine“.",
+      "Ayrılabilen fiil: mitnehmen → „Ich nehme … mit.“",
+      "Sonda selam ve ad var."
+    ]
+  }
+}

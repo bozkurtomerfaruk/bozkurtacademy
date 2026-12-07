@@ -65,7 +65,7 @@
 #page-exams .exam-teil-title{font-weight:600}
 #page-exams .exam-teil-empty{color:var(--ba-muted)!important;font-size:var(--ba-small)!important}
 #page-exams .exam-teil>.exam-start{margin-top:auto;align-self:flex-start}
-#page-exams .exam-sets{display:grid;gap:0;margin:auto 0 0;padding:0;list-style:none}
+#page-exams .exam-sets{display:grid;gap:0;margin:0;padding:0;list-style:none}
 #page-exams .exam-set{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:4px dotted var(--ba-paper-2)}
 #page-exams .exam-set-title{min-width:0;overflow-wrap:anywhere}
 #page-exams .exam-start{flex:none;min-height:44px;padding:0 20px}

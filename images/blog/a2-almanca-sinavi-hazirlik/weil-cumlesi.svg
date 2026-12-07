@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360">
+<style>
+.f-bg{fill:#f3f0e8}.f-bg2{fill:#e6e1d5}.f-gr{fill:#ddd6c6}.f-ink{fill:#2a2a26}.f-mut{fill:#55534a}
+.f-acc{fill:#45572f}.f-on{fill:#ffffff}.f-der{fill:#2c5f9e}.f-die{fill:#a3352c}.f-das{fill:#35703e}
+.f-der-bg{fill:#dbe5f1}.f-die-bg{fill:#f4e0dc}.f-das-bg{fill:#dde9d7}.f-ln{fill:none;stroke:#857d6b;stroke-width:2}
+.f-ln-acc{fill:none;stroke:#45572f;stroke-width:3}
+text{font-family:"Albert Sans",system-ui,sans-serif}.f-serif{font-family:"STIX Two Text",Georgia,serif}.f-b{font-weight:600}
+</style>
+<rect class="f-bg" width="560" height="360" rx="14"/>
+<text class="f-ink f-b" x="24" y="42" font-size="22">Yan cümlede fiilin yeri</text>
+<text class="f-mut" x="24" y="84" font-size="17">Ana cümle: fiil 2. sırada</text>
+<rect class="f-bg2" x="24" y="98" width="60" height="50" rx="10"/><text class="f-ink" x="54" y="130" font-size="19" text-anchor="middle" lang="de">Ich</text>
+<rect class="f-acc" x="96" y="98" width="80" height="50" rx="10"/><text class="f-on f-b" x="136" y="130" font-size="19" text-anchor="middle" lang="de">habe</text>
+<rect class="f-bg2" x="188" y="98" width="120" height="50" rx="10"/><text class="f-ink" x="248" y="130" font-size="19" text-anchor="middle" lang="de">heute Zeit.</text>
+<text class="f-acc f-b" x="136" y="172" font-size="17" text-anchor="middle">2. sıra</text>
+<text class="f-mut" x="24" y="214" font-size="17">weil ile yan cümle: fiil en sonda</text>
+<rect class="f-der-bg" x="24" y="228" width="70" height="50" rx="10"/><text class="f-der f-b" x="59" y="260" font-size="19" text-anchor="middle" lang="de">weil</text>
+<rect class="f-bg2" x="106" y="228" width="50" height="50" rx="10"/><text class="f-ink" x="131" y="260" font-size="19" text-anchor="middle" lang="de">ich</text>
+<rect class="f-bg2" x="168" y="228" width="140" height="50" rx="10"/><text class="f-ink" x="238" y="260" font-size="19" text-anchor="middle" lang="de">heute Zeit</text>
+<rect class="f-acc" x="320" y="228" width="80" height="50" rx="10"/><text class="f-on f-b" x="360" y="260" font-size="19" text-anchor="middle" lang="de">habe</text>
+<text class="f-acc f-b" x="360" y="302" font-size="17" text-anchor="middle">sonda</text>
+<text class="f-mut" x="24" y="340" font-size="17">Aynı kural dass ve wenn için de geçerli.</text>
+</svg>

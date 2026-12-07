@@ -33,3 +33,6 @@ Bu klasördeki her görselin kaynağı burada yazılıdır. Kurallar: `docs/haft
 | almanca-konusma-pratigi | kapak.svg → kapak-* | “Wie sagt man …?”, “Ja, genau!”, “Moment …” konuşma balonları | Özgün illüstrasyon | Bozkurt Academy |
 | almanca-konusma-pratigi | dort-yontem.svg | Evde tek başına konuşma pratiği için dört yöntem | Özgün illüstrasyon | Bozkurt Academy |
 | almanca-konusma-pratigi | fiilin-yeri.svg | Präsens ve Perfekt’te çekimli fiilin 2. sırada, ön ek/Partizip II’nin sonda olması | Özgün illüstrasyon | Bozkurt Academy |
+| a2-almanca-sinavi-hazirlik | kapak.svg → kapak-* | A1 ve A2 basamakları, “…, weil ich Zeit habe.” cümlesi | Özgün illüstrasyon | Bozkurt Academy |
+| a2-almanca-sinavi-hazirlik | weil-cumlesi.svg | Ana cümlede fiil 2. sırada, weil yan cümlesinde fiil sonda | Özgün illüstrasyon | Bozkurt Academy |
+| a2-almanca-sinavi-hazirlik | calisma-plani.svg | A2 sınavı için sekiz haftalık örnek çalışma planı | Özgün illüstrasyon | Bozkurt Academy |

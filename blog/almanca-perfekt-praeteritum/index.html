@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<!-- Bu dosya scripts/build-pages.mjs ile üretilir. Yazılar _blog/ klasöründe; değiştirince: node scripts/build-pages.mjs -->
+<html lang="tr" data-ba-fixed-lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ba:security -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com/firebasejs/ https://apis.google.com https://accounts.google.com/gsi/client https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; connect-src 'self' https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://content-firebaseappcheck.googleapis.com https://www.googleapis.com https://oauth2.googleapis.com/revoke https://accounts.google.com/gsi/ https://www.google.com/recaptcha/ https://api.web3forms.com https://bozkurtacademy.goatcounter.com https://schreiben-kontrol.bozkurtt-omerfaruk.workers.dev http://127.0.0.1:8080 http://127.0.0.1:9099 http://127.0.0.1:8787; frame-src https://accounts.google.com https://bozkurtacademy-8ab85.firebaseapp.com https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <script src="/js/theme-init.js?v=1"></script>
+  <!-- /ba:security -->
+  <meta name="theme-color" content="#f8f7f3" />
+  <title>Almanca Perfekt ve Präteritum Farkı | Bozkurt Academy</title>
+  <meta name="description" content="Almanca Perfekt ve Präteritum ne zaman kullanılır? Geçmiş zamanın kuruluşu, haben mi sein mi, sık hatalar ve günlük konuşmadan örnekler." />
+  <meta name="robots" content="noindex" />
+  <link rel="canonical" href="https://bozkurtacademy.com/blog/almanca-perfekt-praeteritum/" />
+  <link rel="alternate" type="application/atom+xml" title="Bozkurt Academy Blog" href="https://bozkurtacademy.com/blog/feed.xml" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+  <!-- Manifest bilerek yok (PWA kurulumu kapalı). Play Store uygulaması çıkınca geri eklenecek: README.md › "PWA / uygulama kurulumu". -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Bozkurt Academy" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:url" content="https://bozkurtacademy.com/blog/almanca-perfekt-praeteritum/" />
+  <meta property="og:title" content="Almanca Perfekt ve Präteritum Farkı | Bozkurt Academy" />
+  <meta property="og:description" content="Almanca Perfekt ve Präteritum ne zaman kullanılır? Geçmiş zamanın kuruluşu, haben mi sein mi, sık hatalar ve günlük konuşmadan örnekler." />
+  <meta property="og:image" content="https://bozkurtacademy.com/images/blog/almanca-perfekt-praeteritum/kapak-1200.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="“Almancada geçmiş zaman – Perfekt mi, Präteritum mu?” yazısı; altında iki kart: Perfekt (konuşma) Ich habe … gemacht, Präteritum (yazı) Ich war müde" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Almanca Perfekt ve Präteritum Farkı | Bozkurt Academy" />
+  <meta name="twitter:description" content="Almanca Perfekt ve Präteritum ne zaman kullanılır? Geçmiş zamanın kuruluşu, haben mi sein mi, sık hatalar ve günlük konuşmadan örnekler." />
+  <meta name="twitter:image" content="https://bozkurtacademy.com/images/blog/almanca-perfekt-praeteritum/kapak-1200.jpg" />
+  <link rel="preload" href="/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css?v=13" />
+  <link rel="stylesheet" href="/css/base.css?v=18" />
+  <link rel="stylesheet" href="/css/landing.css?v=1" />
+  <link rel="stylesheet" href="/css/blog.css?v=6" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://bozkurtacademy.com/blog/almanca-perfekt-praeteritum/#webpage",
+        "url": "https://bozkurtacademy.com/blog/almanca-perfekt-praeteritum/",
+        "name": "Almanca Perfekt ve Präteritum Farkı | Bozkurt Academy",
+        "description": "Almanca Perfekt ve Präteritum ne zaman kullanılır? Geçmiş zamanın kuruluşu, haben mi sein mi, sık hatalar ve günlük konuşmadan örnekler.",
+        "inLanguage": "tr-TR",
+        "isPartOf": {
+          "@id": "https://bozkurtacademy.com/#website"
+        },
+        "breadcrumb": {
+          "@id": "https://bozkurtacademy.com/blog/almanca-perfekt-praeteritum/#breadcrumb"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://bozkurtacademy.com/images/blog/almanca-perfekt-praeteritum/kapak-1200.jpg"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://bozkurtacademy.com/blog/almanca-perfekt-praeteritum/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana sayfa",
+            "item": "https://bozkurtacademy.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://bozkurtacademy.com/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Perfekt ve Präteritum",
+            "item": "https://bozkurtacademy.com/blog/almanca-perfekt-praeteritum/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  </head>
+<body class="academy-theme lp-page bl-page">
+  <a class="skip-link" href="#main" data-skip-link>Ana içeriğe geç</a>
+  <div class="shell">
+    <header class="topbar">
+      <nav class="nav" aria-label="Site menüsü" data-i18n-aria="navMenuLabel">
+        <a class="brand" href="/" aria-label="Bozkurt Academy ana sayfa" data-i18n-aria="brandHomeLabel">
+          <img src="/images/logo-mark.svg" width="64" height="64" alt="" class="brand-logo brand-logo-light"><img src="/images/logo-mark-dark.svg" width="64" height="64" alt="" class="brand-logo brand-logo-dark">
+          <div><div class="brand-title">Bozkurt Academy</div><div class="brand-sub" data-i18n="brandSub">Almancada net ilerleme</div></div>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteMenu" data-i18n="menuOpen">Menü</button>
+        <div class="nav-links" id="siteMenu">
+          <a class="nav-link" href="/" data-i18n="navHome">Ana Sayfa</a>
+          <a class="nav-link" href="/online-almanca-dersi/" data-i18n="navLessons">Almanca Dersleri</a>
+          <a class="nav-link" href="/almanca-gramer/" data-i18n="navGrammar">Gramer</a>
+          <a class="nav-link" href="/almanca-alistirmalari/" data-i18n="navExercises">Alıştırmalar</a>
+          <a class="nav-link" href="/almanca-alistirmalari/" data-i18n="navExams">Sınav Hazırlığı</a>
+          <a class="nav-link active" href="/blog/" aria-current="page" data-i18n="navBlog">Blog</a>
+          <a class="nav-link" href="/hakkimda/" data-i18n="navAbout">Hakkımda</a>
+          <a class="nav-link" href="/iletisim/" data-i18n="navContact">İletişim</a>
+          <!-- Hesap bağlantısı: ziyaretçide "Giriş"; daha önce giriş yapmış öğrencide "Panelim", öğretmende "Öğretmen paneli" (js/app.js → accountNav). -->
+          <a class="nav-link nav-account" href="/giris.html" id="navAccount" data-i18n="navLogin">Giriş</a>
+        </div>
+        <div class="nav-actions">
+        <a class="btn primary nav-cta" href="/iletisim/" data-i18n="ctaFreeInfo">Ücretsiz bilgi al</a>
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Koyu temaya geç" aria-pressed="false"><svg class="theme-icon theme-icon-moon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="currentColor"/></svg><svg class="theme-icon theme-icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <div class="lang" aria-label="Dil seçimi" data-i18n-aria="langChoice">
+          <button data-lang="tr" class="active">TR</button>
+          <button data-lang="de">DE</button>
+          <button data-lang="en">EN</button>
+        </div>
+        </div>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1" class="lp-main">
+      <nav class="lp-breadcrumb" aria-label="Sayfa yolu" data-i18n-aria="breadcrumbLabel"><ol><li><a href="/">Ana sayfa</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Perfekt ve Präteritum</li></ol></nav>
+      
+      <article class="bl-article" aria-labelledby="bl-title">
+        <p class="bl-draft" role="note">Taslak: Bu yazı henüz yayınlanmadı (planlanan tarih: 14 Aralık 2026).</p>
+        <header class="bl-header">
+          <p class="bl-meta">Ömer Faruk Bozkurt · <time datetime="2026-12-14">14 Aralık 2026</time></p>
+          <h1 id="bl-title">Almancada Geçmiş Zaman: Perfekt ve Präteritum Ne Zaman Kullanılır?</h1>
+          <p class="lp-lead">Almancada geçmişi anlatmanın iki yolu var: Perfekt ve Präteritum. Bu yazıda ikisinin nasıl kurulduğunu ve konuşurken hangisini seçmen gerektiğini basit örneklerle anlatıyorum.</p>
+        </header>
+        <figure class="bl-cover"><picture><source type="image/webp" srcset="/images/blog/almanca-perfekt-praeteritum/kapak-480.webp 480w, /images/blog/almanca-perfekt-praeteritum/kapak-800.webp 800w, /images/blog/almanca-perfekt-praeteritum/kapak-1200.webp 1200w" sizes="(max-width: 800px) calc(100vw - 32px), 760px"><img src="/images/blog/almanca-perfekt-praeteritum/kapak-800.jpg" srcset="/images/blog/almanca-perfekt-praeteritum/kapak-480.jpg 480w, /images/blog/almanca-perfekt-praeteritum/kapak-800.jpg 800w, /images/blog/almanca-perfekt-praeteritum/kapak-1200.jpg 1200w" sizes="(max-width: 800px) calc(100vw - 32px), 760px" width="1200" height="630" fetchpriority="high" decoding="async" alt="“Almancada geçmiş zaman – Perfekt mi, Präteritum mu?” yazısı; altında iki kart: Perfekt (konuşma) Ich habe … gemacht, Präteritum (yazı) Ich war müde"></picture></figure>
+        <div class="lp-prose bl-body">
+<h2>Almancada geçmiş zamanın iki yolu</h2>
+<p>Türkçede “gittim” ve “gitmiştim” gibi farklı geçmiş zaman ekleri var. Almancada da geçmişi anlatmanın birden fazla yolu bulunur. Başlangıçta bilmen gereken iki tanesi şunlardır: <strong>Perfekt</strong> ve <strong>Präteritum</strong>. İkisi de çoğu zaman Türkçedeki “-dı, -di” ile çevrilir. Aralarındaki fark anlamdan çok, <strong>nerede kullanıldıklarıdır</strong>.</p>
+<p>Kısaca karşılaştıralım:</p>
+<div class="bl-table-scroll" role="region" aria-label="Perfekt ile Präteritum karşılaştırması" tabindex="0">
+<table class="bl-compare">
+  <caption>Perfekt ve Präteritum</caption>
+  <thead><tr><th scope="col">Konu</th><th scope="col">Perfekt</th><th scope="col">Präteritum</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Yapı</th><td><span lang="de">haben</span>/<span lang="de">sein</span> + Partizip II</td><td>Fiilin tek kelimelik geçmiş hâli</td></tr>
+    <tr><th scope="row">Nerede?</th><td>Günlük konuşma, kısa mesaj</td><td>Yazı dili: hikâye, haber, roman</td></tr>
+    <tr><th scope="row">Örnek</th><td><span lang="de"><em>Ich habe gearbeitet.</em></span></td><td><span lang="de"><em>Ich arbeitete.</em></span></td></tr>
+    <tr><th scope="row">Türkçesi</th><td colspan="2">Çalıştım.</td></tr>
+  </tbody>
+</table>
+</div>
+<p>İyi haber şu: konuşurken çoğu fiilde Perfekt kullanırsın. Präteritum’u konuşmada yalnızca birkaç sık fiil için bilmen yeterli. Bunu aşağıda adım adım göreceğiz.</p>
+
+<h2>Perfekt nasıl kurulur?</h2>
+<p>Perfekt iki parçadan oluşur: çekimli bir yardımcı fiil (<span lang="de">haben</span> veya <span lang="de">sein</span>) ve fiilin <strong>Partizip II</strong> hâli. Yardımcı fiil cümlede <strong>2. sırada</strong> durur, Partizip II ise <strong>en sona</strong> gider:</p>
+<ul>
+  <li><span lang="de"><em>Ich habe gestern Pizza gegessen.</em></span> (Dün pizza yedim.)</li>
+  <li><span lang="de"><em>Wir sind nach Berlin gefahren.</em></span> (Berlin’e gittik. / Berlin’e arabayla gittik.)</li>
+  <li><span lang="de"><em>Hast du deine Hausaufgaben gemacht?</em></span> (Ödevlerini yaptın mı?)</li>
+</ul>
+<figure class="bl-fig"><svg role="img" aria-label="İki cümle: Ich habe gestern Pizza gegessen ve Wir sind nach Berlin gefahren; habe ve sind 2. sırada, Partizip II gegessen ve gefahren en sonda" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360">
+<rect class="f-bg" width="560" height="360" rx="14"/>
+<text class="f-ink f-b" x="24" y="42" font-size="22">Perfekt’in çerçevesi</text>
+<text class="f-mut" x="24" y="80" font-size="17">haben ile</text>
+<rect class="f-bg2" x="24" y="94" width="50" height="50" rx="10"/><text class="f-ink" x="49" y="126" font-size="19" text-anchor="middle" lang="de">Ich</text>
+<rect class="f-acc" x="84" y="94" width="76" height="50" rx="10"/><text class="f-on f-b" x="122" y="126" font-size="19" text-anchor="middle" lang="de">habe</text>
+<rect class="f-bg2" x="170" y="94" width="196" height="50" rx="10"/><text class="f-ink" x="268" y="126" font-size="19" text-anchor="middle" lang="de">gestern Pizza</text>
+<rect class="f-der-bg" x="376" y="94" width="160" height="50" rx="10"/><text class="f-der f-b" x="456" y="126" font-size="19" text-anchor="middle" lang="de">gegessen.</text>
+<text class="f-mut" x="24" y="170" font-size="17">Dün pizza yedim.</text>
+<text class="f-mut" x="24" y="214" font-size="17">sein ile (hareket)</text>
+<rect class="f-bg2" x="24" y="228" width="56" height="50" rx="10"/><text class="f-ink" x="52" y="260" font-size="19" text-anchor="middle" lang="de">Wir</text>
+<rect class="f-acc" x="90" y="228" width="70" height="50" rx="10"/><text class="f-on f-b" x="125" y="260" font-size="19" text-anchor="middle" lang="de">sind</text>
+<rect class="f-bg2" x="170" y="228" width="196" height="50" rx="10"/><text class="f-ink" x="268" y="260" font-size="19" text-anchor="middle" lang="de">nach Berlin</text>
+<rect class="f-der-bg" x="376" y="228" width="160" height="50" rx="10"/><text class="f-der f-b" x="456" y="260" font-size="19" text-anchor="middle" lang="de">gefahren.</text>
+<text class="f-mut" x="24" y="304" font-size="17">Berlin’e gittik.</text>
+<text class="f-acc f-b" x="24" y="340" font-size="17">2. sıra: haben/sein</text>
+<text class="f-der f-b" x="536" y="340" font-size="17" text-anchor="end">sonda: Partizip II</text>
+</svg></figure>
+
+<p>Cümle ne kadar uzarsa uzasın, bu “çerçeve” bozulmaz. Kelime sırasının temelini <a href="/almanca-gramer/a1/satzbau/">Almanca cümle yapısı</a> dersinde bulabilirsin.</p>
+
+<h3>Partizip II: ge-…-t ve ge-…-en</h3>
+<p>Düzenli fiillerde kural basittir: kökün önüne <span lang="de">ge-</span>, sonuna <span lang="de">-t</span> gelir. Düzensiz fiiller ise çoğu zaman <span lang="de">-en</span> ile biter ve kökleri değişebilir. Bunları ezberlemek gerekir:</p>
+<div class="bl-table-scroll" role="region" aria-label="Partizip II örnekleri" tabindex="0">
+<table class="bl-compare">
+  <caption>Partizip II örnekleri</caption>
+  <thead><tr><th scope="col">Fiil türü</th><th scope="col">Mastar</th><th scope="col">Partizip II</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Düzenli</th><td lang="de">machen, kaufen, arbeiten</td><td lang="de">gemacht, gekauft, gearbeitet</td></tr>
+    <tr><th scope="row">Düzensiz</th><td lang="de">essen, trinken, schreiben</td><td lang="de">gegessen, getrunken, geschrieben</td></tr>
+    <tr><th scope="row">Ayrılabilen</th><td lang="de">einkaufen, aufstehen, anrufen</td><td lang="de">eingekauft, aufgestanden, angerufen</td></tr>
+    <tr><th scope="row"><span lang="de">ge-</span> almayan</th><td lang="de">besuchen, verstehen, studieren</td><td lang="de">besucht, verstanden, studiert</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Dikkat: <a href="/almanca-gramer/a1/trennbare-verben/">ayrılabilen fiillerde</a> <span lang="de">ge-</span> ön ek ile kökün arasına girer (<span lang="de">ein<strong>ge</strong>kauft</span>). <span lang="de">be-</span>, <span lang="de">ver-</span>, <span lang="de">er-</span> gibi ayrılmayan ön eklerle başlayan fiiller ve <span lang="de">-ieren</span> ile biten fiiller ise hiç <span lang="de">ge-</span> almaz.</p>
+
+<h3>haben mi, sein mi?</h3>
+<p>Fiillerin çoğu Perfekt’te <span lang="de">haben</span> ile kurulur. <span lang="de">sein</span> ise iki durumda kullanılır:</p>
+<ul>
+  <li><strong>Bir yerden bir yere hareket:</strong> <span lang="de"><em>Ich bin nach Hause gegangen.</em></span> (Eve gittim.) – <span lang="de"><em>Sie ist mit dem Flugzeug geflogen.</em></span> (Uçakla uçtu / gitti.)</li>
+  <li><strong>Durum değişikliği:</strong> <span lang="de"><em>Ich bin um sieben Uhr aufgestanden.</em></span> (Saat yedide kalktım.) – <span lang="de"><em>Das Baby ist eingeschlafen.</em></span> (Bebek uyudu / uykuya daldı.)</li>
+</ul>
+<p>Bunlara ek olarak <span lang="de">sein</span>, <span lang="de">bleiben</span>, <span lang="de">werden</span> ve <span lang="de">passieren</span> da <span lang="de">sein</span> ile kurulur: <span lang="de"><em>Was ist passiert?</em></span> (Ne oldu?) Emin olmadığında sözlükte fiilin yanındaki notlara bak; çoğu sözlük yardımcı fiili gösterir. Konunun tamamını alıştırmalarla birlikte <a href="/almanca-gramer/a1/perfekt/">Perfekt dersinde</a> anlattım.</p>
+
+<h2>Präteritum nasıl kurulur?</h2>
+<p>Präteritum tek kelimedir; yardımcı fiil gerekmez. Düzenli fiillerde köke <span lang="de">-te</span> eklenir: <span lang="de"><em>ich machte</em></span> (yaptım), <span lang="de"><em>er spielte</em></span> (oynadı). Düzensiz fiillerin ise kendine özgü hâlleri vardır: <span lang="de"><em>ich ging</em></span> (gittim), <span lang="de"><em>ich kam</em></span> (geldim), <span lang="de"><em>ich sah</em></span> (gördüm).</p>
+<p>Konuşmada en çok karşına çıkacak Präteritum biçimleri şunlardır:</p>
+<div class="bl-table-scroll" role="region" aria-label="sein, haben ve modal fiillerin Präteritum hâlleri" tabindex="0">
+<table class="bl-compare">
+  <caption>Konuşmada Präteritum ile kullanılan sık fiiller</caption>
+  <thead><tr><th scope="col">Mastar</th><th scope="col"><span lang="de">ich / er</span></th><th scope="col"><span lang="de">wir / sie</span></th><th scope="col">Türkçesi</th></tr></thead>
+  <tbody>
+    <tr><th scope="row" lang="de">sein</th><td lang="de">war</td><td lang="de">waren</td><td>idim</td></tr>
+    <tr><th scope="row" lang="de">haben</th><td lang="de">hatte</td><td lang="de">hatten</td><td>vardı</td></tr>
+    <tr><th scope="row" lang="de">können</th><td lang="de">konnte</td><td lang="de">konnten</td><td>-ebildim</td></tr>
+    <tr><th scope="row" lang="de">müssen</th><td lang="de">musste</td><td lang="de">mussten</td><td>-meliydim</td></tr>
+    <tr><th scope="row" lang="de">wollen</th><td lang="de">wollte</td><td lang="de">wollten</td><td>istedim</td></tr>
+  </tbody>
+</table>
+</div>
+<p><span lang="de">ich</span> ve <span lang="de">er/sie/es</span> biçimlerinin aynı olduğuna dikkat et: <span lang="de"><em>ich war – er war</em></span> (ben idim – o idi), <span lang="de"><em>wir hatten – sie hatten</em></span> (bizim … vardı – onların … vardı). <span lang="de">du</span> ve <span lang="de">ihr</span> gibi diğer şahıslarla birlikte bütün tabloyu <a href="/almanca-gramer/a2/praeteritum/">Präteritum dersinde</a> bulabilirsin.</p>
+
+<h2>Ne zaman hangisini kullanmalısın?</h2>
+<p>Pratikte şu basit kural çoğu durumda işini görür:</p>
+<ul>
+  <li><strong>Konuşurken ve kısa mesaj yazarken:</strong> çoğu fiilde Perfekt.</li>
+  <li><strong><span lang="de">sein</span>, <span lang="de">haben</span> ve modal fiiller:</strong> konuşmada da genellikle Präteritum (<span lang="de">war</span>, <span lang="de">hatte</span>, <span lang="de">konnte</span>, <span lang="de">musste</span>).</li>
+  <li><strong>Hikâye, haber ve roman gibi yazılı metinler:</strong> çoğunlukla Präteritum. Masallar bile böyle başlar: <span lang="de"><em>Es war einmal ein König.</em></span> (Bir zamanlar bir kral varmış.)</li>
+</ul>
+<figure class="bl-fig"><svg role="img" aria-label="Üç kutu: konuşma ve kısa mesajda Perfekt (Ich bin ins Kino gegangen), sein, haben ve modal fiillerde Präteritum (war, hatte, konnte, musste), hikâye, haber ve romanda Präteritum (Es war einmal ein König)" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" width="560" height="380">
+<rect class="f-bg" width="560" height="380" rx="14"/>
+<text class="f-ink f-b" x="24" y="42" font-size="22">Ne zaman hangisi?</text>
+<rect class="f-der-bg" x="24" y="62" width="512" height="92" rx="12"/>
+<text class="f-der f-b" x="44" y="92" font-size="18">Konuşma, kısa mesaj → Perfekt</text>
+<text class="f-ink" x="44" y="128" font-size="18" lang="de">Ich bin ins Kino gegangen.</text>
+<rect class="f-das-bg" x="24" y="166" width="512" height="92" rx="12"/>
+<text class="f-das f-b" x="44" y="196" font-size="18">sein, haben, modal fiiller → Präteritum</text>
+<text class="f-ink" x="44" y="232" font-size="18" lang="de">war · hatte · konnte · musste</text>
+<rect class="f-bg2" x="24" y="270" width="512" height="92" rx="12"/>
+<text class="f-acc f-b" x="44" y="300" font-size="18">Hikâye, haber, roman → Präteritum</text>
+<text class="f-ink" x="44" y="336" font-size="18" lang="de">Es war einmal ein König.</text>
+</svg></figure>
+
+<p>Bu ayrım kesin bir yasak değil, bir alışkanlıktır. Örneğin Almanya’nın güneyinde ve Avusturya’da konuşmada <span lang="de"><em>ich bin gewesen</em></span> gibi Perfekt biçimleri de çok duyulur. Ama yukarıdaki kuralla konuşursan doğal ve anlaşılır bir Almanca kullanmış olursun.</p>
+<p>Şimdi iki zamanın günlük bir sohbette nasıl bir arada kullanıldığına bakalım:</p>
+<ul>
+  <li><strong>A:</strong> <span lang="de">Was hast du am Wochenende gemacht?</span> – Hafta sonu ne yaptın?</li>
+  <li><strong>B:</strong> <span lang="de">Am Samstag bin ich ins Kino gegangen. Der Film war sehr gut.</span> – Cumartesi sinemaya gittim. Film çok iyiydi.</li>
+  <li><strong>A:</strong> <span lang="de">Und am Sonntag?</span> – Ya pazar?</li>
+  <li><strong>B:</strong> <span lang="de">Da hatte ich keine Zeit. Ich musste für die Prüfung lernen.</span> – O gün vaktim yoktu. Sınav için çalışmam gerekiyordu.</li>
+</ul>
+<p>Gördüğün gibi <span lang="de">machen</span> ve <span lang="de">gehen</span> Perfekt’te; <span lang="de">sein</span>, <span lang="de">haben</span> ve <span lang="de">müssen</span> Präteritum’da. Almanca konuşan biri tam olarak böyle konuşur.</p>
+
+<h2>Sık yapılan hatalar</h2>
+<p>Geçmiş zamanı yeni öğrenenlerin en çok yaptığı hatalar şunlardır:</p>
+<ul>
+  <li><strong>Hareket fiilinde haben kullanmak:</strong> <span lang="de"><s>Ich habe nach Hause gegangen.</s></span> yerine <span lang="de"><em>Ich bin nach Hause gegangen.</em></span></li>
+  <li><strong>Partizip II’yi sona koymamak:</strong> <span lang="de"><s>Ich habe gekauft ein Buch.</s></span> yerine <span lang="de"><em>Ich habe ein Buch gekauft.</em></span> (Bir kitap aldım.)</li>
+  <li><strong>-ieren fiillerine ge- eklemek:</strong> <span lang="de"><s>gestudiert</s></span> yerine <span lang="de"><em>studiert</em></span>: <span lang="de"><em>Er hat in Wien studiert.</em></span> (Viyana’da okudu.)</li>
+  <li><strong>sein fiilinde uzun yolu seçmek:</strong> <span lang="de"><em>Ich bin gestern müde gewesen.</em></span> yanlış değildir, ama <span lang="de"><em>Ich war gestern müde.</em></span> (Dün yorgundum.) çok daha sık kullanılır.</li>
+</ul>
+
+<h2>Geçmiş zamanı nasıl çalışabilirsin?</h2>
+<p>Kuralları okumak yetmez; geçmiş zamanı her gün biraz kullanman gerekir. Birkaç öneri:</p>
+<ul>
+  <li><strong>Akşam üç cümle:</strong> Her akşam o gün ne yaptığını Perfekt ile üç cümleyle yaz veya söyle: <span lang="de"><em>Ich habe gearbeitet. Ich habe eingekauft. Ich bin früh ins Bett gegangen.</em></span> (Çalıştım. Alışveriş yaptım. Erken yattım.)</li>
+  <li><strong>Fiil kartları:</strong> Her düzensiz fiili üç hâliyle birlikte öğren: <span lang="de"><em>gehen – ging – ist gegangen</em></span>. Yardımcı fiili de karta yaz.</li>
+  <li><strong>Kısa metin oku:</strong> Basit hikâyelerde Präteritum biçimlerinin altını çiz ve mastarlarını bulmaya çalış.</li>
+  <li><strong>Alıştırma çöz:</strong> Öğrencilerim için sitede <a href="/#exercises">gramer alıştırmaları</a> var; Perfekt ve Präteritum konularını orada da tekrar edebilirsin.</li>
+</ul>
+<p>Gününü anlatma alıştırmasının ayrıntıları <a href="/blog/almanca-konusma-pratigi/">Almanca konuşma pratiği</a> yazısında. Geçmiş zaman A2 sınavlarının da temel konularından biri; hazırlık için <a href="/blog/a2-almanca-sinavi-hazirlik/">A2 Almanca sınavına hazırlık</a> yazısına bakabilirsin. Daha ileride, B1’de <a href="/almanca-gramer/b1/praeteritum-b1/">Präteritum’un geri kalan biçimleri</a> ve <a href="/almanca-gramer/b1/plusquamperfekt/">Plusquamperfekt</a> (“yapmıştım”) gelir.</p>
+<p>Geçmiş zamanı derste birlikte, kendi cümlelerinle çalışmak istersen <a href="/a2-almanca-kursu/">A2 Almanca kursu</a> ve <a href="/almanca-ozel-ders/">Almanca özel ders</a> sayfalarına göz atabilir ya da <a href="/iletisim/">iletişim</a> sayfasından bana yazabilirsin.</p>
+        </div>
+        <section class="lp-section" aria-labelledby="bl-related"><h2 id="bl-related">İlgili sayfalar</h2><ul class="lp-related"><li><a href="/almanca-gramer/a1/perfekt/"><strong>Perfekt</strong></a></li><li><a href="/almanca-gramer/a2/praeteritum/"><strong>Präteritum</strong></a></li><li><a href="/a2-almanca-kursu/"><strong>A2 Almanca Kursu</strong></a></li></ul></section>
+      </article>
+      <section class="lp-cta" aria-labelledby="bl-cta">
+        <div>
+          <h2 id="bl-cta">Bu konuyu birlikte çalışmak ister misin?</h2>
+          <p>Seviyene ve hedefine göre <a href="/almanca-ozel-ders/">birebir</a> veya <a href="/almanca-grup-dersi/">grup dersi</a>. İlk ders ücretsiz.</p>
+        </div>
+        <a class="btn" href="/iletisim/">Ücretsiz bilgi al</a>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-brand"><img src="/images/logo-mark.svg" width="64" height="64" alt="" class="footer-logo brand-logo-light"><img src="/images/logo-mark-dark.svg" width="64" height="64" alt="" class="footer-logo brand-logo-dark"><div><strong>Bozkurt Academy</strong><br><span data-i18n="footerText">Online Almanca dersleri ve öğrenme materyalleri</span></div></div>
+      <nav class="footer-pages" aria-label="Site sayfaları" data-i18n-aria="footerPages">
+          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupLessons">Dersler</p><ul><li><a href="/online-almanca-dersi/" data-i18n="footerOnline">Online Almanca dersi</a></li><li><a href="/almanca-ozel-ders/" data-i18n="footerPrivate">Almanca özel ders</a></li><li><a href="/almanca-grup-dersi/" data-i18n="footerGroup">Almanca grup dersi</a></li><li><a href="/almanca-sinav-hazirlik/" data-i18n="footerExamPrep">Sınav hazırlık</a></li><li><a href="/almanca-alistirmalari/" data-i18n="footerStudentPractice">Alıştırmalar ve sınav setleri</a></li></ul></div>
+          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupLevels">Seviyeler</p><ul><li><a href="/a1-almanca-kursu/" data-i18n="footerA1">A1 Almanca kursu</a></li><li><a href="/a2-almanca-kursu/" data-i18n="footerA2">A2 Almanca kursu</a></li><li><a href="/b1-almanca-kursu/" data-i18n="footerB1">B1 Almanca kursu</a></li><li><a href="/b2-almanca-kursu/" data-i18n="footerB2">B2 Almanca kursu</a></li></ul></div>
+          <div class="footer-group"><p class="footer-group-title" data-i18n="footerGroupFree">Ücretsiz çalış</p><ul><li><a href="/almanca-gramer/" data-i18n="footerGrammar">Gramer konuları</a></li><li><a href="/#seviye-testi" data-i18n="footerPlacement">Seviye testi</a></li><li><a href="/almanca-alfabe/" data-i18n="footerAlphabet">Almanca alfabe oyunu</a></li></ul></div>
+          <div class="footer-group"><p class="footer-group-title">Bozkurt Academy</p><ul><li><a href="/hakkimda/" data-i18n="navAbout">Hakkımda</a></li><li><a href="/blog/" data-i18n="navBlog">Blog</a></li><li><a href="/sss/" data-i18n="footerFaq">Sıkça sorulan sorular</a></li><li><a href="/iletisim/" data-i18n="navContact">İletişim</a></li></ul></div>
+      </nav>
+      <div class="footer-meta">
+        <nav class="footer-links" aria-label="Yasal bilgiler" data-i18n-aria="footerLegal">
+          <a href="/privacy.html" data-i18n="footerPrivacy">Gizlilik politikası</a>
+          <a href="/impressum/" data-i18n="footerImprint">Künye (Impressum)</a>
+        </nav>
+        <span>© 2026 Bozkurt Academy</span>
+      </div>
+    </footer>
+    <a class="ba-sticky-cta btn primary" href="/iletisim/" data-i18n="ctaFreeInfo">Ücretsiz bilgi al</a>
+    </div>
+  <script src="/js/app.js?v=69"></script>
+  <script src="/js/theme.js?v=10"></script>
+  <script defer data-goatcounter="https://bozkurtacademy.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' src="/js/vendor/count.js?v=2.7.0"></script>
+  <script defer src="/js/analytics.js?v=7"></script>
+  
+</body>
+</html>

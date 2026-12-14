@@ -36,3 +36,6 @@ Bu klasördeki her görselin kaynağı burada yazılıdır. Kurallar: `docs/haft
 | a2-almanca-sinavi-hazirlik | kapak.svg → kapak-* | A1 ve A2 basamakları, “…, weil ich Zeit habe.” cümlesi | Özgün illüstrasyon | Bozkurt Academy |
 | a2-almanca-sinavi-hazirlik | weil-cumlesi.svg | Ana cümlede fiil 2. sırada, weil yan cümlesinde fiil sonda | Özgün illüstrasyon | Bozkurt Academy |
 | a2-almanca-sinavi-hazirlik | calisma-plani.svg | A2 sınavı için sekiz haftalık örnek çalışma planı | Özgün illüstrasyon | Bozkurt Academy |
+| almanca-perfekt-praeteritum | kapak.svg → kapak-* | Perfekt (Ich habe … gemacht) ve Präteritum (Ich war müde) kartları | Özgün illüstrasyon | Bozkurt Academy |
+| almanca-perfekt-praeteritum | perfekt-cercevesi.svg | Perfekt’te haben/sein 2. sırada, Partizip II sonda | Özgün illüstrasyon | Bozkurt Academy |
+| almanca-perfekt-praeteritum | hangisi-ne-zaman.svg | Perfekt ve Präteritum’un kullanıldığı yerler | Özgün illüstrasyon | Bozkurt Academy |

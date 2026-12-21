@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360">
+<style>
+.f-bg{fill:#f3f0e8}.f-bg2{fill:#e6e1d5}.f-gr{fill:#ddd6c6}.f-ink{fill:#2a2a26}.f-mut{fill:#55534a}
+.f-acc{fill:#45572f}.f-on{fill:#ffffff}.f-der{fill:#2c5f9e}.f-die{fill:#a3352c}.f-das{fill:#35703e}
+.f-der-bg{fill:#dbe5f1}.f-die-bg{fill:#f4e0dc}.f-das-bg{fill:#dde9d7}.f-ln{fill:none;stroke:#857d6b;stroke-width:2}
+.f-ln-acc{fill:none;stroke:#45572f;stroke-width:3}
+text{font-family:"Albert Sans",system-ui,sans-serif}.f-serif{font-family:"STIX Two Text",Georgia,serif}.f-b{font-weight:600}
+</style>
+<rect class="f-bg" width="560" height="360" rx="14"/>
+<text class="f-ink f-b" x="24" y="42" font-size="22">Hitap satırının kuralları</text>
+<rect class="f-der-bg" x="24" y="62" width="250" height="96" rx="12"/>
+<text class="f-der f-b" x="42" y="92" font-size="17">Erkek: -er</text>
+<text class="f-ink" x="42" y="124" font-size="17" lang="de">Sehr geehrt<tspan class="f-der f-b">er</tspan></text>
+<text class="f-ink" x="42" y="146" font-size="17" lang="de">Herr Schulz,</text>
+<rect class="f-die-bg" x="286" y="62" width="250" height="96" rx="12"/>
+<text class="f-die f-b" x="304" y="92" font-size="17">Kadın: -e</text>
+<text class="f-ink" x="304" y="124" font-size="17" lang="de">Sehr geehrt<tspan class="f-die f-b">e</tspan></text>
+<text class="f-ink" x="304" y="146" font-size="17" lang="de">Frau Schulz,</text>
+<rect class="f-bg2" x="24" y="172" width="512" height="170" rx="12"/>
+<text class="f-acc f-b" x="44" y="202" font-size="17">Virgülden sonra küçük harf</text>
+<text class="f-ink" x="44" y="236" font-size="18" lang="de">Sehr geehrte Frau Weber<tspan class="f-acc f-b">,</tspan></text>
+<text class="f-ink" x="44" y="266" font-size="18" lang="de"><tspan class="f-acc f-b">i</tspan>ch schreibe Ihnen, weil …</text>
+<line class="f-ln-acc" x1="44" y1="276" x2="58" y2="276"/>
+<text class="f-mut" x="44" y="304" font-size="17">İsimler ve Sie her zaman büyük harfle:</text>
+<text class="f-ink" x="44" y="328" font-size="17" lang="de">Sie, Ihnen, Ihr · Kurs, Termin</text>
+</svg>

@@ -133,7 +133,7 @@ Arama hacimleri Search Console verisi geldikçe gözden geçirilmeli. Resmî şa
 | 8 (30 Kasım 2026) | almanca konuşma pratiği | Almanca Konuşma Pratiği: Evde ve Derste Neler Yapılabilir? | /almanca-grup-dersi/, /almanca-ozel-ders/ | Yayınlandı |
 | 9 (7 Aralık 2026) | a2 almanca sınavı / dtz | A2 Seviyesinde Neler Öğrenilir? A2 Almanca Sınavına Hazırlık | /a2-almanca-kursu/, /almanca-gramer/a2/ (perfekt, dativ, nebensaetze) | Yayınlandı |
 | 10 (14 Aralık 2026) | almanca perfekt | Almancada Geçmiş Zaman: Perfekt ve Präteritum Ne Zaman Kullanılır? | /almanca-gramer/a1/perfekt/, /almanca-gramer/a2/praeteritum/ | Yayınlandı |
-| 11 (21 Ocak 2027) | almanca e-posta yazma / resmi mektup | Almanca E-posta ve Resmî Mektup Nasıl Yazılır? Örneklerle | /b1-almanca-kursu/, /almanca-sinav-hazirlik/ | Planlandı |
+| 11 (21 Aralık 2026) | almanca e-posta yazma / resmi mektup | Almanca E-posta ve Resmî Mektup Nasıl Yazılır? Örneklerle | /b1-almanca-kursu/, /almanca-sinav-hazirlik/ | Taslak yazıldı |
 | 12 (28 Ocak 2027) | b1 almanca sınavı | B1 Almanca Sınavına Nasıl Hazırlanılır? | /b1-almanca-kursu/, /almanca-sinav-hazirlik/, /almanca-gramer/b1/ | Planlandı |
 
 Her yazı en az bir kurs sayfasına, ilgili gramer derslerine ve sonunda iletişim sayfasına link verir. Kişisel deneyim veya başarı iddiası (öğrenci sayısı, geçme oranı vb.) yazılmaz.

@@ -1428,7 +1428,8 @@
         {
           "title": "7 · İşlem ile sonucu ayır",
           "paragraphs": [
-            "werden + Partizip II yapılan işlemi gösterir; sein + Partizip II çoğu uygun fiille sonuç durumunu gösterir. Die Tür wird geöffnet kapının açılma işlemini, Die Tür ist geöffnet kapının açık durumunu anlatır. Perfekt Passivde ise işlem anlatılır ve worden bulunur: Die Tür ist geöffnet worden."
+            "werden + Partizip II yapılan işlemi gösterir; sein + Partizip II çoğu uygun fiille sonuç durumunu gösterir. Die Tür wird geöffnet kapının açılma işlemini, Die Tür ist geöffnet kapının açık durumunu anlatır. Perfekt Passivde ise işlem anlatılır ve worden bulunur: Die Tür ist geöffnet worden.",
+            "Sonuç durumunu (Die Tür ist geöffnet), açılış saatlerindeki hat geöffnet kullanımını ve hangi fiillerle olduğunu ayrıntılı olarak Zustandspassiv konusunda bulabilirsin."
           ],
           "examples": [
             {
@@ -1487,9 +1488,9 @@
         }
       ],
       "related": [
+        "zustandspassiv",
         "praeteritum-b1",
-        "infinitiv-zu",
-        "konnektoren"
+        "infinitiv-zu"
       ],
       "check": {
         "question": "Die Dokumente müssen heute ___ ___. (prüfen, Passiv)",
@@ -1505,6 +1506,458 @@
         "tr": "Temel dönüşüm: Akkusativ nesne yeni özne olur.",
         "de": "Passiv – Erklärung auf Türkisch mit visuellen Beispielen.",
         "en": "Passive voice – Turkish explanation with visual examples."
+      }
+    },
+    {
+      "id": "zustandspassiv",
+      "title": "Zustandspassiv – işin sonucu: sein + Partizip II",
+      "lead": "Die Tür wird geöffnet cümlesi kapının açılma anını anlatır. İş bitince kapıya bakıp Die Tür ist geöffnet deriz: kapı artık açık. Zustandspassiv, yapılan bir işten sonra kalan durumu sein + Partizip II ile anlatır.",
+      "sections": [
+        {
+          "title": "1 · Önce süreç, sonra sonuç",
+          "paragraphs": [
+            "Vorgangspassiv (werden + Partizip II) bir işin yapıldığını anlatır: kapı açılıyor, araba tamir ediliyor. Zustandspassiv (sein + Partizip II) bu iş bittikten sonra kalan sonucu anlatır: kapı açık, araba tamir edilmiş.",
+            "Basit bir test kullan: Cümleden önce „Jetzt“ (şimdi) diyebiliyor ve sonucu görebiliyorsan Zustandspassiv uygundur. Die Tür wird geöffnet. → Jetzt ist sie geöffnet."
+          ],
+          "examples": [
+            {
+              "de": "Die Tür wird geöffnet.",
+              "tr": "Kapı açılıyor.",
+              "note": "Süreç: werden"
+            },
+            {
+              "de": "Jetzt ist die Tür geöffnet.",
+              "tr": "Şimdi kapı açık.",
+              "note": "Sonuç: sein"
+            },
+            {
+              "de": "Das Auto wird repariert. → Das Auto ist repariert.",
+              "tr": "Araba tamir ediliyor. → Araba tamir edilmiş (hazır).",
+              "note": ""
+            }
+          ],
+          "figure": {
+            "type": "tiles",
+            "items": [
+              [
+                "Die Tür wird geöffnet.",
+                "Süreç: iş şu an yapılıyor"
+              ],
+              [
+                "→",
+                "iş biter"
+              ],
+              [
+                "Die Tür ist geöffnet.",
+                "Sonuç: kapı açık duruyor"
+              ]
+            ],
+            "caption": "werden işi, sein işin sonucunu gösterir. Partizip II (geöffnet) değişmez."
+          }
+        },
+        {
+          "title": "2 · Yapı: sein + Partizip II",
+          "paragraphs": [
+            "sein özneye göre çekilir ve ikinci sıradadır; Partizip II cümlenin sonuna gider. Partizip II kurallarını Perfekt'ten biliyorsun: ge-öffn-et, ge-schlossen. -ieren ile biten fiiller (renoviert, reserviert) ve be-/er-/ver- ile başlayan fiiller (bezahlt, erledigt, verkauft) ge- almaz."
+          ],
+          "table": {
+            "headers": [
+              "Özne",
+              "sein",
+              "Partizip II"
+            ],
+            "rows": [
+              [
+                "ich",
+                "bin",
+                "angemeldet"
+              ],
+              [
+                "du",
+                "bist",
+                "eingeladen"
+              ],
+              [
+                "er / sie / es",
+                "ist",
+                "geöffnet"
+              ],
+              [
+                "wir",
+                "sind",
+                "angemeldet"
+              ],
+              [
+                "ihr",
+                "seid",
+                "eingeladen"
+              ],
+              [
+                "sie / Sie",
+                "sind",
+                "geschlossen"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "de": "Der Tisch ist reserviert.",
+              "tr": "Masa rezerve edilmiş.",
+              "note": ""
+            },
+            {
+              "de": "Die Rechnungen sind bezahlt.",
+              "tr": "Faturalar ödenmiş.",
+              "note": ""
+            },
+            {
+              "de": "Bist du schon angemeldet?",
+              "tr": "Kaydın yapıldı mı? (Kayıtlı mısın?)",
+              "note": "Soruda sein başa gelir."
+            }
+          ],
+          "figure": {
+            "type": "sentence",
+            "parts": [
+              "Die Fenster",
+              "sind",
+              "schon",
+              "geschlossen."
+            ],
+            "labels": [
+              "Özne (çoğul)",
+              "sein: 2. sıra",
+              "Zaman / ek bilgi",
+              "Partizip II: sonda"
+            ]
+          }
+        },
+        {
+          "title": "3 · Geçmişte durum: war / waren + Partizip II",
+          "paragraphs": [
+            "Geçmişteki bir anda durumun nasıl olduğunu anlatmak için sein'ın Präteritum biçimini kullan: war, waren. Partizip II yine aynı kalır. Bu yapı özellikle „als …“ cümleleriyle sık görülür: Biz vardığımızda oda çoktan temizlenmişti."
+          ],
+          "table": {
+            "headers": [
+              "Zaman",
+              "Vorgangspassiv (süreç)",
+              "Zustandspassiv (sonuç)"
+            ],
+            "rows": [
+              [
+                "Präsens",
+                "Die Tür wird geöffnet.",
+                "Die Tür ist geöffnet."
+              ],
+              [
+                "Präteritum",
+                "Die Tür wurde geöffnet.",
+                "Die Tür war geöffnet."
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "de": "Als wir ankamen, war das Zimmer schon gereinigt.",
+              "tr": "Vardığımızda oda çoktan temizlenmişti.",
+              "note": ""
+            },
+            {
+              "de": "Gestern war die Straße gesperrt.",
+              "tr": "Dün yol kapalıydı.",
+              "note": ""
+            },
+            {
+              "de": "Die Tickets waren schnell ausverkauft.",
+              "tr": "Biletler çabucak tükenmişti.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "4 · Karıştırma: ist geöffnet / hat geöffnet / ist geöffnet worden",
+          "paragraphs": [
+            "Üç biçim birbirine çok benzer ama farklı şeyler anlatır. ist geöffnet bir durumdur. hat … geöffnet Perfekt Aktiv'dir; özne işi yapan kişidir. ist geöffnet worden Perfekt Passiv'dir; bir olayı anlatır ve sonda worden vardır.",
+            "Belirli bir zamanda olmuş tek bir olay için konuşmada en doğal biçim Präteritum Passiv'dir: Das Fenster wurde gestern um 10 Uhr geöffnet. Perfekt Passiv (ist … geöffnet worden) aynı anlamı taşır."
+          ],
+          "table": {
+            "headers": [
+              "Biçim",
+              "Örnek",
+              "Ne anlatır?"
+            ],
+            "rows": [
+              [
+                "Zustandspassiv",
+                "Das Fenster ist geöffnet.",
+                "Durum: pencere şu an açık."
+              ],
+              [
+                "Perfekt Aktiv",
+                "Der Hausmeister hat das Fenster geöffnet.",
+                "İşi yapan kişi özne; Akkusativ nesne var."
+              ],
+              [
+                "Perfekt Passiv",
+                "Das Fenster ist geöffnet worden.",
+                "Olay: pencere (biri tarafından) açıldı."
+              ]
+            ]
+          },
+          "box": {
+            "title": "Not: Açılış saatlerinde hat geöffnet / hat geschlossen",
+            "paragraphs": [
+              "Dükkân, banka, eczane, müze gibi yerlerin açık ya da kapalı olduğunu söylerken „hat geöffnet“ ve „hat geschlossen“ çok yaygın ve doğrudur. Burada hat Aktiv bir iş anlatmaz; sabit bir kullanımdır. ist geöffnet / ist geschlossen de doğrudur.",
+              "Der Laden hat bis 20 Uhr geöffnet. Die Bank hat heute geschlossen. – Ama bir kapı ya da pencerenin açılış saati olmaz: Das Fenster ist geöffnet (hat değil)."
+            ]
+          },
+          "examples": [
+            {
+              "de": "Der Laden hat bis 20 Uhr geöffnet.",
+              "tr": "Dükkân saat 20'ye kadar açık.",
+              "note": "Açılış saati: hat da doğru."
+            },
+            {
+              "de": "Die Bank hat heute geschlossen.",
+              "tr": "Banka bugün kapalı.",
+              "note": ""
+            },
+            {
+              "de": "Das Fenster wurde gestern um 10 Uhr geöffnet.",
+              "tr": "Pencere dün saat 10'da açıldı.",
+              "note": "Tek olay: Präteritum Passiv en doğalı."
+            }
+          ],
+          "figure": {
+            "type": "tiles",
+            "items": [
+              [
+                "ist geöffnet",
+                "Durum"
+              ],
+              [
+                "hat … geöffnet",
+                "Aktiv (ya da açılış saati)"
+              ],
+              [
+                "ist geöffnet worden",
+                "Olay: Perfekt Passiv"
+              ]
+            ],
+            "caption": "sein görünce worden var mı diye bak; hat görünce özne işi yapan kişi mi, yoksa bir dükkân mı diye bak."
+          }
+        },
+        {
+          "title": "5 · Hangi fiillerle olur, hangileriyle olmaz?",
+          "paragraphs": [
+            "Zustandspassiv için iki şart vardır: fiil bir Akkusativ nesne almalı ve iş bu nesnede görünür, kalıcı bir sonuç bırakmalı. öffnen, schließen, reparieren, renovieren, reservieren, bezahlen, erledigen, verletzen, ausverkaufen böyle fiillerdir.",
+            "Dativ fiilleri (helfen, danken, gefallen) olmaz: Dativ nesnesi Passiv'de özne olamaz. Der Patient ist geholfen yanlıştır. Sonuç bırakmayan fiiller (sehen, hören, schlafen) de olmaz: Bir filmi izlemek filmde bir değişiklik yapmaz."
+          ],
+          "table": {
+            "headers": [
+              "✓ Olur",
+              "✗ Olmaz",
+              "Neden?"
+            ],
+            "rows": [
+              [
+                "Das Problem ist gelöst.",
+                "Der Patient ist geholfen.",
+                "helfen Dativ alır."
+              ],
+              [
+                "Die Tickets sind reserviert.",
+                "Der Lehrer ist gedankt.",
+                "danken Dativ alır."
+              ],
+              [
+                "Die Wohnung ist renoviert.",
+                "Der Film ist gesehen.",
+                "sehen sonuç bırakmaz."
+              ],
+              [
+                "Der Spieler ist verletzt.",
+                "Das Kind ist geschlafen.",
+                "schlafen nesne almaz (hat geschlafen)."
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "de": "Die Aufgabe ist erledigt.",
+              "tr": "Görev tamamlanmış.",
+              "note": ""
+            },
+            {
+              "de": "Er ist am Bein verletzt.",
+              "tr": "Bacağından yaralı.",
+              "note": ""
+            },
+            {
+              "de": "Die Milch ist ausverkauft.",
+              "tr": "Süt tükenmiş.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "title": "6 · Modal fiille: muss … erledigt sein",
+          "paragraphs": [
+            "Bir şeyin belirli bir zamana kadar bitmiş olması gerekiyorsa modal fiil + Partizip II + sein kullan. Modal fiil çekimlidir ve ikinci sıradadır; Partizip II ve mastar sein en sonda durur. werden ile kurarsan (erledigt werden) işin yapılmasını, sein ile kurarsan (erledigt sein) sonucun hazır olmasını anlatırsın."
+          ],
+          "examples": [
+            {
+              "de": "Der Bericht muss bis Montag erledigt sein.",
+              "tr": "Rapor pazartesiye kadar bitmiş olmalı.",
+              "note": ""
+            },
+            {
+              "de": "Um 8 Uhr müssen alle Zimmer geputzt sein.",
+              "tr": "Saat 8'de bütün odalar temizlenmiş olmalı.",
+              "note": ""
+            },
+            {
+              "de": "Der Techniker kommt um 14 Uhr. Dann muss die Heizung repariert werden.",
+              "tr": "Teknisyen 14'te geliyor. O zaman kalorifer tamir edilmeli.",
+              "note": "Süreç: werden"
+            }
+          ],
+          "figure": {
+            "type": "sentence",
+            "parts": [
+              "Der Bericht",
+              "muss",
+              "bis Montag",
+              "erledigt",
+              "sein."
+            ],
+            "labels": [
+              "Özne",
+              "Modal fiil: 2. sıra",
+              "Zaman",
+              "Partizip II",
+              "sein: en sonda"
+            ]
+          }
+        },
+        {
+          "title": "7 · Günlük hayatta: tabelalar, mağaza, e-posta",
+          "paragraphs": [
+            "Tabelalarda sein düşer, yalnız Partizip II kalır: Geschlossen, Heute geöffnet, Reserviert, Ausverkauft, Gesperrt. Tam cümle: Das Geschäft ist (hat) geschlossen. Resmî e-postalarda da sonucu bildirmek için çok kullanılır: Ihre Anmeldung ist bestätigt. Ihre Bestellung ist bezahlt."
+          ],
+          "examples": [
+            {
+              "de": "Heute geöffnet: 10–18 Uhr",
+              "tr": "Bugün açık: 10–18",
+              "note": ""
+            },
+            {
+              "de": "Das Konzert ist ausverkauft.",
+              "tr": "Konserin biletleri tükendi.",
+              "note": ""
+            },
+            {
+              "de": "Ihre Anmeldung zur Prüfung ist bestätigt.",
+              "tr": "Sınav kaydınız onaylandı.",
+              "note": ""
+            },
+            {
+              "de": "Ihre Bestellung ist bezahlt und wird morgen verschickt.",
+              "tr": "Siparişiniz ödendi ve yarın gönderilecek.",
+              "note": "ist bezahlt = sonuç, wird verschickt = süreç"
+            }
+          ],
+          "figure": {
+            "type": "tiles",
+            "items": [
+              [
+                "Geschlossen",
+                "= ist/hat geschlossen"
+              ],
+              [
+                "Reserviert",
+                "= ist reserviert"
+              ],
+              [
+                "Ausverkauft",
+                "= ist ausverkauft"
+              ]
+            ],
+            "caption": "Tabeladaki tek kelime, aslında kısaltılmış bir Zustandspassiv cümlesidir."
+          }
+        },
+        {
+          "title": "8 · Sık hatalar",
+          "paragraphs": [
+            "Türkçede „kapı açık“ ve „kapı açılıyor“ farklı söylenir; Almancada da öyle: ist ↔ wird. Aşağıdaki hatalara dikkat et."
+          ],
+          "box": {
+            "title": "Dikkat: Türk öğrencilerin sık yaptığı hatalar",
+            "paragraphs": [
+              "Yanlış: Die Tür wird seit einer Stunde geöffnet. Doğru: Die Tür ist seit einer Stunde geöffnet. „seit“ süren bir durumu anlatır.",
+              "Yanlış: Die Rechnung hat bezahlt. Doğru: Die Rechnung ist bezahlt. Fatura ödeme yapan özne değildir.",
+              "Yanlış: Die Wohnung ist renoviert geworden. Doğru: Die Wohnung ist renoviert worden (olay) ya da Die Wohnung ist renoviert (durum).",
+              "Dikkat: Der Brief ist angekommen Passiv değildir. ankommen nesne almaz; bu Perfekt Aktiv'dir. sein + Partizip II gördüğünde fiilin Akkusativ nesnesi var mı diye bak."
+            ]
+          },
+          "examples": [
+            {
+              "de": "Die Tür ist seit einer Stunde geöffnet.",
+              "tr": "Kapı bir saattir açık.",
+              "note": ""
+            },
+            {
+              "de": "Die Rechnung ist bezahlt.",
+              "tr": "Fatura ödenmiş.",
+              "note": ""
+            },
+            {
+              "de": "Der Brief ist angekommen.",
+              "tr": "Mektup geldi.",
+              "note": "Perfekt Aktiv, Passiv değil."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Zustandspassiv = sein + Partizip II: işin sonucunu, şu anki durumu anlatır (Die Tür ist geöffnet).",
+        "Präteritum: war/waren + Partizip II. Vorgangspassiv werden ile süreci anlatır (wird/wurde geöffnet).",
+        "ist geöffnet (durum) ≠ hat … geöffnet (Aktiv; dükkânlarda açılış saati) ≠ ist geöffnet worden (Perfekt Passiv).",
+        "Yalnız Akkusativ nesneli ve sonuç bırakan fiillerle olur; helfen, danken, sehen, schlafen ile olmaz. Modal fiille: muss … erledigt sein."
+      ],
+      "check": {
+        "question": "Der Computer wird gerade repariert. Morgen: Der Computer ___ ___.",
+        "answer": "ist repariert",
+        "why": "Bugün tamir süreci var (wird). Yarın iş bitmiş, sonuç kalmış: sein + Partizip II. Özne der Computer tekil → ist repariert."
+      },
+      "faq": [
+        {
+          "question": "Die Tür ist geöffnet ile Die Tür ist geöffnet worden arasındaki fark ne?",
+          "answer": "İlki durumu anlatır: kapı şu an açık. İkincisi Perfekt Passiv'dir: kapı (biri tarafından) açıldı; olay anlatılır. worden olayı, worden olmaması durumu gösterir."
+        },
+        {
+          "question": "Der Laden hat geöffnet doğru mu?",
+          "answer": "Evet. Dükkân, banka, eczane gibi yerlerin açılış saatleri için hat geöffnet ve hat geschlossen çok yaygındır: Der Laden hat bis 20 Uhr geöffnet. Der Laden ist geöffnet de doğrudur. Kapı ya da pencere için ise yalnız ist geöffnet kullanılır."
+        },
+        {
+          "question": "Zustandspassiv'de işi yapan kişiyi söyleyebilir miyim?",
+          "answer": "Genellikle söylenmez, çünkü önemli olan sonuçtur. Bazen von ile eklenir (Der Brief ist vom Chef unterschrieben), ama bir olayı ve yapanı anlatmak istiyorsan Vorgangspassiv daha uygundur: Der Brief wurde vom Chef unterschrieben."
+        }
+      ],
+      "related": [
+        "passiv",
+        "plusquamperfekt",
+        "praeteritum-b1"
+      ],
+      "titleTranslations": {
+        "tr": "Zustandspassiv",
+        "de": "Zustandspassiv",
+        "en": "Stative passive"
+      },
+      "description": {
+        "tr": "Zustandspassiv: sein + Partizip II ile işin sonucunu anlat; Vorgangspassiv, Perfekt Aktiv ve Passiv Perfekt ile farkı.",
+        "de": "Zustandspassiv – Erklärung auf Türkisch mit visuellen Beispielen.",
+        "en": "Stative passive – Turkish explanation with visual examples."
       }
     },
     {

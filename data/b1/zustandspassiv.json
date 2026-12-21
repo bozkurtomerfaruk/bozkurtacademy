@@ -1299,16 +1299,16 @@
         {
           "type": "text",
           "word": "wurde → ist / hat",
-          "sentence": "Um 9 Uhr wurde der Laden geöffnet. Um 10 Uhr ___ der Laden ___.",
+          "sentence": "Heute um 9 Uhr wurde der Laden geöffnet. Jetzt ___ der Laden ___.",
           "correct": "ist geöffnet",
           "answers": [
             "ist geöffnet",
             "hat geöffnet"
           ],
           "explanations": {
-            "tr": "Doğru cevap: ist geöffnet (ayrıca kabul: hat geöffnet). Saat 10'da dükkân açık durumda. „ist geöffnet“ sonucu anlatır. Dükkân, banka, müze gibi yerlerin açık olması için „hat geöffnet“ da doğrudur: Der Laden hat bis 20 Uhr geöffnet. İki cevap da kabul.",
-            "de": "Richtig: „ist geöffnet“ (auch richtig: hat geöffnet). Um 10 Uhr ist der Laden offen: „ist geöffnet“. Bei Geschäften ist auch „hat geöffnet“ (Öffnungszeiten) richtig.",
-            "en": "Correct: “ist geöffnet” (also accepted: hat geöffnet). At 10 the shop is open: “ist geöffnet”. For shops “hat geöffnet” (opening hours) is also correct."
+            "tr": "Doğru cevap: ist geöffnet (ayrıca kabul: hat geöffnet). Saat 9'da açma işi yapıldı (wurde geöffnet, süreç). Şimdi sonucu görüyoruz: dükkân açık → „ist geöffnet“. Özne „der Laden“ tekil. Dükkân, banka, müze gibi yerlerin açık olması için „hat geöffnet“ da doğrudur: Der Laden hat jetzt geöffnet. İki cevap da kabul.",
+            "de": "Richtig: „ist geöffnet“ (auch richtig: hat geöffnet). Um 9 Uhr der Vorgang, jetzt das Ergebnis: „ist geöffnet“. Bei Geschäften ist auch „hat geöffnet“ (Öffnungszeiten) richtig.",
+            "en": "Correct: “ist geöffnet” (also accepted: hat geöffnet). At 9 the process, now the result: “ist geöffnet”. For shops “hat geöffnet” (opening hours) is also correct."
           },
           "vocab": [
             "Laden"
@@ -2334,18 +2334,18 @@
         {
           "type": "text",
           "word": "Zu Hause",
-          "sentence": "Zu Hause: „Mama, ___ das Essen schon gekocht?“ – „Ja, wir können essen.“",
+          "sentence": "Zu Hause: „Mama, ___ der Tisch schon gedeckt?“ – „Ja, wir können essen.“",
           "correct": "ist",
           "answers": [
             "ist"
           ],
           "explanations": {
-            "tr": "Doğru cevap: ist. Soruda çekimli fiil başa gelir. „Wir können essen“ cevabı sonucu soruyor: „das Essen“ → „Ist das Essen schon gekocht?“",
-            "de": "Richtig: „ist“. Frage nach dem Ergebnis: „Ist das Essen schon gekocht?“",
-            "en": "Correct: “ist”. Asking about the result: “Ist das Essen schon gekocht?”"
+            "tr": "Doğru cevap: ist. Soruda çekimli fiil başa gelir. „Ja, wir können essen“ cevabı masanın hazır olduğunu, yani sonucu gösterir. Özne „der Tisch“ tekil → „Ist der Tisch schon gedeckt?“ „schon“ da işin bitip bitmediğini soruyor.",
+            "de": "Richtig: „ist“. Frage nach dem Ergebnis: „der Tisch“ (Singular) → „Ist der Tisch schon gedeckt?“ „schon“ fragt, ob der Vorgang fertig ist.",
+            "en": "Correct: “ist”. Asking about the result: singular “der Tisch” → “Ist der Tisch schon gedeckt?” “schon” asks whether the job is done."
           },
           "vocab": [
-            "Essen"
+            "Tisch"
           ]
         },
         {

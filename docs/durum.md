@@ -2,6 +2,13 @@
 
 Öğrenci sistemi çalışmasının güncel durumu. Plan: `docs/plan-ogrenci-sistemi.md`.
 
+## 2026-12-22 · İçerik sayıları verilerden (dal `claude/optimistic-fermat-oly5dy`)
+
+- **Yeni sayılar (bilgi sayfası TR/DE/EN):** soru 9.500+ → 9.700+ (9.762, yalnız gramer), paket 950+ → 970+ (972), yeni kutu „Sınav sorusu“ 2.400+ (2.440: 2.320 okuma/Sprachbausteine sorusu + 120 form boşluğu; örnekler ve 138 yazma görevi hariç). 54 konu, 500+ set (503) ve 4 seviye sonu sınavı aynı.
+- **Kural (öğretmen onayı):** 1.000 ve üstü aşağı yüze, altı aşağı ona.
+- **Kod:** `scripts/site-counts.mjs` tek kaynak; `build-pages` konu kartlarındaki sayıları ve `levelExamInfo`'yu `data/catalog.json`'a yazar; seviye sonu testi ve seviye testi metinleri sayıyı yüklenen veriden alır (seviye testi: 5 bölüm × 10 soru doğrulandı: 7 soru + 3 okuma sorusu). Kullanılmayan `quizSub` silindi.
+- **CI:** `scripts/check-counts.mjs` (Static pages) uyuşmayan ve elle yazılmış sayıları yakalar. Sürümler: app.js v70, quiz.js v37, level-exam.js v8, placement.js v12.
+
 ## 2026-12-06 · ÖSD A1 Schreiben: 15 set (dal `claude/oesd-a1-schreiben`)
 
 **Pilot onayından sonraki düzeltmeler (öğretmen):** form set 1 durumu „Die Familie fährt mit dem Auto.“ (dayanak güncellendi; `check-exams` cümleye „Sie “ ile başlamayı yasaklar). Ad dışındaki yazma alanlarına 1 harflik hata toleransı **eklendi** (açıklamadaki cümle kaldırılmadı): düz alanlar `typos` (en az 3 harf, rakamlar aynı), ay alanları `month` (başka bir aya yakın hata kabul edilmez), sayı alanlarında tolerans yok, ad alanında yok. Ad alanında ä/ö/ü → ae/oe/ue kabul (Juergen doğru, Jurgen yanlış). Tarih alanları `date` ile normalize edilir (iki haneli yıl, boşluklu yazım, ay adı/kısaltması). Sürümler: form-task.js v5, examsData.js v40.

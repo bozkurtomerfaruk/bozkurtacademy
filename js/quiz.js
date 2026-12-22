@@ -422,7 +422,7 @@
         <div>
           <p class="le-card-kicker">${escapeHtml(fill('leCardKicker',{level:state.level.id}))}</p>
           <h3 id="leCardTitle">${escapeHtml(fill('leCardTitle',{level:state.level.id}))}</h3>
-          <p>${escapeHtml(fill('leCardText',{level:state.level.id}))}</p>
+          <p>${escapeHtml(fill('leCardText',{level:state.level.id,total:state.level.levelExamInfo?.questions,limit:state.level.levelExamInfo?.passPercent}))}</p>
         </div>
         <a class="btn primary" href="#seviye-sonu/${escapeHtml(state.level.id)}" data-level-exam>${escapeHtml(t('leCardButton'))} <span aria-hidden="true">→</span></a>
       </section>` : ''}

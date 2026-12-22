@@ -13,11 +13,12 @@ import { SITE, PAGES } from './site-pages.mjs';
 import { GRAMMAR_DATE, grammarPages, grammarBody, lessonSchema, lessonFaq } from './grammar-pages.mjs';
 import { blogPages, blogBody, blogSchema, homeBlog, blogBacklinks, blogFeed } from './blog-pages.mjs';
 import { CSP } from './csp.mjs';
+import { siteCounts, loadExams, formatNumber, roundedNumber, syncCatalog } from './site-counts.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const check = process.argv.includes('--check');
 const SITEMAP_DATE = '2026-11-04';
-const V = { themeInit: 1, html: 1, style: 13, base: 18, landing: 1, app: 69, theme: 10, analytics: 7, a1lessons: 24, a1css: 11, grammarPages: 3, blog: 6 };
+const V = { themeInit: 1, html: 1, style: 13, base: 18, landing: 1, app: 70, theme: 10, analytics: 7, a1lessons: 24, a1css: 11, grammarPages: 3, blog: 6 };
 const OG_IMAGE = `${SITE}/images/og-bozkurt-academy.jpg`;
 
 const SECURITY = `
@@ -283,22 +284,10 @@ const scripts = (page = {}) => `
   `;
 
 // Öğrenci kapısının tanıtım sayfası (/almanca-alistirmalari/ ve dil sürümleri): içerik sayıları veriden.
-// Paket, soru ve set sayıları aşağı yuvarlanır ("950+"), böylece birkaç yeni paket sayfayı değiştirmez.
+// Sayılar ve yuvarlama kuralı scripts/site-counts.mjs'te: 1.000 ve üstü aşağı doğru yüze, altı aşağı doğru ona ("970+").
 const GATE_STATS = (() => {
-  const read = p => fs.readFileSync(path.join(root, p), 'utf8');
-  const catalog = JSON.parse(read('data/catalog.json'));
-  let topics = 0, packages = 0, questions = 0, levelExams = 0;
-  for (const level of catalog.levels) {
-    if (level.levelExam) levelExams++;
-    for (const topic of level.topics) {
-      if (topic.status !== 'ready' || !topic.path) continue;
-      topics++;
-      for (const ex of JSON.parse(read(topic.path)).exercises || []) { packages++; questions += (ex.questions || []).length; }
-    }
-  }
-  const w = {};
-  vm.runInNewContext(read('js/examsData.js'), { window: w });
-  let sets = 0;
+  const catalog = JSON.parse(fs.readFileSync(path.join(root, 'data/catalog.json'), 'utf8'));
+  const w = { BA_EXAMS: loadExams() };
   const exams = [];
   // Sınav dökümü (<!-- ba:gate-exams -->): her sınav ve seviye için bölüm başına Teil ve set sayısı.
   const examDetails = [];
@@ -324,7 +313,6 @@ const GATE_STATS = (() => {
         if (!counts.length) continue;
         const total = counts.reduce((a, b) => a + b, 0);
         sections.push({ id: section.id, teile: counts.length, per: counts.every(n => n === counts[0]) ? counts[0] : null, total });
-        sets += total;
         detail.sets += total;
       }
       if (!sections.length) continue;
@@ -335,17 +323,16 @@ const GATE_STATS = (() => {
   }
   const levels = catalog.levels.map(l => l.id);
   const examLevels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].filter(l => cefr.has(l));
-  return { levels: levels.length, range: `${levels[0]}–${levels.at(-1)}`, examRange: `${examLevels[0]}–${examLevels.at(-1)}`, topics, packages, questions, sets, levelExams, exams, examDetails };
+  return { ...siteCounts(), range: `${levels[0]}–${levels.at(-1)}`, examRange: `${examLevels[0]}–${examLevels.at(-1)}`, exams, examDetails };
 })();
-const floorTo = (n, step) => Math.floor(n / step) * step;
 function gateStats(lang) {
   const s = GATE_STATS;
-  const num = n => n.toLocaleString({ tr: 'tr-TR', de: 'de-DE', en: 'en-GB' }[lang]);
-  const plus = (n, step) => `${num(floorTo(n, step))}+`;
+  const num = n => formatNumber(n, lang);
+  const plus = n => `${roundedNumber(n, lang)}+`;
   const L10N = {
-    tr: [['Gramer alıştırmaları', s.range], ['Sınav setleri', s.examRange], ['Gramer konusu', num(s.topics)], ['Alıştırma paketi', plus(s.packages, 50)], ['Soru', plus(s.questions, 500)], ['Sınav seti ve yazma görevi', plus(s.sets, 10)], ['Seviye sonu sınavı', num(s.levelExams)]],
-    de: [['Grammatikübungen', s.range], ['Prüfungssets', s.examRange], ['Grammatikthemen', num(s.topics)], ['Übungspakete', plus(s.packages, 50)], ['Aufgaben', plus(s.questions, 500)], ['Prüfungssets und Schreibaufgaben', plus(s.sets, 10)], ['Abschlusstests', num(s.levelExams)]],
-    en: [['Grammar exercises', s.range], ['Exam practice sets', s.examRange], ['Grammar topics', num(s.topics)], ['Exercise packages', plus(s.packages, 50)], ['Questions', plus(s.questions, 500)], ['Exam sets and writing tasks', plus(s.sets, 10)], ['End-of-level tests', num(s.levelExams)]]
+    tr: [['Gramer alıştırmaları', s.range], ['Sınav setleri', s.examRange], ['Gramer konusu', num(s.topics)], ['Alıştırma paketi', plus(s.packages)], ['Soru', plus(s.questions)], ['Sınav seti ve yazma görevi', plus(s.sets)], ['Sınav sorusu', plus(s.examQuestions)], ['Seviye sonu sınavı', num(s.levelExams)]],
+    de: [['Grammatikübungen', s.range], ['Prüfungssets', s.examRange], ['Grammatikthemen', num(s.topics)], ['Übungspakete', plus(s.packages)], ['Aufgaben', plus(s.questions)], ['Prüfungssets und Schreibaufgaben', plus(s.sets)], ['Prüfungsfragen', plus(s.examQuestions)], ['Abschlusstests', num(s.levelExams)]],
+    en: [['Grammar exercises', s.range], ['Exam practice sets', s.examRange], ['Grammar topics', num(s.topics)], ['Exercise packages', plus(s.packages)], ['Questions', plus(s.questions)], ['Exam sets and writing tasks', plus(s.sets)], ['Exam questions', plus(s.examQuestions)], ['End-of-level tests', num(s.levelExams)]]
   }[lang];
   const exams = { tr: 'Sınavlar', de: 'Prüfungen', en: 'Exams' }[lang];
   return `\n          <dl class="gt-stats">${L10N.map(([dt, dd]) => `<div><dt>${esc(dt)}</dt><dd>${esc(dd)}</dd></div>`).join('')}</dl>
@@ -381,8 +368,8 @@ function gateExams(lang) {
   }).join('');
   return `\n          <div class="gt-exam-grid">${cards}\n          </div>\n          `;
 }
-// Almanca metin "Mehr als 9.500 solcher Aufgaben" der; orada sayının sonunda + olmaz.
-const gateQuestions = lang => `${GATE_STATS.questions >= 500 ? (Math.floor(GATE_STATS.questions / 500) * 500).toLocaleString({ tr: 'tr-TR', de: 'de-DE', en: 'en-GB' }[lang]) : GATE_STATS.questions}${lang === 'de' ? '' : '+'}`;
+// Almanca metin "Mehr als … solcher Aufgaben" der; orada sayının sonunda + olmaz.
+const gateQuestions = lang => `${roundedNumber(GATE_STATS.questions, lang)}${lang === 'de' ? '' : '+'}`;
 
 function fill(html, name, content, file) {
   const re = new RegExp(`(<!-- ba:${name} -->)[\\s\\S]*?(<!-- /ba:${name} -->)`);
@@ -525,6 +512,9 @@ outputs.push([path.join(root, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF
   })(root);
   if (missing.length) { console.error('CSP eksik:\n  ' + missing.join('\n  ') + '\nSayfayı yukarıdaki listelere ekle; satır içi betiği js/ altına taşı.'); process.exit(1); }
 }
+
+// Konu kartlarındaki sayılar ve seviye sonu testinin bilgisi (data/catalog.json) veriden yazılır.
+outputs.push([path.join(root, 'data/catalog.json'), syncCatalog()]);
 
 let stale = 0;
 for (const [file, html] of outputs) {

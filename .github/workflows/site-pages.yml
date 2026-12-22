@@ -6,9 +6,9 @@ permissions:
 
 on:
   push:
-    paths: ['*/index.html', 'index.html', '404.html', 'sitemap.xml', 'scripts/build-pages.mjs', 'scripts/csp.mjs', 'scripts/site-pages.mjs', 'scripts/check-versions.mjs', 'scripts/check-html-escape.mjs', 'scripts/grammar-pages.mjs', 'scripts/blog-pages.mjs', '_blog/**', 'images/blog/**', 'data/catalog.json', 'data/a1/**', 'data/a2/**', 'data/b1/**', 'data/b2/**', 'tests/student-gate.test.mjs', 'data/grammar-index.json', 'data/*-grammar.json', '**/*.html', 'js/**', 'css/**', 'data/alfabe.json', 'tests/alfabe-logic.test.mjs', 'tests/alfabe-ses.test.mjs', 'audio/**', 'scripts/generate-alfabe-audio.mjs', 'scripts/build-audio-check-offline.mjs', 'tools/**', '_config.yml', 'data/exams/**', 'images/tanitim/**', 'tests/tanitim.mjs', '.github/workflows/site-pages.yml']
+    paths: ['*/index.html', 'index.html', '404.html', 'sitemap.xml', 'scripts/build-pages.mjs', 'scripts/csp.mjs', 'scripts/site-pages.mjs', 'scripts/check-versions.mjs', 'scripts/check-counts.mjs', 'scripts/site-counts.mjs', 'scripts/check-html-escape.mjs', 'scripts/grammar-pages.mjs', 'scripts/blog-pages.mjs', '_blog/**', 'images/blog/**', 'data/catalog.json', 'data/a1/**', 'data/a2/**', 'data/b1/**', 'data/b2/**', 'tests/student-gate.test.mjs', 'data/grammar-index.json', 'data/*-grammar.json', '**/*.html', 'js/**', 'css/**', 'data/alfabe.json', 'tests/alfabe-logic.test.mjs', 'tests/alfabe-ses.test.mjs', 'audio/**', 'scripts/generate-alfabe-audio.mjs', 'scripts/build-audio-check-offline.mjs', 'tools/**', '_config.yml', 'data/exams/**', 'data/seviye-sonu/**', 'data/seviye-testi/**', 'data/grammar-seo.json', 'images/tanitim/**', 'tests/tanitim.mjs', '.github/workflows/site-pages.yml']
   pull_request:
-    paths: ['*/index.html', 'index.html', '404.html', 'sitemap.xml', 'scripts/build-pages.mjs', 'scripts/csp.mjs', 'scripts/site-pages.mjs', 'scripts/check-versions.mjs', 'scripts/check-html-escape.mjs', 'scripts/grammar-pages.mjs', 'scripts/blog-pages.mjs', '_blog/**', 'images/blog/**', 'data/catalog.json', 'data/a1/**', 'data/a2/**', 'data/b1/**', 'data/b2/**', 'tests/student-gate.test.mjs', 'data/grammar-index.json', 'data/*-grammar.json', '**/*.html', 'js/**', 'css/**', 'data/alfabe.json', 'tests/alfabe-logic.test.mjs', 'tests/alfabe-ses.test.mjs', 'audio/**', 'scripts/generate-alfabe-audio.mjs', 'scripts/build-audio-check-offline.mjs', 'tools/**', '_config.yml', 'data/exams/**', 'images/tanitim/**', 'tests/tanitim.mjs', '.github/workflows/site-pages.yml']
+    paths: ['*/index.html', 'index.html', '404.html', 'sitemap.xml', 'scripts/build-pages.mjs', 'scripts/csp.mjs', 'scripts/site-pages.mjs', 'scripts/check-versions.mjs', 'scripts/check-counts.mjs', 'scripts/site-counts.mjs', 'scripts/check-html-escape.mjs', 'scripts/grammar-pages.mjs', 'scripts/blog-pages.mjs', '_blog/**', 'images/blog/**', 'data/catalog.json', 'data/a1/**', 'data/a2/**', 'data/b1/**', 'data/b2/**', 'tests/student-gate.test.mjs', 'data/grammar-index.json', 'data/*-grammar.json', '**/*.html', 'js/**', 'css/**', 'data/alfabe.json', 'tests/alfabe-logic.test.mjs', 'tests/alfabe-ses.test.mjs', 'audio/**', 'scripts/generate-alfabe-audio.mjs', 'scripts/build-audio-check-offline.mjs', 'tools/**', '_config.yml', 'data/exams/**', 'data/seviye-sonu/**', 'data/seviye-testi/**', 'data/grammar-seo.json', 'images/tanitim/**', 'tests/tanitim.mjs', '.github/workflows/site-pages.yml']
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -18,6 +18,8 @@ jobs:
           persist-credentials: false
       - run: node scripts/build-pages.mjs --check
       - run: node scripts/check-versions.mjs
+      # Sitedeki soru/konu/set sayıları verilerden mi (scripts/site-counts.mjs), elle yazılmış sayı kaldı mı?
+      - run: node scripts/check-counts.mjs
       - run: node scripts/check-html-escape.mjs
       # Öğrenci kapısının kuralları (js/student-gate.js): kapı adresleri, girişten sonra dönüş, tanıtım sayfası adresi.
       - run: node --test tests/student-gate.test.mjs

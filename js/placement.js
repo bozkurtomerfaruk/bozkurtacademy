@@ -21,7 +21,7 @@
       plLinkContact: 'Seviyeni bilmiyor musun? Önce seviye testini çöz.',
       plTitle: 'Seviye tespit sınavı',
       plLead: 'İlk dersten önce Almanca seviyeni tahmin etmek için kısa bir test. Sonucu ben görüyorum ve ilk dersi buna göre hazırlıyorum.',
-      plInfo1: 'Beş bölüm: A1, A2, B1, B2, C1. Her bölümde 10 soru, bir de kısa okuma metni.',
+      plInfo1: '{parts} bölüm: {levels}. Her bölümde kısa bir okuma metniyle birlikte {n} soru.',
       plInfo2: 'Bir bölümde en az 6 doğru yaparsan sonraki bölüme geçersin; yapamazsan test orada biter.',
       plInfo3: 'Başlangıç seviyesinde yaklaşık 5 dakika, ileri seviyede en fazla 25 dakika sürer. Süre sınırı yok.',
       plInfo4: 'Bilmediğin soruda tahmin etme, “Bilmiyorum”u seç. Böylece sonuç daha doğru olur.',
@@ -115,7 +115,7 @@
       plLinkContact: 'Du kennst dein Niveau nicht? Mach zuerst den Einstufungstest.',
       plTitle: 'Einstufungstest',
       plLead: 'Ein kurzer Test, um dein Deutschniveau vor der ersten Stunde einzuschätzen. Ich sehe das Ergebnis und bereite die erste Stunde danach vor.',
-      plInfo1: 'Fünf Teile: A1, A2, B1, B2, C1. In jedem Teil 10 Fragen, darunter ein kurzer Lesetext.',
+      plInfo1: '{parts} Teile: {levels}. In jedem Teil {n} Fragen, darunter ein kurzer Lesetext.',
       plInfo2: 'Mit mindestens 6 richtigen Antworten kommst du in den nächsten Teil, sonst endet der Test dort.',
       plInfo3: 'Für Anfänger etwa 5 Minuten, für Fortgeschrittene höchstens 25 Minuten. Es gibt kein Zeitlimit.',
       plInfo4: 'Wenn du eine Antwort nicht weißt, rate nicht, sondern wähle „Weiß ich nicht“. So wird das Ergebnis genauer.',
@@ -209,7 +209,7 @@
       plLinkContact: 'Not sure about your level? Take the placement test first.',
       plTitle: 'Placement test',
       plLead: 'A short test to estimate your German level before the first lesson. I see the result and prepare the first lesson around it.',
-      plInfo1: 'Five parts: A1, A2, B1, B2, C1. Each part has 10 questions, including a short reading text.',
+      plInfo1: '{parts} parts: {levels}. Each part has {n} questions, including a short reading text.',
       plInfo2: 'With at least 6 correct answers you move on to the next part; otherwise the test ends there.',
       plInfo3: 'About 5 minutes for beginners and at most 25 minutes for advanced learners. There is no time limit.',
       plInfo4: 'If you don’t know an answer, don’t guess: choose “I don’t know”. This makes the result more accurate.',
@@ -466,6 +466,8 @@
   }
 
   function renderIntro(){
+    // Sayılar soru havuzundan; her bölümde aynı sayıda soru olduğunu scripts/check-counts.mjs denetler.
+    const info = { parts: bank.blocks.length, levels: bank.blocks.map((b) => b.level).join(', '), n: bank.blocks[0].questions.length + bank.blocks[0].reading.questions.length };
     root.append(
       el('header', { class: 'pl-hero' },
         el('h2', { class: 'page-title', text: t('plTitle') }),
@@ -473,7 +475,7 @@
       el('div', { class: 'pl-card ba-card' },
         el('div', { class: 'ba-stripe', 'aria-hidden': 'true' }, Array.from({ length: 60 }, () => el('i'))),
         el('div', { class: 'pl-card-body' },
-          el('ul', { class: 'ba-checklist pl-info' }, ['plInfo1', 'plInfo2', 'plInfo3', 'plInfo4', 'plInfo5'].map((k) => el('li', { text: t(k) }))),
+          el('ul', { class: 'ba-checklist pl-info' }, ['plInfo1', 'plInfo2', 'plInfo3', 'plInfo4', 'plInfo5'].map((k) => el('li', { text: t(k, info) }))),
           el('div', { class: 'pl-actions' },
             el('button', { class: 'btn primary', type: 'button', 'data-pl-start': true, text: t('plStart'), onclick: () => go('block', { block: 0, startedAt: Date.now() }) }),
             el('div', { class: 'pl-skip' },

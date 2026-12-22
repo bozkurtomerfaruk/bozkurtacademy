@@ -1,4 +1,5 @@
-// Seviye sonu sınavı (#seviye-sonu/A1): seviyenin bütün konularından 30 soru, geçme sınırı %60, süre sınırı yok.
+// Seviye sonu sınavı (#seviye-sonu/A1): seviyenin bütün konularından sorular, süre sınırı yok.
+// Soru sayısı ve geçme sınırı sınavın verisinden gelir (distribution, passPercent).
 // Sorular data/seviye-sonu/<seviye>.json'da (data/catalog.json → levelExam). Her konu için havuzda dağılımdaki
 // sayının en az iki katı soru var; her denemede aynı dağılımla rastgele sorular seçilir (scripts/check-level-exams.mjs).
 // Yarım kalan deneme localStorage'da (baLevelExam:<seviye>) durur. Bitince sonuç 'ba:exercise-finished' olayıyla
@@ -69,8 +70,9 @@
     return exams[levelId];
   }
 
+  const totalOf = (exam) => exam.distribution.reduce((sum, d) => sum + d.count, 0);
   function valid(saved, exam) {
-    return saved && Array.isArray(saved.ids) && saved.ids.length === 30
+    return saved && Array.isArray(saved.ids) && saved.ids.length === totalOf(exam)
       && saved.ids.every((id) => exam.questions.some((q) => q.id === id) && Array.isArray(saved.options?.[id]));
   }
 
@@ -113,7 +115,7 @@
   }
 
   const exam = () => exams[level];
-  const passCount = () => Math.ceil(30 * exam().passPercent / 100);
+  const passCount = () => Math.ceil(totalOf(exam()) * exam().passPercent / 100);
 
   function renderIntro() {
     const started = attempt && !attempt.result && Object.keys(attempt.answers).length;
@@ -121,9 +123,9 @@
       el('header', { class: 'le-head' },
         el('p', { class: 'le-kicker', text: fill('leKicker', { level }) }),
         el('h2', { class: 'page-title', tabindex: '-1', text: fill('leTitle', { level }) }),
-        el('p', { class: 'le-lead', text: fill('leLead', { level }) })),
+        el('p', { class: 'le-lead', text: fill('leLead', { level, total: totalOf(exam()) }) })),
       el('ul', { class: 'le-info' },
-        [fill('leInfo1', { n: exam().distribution.length }), fill('leInfo2', { pass: passCount() }), t('leInfo3'), t('leInfo4'),
+        [fill('leInfo1', { n: exam().distribution.length, total: totalOf(exam()) }), fill('leInfo2', { pass: passCount(), limit: exam().passPercent }), t('leInfo3'), t('leInfo4'),
           lang() !== 'tr' ? t('leExplanationsTr') : null].filter(Boolean).map((text) => el('li', { text }))),
       el('div', { class: 'le-actions' },
         el('button', { class: 'btn primary', type: 'button', 'data-le-start': true, text: t(started ? 'leContinue' : 'leStart'), onclick: () => {
@@ -218,7 +220,7 @@
       el('h2', { class: 'page-title', id: 'leResultTitle', tabindex: '-1', text: fill('leResultTitle', { level }) }),
       el('div', { class: 'le-score' },
         el('div', { class: 'le-score-box' }, el('strong', { 'data-le-score': true, text: `${r.score} / ${r.total}` }),
-          el('span', { text: fill('leScoreLine', { percent, pass: passCount() }) })),
+          el('span', { text: fill('leScoreLine', { percent, pass: passCount(), limit: exam().passPercent }) })),
         el('span', { class: `le-badge ${passed ? 'is-pass' : 'is-fail'}`, 'data-le-passed': String(passed), text: t(passed ? 'lePassed' : 'leNotPassed') })),
       loggedIn ? null : el('p', { class: 'le-note', 'data-le-visitor': true, text: t('leVisitorNote') }),
       el('h2', { text: t('leTopicsTitle') }),

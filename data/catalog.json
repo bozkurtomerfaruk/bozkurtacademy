@@ -4,6 +4,10 @@
     {
       "id": "A1",
       "levelExam": "data/seviye-sonu/a1.json",
+      "levelExamInfo": {
+        "questions": 30,
+        "passPercent": 60
+      },
       "title": {
         "tr": "Başlangıç",
         "de": "Anfänger",
@@ -290,6 +294,10 @@
     {
       "id": "A2",
       "levelExam": "data/seviye-sonu/a2.json",
+      "levelExamInfo": {
+        "questions": 30,
+        "passPercent": 60
+      },
       "title": {
         "tr": "Temel",
         "de": "Grundstufe",
@@ -471,6 +479,10 @@
     {
       "id": "B1",
       "levelExam": "data/seviye-sonu/b1.json",
+      "levelExamInfo": {
+        "questions": 30,
+        "passPercent": 60
+      },
       "title": {
         "tr": "Orta",
         "de": "Mittelstufe",
@@ -712,6 +724,10 @@
     {
       "id": "B2",
       "levelExam": "data/seviye-sonu/b2.json",
+      "levelExamInfo": {
+        "questions": 30,
+        "passPercent": 60
+      },
       "title": {
         "tr": "Orta-İleri",
         "de": "Obere Mittelstufe",

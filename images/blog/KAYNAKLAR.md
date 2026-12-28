@@ -42,3 +42,6 @@ Bu klasördeki her görselin kaynağı burada yazılıdır. Kurallar: `docs/haft
 | almanca-e-posta-resmi-mektup | kapak.svg → kapak-* | Örnek e-posta (Betreff, Sehr geehrte Damen und Herren, Mit freundlichen Grüßen) ve zarf simgesi | Özgün illüstrasyon | Bozkurt Academy |
 | almanca-e-posta-resmi-mektup | e-posta-parcalari.svg | Bir e-postanın beş parçası | Özgün illüstrasyon | Bozkurt Academy |
 | almanca-e-posta-resmi-mektup | hitap-kurali.svg | Hitapta -er/-e eki, virgül ve küçük harf kuralı | Özgün illüstrasyon | Bozkurt Academy |
+| b1-almanca-sinavina-hazirlik | kapak.svg → kapak-* | B1 rozeti ve Meiner Meinung nach …, weil …, Deshalb … kartları | Özgün illüstrasyon | Bozkurt Academy |
+| b1-almanca-sinavina-hazirlik | obwohl-trotzdem.svg | obwohl ve trotzdem ile kurulan cümlelerde fiilin yeri | Özgün illüstrasyon | Bozkurt Academy |
+| b1-almanca-sinavina-hazirlik | gorus-yazisi.svg | Görüş yazısının dört adımı | Özgün illüstrasyon | Bozkurt Academy |
